@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-11-28T15:12:02.302235+00:00",
- "last_scan": "2026-11-28T14:50:56.502681+00:00",
+ "generated_at": "2026-11-28T15:43:54.330568+00:00",
+ "last_scan": "2026-11-28T15:20:56.098505+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "clubs": [
   {
@@ -1586,7 +1586,7 @@
    "id": "benfica",
    "name": "SL Benfica",
    "name_ar": "بنفيكا",
-   "league": "Europe's giants",
+   "league": "Primeira Liga",
    "country": "POR",
    "timezone": "Europe/Lisbon",
    "city": "Lisboa",
@@ -1619,7 +1619,7 @@
    "id": "porto",
    "name": "FC Porto",
    "name_ar": "بورتو",
-   "league": "Europe's giants",
+   "league": "Primeira Liga",
    "country": "POR",
    "timezone": "Europe/Lisbon",
    "city": "Porto",
@@ -1652,7 +1652,7 @@
    "id": "sporting",
    "name": "Sporting CP",
    "name_ar": "سبورتينغ لشبونة",
-   "league": "Europe's giants",
+   "league": "Primeira Liga",
    "country": "POR",
    "timezone": "Europe/Lisbon",
    "city": "Lisboa",
@@ -1685,7 +1685,7 @@
    "id": "ajax",
    "name": "Ajax",
    "name_ar": "أياكس",
-   "league": "Europe's giants",
+   "league": "Eredivisie",
    "country": "NED",
    "timezone": "Europe/Amsterdam",
    "city": "Amsterdam",
@@ -1718,7 +1718,7 @@
    "id": "psv",
    "name": "PSV",
    "name_ar": "بي إس في آيندهوفن",
-   "league": "Europe's giants",
+   "league": "Eredivisie",
    "country": "NED",
    "timezone": "Europe/Amsterdam",
    "city": "Eindhoven",
@@ -1751,7 +1751,7 @@
    "id": "feyenoord",
    "name": "Feyenoord",
    "name_ar": "فينورد",
-   "league": "Europe's giants",
+   "league": "Eredivisie",
    "country": "NED",
    "timezone": "Europe/Amsterdam",
    "city": "Rotterdam",
@@ -1784,7 +1784,7 @@
    "id": "galatasaray",
    "name": "Galatasaray",
    "name_ar": "غلطة سراي",
-   "league": "Europe's giants",
+   "league": "Süper Lig",
    "country": "TUR",
    "timezone": "Europe/Istanbul",
    "city": "İstanbul",
@@ -1817,7 +1817,7 @@
    "id": "fenerbahce",
    "name": "Fenerbahçe",
    "name_ar": "فنربخشة",
-   "league": "Europe's giants",
+   "league": "Süper Lig",
    "country": "TUR",
    "timezone": "Europe/Istanbul",
    "city": "İstanbul",
@@ -1850,7 +1850,7 @@
    "id": "besiktas",
    "name": "Beşiktaş",
    "name_ar": "بشكتاش",
-   "league": "Europe's giants",
+   "league": "Süper Lig",
    "country": "TUR",
    "timezone": "Europe/Istanbul",
    "city": "İstanbul",
@@ -9393,6 +9393,1512 @@
    "sale_patterns": {
     "sales": 0
    }
+  },
+  {
+   "id": "alanyaspor",
+   "name": "Alanyaspor",
+   "name_ar": "ألانيا سبور",
+   "league": "Süper Lig",
+   "country": "TUR",
+   "timezone": "Europe/Istanbul",
+   "city": "Alanya",
+   "stadium": "Alanya Oba Stadyumu",
+   "european_competition": null,
+   "colors": [
+    "#F58220",
+    "#00843D",
+    "#F58220"
+   ],
+   "flag_css": "linear-gradient(90deg,#F58220 0.0% 33.3%,#00843D 33.3% 66.7%,#F58220 66.7% 100.0%)",
+   "official_site": "https://www.alanyaspor.org.tr",
+   "official_tickets": "https://www.passo.com.tr/",
+   "route": "direct",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/alanyaspor.html",
+    "en": "https://ticketwhistle.com/en/tickets/alanyaspor.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/alanyaspor.html",
+    "it": "https://ticketwhistle.com/it/biglietti/alanyaspor.html",
+    "fr": "https://ticketwhistle.com/fr/billets/alanyaspor.html",
+    "de": "https://ticketwhistle.com/de/tickets/alanyaspor.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/alanyaspor.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "amedspor",
+   "name": "Amed SFK",
+   "name_ar": "آمد سبور",
+   "league": "Süper Lig",
+   "country": "TUR",
+   "timezone": "Europe/Istanbul",
+   "city": "Diyarbakır",
+   "stadium": "Diyarbakır Stadyumu",
+   "european_competition": null,
+   "colors": [
+    "#00843D",
+    "#D2001F",
+    "#00843D"
+   ],
+   "flag_css": "linear-gradient(90deg,#00843D 0.0% 33.3%,#D2001F 33.3% 66.7%,#00843D 66.7% 100.0%)",
+   "official_site": "https://www.amedsportif.com",
+   "official_tickets": "https://www.passo.com.tr/",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/amedspor.html",
+    "en": "https://ticketwhistle.com/en/tickets/amedspor.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/amedspor.html",
+    "it": "https://ticketwhistle.com/it/biglietti/amedspor.html",
+    "fr": "https://ticketwhistle.com/fr/billets/amedspor.html",
+    "de": "https://ticketwhistle.com/de/tickets/amedspor.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/amedspor.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "basaksehir",
+   "name": "Başakşehir",
+   "name_ar": "باشاك شهير",
+   "league": "Süper Lig",
+   "country": "TUR",
+   "timezone": "Europe/Istanbul",
+   "city": "İstanbul",
+   "stadium": "Başakşehir Fatih Terim Stadyumu",
+   "european_competition": null,
+   "colors": [
+    "#F26522",
+    "#0A2240",
+    "#F26522"
+   ],
+   "flag_css": "linear-gradient(90deg,#F26522 0.0% 33.3%,#0A2240 33.3% 66.7%,#F26522 66.7% 100.0%)",
+   "official_site": "https://ibfk.com.tr",
+   "official_tickets": "https://www.passo.com.tr/",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/basaksehir.html",
+    "en": "https://ticketwhistle.com/en/tickets/basaksehir.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/basaksehir.html",
+    "it": "https://ticketwhistle.com/it/biglietti/basaksehir.html",
+    "fr": "https://ticketwhistle.com/fr/billets/basaksehir.html",
+    "de": "https://ticketwhistle.com/de/tickets/basaksehir.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/basaksehir.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "corum",
+   "name": "Çorum FK",
+   "name_ar": "تشوروم",
+   "league": "Süper Lig",
+   "country": "TUR",
+   "timezone": "Europe/Istanbul",
+   "city": "Çorum",
+   "stadium": "Çorum Şehir Stadyumu",
+   "european_competition": null,
+   "colors": [
+    "#D2001F",
+    "#000000",
+    "#D2001F"
+   ],
+   "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#000000 33.3% 66.7%,#D2001F 66.7% 100.0%)",
+   "official_site": "https://corumfk.com.tr",
+   "official_tickets": "https://www.passo.com.tr/",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/corum.html",
+    "en": "https://ticketwhistle.com/en/tickets/corum.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/corum.html",
+    "it": "https://ticketwhistle.com/it/biglietti/corum.html",
+    "fr": "https://ticketwhistle.com/fr/billets/corum.html",
+    "de": "https://ticketwhistle.com/de/tickets/corum.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/corum.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "erzurumspor",
+   "name": "Erzurumspor",
+   "name_ar": "أرضروم سبور",
+   "league": "Süper Lig",
+   "country": "TUR",
+   "timezone": "Europe/Istanbul",
+   "city": "Erzurum",
+   "stadium": "Kazım Karabekir Stadyumu",
+   "european_competition": null,
+   "colors": [
+    "#0A3B8C",
+    "#FFFFFF",
+    "#0A3B8C"
+   ],
+   "flag_css": "linear-gradient(90deg,#0A3B8C 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#0A3B8C 66.7% 100.0%)",
+   "official_site": "https://erzurumsporfk.org",
+   "official_tickets": "https://www.passo.com.tr/",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/erzurumspor.html",
+    "en": "https://ticketwhistle.com/en/tickets/erzurumspor.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/erzurumspor.html",
+    "it": "https://ticketwhistle.com/it/biglietti/erzurumspor.html",
+    "fr": "https://ticketwhistle.com/fr/billets/erzurumspor.html",
+    "de": "https://ticketwhistle.com/de/tickets/erzurumspor.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/erzurumspor.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "eyupspor",
+   "name": "Eyüpspor",
+   "name_ar": "أيوب سبور",
+   "league": "Süper Lig",
+   "country": "TUR",
+   "timezone": "Europe/Istanbul",
+   "city": "İstanbul",
+   "stadium": "Recep Tayyip Erdoğan Stadyumu",
+   "european_competition": null,
+   "colors": [
+    "#6A2C91",
+    "#FFD100",
+    "#6A2C91"
+   ],
+   "flag_css": "linear-gradient(90deg,#6A2C91 0.0% 33.3%,#FFD100 33.3% 66.7%,#6A2C91 66.7% 100.0%)",
+   "official_site": "https://www.eyupspor.com",
+   "official_tickets": "https://www.passo.com.tr/",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/eyupspor.html",
+    "en": "https://ticketwhistle.com/en/tickets/eyupspor.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/eyupspor.html",
+    "it": "https://ticketwhistle.com/it/biglietti/eyupspor.html",
+    "fr": "https://ticketwhistle.com/fr/billets/eyupspor.html",
+    "de": "https://ticketwhistle.com/de/tickets/eyupspor.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/eyupspor.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "gaziantep",
+   "name": "Gaziantep FK",
+   "name_ar": "غازي عنتاب",
+   "league": "Süper Lig",
+   "country": "TUR",
+   "timezone": "Europe/Istanbul",
+   "city": "Gaziantep",
+   "stadium": "Gaziantep Stadyumu",
+   "european_competition": null,
+   "colors": [
+    "#D2001F",
+    "#000000",
+    "#D2001F"
+   ],
+   "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#000000 33.3% 66.7%,#D2001F 66.7% 100.0%)",
+   "official_site": "https://gaziantepfk.org",
+   "official_tickets": "https://www.passo.com.tr/",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/gaziantep.html",
+    "en": "https://ticketwhistle.com/en/tickets/gaziantep.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/gaziantep.html",
+    "it": "https://ticketwhistle.com/it/biglietti/gaziantep.html",
+    "fr": "https://ticketwhistle.com/fr/billets/gaziantep.html",
+    "de": "https://ticketwhistle.com/de/tickets/gaziantep.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/gaziantep.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "genclerbirligi",
+   "name": "Gençlerbirliği",
+   "name_ar": "جنتشلر بيرليغي",
+   "league": "Süper Lig",
+   "country": "TUR",
+   "timezone": "Europe/Istanbul",
+   "city": "Ankara",
+   "stadium": "Eryaman Stadyumu",
+   "european_competition": null,
+   "colors": [
+    "#D2001F",
+    "#000000",
+    "#D2001F"
+   ],
+   "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#000000 33.3% 66.7%,#D2001F 66.7% 100.0%)",
+   "official_site": "https://www.genclerbirligi.org.tr",
+   "official_tickets": "https://www.passo.com.tr/",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/genclerbirligi.html",
+    "en": "https://ticketwhistle.com/en/tickets/genclerbirligi.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/genclerbirligi.html",
+    "it": "https://ticketwhistle.com/it/biglietti/genclerbirligi.html",
+    "fr": "https://ticketwhistle.com/fr/billets/genclerbirligi.html",
+    "de": "https://ticketwhistle.com/de/tickets/genclerbirligi.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/genclerbirligi.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "goztepe",
+   "name": "Göztepe",
+   "name_ar": "غوزتبه",
+   "league": "Süper Lig",
+   "country": "TUR",
+   "timezone": "Europe/Istanbul",
+   "city": "İzmir",
+   "stadium": "Gürsel Aksel Stadyumu",
+   "european_competition": null,
+   "colors": [
+    "#FFD100",
+    "#D2001F",
+    "#FFD100"
+   ],
+   "flag_css": "linear-gradient(90deg,#FFD100 0.0% 33.3%,#D2001F 33.3% 66.7%,#FFD100 66.7% 100.0%)",
+   "official_site": "https://www.goztepe.org.tr",
+   "official_tickets": "https://www.passo.com.tr/",
+   "route": "direct",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/goztepe.html",
+    "en": "https://ticketwhistle.com/en/tickets/goztepe.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/goztepe.html",
+    "it": "https://ticketwhistle.com/it/biglietti/goztepe.html",
+    "fr": "https://ticketwhistle.com/fr/billets/goztepe.html",
+    "de": "https://ticketwhistle.com/de/tickets/goztepe.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/goztepe.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 1,
+    "since": "2026-11",
+    "phases": {
+     "on_sale": 1
+    }
+   }
+  },
+  {
+   "id": "kasimpasa",
+   "name": "Kasımpaşa",
+   "name_ar": "قاسم باشا",
+   "league": "Süper Lig",
+   "country": "TUR",
+   "timezone": "Europe/Istanbul",
+   "city": "İstanbul",
+   "stadium": "Recep Tayyip Erdoğan Stadyumu",
+   "european_competition": null,
+   "colors": [
+    "#0A2A6B",
+    "#FFFFFF",
+    "#0A2A6B"
+   ],
+   "flag_css": "linear-gradient(90deg,#0A2A6B 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#0A2A6B 66.7% 100.0%)",
+   "official_site": "https://www.kasimpasa.com.tr",
+   "official_tickets": "https://www.passo.com.tr/",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/kasimpasa.html",
+    "en": "https://ticketwhistle.com/en/tickets/kasimpasa.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/kasimpasa.html",
+    "it": "https://ticketwhistle.com/it/biglietti/kasimpasa.html",
+    "fr": "https://ticketwhistle.com/fr/billets/kasimpasa.html",
+    "de": "https://ticketwhistle.com/de/tickets/kasimpasa.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/kasimpasa.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "kocaelispor",
+   "name": "Kocaelispor",
+   "name_ar": "كوجالي سبور",
+   "league": "Süper Lig",
+   "country": "TUR",
+   "timezone": "Europe/Istanbul",
+   "city": "Kocaeli",
+   "stadium": "Kocaeli Stadyumu",
+   "european_competition": null,
+   "colors": [
+    "#00843D",
+    "#000000",
+    "#00843D"
+   ],
+   "flag_css": "linear-gradient(90deg,#00843D 0.0% 33.3%,#000000 33.3% 66.7%,#00843D 66.7% 100.0%)",
+   "official_site": "https://kocaelispor.com.tr",
+   "official_tickets": "https://www.passo.com.tr/",
+   "route": "direct",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/kocaelispor.html",
+    "en": "https://ticketwhistle.com/en/tickets/kocaelispor.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/kocaelispor.html",
+    "it": "https://ticketwhistle.com/it/biglietti/kocaelispor.html",
+    "fr": "https://ticketwhistle.com/fr/billets/kocaelispor.html",
+    "de": "https://ticketwhistle.com/de/tickets/kocaelispor.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/kocaelispor.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "konyaspor",
+   "name": "Konyaspor",
+   "name_ar": "قونيا سبور",
+   "league": "Süper Lig",
+   "country": "TUR",
+   "timezone": "Europe/Istanbul",
+   "city": "Konya",
+   "stadium": "Konya Büyükşehir Stadyumu",
+   "european_competition": null,
+   "colors": [
+    "#00843D",
+    "#FFFFFF",
+    "#00843D"
+   ],
+   "flag_css": "linear-gradient(90deg,#00843D 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#00843D 66.7% 100.0%)",
+   "official_site": "https://www.konyaspor.org.tr",
+   "official_tickets": "https://www.passo.com.tr/",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/konyaspor.html",
+    "en": "https://ticketwhistle.com/en/tickets/konyaspor.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/konyaspor.html",
+    "it": "https://ticketwhistle.com/it/biglietti/konyaspor.html",
+    "fr": "https://ticketwhistle.com/fr/billets/konyaspor.html",
+    "de": "https://ticketwhistle.com/de/tickets/konyaspor.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/konyaspor.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "rizespor",
+   "name": "Çaykur Rizespor",
+   "name_ar": "ريزه سبور",
+   "league": "Süper Lig",
+   "country": "TUR",
+   "timezone": "Europe/Istanbul",
+   "city": "Rize",
+   "stadium": "Çaykur Didi Stadyumu",
+   "european_competition": null,
+   "colors": [
+    "#00843D",
+    "#0A3B8C",
+    "#00843D"
+   ],
+   "flag_css": "linear-gradient(90deg,#00843D 0.0% 33.3%,#0A3B8C 33.3% 66.7%,#00843D 66.7% 100.0%)",
+   "official_site": "https://caykurrizespor.org.tr",
+   "official_tickets": "https://www.passo.com.tr/",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/rizespor.html",
+    "en": "https://ticketwhistle.com/en/tickets/rizespor.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/rizespor.html",
+    "it": "https://ticketwhistle.com/it/biglietti/rizespor.html",
+    "fr": "https://ticketwhistle.com/fr/billets/rizespor.html",
+    "de": "https://ticketwhistle.com/de/tickets/rizespor.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/rizespor.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "samsunspor",
+   "name": "Samsunspor",
+   "name_ar": "سامسون سبور",
+   "league": "Süper Lig",
+   "country": "TUR",
+   "timezone": "Europe/Istanbul",
+   "city": "Samsun",
+   "stadium": "Samsun 19 Mayıs Stadyumu",
+   "european_competition": null,
+   "colors": [
+    "#D2001F",
+    "#FFFFFF",
+    "#D2001F"
+   ],
+   "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#D2001F 66.7% 100.0%)",
+   "official_site": "https://www.samsunspor.org.tr",
+   "official_tickets": "https://www.passo.com.tr/",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/samsunspor.html",
+    "en": "https://ticketwhistle.com/en/tickets/samsunspor.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/samsunspor.html",
+    "it": "https://ticketwhistle.com/it/biglietti/samsunspor.html",
+    "fr": "https://ticketwhistle.com/fr/billets/samsunspor.html",
+    "de": "https://ticketwhistle.com/de/tickets/samsunspor.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/samsunspor.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "trabzonspor",
+   "name": "Trabzonspor",
+   "name_ar": "طرابزون سبور",
+   "league": "Süper Lig",
+   "country": "TUR",
+   "timezone": "Europe/Istanbul",
+   "city": "Trabzon",
+   "stadium": "Papara Park",
+   "european_competition": "UECL",
+   "colors": [
+    "#7B1E3A",
+    "#5BC2E7",
+    "#7B1E3A"
+   ],
+   "flag_css": "linear-gradient(90deg,#7B1E3A 0.0% 33.3%,#5BC2E7 33.3% 66.7%,#7B1E3A 66.7% 100.0%)",
+   "official_site": "https://www.trabzonspor.org.tr",
+   "official_tickets": "https://www.passo.com.tr/",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/trabzonspor.html",
+    "en": "https://ticketwhistle.com/en/tickets/trabzonspor.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/trabzonspor.html",
+    "it": "https://ticketwhistle.com/it/biglietti/trabzonspor.html",
+    "fr": "https://ticketwhistle.com/fr/billets/trabzonspor.html",
+    "de": "https://ticketwhistle.com/de/tickets/trabzonspor.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/trabzonspor.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "academico-viseu",
+   "name": "Académico de Viseu",
+   "name_ar": "أكاديميكو فيسيو",
+   "league": "Primeira Liga",
+   "country": "POR",
+   "timezone": "Europe/Lisbon",
+   "city": "Viseu",
+   "stadium": "Estádio do Fontelo",
+   "european_competition": null,
+   "colors": [
+    "#000000",
+    "#FFFFFF",
+    "#000000"
+   ],
+   "flag_css": "linear-gradient(90deg,#000000 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#000000 66.7% 100.0%)",
+   "official_site": "https://academicodeviseu.pt",
+   "official_tickets": "https://academicodeviseu.pt/bilheteira/",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/academico-viseu.html",
+    "en": "https://ticketwhistle.com/en/tickets/academico-viseu.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/academico-viseu.html",
+    "it": "https://ticketwhistle.com/it/biglietti/academico-viseu.html",
+    "fr": "https://ticketwhistle.com/fr/billets/academico-viseu.html",
+    "de": "https://ticketwhistle.com/de/tickets/academico-viseu.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/academico-viseu.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "alverca",
+   "name": "FC Alverca",
+   "name_ar": "ألفيركا",
+   "league": "Primeira Liga",
+   "country": "POR",
+   "timezone": "Europe/Lisbon",
+   "city": "Alverca do Ribatejo",
+   "stadium": "Complexo Desportivo FC Alverca",
+   "european_competition": null,
+   "colors": [
+    "#D2001F",
+    "#FFFFFF",
+    "#D2001F"
+   ],
+   "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#D2001F 66.7% 100.0%)",
+   "official_site": "https://www.fcalverca.pt",
+   "official_tickets": "https://www.fcalverca.pt",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/alverca.html",
+    "en": "https://ticketwhistle.com/en/tickets/alverca.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/alverca.html",
+    "it": "https://ticketwhistle.com/it/biglietti/alverca.html",
+    "fr": "https://ticketwhistle.com/fr/billets/alverca.html",
+    "de": "https://ticketwhistle.com/de/tickets/alverca.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/alverca.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "arouca",
+   "name": "FC Arouca",
+   "name_ar": "أروكا",
+   "league": "Primeira Liga",
+   "country": "POR",
+   "timezone": "Europe/Lisbon",
+   "city": "Arouca",
+   "stadium": "Estádio Municipal de Arouca",
+   "european_competition": null,
+   "colors": [
+    "#FFD100",
+    "#0A2A6B",
+    "#FFD100"
+   ],
+   "flag_css": "linear-gradient(90deg,#FFD100 0.0% 33.3%,#0A2A6B 33.3% 66.7%,#FFD100 66.7% 100.0%)",
+   "official_site": "https://fcarouca.eu",
+   "official_tickets": "https://fcarouca.eu",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/arouca.html",
+    "en": "https://ticketwhistle.com/en/tickets/arouca.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/arouca.html",
+    "it": "https://ticketwhistle.com/it/biglietti/arouca.html",
+    "fr": "https://ticketwhistle.com/fr/billets/arouca.html",
+    "de": "https://ticketwhistle.com/de/tickets/arouca.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/arouca.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "braga",
+   "name": "SC Braga",
+   "name_ar": "براغا",
+   "league": "Primeira Liga",
+   "country": "POR",
+   "timezone": "Europe/Lisbon",
+   "city": "Braga",
+   "stadium": "Estádio Municipal de Braga",
+   "european_competition": "UECL",
+   "colors": [
+    "#D2001F",
+    "#FFFFFF",
+    "#D2001F"
+   ],
+   "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#D2001F 66.7% 100.0%)",
+   "official_site": "https://scbraga.pt",
+   "official_tickets": "https://scbraga.pt",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/braga.html",
+    "en": "https://ticketwhistle.com/en/tickets/braga.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/braga.html",
+    "it": "https://ticketwhistle.com/it/biglietti/braga.html",
+    "fr": "https://ticketwhistle.com/fr/billets/braga.html",
+    "de": "https://ticketwhistle.com/de/tickets/braga.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/braga.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "casa-pia",
+   "name": "Casa Pia",
+   "name_ar": "كازا بيا",
+   "league": "Primeira Liga",
+   "country": "POR",
+   "timezone": "Europe/Lisbon",
+   "city": "Lisboa",
+   "stadium": "Estádio Municipal de Rio Maior",
+   "european_competition": null,
+   "colors": [
+    "#000000",
+    "#FFFFFF",
+    "#000000"
+   ],
+   "flag_css": "linear-gradient(90deg,#000000 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#000000 66.7% 100.0%)",
+   "official_site": "https://casapiaac.pt",
+   "official_tickets": "https://casapiaac.pt",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/casa-pia.html",
+    "en": "https://ticketwhistle.com/en/tickets/casa-pia.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/casa-pia.html",
+    "it": "https://ticketwhistle.com/it/biglietti/casa-pia.html",
+    "fr": "https://ticketwhistle.com/fr/billets/casa-pia.html",
+    "de": "https://ticketwhistle.com/de/tickets/casa-pia.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/casa-pia.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "estoril",
+   "name": "Estoril Praia",
+   "name_ar": "إستوريل",
+   "league": "Primeira Liga",
+   "country": "POR",
+   "timezone": "Europe/Lisbon",
+   "city": "Estoril",
+   "stadium": "Estádio António Coimbra da Mota",
+   "european_competition": null,
+   "colors": [
+    "#FFD100",
+    "#0A2A6B",
+    "#FFD100"
+   ],
+   "flag_css": "linear-gradient(90deg,#FFD100 0.0% 33.3%,#0A2A6B 33.3% 66.7%,#FFD100 66.7% 100.0%)",
+   "official_site": "https://www.estorilpraia.pt",
+   "official_tickets": "https://www.estorilpraia.pt/bilheteira",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/estoril.html",
+    "en": "https://ticketwhistle.com/en/tickets/estoril.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/estoril.html",
+    "it": "https://ticketwhistle.com/it/biglietti/estoril.html",
+    "fr": "https://ticketwhistle.com/fr/billets/estoril.html",
+    "de": "https://ticketwhistle.com/de/tickets/estoril.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/estoril.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "estrela-amadora",
+   "name": "Estrela da Amadora",
+   "name_ar": "إستريلا أمادورا",
+   "league": "Primeira Liga",
+   "country": "POR",
+   "timezone": "Europe/Lisbon",
+   "city": "Amadora",
+   "stadium": "Estádio José Gomes",
+   "european_competition": null,
+   "colors": [
+    "#D2001F",
+    "#00843D",
+    "#FFFFFF"
+   ],
+   "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#00843D 33.3% 66.7%,#D2001F 66.7% 100.0%)",
+   "official_site": "https://www.cfeamadora.pt",
+   "official_tickets": "https://www.cfeamadora.pt",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/estrela-amadora.html",
+    "en": "https://ticketwhistle.com/en/tickets/estrela-amadora.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/estrela-amadora.html",
+    "it": "https://ticketwhistle.com/it/biglietti/estrela-amadora.html",
+    "fr": "https://ticketwhistle.com/fr/billets/estrela-amadora.html",
+    "de": "https://ticketwhistle.com/de/tickets/estrela-amadora.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/estrela-amadora.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "famalicao",
+   "name": "FC Famalicão",
+   "name_ar": "فاماليكاو",
+   "league": "Primeira Liga",
+   "country": "POR",
+   "timezone": "Europe/Lisbon",
+   "city": "Vila Nova de Famalicão",
+   "stadium": "Estádio Municipal de Famalicão",
+   "european_competition": null,
+   "colors": [
+    "#0A2A6B",
+    "#FFFFFF",
+    "#0A2A6B"
+   ],
+   "flag_css": "linear-gradient(90deg,#0A2A6B 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#0A2A6B 66.7% 100.0%)",
+   "official_site": "https://www.fcfamalicao.pt",
+   "official_tickets": "https://www.fcfamalicao.pt",
+   "route": "direct",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/famalicao.html",
+    "en": "https://ticketwhistle.com/en/tickets/famalicao.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/famalicao.html",
+    "it": "https://ticketwhistle.com/it/biglietti/famalicao.html",
+    "fr": "https://ticketwhistle.com/fr/billets/famalicao.html",
+    "de": "https://ticketwhistle.com/de/tickets/famalicao.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/famalicao.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "gil-vicente",
+   "name": "Gil Vicente",
+   "name_ar": "جيل فيسنتي",
+   "league": "Primeira Liga",
+   "country": "POR",
+   "timezone": "Europe/Lisbon",
+   "city": "Barcelos",
+   "stadium": "Estádio Cidade de Barcelos",
+   "european_competition": null,
+   "colors": [
+    "#D2001F",
+    "#0A2A6B",
+    "#D2001F"
+   ],
+   "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#0A2A6B 33.3% 66.7%,#D2001F 66.7% 100.0%)",
+   "official_site": "https://gilvicentefc.pt",
+   "official_tickets": "https://gilvicentefc.pt",
+   "route": "direct",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/gil-vicente.html",
+    "en": "https://ticketwhistle.com/en/tickets/gil-vicente.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/gil-vicente.html",
+    "it": "https://ticketwhistle.com/it/biglietti/gil-vicente.html",
+    "fr": "https://ticketwhistle.com/fr/billets/gil-vicente.html",
+    "de": "https://ticketwhistle.com/de/tickets/gil-vicente.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/gil-vicente.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "maritimo",
+   "name": "Marítimo",
+   "name_ar": "ماريتيمو",
+   "league": "Primeira Liga",
+   "country": "POR",
+   "timezone": "Europe/Lisbon",
+   "city": "Funchal",
+   "stadium": "Estádio do Marítimo",
+   "european_competition": null,
+   "colors": [
+    "#D2001F",
+    "#00843D",
+    "#D2001F"
+   ],
+   "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#00843D 33.3% 66.7%,#D2001F 66.7% 100.0%)",
+   "official_site": "https://csmaritimo.pt",
+   "official_tickets": "https://csmaritimo.pt/bilheteira",
+   "route": "direct",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/maritimo.html",
+    "en": "https://ticketwhistle.com/en/tickets/maritimo.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/maritimo.html",
+    "it": "https://ticketwhistle.com/it/biglietti/maritimo.html",
+    "fr": "https://ticketwhistle.com/fr/billets/maritimo.html",
+    "de": "https://ticketwhistle.com/de/tickets/maritimo.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/maritimo.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "moreirense",
+   "name": "Moreirense",
+   "name_ar": "موريرينسي",
+   "league": "Primeira Liga",
+   "country": "POR",
+   "timezone": "Europe/Lisbon",
+   "city": "Moreira de Cónegos",
+   "stadium": "Estádio Comendador Joaquim de Almeida Freitas",
+   "european_competition": null,
+   "colors": [
+    "#00843D",
+    "#FFFFFF",
+    "#00843D"
+   ],
+   "flag_css": "linear-gradient(90deg,#00843D 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#00843D 66.7% 100.0%)",
+   "official_site": "https://moreirensefc.pt",
+   "official_tickets": "https://moreirensefc.pt",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/moreirense.html",
+    "en": "https://ticketwhistle.com/en/tickets/moreirense.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/moreirense.html",
+    "it": "https://ticketwhistle.com/it/biglietti/moreirense.html",
+    "fr": "https://ticketwhistle.com/fr/billets/moreirense.html",
+    "de": "https://ticketwhistle.com/de/tickets/moreirense.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/moreirense.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "nacional",
+   "name": "CD Nacional",
+   "name_ar": "ناسيونال ماديرا",
+   "league": "Primeira Liga",
+   "country": "POR",
+   "timezone": "Europe/Lisbon",
+   "city": "Funchal",
+   "stadium": "Estádio da Madeira",
+   "european_competition": null,
+   "colors": [
+    "#000000",
+    "#FFFFFF",
+    "#000000"
+   ],
+   "flag_css": "linear-gradient(90deg,#000000 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#000000 66.7% 100.0%)",
+   "official_site": "https://www.cdnacional.pt",
+   "official_tickets": "https://www.cdnacional.pt/bilheteira/",
+   "route": "direct",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/nacional.html",
+    "en": "https://ticketwhistle.com/en/tickets/nacional.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/nacional.html",
+    "it": "https://ticketwhistle.com/it/biglietti/nacional.html",
+    "fr": "https://ticketwhistle.com/fr/billets/nacional.html",
+    "de": "https://ticketwhistle.com/de/tickets/nacional.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/nacional.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "rio-ave",
+   "name": "Rio Ave",
+   "name_ar": "ريو آفي",
+   "league": "Primeira Liga",
+   "country": "POR",
+   "timezone": "Europe/Lisbon",
+   "city": "Vila do Conde",
+   "stadium": "Estádio dos Arcos",
+   "european_competition": null,
+   "colors": [
+    "#00843D",
+    "#FFFFFF",
+    "#00843D"
+   ],
+   "flag_css": "linear-gradient(90deg,#00843D 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#00843D 66.7% 100.0%)",
+   "official_site": "https://rioavefc.pt",
+   "official_tickets": "https://rioavefc.pt",
+   "route": "direct",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/rio-ave.html",
+    "en": "https://ticketwhistle.com/en/tickets/rio-ave.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/rio-ave.html",
+    "it": "https://ticketwhistle.com/it/biglietti/rio-ave.html",
+    "fr": "https://ticketwhistle.com/fr/billets/rio-ave.html",
+    "de": "https://ticketwhistle.com/de/tickets/rio-ave.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/rio-ave.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 3,
+    "since": "2026-08",
+    "phases": {
+     "member_sale": 3
+    },
+    "mostly": "members"
+   }
+  },
+  {
+   "id": "santa-clara",
+   "name": "Santa Clara",
+   "name_ar": "سانتا كلارا",
+   "league": "Primeira Liga",
+   "country": "POR",
+   "timezone": "Atlantic/Azores",
+   "city": "Ponta Delgada",
+   "stadium": "Estádio de São Miguel",
+   "european_competition": null,
+   "colors": [
+    "#D2001F",
+    "#FFFFFF",
+    "#D2001F"
+   ],
+   "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#D2001F 66.7% 100.0%)",
+   "official_site": "https://www.cdsantaclara.pt",
+   "official_tickets": "https://www.cdsantaclara.pt",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/santa-clara.html",
+    "en": "https://ticketwhistle.com/en/tickets/santa-clara.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/santa-clara.html",
+    "it": "https://ticketwhistle.com/it/biglietti/santa-clara.html",
+    "fr": "https://ticketwhistle.com/fr/billets/santa-clara.html",
+    "de": "https://ticketwhistle.com/de/tickets/santa-clara.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/santa-clara.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "vitoria-guimaraes",
+   "name": "Vitória SC",
+   "name_ar": "فيتوريا غيماريش",
+   "league": "Primeira Liga",
+   "country": "POR",
+   "timezone": "Europe/Lisbon",
+   "city": "Guimarães",
+   "stadium": "Estádio D. Afonso Henriques",
+   "european_competition": null,
+   "colors": [
+    "#FFFFFF",
+    "#000000",
+    "#FFFFFF"
+   ],
+   "flag_css": "linear-gradient(90deg,#FFFFFF 0.0% 33.3%,#000000 33.3% 66.7%,#FFFFFF 66.7% 100.0%)",
+   "official_site": "https://vitoriasc.pt",
+   "official_tickets": "https://smartfan.vitoriasc.pt/bilheteira",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/vitoria-guimaraes.html",
+    "en": "https://ticketwhistle.com/en/tickets/vitoria-guimaraes.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/vitoria-guimaraes.html",
+    "it": "https://ticketwhistle.com/it/biglietti/vitoria-guimaraes.html",
+    "fr": "https://ticketwhistle.com/fr/billets/vitoria-guimaraes.html",
+    "de": "https://ticketwhistle.com/de/tickets/vitoria-guimaraes.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/vitoria-guimaraes.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "ado-den-haag",
+   "name": "ADO Den Haag",
+   "name_ar": "أدو دن هاخ",
+   "league": "Eredivisie",
+   "country": "NED",
+   "timezone": "Europe/Amsterdam",
+   "city": "Den Haag",
+   "stadium": "Werktalent Stadion",
+   "european_competition": null,
+   "colors": [
+    "#FFD100",
+    "#00843D",
+    "#FFD100"
+   ],
+   "flag_css": "linear-gradient(90deg,#FFD100 0.0% 33.3%,#00843D 33.3% 66.7%,#FFD100 66.7% 100.0%)",
+   "official_site": "https://adodenhaag.nl",
+   "official_tickets": "https://adodenhaag.nl",
+   "route": "direct",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/ado-den-haag.html",
+    "en": "https://ticketwhistle.com/en/tickets/ado-den-haag.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/ado-den-haag.html",
+    "it": "https://ticketwhistle.com/it/biglietti/ado-den-haag.html",
+    "fr": "https://ticketwhistle.com/fr/billets/ado-den-haag.html",
+    "de": "https://ticketwhistle.com/de/tickets/ado-den-haag.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/ado-den-haag.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "az",
+   "name": "AZ",
+   "name_ar": "ألكمار",
+   "league": "Eredivisie",
+   "country": "NED",
+   "timezone": "Europe/Amsterdam",
+   "city": "Alkmaar",
+   "stadium": "AFAS Stadion",
+   "european_competition": "UEL",
+   "colors": [
+    "#D2001F",
+    "#FFFFFF",
+    "#D2001F"
+   ],
+   "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#D2001F 66.7% 100.0%)",
+   "official_site": "https://www.az.nl",
+   "official_tickets": "https://www.az.nl",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/az.html",
+    "en": "https://ticketwhistle.com/en/tickets/az.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/az.html",
+    "it": "https://ticketwhistle.com/it/biglietti/az.html",
+    "fr": "https://ticketwhistle.com/fr/billets/az.html",
+    "de": "https://ticketwhistle.com/de/tickets/az.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/az.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "cambuur",
+   "name": "SC Cambuur",
+   "name_ar": "كامبور",
+   "league": "Eredivisie",
+   "country": "NED",
+   "timezone": "Europe/Amsterdam",
+   "city": "Leeuwarden",
+   "stadium": "Kooi Stadion",
+   "european_competition": null,
+   "colors": [
+    "#FFD100",
+    "#0A3B8C",
+    "#FFD100"
+   ],
+   "flag_css": "linear-gradient(90deg,#FFD100 0.0% 33.3%,#0A3B8C 33.3% 66.7%,#FFD100 66.7% 100.0%)",
+   "official_site": "https://www.cambuur.nl",
+   "official_tickets": "https://www.cambuur.nl",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/cambuur.html",
+    "en": "https://ticketwhistle.com/en/tickets/cambuur.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/cambuur.html",
+    "it": "https://ticketwhistle.com/it/biglietti/cambuur.html",
+    "fr": "https://ticketwhistle.com/fr/billets/cambuur.html",
+    "de": "https://ticketwhistle.com/de/tickets/cambuur.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/cambuur.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "excelsior",
+   "name": "Excelsior",
+   "name_ar": "إكسلسيور",
+   "league": "Eredivisie",
+   "country": "NED",
+   "timezone": "Europe/Amsterdam",
+   "city": "Rotterdam",
+   "stadium": "Van Donge & De Roo Stadion",
+   "european_competition": null,
+   "colors": [
+    "#D2001F",
+    "#000000",
+    "#D2001F"
+   ],
+   "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#000000 33.3% 66.7%,#D2001F 66.7% 100.0%)",
+   "official_site": "https://excelsiorrotterdam.nl",
+   "official_tickets": "https://tickets.excelsiorrotterdam.nl/",
+   "route": "direct",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/excelsior.html",
+    "en": "https://ticketwhistle.com/en/tickets/excelsior.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/excelsior.html",
+    "it": "https://ticketwhistle.com/it/biglietti/excelsior.html",
+    "fr": "https://ticketwhistle.com/fr/billets/excelsior.html",
+    "de": "https://ticketwhistle.com/de/tickets/excelsior.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/excelsior.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "fortuna-sittard",
+   "name": "Fortuna Sittard",
+   "name_ar": "فورتونا سيتارد",
+   "league": "Eredivisie",
+   "country": "NED",
+   "timezone": "Europe/Amsterdam",
+   "city": "Sittard",
+   "stadium": "Fortuna Sittard Stadion",
+   "european_competition": null,
+   "colors": [
+    "#FFD100",
+    "#00843D",
+    "#FFD100"
+   ],
+   "flag_css": "linear-gradient(90deg,#FFD100 0.0% 33.3%,#00843D 33.3% 66.7%,#FFD100 66.7% 100.0%)",
+   "official_site": "https://fortunasittard.nl",
+   "official_tickets": "https://fortunasittard.nl/info/tickets",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/fortuna-sittard.html",
+    "en": "https://ticketwhistle.com/en/tickets/fortuna-sittard.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/fortuna-sittard.html",
+    "it": "https://ticketwhistle.com/it/biglietti/fortuna-sittard.html",
+    "fr": "https://ticketwhistle.com/fr/billets/fortuna-sittard.html",
+    "de": "https://ticketwhistle.com/de/tickets/fortuna-sittard.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/fortuna-sittard.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "go-ahead-eagles",
+   "name": "Go Ahead Eagles",
+   "name_ar": "غو أهيد إيغلز",
+   "league": "Eredivisie",
+   "country": "NED",
+   "timezone": "Europe/Amsterdam",
+   "city": "Deventer",
+   "stadium": "De Adelaarshorst",
+   "european_competition": null,
+   "colors": [
+    "#D2001F",
+    "#FFD100",
+    "#D2001F"
+   ],
+   "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#FFD100 33.3% 66.7%,#D2001F 66.7% 100.0%)",
+   "official_site": "https://www.ga-eagles.nl",
+   "official_tickets": "https://www.ga-eagles.nl",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/go-ahead-eagles.html",
+    "en": "https://ticketwhistle.com/en/tickets/go-ahead-eagles.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/go-ahead-eagles.html",
+    "it": "https://ticketwhistle.com/it/biglietti/go-ahead-eagles.html",
+    "fr": "https://ticketwhistle.com/fr/billets/go-ahead-eagles.html",
+    "de": "https://ticketwhistle.com/de/tickets/go-ahead-eagles.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/go-ahead-eagles.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "groningen",
+   "name": "FC Groningen",
+   "name_ar": "خرونينغن",
+   "league": "Eredivisie",
+   "country": "NED",
+   "timezone": "Europe/Amsterdam",
+   "city": "Groningen",
+   "stadium": "Euroborg",
+   "european_competition": null,
+   "colors": [
+    "#00843D",
+    "#FFFFFF",
+    "#00843D"
+   ],
+   "flag_css": "linear-gradient(90deg,#00843D 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#00843D 66.7% 100.0%)",
+   "official_site": "https://www.fcgroningen.nl",
+   "official_tickets": "https://tickets.fcgroningen.nl/",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/groningen.html",
+    "en": "https://ticketwhistle.com/en/tickets/groningen.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/groningen.html",
+    "it": "https://ticketwhistle.com/it/biglietti/groningen.html",
+    "fr": "https://ticketwhistle.com/fr/billets/groningen.html",
+    "de": "https://ticketwhistle.com/de/tickets/groningen.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/groningen.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "heerenveen",
+   "name": "sc Heerenveen",
+   "name_ar": "هيرنفين",
+   "league": "Eredivisie",
+   "country": "NED",
+   "timezone": "Europe/Amsterdam",
+   "city": "Heerenveen",
+   "stadium": "Abe Lenstra Stadion",
+   "european_competition": null,
+   "colors": [
+    "#0A3B8C",
+    "#FFFFFF",
+    "#0A3B8C"
+   ],
+   "flag_css": "linear-gradient(90deg,#0A3B8C 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#0A3B8C 66.7% 100.0%)",
+   "official_site": "https://www.sc-heerenveen.nl",
+   "official_tickets": "https://www.sc-heerenveen.nl/supporters/ticketing",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/heerenveen.html",
+    "en": "https://ticketwhistle.com/en/tickets/heerenveen.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/heerenveen.html",
+    "it": "https://ticketwhistle.com/it/biglietti/heerenveen.html",
+    "fr": "https://ticketwhistle.com/fr/billets/heerenveen.html",
+    "de": "https://ticketwhistle.com/de/tickets/heerenveen.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/heerenveen.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "nec",
+   "name": "NEC",
+   "name_ar": "نيميخن",
+   "league": "Eredivisie",
+   "country": "NED",
+   "timezone": "Europe/Amsterdam",
+   "city": "Nijmegen",
+   "stadium": "Goffertstadion",
+   "european_competition": "UEL",
+   "colors": [
+    "#D2001F",
+    "#00843D",
+    "#000000"
+   ],
+   "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#00843D 33.3% 66.7%,#D2001F 66.7% 100.0%)",
+   "official_site": "https://www.nec-nijmegen.nl",
+   "official_tickets": "https://www.nec-nijmegen.nl",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/nec.html",
+    "en": "https://ticketwhistle.com/en/tickets/nec.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/nec.html",
+    "it": "https://ticketwhistle.com/it/biglietti/nec.html",
+    "fr": "https://ticketwhistle.com/fr/billets/nec.html",
+    "de": "https://ticketwhistle.com/de/tickets/nec.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/nec.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "pec-zwolle",
+   "name": "PEC Zwolle",
+   "name_ar": "زفوله",
+   "league": "Eredivisie",
+   "country": "NED",
+   "timezone": "Europe/Amsterdam",
+   "city": "Zwolle",
+   "stadium": "MAC³PARK stadion",
+   "european_competition": null,
+   "colors": [
+    "#0A3B8C",
+    "#FFFFFF",
+    "#00843D"
+   ],
+   "flag_css": "linear-gradient(90deg,#0A3B8C 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#0A3B8C 66.7% 100.0%)",
+   "official_site": "https://peczwolle.nl",
+   "official_tickets": "https://peczwolle.nl/kaartverkoopinformatie",
+   "route": "direct",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/pec-zwolle.html",
+    "en": "https://ticketwhistle.com/en/tickets/pec-zwolle.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/pec-zwolle.html",
+    "it": "https://ticketwhistle.com/it/biglietti/pec-zwolle.html",
+    "fr": "https://ticketwhistle.com/fr/billets/pec-zwolle.html",
+    "de": "https://ticketwhistle.com/de/tickets/pec-zwolle.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/pec-zwolle.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 3,
+    "since": "2026-10",
+    "phases": {
+     "member_sale": 3
+    },
+    "mostly": "members",
+    "usual_time": "09:00",
+    "usual_time_count": 3,
+    "timed": 3
+   }
+  },
+  {
+   "id": "sparta-rotterdam",
+   "name": "Sparta Rotterdam",
+   "name_ar": "سبارتا روتردام",
+   "league": "Eredivisie",
+   "country": "NED",
+   "timezone": "Europe/Amsterdam",
+   "city": "Rotterdam",
+   "stadium": "Sparta Stadion Het Kasteel",
+   "european_competition": null,
+   "colors": [
+    "#D2001F",
+    "#FFFFFF",
+    "#D2001F"
+   ],
+   "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#D2001F 66.7% 100.0%)",
+   "official_site": "https://www.sparta-rotterdam.nl",
+   "official_tickets": "https://www.sparta-rotterdam.nl/clubliefde/ticketinformatie/",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/sparta-rotterdam.html",
+    "en": "https://ticketwhistle.com/en/tickets/sparta-rotterdam.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/sparta-rotterdam.html",
+    "it": "https://ticketwhistle.com/it/biglietti/sparta-rotterdam.html",
+    "fr": "https://ticketwhistle.com/fr/billets/sparta-rotterdam.html",
+    "de": "https://ticketwhistle.com/de/tickets/sparta-rotterdam.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/sparta-rotterdam.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "telstar",
+   "name": "Telstar",
+   "name_ar": "تيلستار",
+   "league": "Eredivisie",
+   "country": "NED",
+   "timezone": "Europe/Amsterdam",
+   "city": "Velsen",
+   "stadium": "BUKO Stadion",
+   "european_competition": null,
+   "colors": [
+    "#FFFFFF",
+    "#0A3B8C",
+    "#FFFFFF"
+   ],
+   "flag_css": "linear-gradient(90deg,#FFFFFF 0.0% 33.3%,#0A3B8C 33.3% 66.7%,#FFFFFF 66.7% 100.0%)",
+   "official_site": "https://sctelstar.nl",
+   "official_tickets": "https://sctelstar.nl",
+   "route": "direct",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/telstar.html",
+    "en": "https://ticketwhistle.com/en/tickets/telstar.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/telstar.html",
+    "it": "https://ticketwhistle.com/it/biglietti/telstar.html",
+    "fr": "https://ticketwhistle.com/fr/billets/telstar.html",
+    "de": "https://ticketwhistle.com/de/tickets/telstar.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/telstar.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 1,
+    "since": "2026-12",
+    "phases": {
+     "member_sale": 1
+    }
+   }
+  },
+  {
+   "id": "twente",
+   "name": "FC Twente",
+   "name_ar": "تفينتي",
+   "league": "Eredivisie",
+   "country": "NED",
+   "timezone": "Europe/Amsterdam",
+   "city": "Enschede",
+   "stadium": "De Grolsch Veste",
+   "european_competition": "UECL",
+   "colors": [
+    "#D2001F",
+    "#FFFFFF",
+    "#D2001F"
+   ],
+   "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#D2001F 66.7% 100.0%)",
+   "official_site": "https://fctwente.nl",
+   "official_tickets": "https://fctwente.nl/wedstrijden/kaartverkoop",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/twente.html",
+    "en": "https://ticketwhistle.com/en/tickets/twente.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/twente.html",
+    "it": "https://ticketwhistle.com/it/biglietti/twente.html",
+    "fr": "https://ticketwhistle.com/fr/billets/twente.html",
+    "de": "https://ticketwhistle.com/de/tickets/twente.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/twente.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "utrecht",
+   "name": "FC Utrecht",
+   "name_ar": "أوتريخت",
+   "league": "Eredivisie",
+   "country": "NED",
+   "timezone": "Europe/Amsterdam",
+   "city": "Utrecht",
+   "stadium": "Stadion Galgenwaard",
+   "european_competition": null,
+   "colors": [
+    "#D2001F",
+    "#FFFFFF",
+    "#D2001F"
+   ],
+   "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#D2001F 66.7% 100.0%)",
+   "official_site": "https://www.fcutrecht.nl",
+   "official_tickets": "https://www.fcutrecht.nl/kaartverkoop/",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/utrecht.html",
+    "en": "https://ticketwhistle.com/en/tickets/utrecht.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/utrecht.html",
+    "it": "https://ticketwhistle.com/it/biglietti/utrecht.html",
+    "fr": "https://ticketwhistle.com/fr/billets/utrecht.html",
+    "de": "https://ticketwhistle.com/de/tickets/utrecht.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/utrecht.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "willem-ii",
+   "name": "Willem II",
+   "name_ar": "فيليم الثاني",
+   "league": "Eredivisie",
+   "country": "NED",
+   "timezone": "Europe/Amsterdam",
+   "city": "Tilburg",
+   "stadium": "Koning Willem II Stadion",
+   "european_competition": null,
+   "colors": [
+    "#D2001F",
+    "#FFFFFF",
+    "#0A3B8C"
+   ],
+   "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#D2001F 66.7% 100.0%)",
+   "official_site": "https://www.willem-ii.nl",
+   "official_tickets": "https://www.willem-ii.nl",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/willem-ii.html",
+    "en": "https://ticketwhistle.com/en/tickets/willem-ii.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/willem-ii.html",
+    "it": "https://ticketwhistle.com/it/biglietti/willem-ii.html",
+    "fr": "https://ticketwhistle.com/fr/billets/willem-ii.html",
+    "de": "https://ticketwhistle.com/de/tickets/willem-ii.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/willem-ii.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
   }
  ],
  "competitions": [
@@ -9469,7 +10975,9 @@
     "celtic",
     "anderlecht",
     "olympiacos",
-    "dinamo-zagreb"
+    "dinamo-zagreb",
+    "az",
+    "nec"
    ],
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas-europa-league.html",
@@ -9496,7 +11004,10 @@
     "freiburg",
     "ajax",
     "red-star",
-    "copenhagen"
+    "copenhagen",
+    "braga",
+    "twente",
+    "trabzonspor"
    ],
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas-conference-league.html",

@@ -1,0 +1,75 @@
+{
+ "publisher": "TicketWhistle",
+ "site": "https://ticketwhistle.com",
+ "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
+ "generated_at": "2026-11-28T15:43:54.330568+00:00",
+ "last_scan": "2026-11-28T15:20:56.098505+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "club": {
+  "id": "kocaelispor",
+  "name": "Kocaelispor",
+  "name_ar": "كوجالي سبور",
+  "league": "Süper Lig",
+  "country": "TUR",
+  "timezone": "Europe/Istanbul",
+  "city": "Kocaeli",
+  "stadium": "Kocaeli Stadyumu",
+  "european_competition": null,
+  "colors": [
+   "#00843D",
+   "#000000",
+   "#00843D"
+  ],
+  "flag_css": "linear-gradient(90deg,#00843D 0.0% 33.3%,#000000 33.3% 66.7%,#00843D 66.7% 100.0%)",
+  "official_site": "https://kocaelispor.com.tr",
+  "official_tickets": "https://www.passo.com.tr/",
+  "route": "direct",
+  "pages": {
+   "es": "https://ticketwhistle.com/es/entradas/kocaelispor.html",
+   "en": "https://ticketwhistle.com/en/tickets/kocaelispor.html",
+   "ar": "https://ticketwhistle.com/ar/tickets/kocaelispor.html",
+   "it": "https://ticketwhistle.com/it/biglietti/kocaelispor.html",
+   "fr": "https://ticketwhistle.com/fr/billets/kocaelispor.html",
+   "de": "https://ticketwhistle.com/de/tickets/kocaelispor.html",
+   "pt": "https://ticketwhistle.com/pt/ingressos/kocaelispor.html"
+  },
+  "official_alternatives": [],
+  "sale_patterns": {
+   "sales": 0
+  }
+ },
+ "windows": [
+  {
+   "id": "8bfa42cd18d0c538",
+   "club_id": "kocaelispor",
+   "club": "Kocaelispor",
+   "title": "Fenerbahçe ile oynayacağımız müsabakanın biletleri ön satışta!",
+   "phase": "on_sale",
+   "phase_label_en": "On sale",
+   "opens_at": null,
+   "announced_at": "2026-11-11T08:00:00+00:00",
+   "has_time": false,
+   "timezone": "Europe/Istanbul",
+   "league": "Süper Lig",
+   "competition": null,
+   "status": "on_sale_or_announced",
+   "source_url": "https://www.passo.com.tr/",
+   "source_kind": "headline",
+   "two_sources": false,
+   "first_seen": "2026-11-28T15:20:56.098505+00:00",
+   "last_checked": "2026-11-28T15:20:56.098505+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/kocaelispor.html",
+   "official_tickets": "https://www.passo.com.tr/",
+   "slug": "kocaelispor-fenerbahce-ile-oynayacagmz-musabakann-biletleri-on-satsta-8bfa42cd",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/kocaelispor-fenerbahce-ile-oynayacagmz-musabakann-biletleri-on-satsta-8bfa42cd.html",
+    "en": "https://ticketwhistle.com/en/sales/kocaelispor-fenerbahce-ile-oynayacagmz-musabakann-biletleri-on-satsta-8bfa42cd.html",
+    "ar": "https://ticketwhistle.com/ar/sales/kocaelispor-fenerbahce-ile-oynayacagmz-musabakann-biletleri-on-satsta-8bfa42cd.html",
+    "it": "https://ticketwhistle.com/it/vendite/kocaelispor-fenerbahce-ile-oynayacagmz-musabakann-biletleri-on-satsta-8bfa42cd.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/kocaelispor-fenerbahce-ile-oynayacagmz-musabakann-biletleri-on-satsta-8bfa42cd.html",
+    "de": "https://ticketwhistle.com/de/verkauf/kocaelispor-fenerbahce-ile-oynayacagmz-musabakann-biletleri-on-satsta-8bfa42cd.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/kocaelispor-fenerbahce-ile-oynayacagmz-musabakann-biletleri-on-satsta-8bfa42cd.html"
+   }
+  }
+ ]
+}

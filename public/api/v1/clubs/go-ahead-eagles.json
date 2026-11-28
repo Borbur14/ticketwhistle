@@ -1,0 +1,107 @@
+{
+ "publisher": "TicketWhistle",
+ "site": "https://ticketwhistle.com",
+ "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
+ "generated_at": "2026-11-28T15:43:54.330568+00:00",
+ "last_scan": "2026-11-28T15:20:56.098505+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "club": {
+  "id": "go-ahead-eagles",
+  "name": "Go Ahead Eagles",
+  "name_ar": "غو أهيد إيغلز",
+  "league": "Eredivisie",
+  "country": "NED",
+  "timezone": "Europe/Amsterdam",
+  "city": "Deventer",
+  "stadium": "De Adelaarshorst",
+  "european_competition": null,
+  "colors": [
+   "#D2001F",
+   "#FFD100",
+   "#D2001F"
+  ],
+  "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#FFD100 33.3% 66.7%,#D2001F 66.7% 100.0%)",
+  "official_site": "https://www.ga-eagles.nl",
+  "official_tickets": "https://www.ga-eagles.nl",
+  "route": "headline",
+  "pages": {
+   "es": "https://ticketwhistle.com/es/entradas/go-ahead-eagles.html",
+   "en": "https://ticketwhistle.com/en/tickets/go-ahead-eagles.html",
+   "ar": "https://ticketwhistle.com/ar/tickets/go-ahead-eagles.html",
+   "it": "https://ticketwhistle.com/it/biglietti/go-ahead-eagles.html",
+   "fr": "https://ticketwhistle.com/fr/billets/go-ahead-eagles.html",
+   "de": "https://ticketwhistle.com/de/tickets/go-ahead-eagles.html",
+   "pt": "https://ticketwhistle.com/pt/ingressos/go-ahead-eagles.html"
+  },
+  "official_alternatives": [],
+  "sale_patterns": {
+   "sales": 0
+  }
+ },
+ "windows": [
+  {
+   "id": "dbc052a2ad095270",
+   "club_id": "go-ahead-eagles",
+   "club": "Go Ahead Eagles",
+   "title": "Kaartverkoopinformatie sc Heerenveen – Go Ahead Eagles",
+   "phase": "on_sale",
+   "phase_label_en": "On sale",
+   "opens_at": null,
+   "announced_at": "2026-11-27T09:36:34+00:00",
+   "has_time": false,
+   "timezone": "Europe/Amsterdam",
+   "league": "Eredivisie",
+   "competition": null,
+   "status": "on_sale_or_announced",
+   "source_url": "https://www.ga-eagles.nl",
+   "source_kind": "headline",
+   "two_sources": false,
+   "first_seen": "2026-11-28T15:20:56.098505+00:00",
+   "last_checked": "2026-11-28T15:20:56.098505+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/go-ahead-eagles.html",
+   "official_tickets": "https://www.ga-eagles.nl",
+   "slug": "go-ahead-eagles-kaartverkoopinformatie-sc-heerenveen-dbc052a2",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/go-ahead-eagles-kaartverkoopinformatie-sc-heerenveen-dbc052a2.html",
+    "en": "https://ticketwhistle.com/en/sales/go-ahead-eagles-kaartverkoopinformatie-sc-heerenveen-dbc052a2.html",
+    "ar": "https://ticketwhistle.com/ar/sales/go-ahead-eagles-kaartverkoopinformatie-sc-heerenveen-dbc052a2.html",
+    "it": "https://ticketwhistle.com/it/vendite/go-ahead-eagles-kaartverkoopinformatie-sc-heerenveen-dbc052a2.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/go-ahead-eagles-kaartverkoopinformatie-sc-heerenveen-dbc052a2.html",
+    "de": "https://ticketwhistle.com/de/verkauf/go-ahead-eagles-kaartverkoopinformatie-sc-heerenveen-dbc052a2.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/go-ahead-eagles-kaartverkoopinformatie-sc-heerenveen-dbc052a2.html"
+   }
+  },
+  {
+   "id": "ef2be30ef93afe8c",
+   "club_id": "go-ahead-eagles",
+   "club": "Go Ahead Eagles",
+   "title": "Kaartverkoopinformatie PSV-uit",
+   "phase": "on_sale",
+   "phase_label_en": "On sale",
+   "opens_at": null,
+   "announced_at": "2026-11-13T08:00:00+00:00",
+   "has_time": false,
+   "timezone": "Europe/Amsterdam",
+   "league": "Eredivisie",
+   "competition": null,
+   "status": "on_sale_or_announced",
+   "source_url": "https://www.ga-eagles.nl",
+   "source_kind": "headline",
+   "two_sources": false,
+   "first_seen": "2026-11-28T15:20:56.098505+00:00",
+   "last_checked": "2026-11-28T15:20:56.098505+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/go-ahead-eagles.html",
+   "official_tickets": "https://www.ga-eagles.nl",
+   "slug": "go-ahead-eagles-kaartverkoopinformatie-psv-uit-ef2be30e",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/go-ahead-eagles-kaartverkoopinformatie-psv-uit-ef2be30e.html",
+    "en": "https://ticketwhistle.com/en/sales/go-ahead-eagles-kaartverkoopinformatie-psv-uit-ef2be30e.html",
+    "ar": "https://ticketwhistle.com/ar/sales/go-ahead-eagles-kaartverkoopinformatie-psv-uit-ef2be30e.html",
+    "it": "https://ticketwhistle.com/it/vendite/go-ahead-eagles-kaartverkoopinformatie-psv-uit-ef2be30e.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/go-ahead-eagles-kaartverkoopinformatie-psv-uit-ef2be30e.html",
+    "de": "https://ticketwhistle.com/de/verkauf/go-ahead-eagles-kaartverkoopinformatie-psv-uit-ef2be30e.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/go-ahead-eagles-kaartverkoopinformatie-psv-uit-ef2be30e.html"
+   }
+  }
+ ]
+}

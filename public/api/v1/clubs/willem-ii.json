@@ -1,0 +1,75 @@
+{
+ "publisher": "TicketWhistle",
+ "site": "https://ticketwhistle.com",
+ "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
+ "generated_at": "2026-11-28T15:43:54.330568+00:00",
+ "last_scan": "2026-11-28T15:20:56.098505+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "club": {
+  "id": "willem-ii",
+  "name": "Willem II",
+  "name_ar": "فيليم الثاني",
+  "league": "Eredivisie",
+  "country": "NED",
+  "timezone": "Europe/Amsterdam",
+  "city": "Tilburg",
+  "stadium": "Koning Willem II Stadion",
+  "european_competition": null,
+  "colors": [
+   "#D2001F",
+   "#FFFFFF",
+   "#0A3B8C"
+  ],
+  "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#D2001F 66.7% 100.0%)",
+  "official_site": "https://www.willem-ii.nl",
+  "official_tickets": "https://www.willem-ii.nl",
+  "route": "headline",
+  "pages": {
+   "es": "https://ticketwhistle.com/es/entradas/willem-ii.html",
+   "en": "https://ticketwhistle.com/en/tickets/willem-ii.html",
+   "ar": "https://ticketwhistle.com/ar/tickets/willem-ii.html",
+   "it": "https://ticketwhistle.com/it/biglietti/willem-ii.html",
+   "fr": "https://ticketwhistle.com/fr/billets/willem-ii.html",
+   "de": "https://ticketwhistle.com/de/tickets/willem-ii.html",
+   "pt": "https://ticketwhistle.com/pt/ingressos/willem-ii.html"
+  },
+  "official_alternatives": [],
+  "sale_patterns": {
+   "sales": 0
+  }
+ },
+ "windows": [
+  {
+   "id": "811e82b22711671b",
+   "club_id": "willem-ii",
+   "club": "Willem II",
+   "title": "Kaartverkoop bekerwedstrijd tegen Excelsior Rotterdam",
+   "phase": "on_sale",
+   "phase_label_en": "On sale",
+   "opens_at": null,
+   "announced_at": "2026-11-11T08:00:00+00:00",
+   "has_time": false,
+   "timezone": "Europe/Amsterdam",
+   "league": "Eredivisie",
+   "competition": null,
+   "status": "on_sale_or_announced",
+   "source_url": "https://www.willem-ii.nl",
+   "source_kind": "headline",
+   "two_sources": false,
+   "first_seen": "2026-11-28T15:20:56.098505+00:00",
+   "last_checked": "2026-11-28T15:20:56.098505+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/willem-ii.html",
+   "official_tickets": "https://www.willem-ii.nl",
+   "slug": "willem-ii-kaartverkoop-bekerwedstrijd-tegen-excelsior-rotterdam-811e82b2",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/willem-ii-kaartverkoop-bekerwedstrijd-tegen-excelsior-rotterdam-811e82b2.html",
+    "en": "https://ticketwhistle.com/en/sales/willem-ii-kaartverkoop-bekerwedstrijd-tegen-excelsior-rotterdam-811e82b2.html",
+    "ar": "https://ticketwhistle.com/ar/sales/willem-ii-kaartverkoop-bekerwedstrijd-tegen-excelsior-rotterdam-811e82b2.html",
+    "it": "https://ticketwhistle.com/it/vendite/willem-ii-kaartverkoop-bekerwedstrijd-tegen-excelsior-rotterdam-811e82b2.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/willem-ii-kaartverkoop-bekerwedstrijd-tegen-excelsior-rotterdam-811e82b2.html",
+    "de": "https://ticketwhistle.com/de/verkauf/willem-ii-kaartverkoop-bekerwedstrijd-tegen-excelsior-rotterdam-811e82b2.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/willem-ii-kaartverkoop-bekerwedstrijd-tegen-excelsior-rotterdam-811e82b2.html"
+   }
+  }
+ ]
+}

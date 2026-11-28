@@ -1,0 +1,42 @@
+{
+ "publisher": "TicketWhistle",
+ "site": "https://ticketwhistle.com",
+ "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
+ "generated_at": "2026-11-28T15:43:54.330568+00:00",
+ "last_scan": "2026-11-28T15:20:56.098505+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "club": {
+  "id": "basaksehir",
+  "name": "Başakşehir",
+  "name_ar": "باشاك شهير",
+  "league": "Süper Lig",
+  "country": "TUR",
+  "timezone": "Europe/Istanbul",
+  "city": "İstanbul",
+  "stadium": "Başakşehir Fatih Terim Stadyumu",
+  "european_competition": null,
+  "colors": [
+   "#F26522",
+   "#0A2240",
+   "#F26522"
+  ],
+  "flag_css": "linear-gradient(90deg,#F26522 0.0% 33.3%,#0A2240 33.3% 66.7%,#F26522 66.7% 100.0%)",
+  "official_site": "https://ibfk.com.tr",
+  "official_tickets": "https://www.passo.com.tr/",
+  "route": "headline",
+  "pages": {
+   "es": "https://ticketwhistle.com/es/entradas/basaksehir.html",
+   "en": "https://ticketwhistle.com/en/tickets/basaksehir.html",
+   "ar": "https://ticketwhistle.com/ar/tickets/basaksehir.html",
+   "it": "https://ticketwhistle.com/it/biglietti/basaksehir.html",
+   "fr": "https://ticketwhistle.com/fr/billets/basaksehir.html",
+   "de": "https://ticketwhistle.com/de/tickets/basaksehir.html",
+   "pt": "https://ticketwhistle.com/pt/ingressos/basaksehir.html"
+  },
+  "official_alternatives": [],
+  "sale_patterns": {
+   "sales": 0
+  }
+ },
+ "windows": []
+}

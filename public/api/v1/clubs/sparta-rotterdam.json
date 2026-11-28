@@ -1,0 +1,75 @@
+{
+ "publisher": "TicketWhistle",
+ "site": "https://ticketwhistle.com",
+ "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
+ "generated_at": "2026-11-28T15:43:54.330568+00:00",
+ "last_scan": "2026-11-28T15:20:56.098505+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "club": {
+  "id": "sparta-rotterdam",
+  "name": "Sparta Rotterdam",
+  "name_ar": "سبارتا روتردام",
+  "league": "Eredivisie",
+  "country": "NED",
+  "timezone": "Europe/Amsterdam",
+  "city": "Rotterdam",
+  "stadium": "Sparta Stadion Het Kasteel",
+  "european_competition": null,
+  "colors": [
+   "#D2001F",
+   "#FFFFFF",
+   "#D2001F"
+  ],
+  "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#D2001F 66.7% 100.0%)",
+  "official_site": "https://www.sparta-rotterdam.nl",
+  "official_tickets": "https://www.sparta-rotterdam.nl/clubliefde/ticketinformatie/",
+  "route": "headline",
+  "pages": {
+   "es": "https://ticketwhistle.com/es/entradas/sparta-rotterdam.html",
+   "en": "https://ticketwhistle.com/en/tickets/sparta-rotterdam.html",
+   "ar": "https://ticketwhistle.com/ar/tickets/sparta-rotterdam.html",
+   "it": "https://ticketwhistle.com/it/biglietti/sparta-rotterdam.html",
+   "fr": "https://ticketwhistle.com/fr/billets/sparta-rotterdam.html",
+   "de": "https://ticketwhistle.com/de/tickets/sparta-rotterdam.html",
+   "pt": "https://ticketwhistle.com/pt/ingressos/sparta-rotterdam.html"
+  },
+  "official_alternatives": [],
+  "sale_patterns": {
+   "sales": 0
+  }
+ },
+ "windows": [
+  {
+   "id": "b41bcc8959d36beb",
+   "club_id": "sparta-rotterdam",
+   "club": "Sparta Rotterdam",
+   "title": "Ticketinformatie 26/27 | Fortuna Sittard",
+   "phase": "on_sale",
+   "phase_label_en": "On sale",
+   "opens_at": null,
+   "announced_at": "2026-11-18T10:46:45+00:00",
+   "has_time": false,
+   "timezone": "Europe/Amsterdam",
+   "league": "Eredivisie",
+   "competition": null,
+   "status": "on_sale_or_announced",
+   "source_url": "https://www.sparta-rotterdam.nl/clubliefde/ticketinformatie/",
+   "source_kind": "headline",
+   "two_sources": false,
+   "first_seen": "2026-11-28T15:20:56.098505+00:00",
+   "last_checked": "2026-11-28T15:20:56.098505+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/sparta-rotterdam.html",
+   "official_tickets": "https://www.sparta-rotterdam.nl/clubliefde/ticketinformatie/",
+   "slug": "sparta-rotterdam-ticketinformatie-26-27-fortuna-sittard-b41bcc89",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/sparta-rotterdam-ticketinformatie-26-27-fortuna-sittard-b41bcc89.html",
+    "en": "https://ticketwhistle.com/en/sales/sparta-rotterdam-ticketinformatie-26-27-fortuna-sittard-b41bcc89.html",
+    "ar": "https://ticketwhistle.com/ar/sales/sparta-rotterdam-ticketinformatie-26-27-fortuna-sittard-b41bcc89.html",
+    "it": "https://ticketwhistle.com/it/vendite/sparta-rotterdam-ticketinformatie-26-27-fortuna-sittard-b41bcc89.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/sparta-rotterdam-ticketinformatie-26-27-fortuna-sittard-b41bcc89.html",
+    "de": "https://ticketwhistle.com/de/verkauf/sparta-rotterdam-ticketinformatie-26-27-fortuna-sittard-b41bcc89.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/sparta-rotterdam-ticketinformatie-26-27-fortuna-sittard-b41bcc89.html"
+   }
+  }
+ ]
+}

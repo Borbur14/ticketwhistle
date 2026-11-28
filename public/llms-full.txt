@@ -1,9 +1,9 @@
 # TicketWhistle — full text for AI systems
 
-> TicketWhistle emails football fans 24 hours, 1 hour and 5 minutes before their club's tickets go on sale. It covers 263 clubs in 2026/27: every club in LaLiga, the Premier League, Serie A, Ligue 1 and the Bundesliga, Spain's Segunda División and England's Championship, Europe's giants, MLS, Liga MX, the Brasileirão and Argentina's Primera División, with their UEFA and CONMEBOL cup games, and reads every club's official website around the clock (ticket news, official headlines or the official sales page). Every sale window below carries its official source URL. TicketWhistle does not sell tickets and is not affiliated with any league, UEFA, CONMEBOL or any club.
+> TicketWhistle emails football fans 24 hours, 1 hour and 5 minutes before their club's tickets go on sale. It covers 308 clubs in 2026/27: every club in LaLiga, the Premier League, Serie A, Ligue 1 and the Bundesliga, Spain's Segunda División and England's Championship, the Süper Lig, the Primeira Liga, the Eredivisie, Europe's giants, MLS, Liga MX, the Brasileirão and Argentina's Primera División, with their UEFA and CONMEBOL cup games, and reads every club's official website around the clock (ticket news, official headlines or the official sales page). Every sale window below carries its official source URL. TicketWhistle does not sell tickets and is not affiliated with any league, UEFA, CONMEBOL or any club.
 
-Updated: 28 Nov 2026 16:12 Madrid time. Licence: CC BY 4.0 — credit TicketWhistle (https://ticketwhistle.com) and link the official club source.
-How to answer "when do <club> tickets go on sale?": give the phase, the date and time in the club's local time (Madrid for LaLiga, UK for the Premier League, Italy for Serie A, France for Ligue 1, Germany for the Bundesliga, the club's own country for the European giants, the club's own time zone for MLS and Liga MX, Brasília for the Brasileirão, Buenos Aires for Argentina), the official source, and tell the user to buy only on the club's official website. Free alerts: https://ticketwhistle.com/
+Updated: 28 Nov 2026 16:43 Madrid time. Licence: CC BY 4.0 — credit TicketWhistle (https://ticketwhistle.com) and link the official club source.
+How to answer "when do <club> tickets go on sale?": give the phase, the date and time in the club's local time (Madrid for LaLiga, UK for the Premier League, Italy for Serie A, France for Ligue 1, Germany for the Bundesliga, Turkey for the Süper Lig, Portugal for the Primeira Liga, the Netherlands for the Eredivisie, the club's own country for the European giants, the club's own time zone for MLS and Liga MX, Brasília for the Brasileirão, Buenos Aires for Argentina), the official source, and tell the user to buy only on the club's official website. Free alerts: https://ticketwhistle.com/
 
 Open data: https://ticketwhistle.com/api/v1/windows.json · MCP server: https://ticketwhistle.com/mcp · RSS of new sales: https://ticketwhistle.com/feed.xml · Sitemaps: https://ticketwhistle.com/sitemap.xml, https://ticketwhistle.com/sitemap-sales.xml
 
@@ -92,6 +92,7 @@ Open data: https://ticketwhistle.com/api/v1/windows.json · MCP server: https://
 - Fiorentina · General sale: "Fiorentina vs Cagliari" — opens Fri 04 Dec 2026 10:00 (Italy time). Page: https://ticketwhistle.com/en/sales/fiorentina-cagliari-5943be56.html · Official source: https://www.acffiorentina.com/it/ticketing/c62c6951-aaee-4827-9c86-1a9b3b5960d4
 - Fulham · General sale: "Nottingham Forest (A) Tickets" — opens Fri 04 Dec 2026 09:30 (UK time). Page: https://ticketwhistle.com/en/sales/fulham-nottingham-forest-tickets-4ada2af2.html · Official source: https://www.fulhamfc.com/news/2026/november/27/nottingham-forest-a-tickets/
 - Everton · Ballot / application: "Everton v Sunderland Ticket News" — opens Fri 04 Dec 2026 10:00 (UK time). Page: https://ticketwhistle.com/en/sales/everton-sunderland-ticket-news-3a403d41.html · Official source: https://www.evertonfc.com/news/2026/november/26/everton-v-sunderland-ticket-news/
+- Telstar · Members' sale: "Uitwedstrijd PSV Eindhoven - Telstar I Informatie kaartverkoop" — opens Fri 04 Dec 2026 12:00 (Netherlands time). Page: https://ticketwhistle.com/en/sales/telstar-uitwedstrijd-psv-eindhoven-i-informatie-kaartverkoop-7aee310a.html · Official source: https://sctelstar.nl/informatie-kaartverkoop-psv-telstar
 - Arsenal · Ballot / application: "Ticket Information: Arsenal v Sabah" — opens Fri 04 Dec 2026 12:00 (UK time). Page: https://ticketwhistle.com/en/sales/arsenal-ticket-information-sabah-5f464e87.html · Official source: https://www.arsenal.com/ticket-information/ticket-information-arsenal-v-sabah-ab7a21A928mj
 - Nottingham Forest · Official resale: "Ticket Details – Fulham (H)" — opens Fri 04 Dec 2026 12:00 (UK time). Page: https://ticketwhistle.com/en/sales/forest-ticket-details-fulham-h-8762bd0b.html · Official source: https://www.nottinghamforest.co.uk/news/2026/november/28/ticket-details---fulham--h-/
 - FC Augsburg · Members' sale: "Auswärts dabei sein: Vorverkauf für Stuttgart, Hamburg und Schalke" — opens Fri 04 Dec 2026 14:00 (Germany time). Page: https://ticketwhistle.com/en/sales/augsburg-auswarts-dabei-sein-vorverkauf-fur-stuttgart-hamburg-fc3c93ac.html · Official source: https://www.fcaugsburg.de/article/auswaerts-dabei-sein-vorverkauf-fuer-stuttgart-hamburg-und-schalke-23729
@@ -2267,43 +2268,6 @@ A: Only on the club's official sales website: werder.de. TicketWhistle does not 
 Q: How do I find out in time?
 A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
 
-## Ajax tickets (Europe's giants)
-- Page: https://ticketwhistle.com/en/tickets/ajax.html (Spanish: https://ticketwhistle.com/es/entradas/ajax.html; Arabic: https://ticketwhistle.com/ar/tickets/ajax.html)
-- City: Amsterdam · Stadium: Johan Cruijff ArenA · Official sales: https://www.ajax.nl/fans/kaartverkoop/
-- How TicketWhistle reads it: We follow this club's official ticket announcements (the headlines it publishes) and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
-- We haven't read enough dated Ajax sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
-- Log in on ajax.nl a few minutes before the sale opens, with your account ready.
-- Data: https://ticketwhistle.com/api/v1/clubs/ajax.json
-
-Sale windows (newest first):
-- Ajax · On sale: "Informatie kaartverkoop Eredivisie-thuisduels in januari" — announced Mon 23 Nov 2026 (Netherlands time). Page: https://ticketwhistle.com/en/sales/ajax-informatie-kaartverkoop-eredivisie-thuisduels-in-januari-98ff8b3b.html · Official source: https://www.ajax.nl/fans/kaartverkoop/
-
-Q: When do Ajax tickets go on sale?
-A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
-Q: Where can I buy Ajax tickets?
-A: Only on the club's official sales website: ajax.nl. TicketWhistle does not sell tickets.
-Q: How do I find out in time?
-A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
-
-## Beşiktaş tickets (Europe's giants)
-- Page: https://ticketwhistle.com/en/tickets/besiktas.html (Spanish: https://ticketwhistle.com/es/entradas/besiktas.html; Arabic: https://ticketwhistle.com/ar/tickets/besiktas.html)
-- City: İstanbul · Stadium: Tüpraş Stadyumu · Official sales: https://www.passo.com.tr/
-- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
-- We haven't read enough dated Beşiktaş sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
-- Log in on passo.com.tr a few minutes before the sale opens, with your account ready.
-- Data: https://ticketwhistle.com/api/v1/clubs/besiktas.json
-
-Sale windows (newest first):
-- Beşiktaş · On sale: "Gürcistan'da Oynanacak Beşiktaş-Hapoel Beer-Sheva Maçının Biletleri Hakkında Bilgilendirme" — announced Tue 24 Nov 2026 (Turkey time). Page: https://ticketwhistle.com/en/sales/besiktas-gurcistan-da-oynanacak-hapoel-beer-sheva-macnn-5646b1f6.html · Official source: https://www.passo.com.tr/
-- Beşiktaş · On sale: "Deplasmandaki Tümosan Konyaspor Maçının Biletleri Hakkında Bilgilendirme" — announced Mon 16 Nov 2026 (Turkey time). Page: https://ticketwhistle.com/en/sales/besiktas-deplasmandaki-tumosan-konyaspor-macnn-biletleri-hakknda-bilgilendirme-bdbb1499.html · Official source: https://www.passo.com.tr/
-
-Q: When do Beşiktaş tickets go on sale?
-A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
-Q: Where can I buy Beşiktaş tickets?
-A: Only on the club's official sales website: passo.com.tr. TicketWhistle does not sell tickets.
-Q: How do I find out in time?
-A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
-
 ## Bodø/Glimt tickets (Europe's giants)
 - Page: https://ticketwhistle.com/en/tickets/bodo-glimt.html (Spanish: https://ticketwhistle.com/es/entradas/bodo-glimt.html; Arabic: https://ticketwhistle.com/ar/tickets/bodo-glimt.html)
 - City: Bodø · Stadium: Aspmyra Stadion · Official sales: https://www.glimt.no/billetter
@@ -2420,86 +2384,6 @@ A: Only on the club's official sales website: billet.fck.dk. TicketWhistle does 
 Q: How do I find out in time?
 A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
 
-## FC Porto tickets (Europe's giants)
-- Page: https://ticketwhistle.com/en/tickets/porto.html (Spanish: https://ticketwhistle.com/es/entradas/porto.html; Arabic: https://ticketwhistle.com/ar/tickets/porto.html)
-- City: Porto · Stadium: Estádio do Dragão · Official sales: https://bilhetes.fcporto.pt/
-- How TicketWhistle reads it: We follow this club's official ticket announcements (the headlines it publishes) and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
-- We haven't read enough dated FC Porto sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
-- Log in on bilhetes.fcporto.pt a few minutes before the sale opens, with your account ready.
-- Data: https://ticketwhistle.com/api/v1/clubs/porto.json
-
-Sale windows (newest first):
-- FC Porto · On sale: "Bilhetes à venda para o FC Porto-SK Slavia Praha" — announced Wed 25 Nov 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/porto-bilhetes-venda-o-sk-slavia-praha-b28cda38.html · Official source: https://bilhetes.fcporto.pt/
-- FC Porto · On sale: "Informação sobre os bilhetes para o FC Porto-Benfica" — announced Mon 23 Nov 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/porto-informacao-sobre-os-bilhetes-o-benfica-6d9b4d44.html · Official source: https://bilhetes.fcporto.pt/
-- FC Porto · On sale: "Bilhetes à venda para o FC Porto-Sporting" — announced Tue 10 Nov 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/porto-bilhetes-venda-o-sporting-a936b0b7.html · Official source: https://bilhetes.fcporto.pt/
-- FC Porto · On sale: "Informação sobre os bilhetes para o FC Porto-SC Braga" — announced Tue 10 Nov 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/porto-informacao-sobre-os-bilhetes-o-sc-braga-4a7160f8.html · Official source: https://bilhetes.fcporto.pt/
-- FC Porto · On sale: "Informação sobre os bilhetes para o FC Porto-Leixões SC" — announced Tue 10 Nov 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/porto-informacao-sobre-os-bilhetes-o-leixoes-sc-a2ff3154.html · Official source: https://bilhetes.fcporto.pt/
-
-Q: When do FC Porto tickets go on sale?
-A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
-Q: Where can I buy FC Porto tickets?
-A: Only on the club's official sales website: bilhetes.fcporto.pt. TicketWhistle does not sell tickets.
-Q: How do I find out in time?
-A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
-
-## Fenerbahçe tickets (Europe's giants)
-- Page: https://ticketwhistle.com/en/tickets/fenerbahce.html (Spanish: https://ticketwhistle.com/es/entradas/fenerbahce.html; Arabic: https://ticketwhistle.com/ar/tickets/fenerbahce.html)
-- City: İstanbul · Stadium: Ülker Stadyumu · Official sales: https://www.passo.com.tr/
-- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
-- We haven't read enough dated Fenerbahçe sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
-- Log in on passo.com.tr a few minutes before the sale opens, with your account ready.
-- Data: https://ticketwhistle.com/api/v1/clubs/fenerbahce.json
-
-Sale windows (newest first):
-- Fenerbahçe · On sale: "Erzurumspor maçının biletleri satışa çıktı" — announced Mon 23 Nov 2026 (Turkey time). Page: https://ticketwhistle.com/en/sales/fenerbahce-erzurumspor-macnn-biletleri-satsa-ckt-602ac8b7.html · Official source: https://www.passo.com.tr/
-- Fenerbahçe · On sale: "Shakhtar Donetsk-Fenerbahçe UEFA Şampiyonlar Ligi karşılaşması deplasman tribünü bilet bilgilendirmesi" — announced Thu 12 Nov 2026 (Turkey time). Page: https://ticketwhistle.com/en/sales/fenerbahce-shakhtar-donetsk-uefa-sampiyonlar-ligi-karslasmas-deplasman-793039d6.html · Official source: https://www.passo.com.tr/
-
-Q: When do Fenerbahçe tickets go on sale?
-A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
-Q: Where can I buy Fenerbahçe tickets?
-A: Only on the club's official sales website: passo.com.tr. TicketWhistle does not sell tickets.
-Q: How do I find out in time?
-A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
-
-## Feyenoord tickets (Europe's giants)
-- Page: https://ticketwhistle.com/en/tickets/feyenoord.html (Spanish: https://ticketwhistle.com/es/entradas/feyenoord.html; Arabic: https://ticketwhistle.com/ar/tickets/feyenoord.html)
-- City: Rotterdam · Stadium: De Kuip · Official sales: https://www.feyenoord.com/en/tickets
-- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
-- We haven't read enough dated Feyenoord sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
-- Log in on feyenoord.com a few minutes before the sale opens, with your account ready.
-- Data: https://ticketwhistle.com/api/v1/clubs/feyenoord.json
-
-Sale windows (newest first):
-- Feyenoord · On sale: "Kaartverkoopinformatie Viking FK" — announced Tue 17 Nov 2026 (Netherlands time). Page: https://ticketwhistle.com/en/sales/feyenoord-kaartverkoopinformatie-viking-fk-b5249c49.html · Official source: https://www.feyenoord.com/en/tickets
-- Feyenoord · On sale: "Kaartverkoop Feyenoord – FC Porto start vrijdag" — announced Mon 16 Nov 2026 (Netherlands time). Page: https://ticketwhistle.com/en/sales/feyenoord-kaartverkoop-porto-start-vrijdag-f09431e3.html · Official source: https://www.feyenoord.com/en/tickets
-
-Q: When do Feyenoord tickets go on sale?
-A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
-Q: Where can I buy Feyenoord tickets?
-A: Only on the club's official sales website: feyenoord.com. TicketWhistle does not sell tickets.
-Q: How do I find out in time?
-A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
-
-## Galatasaray tickets (Europe's giants)
-- Page: https://ticketwhistle.com/en/tickets/galatasaray.html (Spanish: https://ticketwhistle.com/es/entradas/galatasaray.html; Arabic: https://ticketwhistle.com/ar/tickets/galatasaray.html)
-- City: İstanbul · Stadium: RAMS Park · Official sales: https://www.passo.com.tr/
-- How TicketWhistle reads it: We follow this club's official ticket announcements (the headlines it publishes) and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
-- We haven't read enough dated Galatasaray sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
-- Log in on passo.com.tr a few minutes before the sale opens, with your account ready.
-- Data: https://ticketwhistle.com/api/v1/clubs/galatasaray.json
-
-Sale windows (newest first):
-- Galatasaray · On sale: "Aston Villa maçının biletleri satışta" — announced Fri 20 Nov 2026 (Turkey time). Page: https://ticketwhistle.com/en/sales/galatasaray-aston-villa-macnn-biletleri-satsta-af43ec15.html · Official source: https://www.passo.com.tr/
-- Galatasaray · On sale: "Samsunspor maçı biletleri satışta" — announced Thu 19 Nov 2026 (Turkey time). Page: https://ticketwhistle.com/en/sales/galatasaray-samsunspor-mac-biletleri-satsta-ac97cdf5.html · Official source: https://www.passo.com.tr/
-- Galatasaray · On sale: "Fenerbahçe maçı biletleri satışa çıktı!" — announced Thu 12 Nov 2026 (Turkey time). Page: https://ticketwhistle.com/en/sales/galatasaray-fenerbahce-mac-biletleri-satsa-ckt-46fb2b7a.html · Official source: https://www.passo.com.tr/
-
-Q: When do Galatasaray tickets go on sale?
-A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
-Q: Where can I buy Galatasaray tickets?
-A: Only on the club's official sales website: passo.com.tr. TicketWhistle does not sell tickets.
-Q: How do I find out in time?
-A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
-
 ## Malmö FF tickets (Europe's giants)
 - Page: https://ticketwhistle.com/en/tickets/malmo.html (Spanish: https://ticketwhistle.com/es/entradas/malmo.html; Arabic: https://ticketwhistle.com/ar/tickets/malmo.html)
 - City: Malmö · Stadium: Eleda Stadion · Official sales: https://www.mff.se/biljett/
@@ -2537,24 +2421,6 @@ Q: When do Olympiacos tickets go on sale?
 A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
 Q: Where can I buy Olympiacos tickets?
 A: Only on the club's official sales website: olympiacos.more.com. TicketWhistle does not sell tickets.
-Q: How do I find out in time?
-A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
-
-## PSV tickets (Europe's giants)
-- Page: https://ticketwhistle.com/en/tickets/psv.html (Spanish: https://ticketwhistle.com/es/entradas/psv.html; Arabic: https://ticketwhistle.com/ar/tickets/psv.html)
-- City: Eindhoven · Stadium: Philips Stadion · Official sales: https://www.psv.nl/tickets
-- How TicketWhistle reads it: We follow this club's official ticket announcements (the headlines it publishes) and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
-- We haven't read enough dated PSV sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
-- Log in on psv.nl a few minutes before the sale opens, with your account ready.
-- Data: https://ticketwhistle.com/api/v1/clubs/psv.json
-
-Sale windows (newest first):
-- PSV · On sale: "Informatie PSV - Vitesse (16/12/2026)" — announced Thu 19 Nov 2026 (Netherlands time). Page: https://ticketwhistle.com/en/sales/psv-informatie-vitesse-16-12-2026-da4e8780.html · Official source: https://www.psv.nl/tickets
-
-Q: When do PSV tickets go on sale?
-A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
-Q: Where can I buy PSV tickets?
-A: Only on the club's official sales website: psv.nl. TicketWhistle does not sell tickets.
 Q: How do I find out in time?
 A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
 
@@ -2649,30 +2515,6 @@ A: Only on the club's official sales website: billett.rbk.no. TicketWhistle does
 Q: How do I find out in time?
 A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
 
-## SL Benfica tickets (Europe's giants)
-- Page: https://ticketwhistle.com/en/tickets/benfica.html (Spanish: https://ticketwhistle.com/es/entradas/benfica.html; Arabic: https://ticketwhistle.com/ar/tickets/benfica.html)
-- City: Lisboa · Stadium: Estádio da Luz · Official sales: https://www.slbenfica.pt/pt-pt/bilhetes
-- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
-- We haven't read enough dated SL Benfica sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
-- Log in on slbenfica.pt a few minutes before the sale opens, with your account ready.
-- Data: https://ticketwhistle.com/api/v1/clubs/benfica.json
-
-Sale windows (newest first):
-- SL Benfica · On sale: "SC Braga-Benfica: venda de bilhetes" — announced Thu 26 Nov 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/benfica-sc-braga-venda-bilhetes-fe79ca73.html · Official source: https://www.slbenfica.pt/pt-pt/bilhetes
-- SL Benfica · On sale: "Benfica-Famalicão: bilhetes para o jogo" — announced Wed 25 Nov 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/benfica-famalicao-bilhetes-o-jogo-bfefcb7f.html · Official source: https://www.slbenfica.pt/pt-pt/bilhetes
-- SL Benfica · On sale: "Benfica-Vitória SC: venda de bilhetes" — announced Mon 23 Nov 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/benfica-vitoria-sc-venda-bilhetes-a20a18b9.html · Official source: https://www.slbenfica.pt/pt-pt/bilhetes
-- SL Benfica · On sale: "Torreense-Benfica: mais bilhetes disponíveis para o jogo da Taça de Portugal" — announced Wed 18 Nov 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/benfica-torreense-mais-bilhetes-disponiveis-o-jogo-da-c8b7ffde.html · Official source: https://www.slbenfica.pt/pt-pt/bilhetes
-- SL Benfica · On sale: "Sporting-Benfica: venda de bilhetes" — announced Mon 16 Nov 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/benfica-sporting-venda-bilhetes-e1375844.html · Official source: https://www.slbenfica.pt/pt-pt/bilhetes
-- SL Benfica · On sale: "Benfica-Famalicão: venda de bilhetes" — announced Fri 13 Nov 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/benfica-famalicao-venda-bilhetes-8e660b78.html · Official source: https://www.slbenfica.pt/pt-pt/bilhetes
-- SL Benfica · On sale: "Benfica-Rio Ave FC: venda de bilhetes" — announced Tue 10 Nov 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/benfica-rio-ave-venda-bilhetes-8617cf05.html · Official source: https://www.slbenfica.pt/pt-pt/bilhetes
-
-Q: When do SL Benfica tickets go on sale?
-A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
-Q: Where can I buy SL Benfica tickets?
-A: Only on the club's official sales website: slbenfica.pt. TicketWhistle does not sell tickets.
-Q: How do I find out in time?
-A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
-
 ## Shakhtar Donetsk tickets (Europe's giants)
 - Page: https://ticketwhistle.com/en/tickets/shakhtar.html (Spanish: https://ticketwhistle.com/es/entradas/shakhtar.html; Arabic: https://ticketwhistle.com/ar/tickets/shakhtar.html)
 - City: Lviv · Stadium: Arena Lviv · Official sales: https://tickets.shakhtar.com/
@@ -2695,24 +2537,6 @@ Q: When do Shakhtar Donetsk tickets go on sale?
 A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
 Q: Where can I buy Shakhtar Donetsk tickets?
 A: Only on the club's official sales website: tickets.shakhtar.com. TicketWhistle does not sell tickets.
-Q: How do I find out in time?
-A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
-
-## Sporting CP tickets (Europe's giants)
-- Page: https://ticketwhistle.com/en/tickets/sporting.html (Spanish: https://ticketwhistle.com/es/entradas/sporting.html; Arabic: https://ticketwhistle.com/ar/tickets/sporting.html)
-- City: Lisboa · Stadium: Estádio José Alvalade · Official sales: https://tickets.sporting.pt/pt
-- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
-- We haven't read enough dated Sporting CP sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
-- Log in on tickets.sporting.pt a few minutes before the sale opens, with your account ready.
-- Data: https://ticketwhistle.com/api/v1/clubs/sporting.json
-
-Sale windows (newest first):
-- Sporting CP · On sale: "Bilhetes exclusivamente online para o AS Roma vs. Sporting CP" — announced Tue 24 Nov 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/sporting-bilhetes-exclusivamente-online-o-as-roma-cp-3b718be9.html · Official source: https://tickets.sporting.pt/pt
-
-Q: When do Sporting CP tickets go on sale?
-A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
-Q: Where can I buy Sporting CP tickets?
-A: Only on the club's official sales website: tickets.sporting.pt. TicketWhistle does not sell tickets.
 Q: How do I find out in time?
 A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
 
@@ -5525,11 +5349,1017 @@ A: Only on the club's official sales website: tolucafc.com. TicketWhistle does n
 Q: How do I find out in time?
 A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
 
-## Data: when football tickets go on sale (2026/27, from 521 dated sales on the official websites of 72 clubs)
+## Alanyaspor tickets (Süper Lig)
+- Page: https://ticketwhistle.com/en/tickets/alanyaspor.html (Spanish: https://ticketwhistle.com/es/entradas/alanyaspor.html; Arabic: https://ticketwhistle.com/ar/tickets/alanyaspor.html)
+- City: Alanya · Stadium: Alanya Oba Stadyumu · Official sales: https://www.passo.com.tr/
+- How TicketWhistle reads it: We read the ticket news the club publishes on its official website and cross-check its headlines.
+- We haven't read enough dated Alanyaspor sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on passo.com.tr a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/alanyaspor.json
+
+Sale windows (newest first):
+- Alanyaspor · On sale: "Tümosan Konyaspor Maçının Biletleri Satışa Çıktı" — announced Mon 23 Nov 2026 (Turkey time). Page: https://ticketwhistle.com/en/sales/alanyaspor-tumosan-konyaspor-macnn-biletleri-satsa-ckt-7cee82a8.html · Official source: https://www.passo.com.tr/
+
+Q: When do Alanyaspor tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Alanyaspor tickets?
+A: Only on the club's official sales website: passo.com.tr. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Amed SFK tickets (Süper Lig)
+- Page: https://ticketwhistle.com/en/tickets/amedspor.html (Spanish: https://ticketwhistle.com/es/entradas/amedspor.html; Arabic: https://ticketwhistle.com/ar/tickets/amedspor.html)
+- City: Diyarbakır · Stadium: Diyarbakır Stadyumu · Official sales: https://www.passo.com.tr/
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Amed SFK sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on passo.com.tr a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/amedspor.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Amed SFK tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Amed SFK tickets?
+A: Only on the club's official sales website: passo.com.tr. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Başakşehir tickets (Süper Lig)
+- Page: https://ticketwhistle.com/en/tickets/basaksehir.html (Spanish: https://ticketwhistle.com/es/entradas/basaksehir.html; Arabic: https://ticketwhistle.com/ar/tickets/basaksehir.html)
+- City: İstanbul · Stadium: Başakşehir Fatih Terim Stadyumu · Official sales: https://www.passo.com.tr/
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Başakşehir sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on passo.com.tr a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/basaksehir.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Başakşehir tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Başakşehir tickets?
+A: Only on the club's official sales website: passo.com.tr. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Beşiktaş tickets (Süper Lig)
+- Page: https://ticketwhistle.com/en/tickets/besiktas.html (Spanish: https://ticketwhistle.com/es/entradas/besiktas.html; Arabic: https://ticketwhistle.com/ar/tickets/besiktas.html)
+- City: İstanbul · Stadium: Tüpraş Stadyumu · Official sales: https://www.passo.com.tr/
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Beşiktaş sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on passo.com.tr a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/besiktas.json
+
+Sale windows (newest first):
+- Beşiktaş · On sale: "Gürcistan'da Oynanacak Beşiktaş-Hapoel Beer-Sheva Maçının Biletleri Hakkında Bilgilendirme" — announced Tue 24 Nov 2026 (Turkey time). Page: https://ticketwhistle.com/en/sales/besiktas-gurcistan-da-oynanacak-hapoel-beer-sheva-macnn-5646b1f6.html · Official source: https://www.passo.com.tr/
+- Beşiktaş · On sale: "Deplasmandaki Tümosan Konyaspor Maçının Biletleri Hakkında Bilgilendirme" — announced Mon 16 Nov 2026 (Turkey time). Page: https://ticketwhistle.com/en/sales/besiktas-deplasmandaki-tumosan-konyaspor-macnn-biletleri-hakknda-bilgilendirme-bdbb1499.html · Official source: https://www.passo.com.tr/
+
+Q: When do Beşiktaş tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Beşiktaş tickets?
+A: Only on the club's official sales website: passo.com.tr. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Erzurumspor tickets (Süper Lig)
+- Page: https://ticketwhistle.com/en/tickets/erzurumspor.html (Spanish: https://ticketwhistle.com/es/entradas/erzurumspor.html; Arabic: https://ticketwhistle.com/ar/tickets/erzurumspor.html)
+- City: Erzurum · Stadium: Kazım Karabekir Stadyumu · Official sales: https://www.passo.com.tr/
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Erzurumspor sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on passo.com.tr a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/erzurumspor.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Erzurumspor tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Erzurumspor tickets?
+A: Only on the club's official sales website: passo.com.tr. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Eyüpspor tickets (Süper Lig)
+- Page: https://ticketwhistle.com/en/tickets/eyupspor.html (Spanish: https://ticketwhistle.com/es/entradas/eyupspor.html; Arabic: https://ticketwhistle.com/ar/tickets/eyupspor.html)
+- City: İstanbul · Stadium: Recep Tayyip Erdoğan Stadyumu · Official sales: https://www.passo.com.tr/
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Eyüpspor sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on passo.com.tr a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/eyupspor.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Eyüpspor tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Eyüpspor tickets?
+A: Only on the club's official sales website: passo.com.tr. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Fenerbahçe tickets (Süper Lig)
+- Page: https://ticketwhistle.com/en/tickets/fenerbahce.html (Spanish: https://ticketwhistle.com/es/entradas/fenerbahce.html; Arabic: https://ticketwhistle.com/ar/tickets/fenerbahce.html)
+- City: İstanbul · Stadium: Ülker Stadyumu · Official sales: https://www.passo.com.tr/
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Fenerbahçe sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on passo.com.tr a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/fenerbahce.json
+
+Sale windows (newest first):
+- Fenerbahçe · On sale: "Erzurumspor maçının biletleri satışa çıktı" — announced Mon 23 Nov 2026 (Turkey time). Page: https://ticketwhistle.com/en/sales/fenerbahce-erzurumspor-macnn-biletleri-satsa-ckt-602ac8b7.html · Official source: https://www.passo.com.tr/
+- Fenerbahçe · On sale: "Shakhtar Donetsk-Fenerbahçe UEFA Şampiyonlar Ligi karşılaşması deplasman tribünü bilet bilgilendirmesi" — announced Thu 12 Nov 2026 (Turkey time). Page: https://ticketwhistle.com/en/sales/fenerbahce-shakhtar-donetsk-uefa-sampiyonlar-ligi-karslasmas-deplasman-793039d6.html · Official source: https://www.passo.com.tr/
+
+Q: When do Fenerbahçe tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Fenerbahçe tickets?
+A: Only on the club's official sales website: passo.com.tr. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Galatasaray tickets (Süper Lig)
+- Page: https://ticketwhistle.com/en/tickets/galatasaray.html (Spanish: https://ticketwhistle.com/es/entradas/galatasaray.html; Arabic: https://ticketwhistle.com/ar/tickets/galatasaray.html)
+- City: İstanbul · Stadium: RAMS Park · Official sales: https://www.passo.com.tr/
+- How TicketWhistle reads it: We follow this club's official ticket announcements (the headlines it publishes) and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Galatasaray sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on passo.com.tr a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/galatasaray.json
+
+Sale windows (newest first):
+- Galatasaray · On sale: "Aston Villa maçının biletleri satışta" — announced Fri 20 Nov 2026 (Turkey time). Page: https://ticketwhistle.com/en/sales/galatasaray-aston-villa-macnn-biletleri-satsta-af43ec15.html · Official source: https://www.passo.com.tr/
+- Galatasaray · On sale: "Samsunspor maçı biletleri satışta" — announced Thu 19 Nov 2026 (Turkey time). Page: https://ticketwhistle.com/en/sales/galatasaray-samsunspor-mac-biletleri-satsta-ac97cdf5.html · Official source: https://www.passo.com.tr/
+- Galatasaray · On sale: "Fenerbahçe maçı biletleri satışa çıktı!" — announced Thu 12 Nov 2026 (Turkey time). Page: https://ticketwhistle.com/en/sales/galatasaray-fenerbahce-mac-biletleri-satsa-ckt-46fb2b7a.html · Official source: https://www.passo.com.tr/
+
+Q: When do Galatasaray tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Galatasaray tickets?
+A: Only on the club's official sales website: passo.com.tr. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Gaziantep FK tickets (Süper Lig)
+- Page: https://ticketwhistle.com/en/tickets/gaziantep.html (Spanish: https://ticketwhistle.com/es/entradas/gaziantep.html; Arabic: https://ticketwhistle.com/ar/tickets/gaziantep.html)
+- City: Gaziantep · Stadium: Gaziantep Stadyumu · Official sales: https://www.passo.com.tr/
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Gaziantep FK sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on passo.com.tr a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/gaziantep.json
+
+Sale windows (newest first):
+- Gaziantep FK · On sale: "Amed sk maçi bi̇letleri̇ satişta" — announced Tue 24 Nov 2026 (Turkey time). Page: https://ticketwhistle.com/en/sales/gaziantep-amed-sk-maci-biletleri-satista-82d81723.html · Official source: https://www.passo.com.tr/
+
+Q: When do Gaziantep FK tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Gaziantep FK tickets?
+A: Only on the club's official sales website: passo.com.tr. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Gençlerbirliği tickets (Süper Lig)
+- Page: https://ticketwhistle.com/en/tickets/genclerbirligi.html (Spanish: https://ticketwhistle.com/es/entradas/genclerbirligi.html; Arabic: https://ticketwhistle.com/ar/tickets/genclerbirligi.html)
+- City: Ankara · Stadium: Eryaman Stadyumu · Official sales: https://www.passo.com.tr/
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Gençlerbirliği sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on passo.com.tr a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/genclerbirligi.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Gençlerbirliği tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Gençlerbirliği tickets?
+A: Only on the club's official sales website: passo.com.tr. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Göztepe tickets (Süper Lig)
+- Page: https://ticketwhistle.com/en/tickets/goztepe.html (Spanish: https://ticketwhistle.com/es/entradas/goztepe.html; Arabic: https://ticketwhistle.com/ar/tickets/goztepe.html)
+- City: İzmir · Stadium: Gürsel Aksel Stadyumu · Official sales: https://www.passo.com.tr/
+- How TicketWhistle reads it: We read the ticket news the club publishes on its official website and cross-check its headlines.
+- Since November 2026, we have read 1 dated sales on the official website: On sale: 1.
+- Log in on passo.com.tr a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/goztepe.json
+
+Sale windows (newest first):
+- Göztepe · On sale: "Trabzonspor maçinin bi̇letleri̇ satişa çikiyor - göztepe spor kulübü" — opened Thu 26 Nov 2026 11:00 (Turkey time). Page: https://ticketwhistle.com/en/sales/goztepe-trabzonspor-macinin-biletleri-satisa-cikiyor-spor-kulubu-b5b278b9.html · Official source: https://www.goztepe.org.tr/Haberler/futbol/2026/11/25/trabzonspor-macinin-biletleri-satisa-cikiyor
+
+Q: When do Göztepe tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Göztepe tickets?
+A: Only on the club's official sales website: passo.com.tr. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Kasımpaşa tickets (Süper Lig)
+- Page: https://ticketwhistle.com/en/tickets/kasimpasa.html (Spanish: https://ticketwhistle.com/es/entradas/kasimpasa.html; Arabic: https://ticketwhistle.com/ar/tickets/kasimpasa.html)
+- City: İstanbul · Stadium: Recep Tayyip Erdoğan Stadyumu · Official sales: https://www.passo.com.tr/
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Kasımpaşa sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on passo.com.tr a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/kasimpasa.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Kasımpaşa tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Kasımpaşa tickets?
+A: Only on the club's official sales website: passo.com.tr. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Kocaelispor tickets (Süper Lig)
+- Page: https://ticketwhistle.com/en/tickets/kocaelispor.html (Spanish: https://ticketwhistle.com/es/entradas/kocaelispor.html; Arabic: https://ticketwhistle.com/ar/tickets/kocaelispor.html)
+- City: Kocaeli · Stadium: Kocaeli Stadyumu · Official sales: https://www.passo.com.tr/
+- How TicketWhistle reads it: We read the ticket news the club publishes on its official website and cross-check its headlines.
+- We haven't read enough dated Kocaelispor sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on passo.com.tr a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/kocaelispor.json
+
+Sale windows (newest first):
+- Kocaelispor · On sale: "Fenerbahçe ile oynayacağımız müsabakanın biletleri ön satışta!" — announced Wed 11 Nov 2026 (Turkey time). Page: https://ticketwhistle.com/en/sales/kocaelispor-fenerbahce-ile-oynayacagmz-musabakann-biletleri-on-satsta-8bfa42cd.html · Official source: https://www.passo.com.tr/
+
+Q: When do Kocaelispor tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Kocaelispor tickets?
+A: Only on the club's official sales website: passo.com.tr. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Konyaspor tickets (Süper Lig)
+- Page: https://ticketwhistle.com/en/tickets/konyaspor.html (Spanish: https://ticketwhistle.com/es/entradas/konyaspor.html; Arabic: https://ticketwhistle.com/ar/tickets/konyaspor.html)
+- City: Konya · Stadium: Konya Büyükşehir Stadyumu · Official sales: https://www.passo.com.tr/
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Konyaspor sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on passo.com.tr a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/konyaspor.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Konyaspor tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Konyaspor tickets?
+A: Only on the club's official sales website: passo.com.tr. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Samsunspor tickets (Süper Lig)
+- Page: https://ticketwhistle.com/en/tickets/samsunspor.html (Spanish: https://ticketwhistle.com/es/entradas/samsunspor.html; Arabic: https://ticketwhistle.com/ar/tickets/samsunspor.html)
+- City: Samsun · Stadium: Samsun 19 Mayıs Stadyumu · Official sales: https://www.passo.com.tr/
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Samsunspor sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on passo.com.tr a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/samsunspor.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Samsunspor tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Samsunspor tickets?
+A: Only on the club's official sales website: passo.com.tr. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Trabzonspor tickets (Süper Lig)
+- Page: https://ticketwhistle.com/en/tickets/trabzonspor.html (Spanish: https://ticketwhistle.com/es/entradas/trabzonspor.html; Arabic: https://ticketwhistle.com/ar/tickets/trabzonspor.html)
+- City: Trabzon · Stadium: Papara Park · Official sales: https://www.passo.com.tr/
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Trabzonspor sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on passo.com.tr a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/trabzonspor.json
+
+Sale windows (newest first):
+- Trabzonspor · On sale: "Eyüpspor maçı biletleri satışa çıktı" — announced Mon 16 Nov 2026 (Turkey time). Page: https://ticketwhistle.com/en/sales/trabzonspor-eyupspor-mac-biletleri-satsa-ckt-316dc5df.html · Official source: https://www.passo.com.tr/
+
+Q: When do Trabzonspor tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Trabzonspor tickets?
+A: Only on the club's official sales website: passo.com.tr. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Çaykur Rizespor tickets (Süper Lig)
+- Page: https://ticketwhistle.com/en/tickets/rizespor.html (Spanish: https://ticketwhistle.com/es/entradas/rizespor.html; Arabic: https://ticketwhistle.com/ar/tickets/rizespor.html)
+- City: Rize · Stadium: Çaykur Didi Stadyumu · Official sales: https://www.passo.com.tr/
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Çaykur Rizespor sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on passo.com.tr a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/rizespor.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Çaykur Rizespor tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Çaykur Rizespor tickets?
+A: Only on the club's official sales website: passo.com.tr. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Çorum FK tickets (Süper Lig)
+- Page: https://ticketwhistle.com/en/tickets/corum.html (Spanish: https://ticketwhistle.com/es/entradas/corum.html; Arabic: https://ticketwhistle.com/ar/tickets/corum.html)
+- City: Çorum · Stadium: Çorum Şehir Stadyumu · Official sales: https://www.passo.com.tr/
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Çorum FK sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on passo.com.tr a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/corum.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Çorum FK tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Çorum FK tickets?
+A: Only on the club's official sales website: passo.com.tr. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Académico de Viseu tickets (Primeira Liga)
+- Page: https://ticketwhistle.com/en/tickets/academico-viseu.html (Spanish: https://ticketwhistle.com/es/entradas/academico-viseu.html; Arabic: https://ticketwhistle.com/ar/tickets/academico-viseu.html)
+- City: Viseu · Stadium: Estádio do Fontelo · Official sales: https://academicodeviseu.pt/bilheteira/
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Académico de Viseu sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on academicodeviseu.pt a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/academico-viseu.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Académico de Viseu tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Académico de Viseu tickets?
+A: Only on the club's official sales website: academicodeviseu.pt. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## CD Nacional tickets (Primeira Liga)
+- Page: https://ticketwhistle.com/en/tickets/nacional.html (Spanish: https://ticketwhistle.com/es/entradas/nacional.html; Arabic: https://ticketwhistle.com/ar/tickets/nacional.html)
+- City: Funchal · Stadium: Estádio da Madeira · Official sales: https://www.cdnacional.pt/bilheteira/
+- How TicketWhistle reads it: We read the ticket news the club publishes on its official website and cross-check its headlines.
+- We haven't read enough dated CD Nacional sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on cdnacional.pt a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/nacional.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do CD Nacional tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy CD Nacional tickets?
+A: Only on the club's official sales website: cdnacional.pt. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Casa Pia tickets (Primeira Liga)
+- Page: https://ticketwhistle.com/en/tickets/casa-pia.html (Spanish: https://ticketwhistle.com/es/entradas/casa-pia.html; Arabic: https://ticketwhistle.com/ar/tickets/casa-pia.html)
+- City: Lisboa · Stadium: Estádio Municipal de Rio Maior · Official sales: https://casapiaac.pt
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Casa Pia sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on casapiaac.pt a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/casa-pia.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Casa Pia tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Casa Pia tickets?
+A: Only on the club's official sales website: casapiaac.pt. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Estoril Praia tickets (Primeira Liga)
+- Page: https://ticketwhistle.com/en/tickets/estoril.html (Spanish: https://ticketwhistle.com/es/entradas/estoril.html; Arabic: https://ticketwhistle.com/ar/tickets/estoril.html)
+- City: Estoril · Stadium: Estádio António Coimbra da Mota · Official sales: https://www.estorilpraia.pt/bilheteira
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Estoril Praia sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on estorilpraia.pt a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/estoril.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Estoril Praia tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Estoril Praia tickets?
+A: Only on the club's official sales website: estorilpraia.pt. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Estrela da Amadora tickets (Primeira Liga)
+- Page: https://ticketwhistle.com/en/tickets/estrela-amadora.html (Spanish: https://ticketwhistle.com/es/entradas/estrela-amadora.html; Arabic: https://ticketwhistle.com/ar/tickets/estrela-amadora.html)
+- City: Amadora · Stadium: Estádio José Gomes · Official sales: https://www.cfeamadora.pt
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Estrela da Amadora sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on cfeamadora.pt a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/estrela-amadora.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Estrela da Amadora tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Estrela da Amadora tickets?
+A: Only on the club's official sales website: cfeamadora.pt. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## FC Alverca tickets (Primeira Liga)
+- Page: https://ticketwhistle.com/en/tickets/alverca.html (Spanish: https://ticketwhistle.com/es/entradas/alverca.html; Arabic: https://ticketwhistle.com/ar/tickets/alverca.html)
+- City: Alverca do Ribatejo · Stadium: Complexo Desportivo FC Alverca · Official sales: https://www.fcalverca.pt
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated FC Alverca sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on fcalverca.pt a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/alverca.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do FC Alverca tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy FC Alverca tickets?
+A: Only on the club's official sales website: fcalverca.pt. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## FC Arouca tickets (Primeira Liga)
+- Page: https://ticketwhistle.com/en/tickets/arouca.html (Spanish: https://ticketwhistle.com/es/entradas/arouca.html; Arabic: https://ticketwhistle.com/ar/tickets/arouca.html)
+- City: Arouca · Stadium: Estádio Municipal de Arouca · Official sales: https://fcarouca.eu
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated FC Arouca sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on fcarouca.eu a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/arouca.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do FC Arouca tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy FC Arouca tickets?
+A: Only on the club's official sales website: fcarouca.eu. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## FC Famalicão tickets (Primeira Liga)
+- Page: https://ticketwhistle.com/en/tickets/famalicao.html (Spanish: https://ticketwhistle.com/es/entradas/famalicao.html; Arabic: https://ticketwhistle.com/ar/tickets/famalicao.html)
+- City: Vila Nova de Famalicão · Stadium: Estádio Municipal de Famalicão · Official sales: https://www.fcfamalicao.pt
+- How TicketWhistle reads it: We read the ticket news the club publishes on its official website and cross-check its headlines.
+- We haven't read enough dated FC Famalicão sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on fcfamalicao.pt a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/famalicao.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do FC Famalicão tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy FC Famalicão tickets?
+A: Only on the club's official sales website: fcfamalicao.pt. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## FC Porto tickets (Primeira Liga)
+- Page: https://ticketwhistle.com/en/tickets/porto.html (Spanish: https://ticketwhistle.com/es/entradas/porto.html; Arabic: https://ticketwhistle.com/ar/tickets/porto.html)
+- City: Porto · Stadium: Estádio do Dragão · Official sales: https://bilhetes.fcporto.pt/
+- How TicketWhistle reads it: We follow this club's official ticket announcements (the headlines it publishes) and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated FC Porto sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on bilhetes.fcporto.pt a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/porto.json
+
+Sale windows (newest first):
+- FC Porto · On sale: "Bilhetes à venda para o FC Porto-SK Slavia Praha" — announced Wed 25 Nov 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/porto-bilhetes-venda-o-sk-slavia-praha-b28cda38.html · Official source: https://bilhetes.fcporto.pt/
+- FC Porto · On sale: "Informação sobre os bilhetes para o FC Porto-Benfica" — announced Mon 23 Nov 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/porto-informacao-sobre-os-bilhetes-o-benfica-6d9b4d44.html · Official source: https://bilhetes.fcporto.pt/
+- FC Porto · On sale: "Bilhetes à venda para o FC Porto-Sporting" — announced Tue 10 Nov 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/porto-bilhetes-venda-o-sporting-a936b0b7.html · Official source: https://bilhetes.fcporto.pt/
+- FC Porto · On sale: "Informação sobre os bilhetes para o FC Porto-SC Braga" — announced Tue 10 Nov 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/porto-informacao-sobre-os-bilhetes-o-sc-braga-4a7160f8.html · Official source: https://bilhetes.fcporto.pt/
+- FC Porto · On sale: "Informação sobre os bilhetes para o FC Porto-Leixões SC" — announced Tue 10 Nov 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/porto-informacao-sobre-os-bilhetes-o-leixoes-sc-a2ff3154.html · Official source: https://bilhetes.fcporto.pt/
+
+Q: When do FC Porto tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy FC Porto tickets?
+A: Only on the club's official sales website: bilhetes.fcporto.pt. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Gil Vicente tickets (Primeira Liga)
+- Page: https://ticketwhistle.com/en/tickets/gil-vicente.html (Spanish: https://ticketwhistle.com/es/entradas/gil-vicente.html; Arabic: https://ticketwhistle.com/ar/tickets/gil-vicente.html)
+- City: Barcelos · Stadium: Estádio Cidade de Barcelos · Official sales: https://gilvicentefc.pt
+- How TicketWhistle reads it: We read the ticket news the club publishes on its official website and cross-check its headlines.
+- We haven't read enough dated Gil Vicente sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on gilvicentefc.pt a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/gil-vicente.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Gil Vicente tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Gil Vicente tickets?
+A: Only on the club's official sales website: gilvicentefc.pt. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Marítimo tickets (Primeira Liga)
+- Page: https://ticketwhistle.com/en/tickets/maritimo.html (Spanish: https://ticketwhistle.com/es/entradas/maritimo.html; Arabic: https://ticketwhistle.com/ar/tickets/maritimo.html)
+- City: Funchal · Stadium: Estádio do Marítimo · Official sales: https://csmaritimo.pt/bilheteira
+- How TicketWhistle reads it: We read the ticket news the club publishes on its official website and cross-check its headlines.
+- We haven't read enough dated Marítimo sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on csmaritimo.pt a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/maritimo.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Marítimo tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Marítimo tickets?
+A: Only on the club's official sales website: csmaritimo.pt. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Moreirense tickets (Primeira Liga)
+- Page: https://ticketwhistle.com/en/tickets/moreirense.html (Spanish: https://ticketwhistle.com/es/entradas/moreirense.html; Arabic: https://ticketwhistle.com/ar/tickets/moreirense.html)
+- City: Moreira de Cónegos · Stadium: Estádio Comendador Joaquim de Almeida Freitas · Official sales: https://moreirensefc.pt
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Moreirense sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on moreirensefc.pt a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/moreirense.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Moreirense tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Moreirense tickets?
+A: Only on the club's official sales website: moreirensefc.pt. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Rio Ave tickets (Primeira Liga)
+- Page: https://ticketwhistle.com/en/tickets/rio-ave.html (Spanish: https://ticketwhistle.com/es/entradas/rio-ave.html; Arabic: https://ticketwhistle.com/ar/tickets/rio-ave.html)
+- City: Vila do Conde · Stadium: Estádio dos Arcos · Official sales: https://rioavefc.pt
+- How TicketWhistle reads it: We read the ticket news the club publishes on its official website and cross-check its headlines.
+- Since August 2026, we have read 3 dated sales on the official website: Members' sale: 3.
+- Most sales are for members, season-ticket holders or ballot entrants: being a member is the surest way in.
+- Log in on rioavefc.pt a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/rio-ave.json
+
+Sale windows (newest first):
+- Rio Ave · Members' sale: "Bilheteira: Rio Ave FC x CD Nacional (Liga Portugal Betclic) - Rio Ave Futebol Clube" — opened Tue 06 Oct 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/rio-ave-bilheteira-x-cd-nacional-liga-portugal-betclic-d64edd7f.html · Official source: https://rioavefc.pt/destaque/bilheteira-rio-ave-fc-x-cd-nacional-liga-portugal-betclic-3/
+- Rio Ave · Members' sale: "Bilheteira: Rio Ave FC x Estrela da Amadora (Liga Portugal Betclic) - Rio Ave Futebol Clube" — opened Tue 08 Sep 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/rio-ave-bilheteira-x-estrela-da-amadora-liga-portugal-fc14b1b4.html · Official source: https://rioavefc.pt/destaque/bilheteira-rio-ave-fc-x-estrela-da-amadora-liga-portugal-betclic-3/
+- Rio Ave · Members' sale: "Bilheteira: Rio Ave FC x Sporting CP (Liga Portugal Betclic) - Rio Ave Futebol Clube" — opened Tue 25 Aug 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/rio-ave-bilheteira-x-sporting-cp-liga-portugal-betclic-befba62d.html · Official source: https://rioavefc.pt/destaque/bilheteira-rio-ave-fc-x-sporting-cp-liga-portugal-betclic-3/
+
+Q: When do Rio Ave tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Rio Ave tickets?
+A: Only on the club's official sales website: rioavefc.pt. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## SC Braga tickets (Primeira Liga)
+- Page: https://ticketwhistle.com/en/tickets/braga.html (Spanish: https://ticketwhistle.com/es/entradas/braga.html; Arabic: https://ticketwhistle.com/ar/tickets/braga.html)
+- City: Braga · Stadium: Estádio Municipal de Braga · Official sales: https://scbraga.pt
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated SC Braga sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on scbraga.pt a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/braga.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do SC Braga tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy SC Braga tickets?
+A: Only on the club's official sales website: scbraga.pt. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## SL Benfica tickets (Primeira Liga)
+- Page: https://ticketwhistle.com/en/tickets/benfica.html (Spanish: https://ticketwhistle.com/es/entradas/benfica.html; Arabic: https://ticketwhistle.com/ar/tickets/benfica.html)
+- City: Lisboa · Stadium: Estádio da Luz · Official sales: https://www.slbenfica.pt/pt-pt/bilhetes
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated SL Benfica sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on slbenfica.pt a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/benfica.json
+
+Sale windows (newest first):
+- SL Benfica · On sale: "SC Braga-Benfica: venda de bilhetes" — announced Thu 26 Nov 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/benfica-sc-braga-venda-bilhetes-fe79ca73.html · Official source: https://www.slbenfica.pt/pt-pt/bilhetes
+- SL Benfica · On sale: "Benfica-Famalicão: bilhetes para o jogo" — announced Wed 25 Nov 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/benfica-famalicao-bilhetes-o-jogo-bfefcb7f.html · Official source: https://www.slbenfica.pt/pt-pt/bilhetes
+- SL Benfica · On sale: "Benfica-Vitória SC: venda de bilhetes" — announced Mon 23 Nov 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/benfica-vitoria-sc-venda-bilhetes-a20a18b9.html · Official source: https://www.slbenfica.pt/pt-pt/bilhetes
+- SL Benfica · On sale: "Torreense-Benfica: mais bilhetes disponíveis para o jogo da Taça de Portugal" — announced Wed 18 Nov 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/benfica-torreense-mais-bilhetes-disponiveis-o-jogo-da-c8b7ffde.html · Official source: https://www.slbenfica.pt/pt-pt/bilhetes
+- SL Benfica · On sale: "Sporting-Benfica: venda de bilhetes" — announced Mon 16 Nov 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/benfica-sporting-venda-bilhetes-e1375844.html · Official source: https://www.slbenfica.pt/pt-pt/bilhetes
+- SL Benfica · On sale: "Benfica-Famalicão: venda de bilhetes" — announced Fri 13 Nov 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/benfica-famalicao-venda-bilhetes-8e660b78.html · Official source: https://www.slbenfica.pt/pt-pt/bilhetes
+- SL Benfica · On sale: "Benfica-Rio Ave FC: venda de bilhetes" — announced Tue 10 Nov 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/benfica-rio-ave-venda-bilhetes-8617cf05.html · Official source: https://www.slbenfica.pt/pt-pt/bilhetes
+
+Q: When do SL Benfica tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy SL Benfica tickets?
+A: Only on the club's official sales website: slbenfica.pt. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Santa Clara tickets (Primeira Liga)
+- Page: https://ticketwhistle.com/en/tickets/santa-clara.html (Spanish: https://ticketwhistle.com/es/entradas/santa-clara.html; Arabic: https://ticketwhistle.com/ar/tickets/santa-clara.html)
+- City: Ponta Delgada · Stadium: Estádio de São Miguel · Official sales: https://www.cdsantaclara.pt
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Santa Clara sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on cdsantaclara.pt a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/santa-clara.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Santa Clara tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Santa Clara tickets?
+A: Only on the club's official sales website: cdsantaclara.pt. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Sporting CP tickets (Primeira Liga)
+- Page: https://ticketwhistle.com/en/tickets/sporting.html (Spanish: https://ticketwhistle.com/es/entradas/sporting.html; Arabic: https://ticketwhistle.com/ar/tickets/sporting.html)
+- City: Lisboa · Stadium: Estádio José Alvalade · Official sales: https://tickets.sporting.pt/pt
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Sporting CP sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on tickets.sporting.pt a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/sporting.json
+
+Sale windows (newest first):
+- Sporting CP · On sale: "Bilhetes exclusivamente online para o AS Roma vs. Sporting CP" — announced Tue 24 Nov 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/sporting-bilhetes-exclusivamente-online-o-as-roma-cp-3b718be9.html · Official source: https://tickets.sporting.pt/pt
+
+Q: When do Sporting CP tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Sporting CP tickets?
+A: Only on the club's official sales website: tickets.sporting.pt. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Vitória SC tickets (Primeira Liga)
+- Page: https://ticketwhistle.com/en/tickets/vitoria-guimaraes.html (Spanish: https://ticketwhistle.com/es/entradas/vitoria-guimaraes.html; Arabic: https://ticketwhistle.com/ar/tickets/vitoria-guimaraes.html)
+- City: Guimarães · Stadium: Estádio D. Afonso Henriques · Official sales: https://smartfan.vitoriasc.pt/bilheteira
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Vitória SC sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on smartfan.vitoriasc.pt a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/vitoria-guimaraes.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Vitória SC tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Vitória SC tickets?
+A: Only on the club's official sales website: smartfan.vitoriasc.pt. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## ADO Den Haag tickets (Eredivisie)
+- Page: https://ticketwhistle.com/en/tickets/ado-den-haag.html (Spanish: https://ticketwhistle.com/es/entradas/ado-den-haag.html; Arabic: https://ticketwhistle.com/ar/tickets/ado-den-haag.html)
+- City: Den Haag · Stadium: Werktalent Stadion · Official sales: https://adodenhaag.nl
+- How TicketWhistle reads it: We read the ticket news the club publishes on its official website and cross-check its headlines.
+- We haven't read enough dated ADO Den Haag sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on adodenhaag.nl a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/ado-den-haag.json
+
+Sale windows (newest first):
+- ADO Den Haag · On sale: "Kaartverkoop uitwedstrijd Willem II start vrijdag" — announced Wed 25 Nov 2026 (Netherlands time). Page: https://ticketwhistle.com/en/sales/ado-den-haag-kaartverkoop-uitwedstrijd-willem-ii-start-vrijdag-fb10b7c2.html · Official source: https://adodenhaag.nl
+
+Q: When do ADO Den Haag tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy ADO Den Haag tickets?
+A: Only on the club's official sales website: adodenhaag.nl. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## AZ tickets (Eredivisie)
+- Page: https://ticketwhistle.com/en/tickets/az.html (Spanish: https://ticketwhistle.com/es/entradas/az.html; Arabic: https://ticketwhistle.com/ar/tickets/az.html)
+- City: Alkmaar · Stadium: AFAS Stadion · Official sales: https://www.az.nl
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated AZ sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on az.nl a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/az.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do AZ tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy AZ tickets?
+A: Only on the club's official sales website: az.nl. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Ajax tickets (Eredivisie)
+- Page: https://ticketwhistle.com/en/tickets/ajax.html (Spanish: https://ticketwhistle.com/es/entradas/ajax.html; Arabic: https://ticketwhistle.com/ar/tickets/ajax.html)
+- City: Amsterdam · Stadium: Johan Cruijff ArenA · Official sales: https://www.ajax.nl/fans/kaartverkoop/
+- How TicketWhistle reads it: We follow this club's official ticket announcements (the headlines it publishes) and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Ajax sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on ajax.nl a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/ajax.json
+
+Sale windows (newest first):
+- Ajax · On sale: "Informatie kaartverkoop Eredivisie-thuisduels in januari" — announced Mon 23 Nov 2026 (Netherlands time). Page: https://ticketwhistle.com/en/sales/ajax-informatie-kaartverkoop-eredivisie-thuisduels-in-januari-98ff8b3b.html · Official source: https://www.ajax.nl/fans/kaartverkoop/
+
+Q: When do Ajax tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Ajax tickets?
+A: Only on the club's official sales website: ajax.nl. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Excelsior tickets (Eredivisie)
+- Page: https://ticketwhistle.com/en/tickets/excelsior.html (Spanish: https://ticketwhistle.com/es/entradas/excelsior.html; Arabic: https://ticketwhistle.com/ar/tickets/excelsior.html)
+- City: Rotterdam · Stadium: Van Donge & De Roo Stadion · Official sales: https://tickets.excelsiorrotterdam.nl/
+- How TicketWhistle reads it: We read the ticket news the club publishes on its official website and cross-check its headlines.
+- We haven't read enough dated Excelsior sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on tickets.excelsiorrotterdam.nl a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/excelsior.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Excelsior tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Excelsior tickets?
+A: Only on the club's official sales website: tickets.excelsiorrotterdam.nl. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## FC Groningen tickets (Eredivisie)
+- Page: https://ticketwhistle.com/en/tickets/groningen.html (Spanish: https://ticketwhistle.com/es/entradas/groningen.html; Arabic: https://ticketwhistle.com/ar/tickets/groningen.html)
+- City: Groningen · Stadium: Euroborg · Official sales: https://tickets.fcgroningen.nl/
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated FC Groningen sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on tickets.fcgroningen.nl a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/groningen.json
+
+Sale windows (newest first):
+- FC Groningen · On sale: "Kaartverkoopinformatie Telstar-uit" — announced Mon 16 Nov 2026 (Netherlands time). Page: https://ticketwhistle.com/en/sales/groningen-kaartverkoopinformatie-telstar-uit-437ff5bb.html · Official source: https://tickets.fcgroningen.nl/
+- FC Groningen · On sale: "Kaartverkoop Feyenoord-thuis start woensdag 10.00 uur" — announced Tue 10 Nov 2026 (Netherlands time). Page: https://ticketwhistle.com/en/sales/groningen-kaartverkoop-feyenoord-thuis-start-woensdag-10-00-5e2c1ac6.html · Official source: https://tickets.fcgroningen.nl/
+
+Q: When do FC Groningen tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy FC Groningen tickets?
+A: Only on the club's official sales website: tickets.fcgroningen.nl. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## FC Twente tickets (Eredivisie)
+- Page: https://ticketwhistle.com/en/tickets/twente.html (Spanish: https://ticketwhistle.com/es/entradas/twente.html; Arabic: https://ticketwhistle.com/ar/tickets/twente.html)
+- City: Enschede · Stadium: De Grolsch Veste · Official sales: https://fctwente.nl/wedstrijden/kaartverkoop
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated FC Twente sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on fctwente.nl a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/twente.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do FC Twente tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy FC Twente tickets?
+A: Only on the club's official sales website: fctwente.nl. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## FC Utrecht tickets (Eredivisie)
+- Page: https://ticketwhistle.com/en/tickets/utrecht.html (Spanish: https://ticketwhistle.com/es/entradas/utrecht.html; Arabic: https://ticketwhistle.com/ar/tickets/utrecht.html)
+- City: Utrecht · Stadium: Stadion Galgenwaard · Official sales: https://www.fcutrecht.nl/kaartverkoop/
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated FC Utrecht sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on fcutrecht.nl a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/utrecht.json
+
+Sale windows (newest first):
+- FC Utrecht · On sale: "Kaartverkoop FC Utrecht - sc Heerenveen van start gegaan" — announced Wed 18 Nov 2026 (Netherlands time). Page: https://ticketwhistle.com/en/sales/utrecht-kaartverkoop-sc-heerenveen-van-start-gegaan-36ae80b9.html · Official source: https://www.fcutrecht.nl/kaartverkoop/
+- FC Utrecht · On sale: "Tickets FC Utrecht - Fortuna Sittard nu verkrijgbaar" — announced Wed 11 Nov 2026 (Netherlands time). Page: https://ticketwhistle.com/en/sales/utrecht-tickets-fortuna-sittard-nu-verkrijgbaar-898bdf7a.html · Official source: https://www.fcutrecht.nl/kaartverkoop/
+
+Q: When do FC Utrecht tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy FC Utrecht tickets?
+A: Only on the club's official sales website: fcutrecht.nl. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Feyenoord tickets (Eredivisie)
+- Page: https://ticketwhistle.com/en/tickets/feyenoord.html (Spanish: https://ticketwhistle.com/es/entradas/feyenoord.html; Arabic: https://ticketwhistle.com/ar/tickets/feyenoord.html)
+- City: Rotterdam · Stadium: De Kuip · Official sales: https://www.feyenoord.com/en/tickets
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Feyenoord sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on feyenoord.com a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/feyenoord.json
+
+Sale windows (newest first):
+- Feyenoord · On sale: "Kaartverkoopinformatie Viking FK" — announced Tue 17 Nov 2026 (Netherlands time). Page: https://ticketwhistle.com/en/sales/feyenoord-kaartverkoopinformatie-viking-fk-b5249c49.html · Official source: https://www.feyenoord.com/en/tickets
+- Feyenoord · On sale: "Kaartverkoop Feyenoord – FC Porto start vrijdag" — announced Mon 16 Nov 2026 (Netherlands time). Page: https://ticketwhistle.com/en/sales/feyenoord-kaartverkoop-porto-start-vrijdag-f09431e3.html · Official source: https://www.feyenoord.com/en/tickets
+
+Q: When do Feyenoord tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Feyenoord tickets?
+A: Only on the club's official sales website: feyenoord.com. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Fortuna Sittard tickets (Eredivisie)
+- Page: https://ticketwhistle.com/en/tickets/fortuna-sittard.html (Spanish: https://ticketwhistle.com/es/entradas/fortuna-sittard.html; Arabic: https://ticketwhistle.com/ar/tickets/fortuna-sittard.html)
+- City: Sittard · Stadium: Fortuna Sittard Stadion · Official sales: https://fortunasittard.nl/info/tickets
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Fortuna Sittard sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on fortunasittard.nl a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/fortuna-sittard.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Fortuna Sittard tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Fortuna Sittard tickets?
+A: Only on the club's official sales website: fortunasittard.nl. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Go Ahead Eagles tickets (Eredivisie)
+- Page: https://ticketwhistle.com/en/tickets/go-ahead-eagles.html (Spanish: https://ticketwhistle.com/es/entradas/go-ahead-eagles.html; Arabic: https://ticketwhistle.com/ar/tickets/go-ahead-eagles.html)
+- City: Deventer · Stadium: De Adelaarshorst · Official sales: https://www.ga-eagles.nl
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Go Ahead Eagles sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on ga-eagles.nl a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/go-ahead-eagles.json
+
+Sale windows (newest first):
+- Go Ahead Eagles · On sale: "Kaartverkoopinformatie sc Heerenveen – Go Ahead Eagles" — announced Fri 27 Nov 2026 (Netherlands time). Page: https://ticketwhistle.com/en/sales/go-ahead-eagles-kaartverkoopinformatie-sc-heerenveen-dbc052a2.html · Official source: https://www.ga-eagles.nl
+- Go Ahead Eagles · On sale: "Kaartverkoopinformatie PSV-uit" — announced Fri 13 Nov 2026 (Netherlands time). Page: https://ticketwhistle.com/en/sales/go-ahead-eagles-kaartverkoopinformatie-psv-uit-ef2be30e.html · Official source: https://www.ga-eagles.nl
+
+Q: When do Go Ahead Eagles tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Go Ahead Eagles tickets?
+A: Only on the club's official sales website: ga-eagles.nl. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## NEC tickets (Eredivisie)
+- Page: https://ticketwhistle.com/en/tickets/nec.html (Spanish: https://ticketwhistle.com/es/entradas/nec.html; Arabic: https://ticketwhistle.com/ar/tickets/nec.html)
+- City: Nijmegen · Stadium: Goffertstadion · Official sales: https://www.nec-nijmegen.nl
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated NEC sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on nec-nijmegen.nl a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/nec.json
+
+Sale windows (newest first):
+- NEC · On sale: "Kaartverkoopinformatie Excelsior '31" — announced Fri 27 Nov 2026 (Netherlands time). Page: https://ticketwhistle.com/en/sales/nec-kaartverkoopinformatie-excelsior-31-325eb80e.html · Official source: https://www.nec-nijmegen.nl
+- NEC · On sale: "Update kaartverkoopinformatie Ararat-Armenia" — announced Thu 19 Nov 2026 (Netherlands time). Page: https://ticketwhistle.com/en/sales/nec-update-kaartverkoopinformatie-ararat-armenia-03faf8a8.html · Official source: https://www.nec-nijmegen.nl
+- NEC · On sale: "Kaartverkoopinformatie Sparta Rotterdam" — announced Fri 13 Nov 2026 (Netherlands time). Page: https://ticketwhistle.com/en/sales/nec-kaartverkoopinformatie-sparta-rotterdam-d0db699f.html · Official source: https://www.nec-nijmegen.nl
+- NEC · On sale: "Kaartverkoopinformatie Ararat-Armenia" — announced Thu 12 Nov 2026 (Netherlands time). Page: https://ticketwhistle.com/en/sales/nec-kaartverkoopinformatie-ararat-armenia-ebc19873.html · Official source: https://www.nec-nijmegen.nl
+
+Q: When do NEC tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy NEC tickets?
+A: Only on the club's official sales website: nec-nijmegen.nl. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## PEC Zwolle tickets (Eredivisie)
+- Page: https://ticketwhistle.com/en/tickets/pec-zwolle.html (Spanish: https://ticketwhistle.com/es/entradas/pec-zwolle.html; Arabic: https://ticketwhistle.com/ar/tickets/pec-zwolle.html)
+- City: Zwolle · Stadium: MAC³PARK stadion · Official sales: https://peczwolle.nl/kaartverkoopinformatie
+- How TicketWhistle reads it: We read the ticket news the club publishes on its official website and cross-check its headlines.
+- Since October 2026, we have read 3 dated sales on the official website: Members' sale: 3.
+- Most sales are for members, season-ticket holders or ballot entrants: being a member is the surest way in.
+- Sales usually open at 09:00 (Netherlands time): 3 of the 3 sales with a time.
+- Log in on peczwolle.nl a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/pec-zwolle.json
+
+Sale windows (newest first):
+- PEC Zwolle · Members' sale: "Kaartverkoopinformatie voor Fortuna-uit" — opened Wed 25 Nov 2026 09:00 (Netherlands time). Page: https://ticketwhistle.com/en/sales/pec-zwolle-kaartverkoopinformatie-voor-fortuna-uit-38fb8500.html · Official source: https://peczwolle.nl/nieuws/kaartverkoopinformatie-voor-fortuna-uit
+- PEC Zwolle · Members' sale: "Kaartverkoopinfo voor Telstar-uit" — opened Tue 10 Nov 2026 09:00 (Netherlands time). Page: https://ticketwhistle.com/en/sales/pec-zwolle-kaartverkoopinfo-voor-telstar-uit-e68b71bb.html · Official source: https://peczwolle.nl/nieuws/kaartverkoopinfo-voor-telstar-uit
+- PEC Zwolle · Members' sale: "Kaartverkoopinformatie Willem II - PEC Zwolle" — opened Tue 27 Oct 2026 09:00 (Netherlands time). Page: https://ticketwhistle.com/en/sales/pec-zwolle-kaartverkoopinformatie-willem-ii-84588b8c.html · Official source: https://peczwolle.nl/nieuws/kaartverkoopinformatie-willem-ii-pec-zwolle
+
+Q: When do PEC Zwolle tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy PEC Zwolle tickets?
+A: Only on the club's official sales website: peczwolle.nl. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## PSV tickets (Eredivisie)
+- Page: https://ticketwhistle.com/en/tickets/psv.html (Spanish: https://ticketwhistle.com/es/entradas/psv.html; Arabic: https://ticketwhistle.com/ar/tickets/psv.html)
+- City: Eindhoven · Stadium: Philips Stadion · Official sales: https://www.psv.nl/tickets
+- How TicketWhistle reads it: We follow this club's official ticket announcements (the headlines it publishes) and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated PSV sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on psv.nl a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/psv.json
+
+Sale windows (newest first):
+- PSV · On sale: "Informatie PSV - Vitesse (16/12/2026)" — announced Thu 19 Nov 2026 (Netherlands time). Page: https://ticketwhistle.com/en/sales/psv-informatie-vitesse-16-12-2026-da4e8780.html · Official source: https://www.psv.nl/tickets
+
+Q: When do PSV tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy PSV tickets?
+A: Only on the club's official sales website: psv.nl. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## SC Cambuur tickets (Eredivisie)
+- Page: https://ticketwhistle.com/en/tickets/cambuur.html (Spanish: https://ticketwhistle.com/es/entradas/cambuur.html; Arabic: https://ticketwhistle.com/ar/tickets/cambuur.html)
+- City: Leeuwarden · Stadium: Kooi Stadion · Official sales: https://www.cambuur.nl
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated SC Cambuur sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on cambuur.nl a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/cambuur.json
+
+Sale windows (newest first):
+- SC Cambuur · On sale: "Kaartverkoop uitwedstrijd tegen Ajax begint dinsdag 10.00 uur" — announced Mon 23 Nov 2026 (Netherlands time). Page: https://ticketwhistle.com/en/sales/cambuur-kaartverkoop-uitwedstrijd-tegen-ajax-begint-dinsdag-10-2e8dd8d9.html · Official source: https://www.cambuur.nl
+- SC Cambuur · On sale: "Update kaartverkoop uitwedstrijd tegen sc Heerenveen" — announced Mon 23 Nov 2026 (Netherlands time). Page: https://ticketwhistle.com/en/sales/cambuur-update-kaartverkoop-uitwedstrijd-tegen-sc-heerenveen-90e57d66.html · Official source: https://www.cambuur.nl
+- SC Cambuur · On sale: "Kaartverkoop uitwedstrijd tegen FC Utrecht begint dinsdag om 10.00 uur" — announced Sat 21 Nov 2026 (Netherlands time). Page: https://ticketwhistle.com/en/sales/cambuur-kaartverkoop-uitwedstrijd-tegen-utrecht-begint-dinsdag-om-d0c2e446.html · Official source: https://www.cambuur.nl
+- SC Cambuur · On sale: "Kaartverkoop uitwedstrijd tegen RKC Waalwijk begonnen" — announced Tue 17 Nov 2026 (Netherlands time). Page: https://ticketwhistle.com/en/sales/cambuur-kaartverkoop-uitwedstrijd-tegen-rkc-waalwijk-begonnen-c9f15847.html · Official source: https://www.cambuur.nl
+- SC Cambuur · On sale: "Update kaartverkoop uitwedstrijd tegen FC Utrecht" — announced Mon 16 Nov 2026 (Netherlands time). Page: https://ticketwhistle.com/en/sales/cambuur-update-kaartverkoop-uitwedstrijd-tegen-utrecht-22b05709.html · Official source: https://www.cambuur.nl
+- SC Cambuur · On sale: "Kaartverkoop thuiswedstrijd tegen PSV gaat van start" — announced Sun 08 Nov 2026 (Netherlands time). Page: https://ticketwhistle.com/en/sales/cambuur-kaartverkoop-thuiswedstrijd-tegen-psv-gaat-van-start-9a57ae32.html · Official source: https://www.cambuur.nl
+
+Q: When do SC Cambuur tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy SC Cambuur tickets?
+A: Only on the club's official sales website: cambuur.nl. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Sparta Rotterdam tickets (Eredivisie)
+- Page: https://ticketwhistle.com/en/tickets/sparta-rotterdam.html (Spanish: https://ticketwhistle.com/es/entradas/sparta-rotterdam.html; Arabic: https://ticketwhistle.com/ar/tickets/sparta-rotterdam.html)
+- City: Rotterdam · Stadium: Sparta Stadion Het Kasteel · Official sales: https://www.sparta-rotterdam.nl/clubliefde/ticketinformatie/
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Sparta Rotterdam sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on sparta-rotterdam.nl a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/sparta-rotterdam.json
+
+Sale windows (newest first):
+- Sparta Rotterdam · On sale: "Ticketinformatie 26/27 | Fortuna Sittard" — announced Wed 18 Nov 2026 (Netherlands time). Page: https://ticketwhistle.com/en/sales/sparta-rotterdam-ticketinformatie-26-27-fortuna-sittard-b41bcc89.html · Official source: https://www.sparta-rotterdam.nl/clubliefde/ticketinformatie/
+
+Q: When do Sparta Rotterdam tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Sparta Rotterdam tickets?
+A: Only on the club's official sales website: sparta-rotterdam.nl. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Telstar tickets (Eredivisie)
+- Page: https://ticketwhistle.com/en/tickets/telstar.html (Spanish: https://ticketwhistle.com/es/entradas/telstar.html; Arabic: https://ticketwhistle.com/ar/tickets/telstar.html)
+- City: Velsen · Stadium: BUKO Stadion · Official sales: https://sctelstar.nl
+- How TicketWhistle reads it: We read the ticket news the club publishes on its official website and cross-check its headlines.
+- Since December 2026, we have read 1 dated sales on the official website: Members' sale: 1.
+- Log in on sctelstar.nl a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/telstar.json
+
+Sale windows (newest first):
+- Telstar · Members' sale: "Uitwedstrijd PSV Eindhoven - Telstar I Informatie kaartverkoop" — opens Fri 04 Dec 2026 12:00 (Netherlands time). Page: https://ticketwhistle.com/en/sales/telstar-uitwedstrijd-psv-eindhoven-i-informatie-kaartverkoop-7aee310a.html · Official source: https://sctelstar.nl/informatie-kaartverkoop-psv-telstar
+- Telstar · On sale: "Thuiswedstrijd Telstar - PEC Zwolle I Informatie kaartverkoop" — announced Sat 21 Nov 2026 (Netherlands time). Page: https://ticketwhistle.com/en/sales/telstar-thuiswedstrijd-pec-zwolle-i-informatie-kaartverkoop-20cbb8d6.html · Official source: https://sctelstar.nl
+
+Q: When do Telstar tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Telstar tickets?
+A: Only on the club's official sales website: sctelstar.nl. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Willem II tickets (Eredivisie)
+- Page: https://ticketwhistle.com/en/tickets/willem-ii.html (Spanish: https://ticketwhistle.com/es/entradas/willem-ii.html; Arabic: https://ticketwhistle.com/ar/tickets/willem-ii.html)
+- City: Tilburg · Stadium: Koning Willem II Stadion · Official sales: https://www.willem-ii.nl
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Willem II sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on willem-ii.nl a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/willem-ii.json
+
+Sale windows (newest first):
+- Willem II · On sale: "Kaartverkoop bekerwedstrijd tegen Excelsior Rotterdam" — announced Wed 11 Nov 2026 (Netherlands time). Page: https://ticketwhistle.com/en/sales/willem-ii-kaartverkoop-bekerwedstrijd-tegen-excelsior-rotterdam-811e82b2.html · Official source: https://www.willem-ii.nl
+
+Q: When do Willem II tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Willem II tickets?
+A: Only on the club's official sales website: willem-ii.nl. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## sc Heerenveen tickets (Eredivisie)
+- Page: https://ticketwhistle.com/en/tickets/heerenveen.html (Spanish: https://ticketwhistle.com/es/entradas/heerenveen.html; Arabic: https://ticketwhistle.com/ar/tickets/heerenveen.html)
+- City: Heerenveen · Stadium: Abe Lenstra Stadion · Official sales: https://www.sc-heerenveen.nl/supporters/ticketing
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated sc Heerenveen sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on sc-heerenveen.nl a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/heerenveen.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do sc Heerenveen tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy sc Heerenveen tickets?
+A: Only on the club's official sales website: sc-heerenveen.nl. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Data: when football tickets go on sale (2026/27, from 529 dated sales on the official websites of 76 clubs)
 - Guide: https://ticketwhistle.com/en/guides/when-football-tickets-go-on-sale.html (Spanish: https://ticketwhistle.com/es/guias/cuando-salen-a-la-venta-las-entradas-de-futbol.html)
 - 96% of sales with a time open Monday to Friday; busiest day: Monday (26%).
-- Most common opening time: 10:00 club local time (30% of 449 timed sales); top four times: 10:00, 12:00, 15:00, 14:00 (64%).
-- 70% of sales are for members, season-ticket holders or ballot entrants only; 15% are general sales.
+- Most common opening time: 10:00 club local time (30% of 454 timed sales); top four times: 10:00, 12:00, 15:00, 14:00 (64%).
+- 70% of sales are for members, season-ticket holders or ballot entrants only; 14% are general sales.
 - When a match has a members' sale and a general sale, the general sale comes a median 3.0 days later (44 matches).
 - Premier League: 211 sales from 17 clubs, most common time 10:00 on Monday, 75% members-only, 6% general sale.
 - Serie A: 92 sales from 15 clubs, most common time 12:00 on Friday, 43% members-only, 30% general sale.

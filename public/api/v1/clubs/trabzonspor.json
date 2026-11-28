@@ -1,0 +1,75 @@
+{
+ "publisher": "TicketWhistle",
+ "site": "https://ticketwhistle.com",
+ "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
+ "generated_at": "2026-11-28T15:43:54.330568+00:00",
+ "last_scan": "2026-11-28T15:20:56.098505+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "club": {
+  "id": "trabzonspor",
+  "name": "Trabzonspor",
+  "name_ar": "طرابزون سبور",
+  "league": "Süper Lig",
+  "country": "TUR",
+  "timezone": "Europe/Istanbul",
+  "city": "Trabzon",
+  "stadium": "Papara Park",
+  "european_competition": "UECL",
+  "colors": [
+   "#7B1E3A",
+   "#5BC2E7",
+   "#7B1E3A"
+  ],
+  "flag_css": "linear-gradient(90deg,#7B1E3A 0.0% 33.3%,#5BC2E7 33.3% 66.7%,#7B1E3A 66.7% 100.0%)",
+  "official_site": "https://www.trabzonspor.org.tr",
+  "official_tickets": "https://www.passo.com.tr/",
+  "route": "headline",
+  "pages": {
+   "es": "https://ticketwhistle.com/es/entradas/trabzonspor.html",
+   "en": "https://ticketwhistle.com/en/tickets/trabzonspor.html",
+   "ar": "https://ticketwhistle.com/ar/tickets/trabzonspor.html",
+   "it": "https://ticketwhistle.com/it/biglietti/trabzonspor.html",
+   "fr": "https://ticketwhistle.com/fr/billets/trabzonspor.html",
+   "de": "https://ticketwhistle.com/de/tickets/trabzonspor.html",
+   "pt": "https://ticketwhistle.com/pt/ingressos/trabzonspor.html"
+  },
+  "official_alternatives": [],
+  "sale_patterns": {
+   "sales": 0
+  }
+ },
+ "windows": [
+  {
+   "id": "316dc5dfacdb80d4",
+   "club_id": "trabzonspor",
+   "club": "Trabzonspor",
+   "title": "Eyüpspor maçı biletleri satışa çıktı",
+   "phase": "on_sale",
+   "phase_label_en": "On sale",
+   "opens_at": null,
+   "announced_at": "2026-11-16T08:00:00+00:00",
+   "has_time": false,
+   "timezone": "Europe/Istanbul",
+   "league": "Süper Lig",
+   "competition": null,
+   "status": "on_sale_or_announced",
+   "source_url": "https://www.passo.com.tr/",
+   "source_kind": "headline",
+   "two_sources": false,
+   "first_seen": "2026-11-28T15:20:56.098505+00:00",
+   "last_checked": "2026-11-28T15:20:56.098505+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/trabzonspor.html",
+   "official_tickets": "https://www.passo.com.tr/",
+   "slug": "trabzonspor-eyupspor-mac-biletleri-satsa-ckt-316dc5df",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/trabzonspor-eyupspor-mac-biletleri-satsa-ckt-316dc5df.html",
+    "en": "https://ticketwhistle.com/en/sales/trabzonspor-eyupspor-mac-biletleri-satsa-ckt-316dc5df.html",
+    "ar": "https://ticketwhistle.com/ar/sales/trabzonspor-eyupspor-mac-biletleri-satsa-ckt-316dc5df.html",
+    "it": "https://ticketwhistle.com/it/vendite/trabzonspor-eyupspor-mac-biletleri-satsa-ckt-316dc5df.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/trabzonspor-eyupspor-mac-biletleri-satsa-ckt-316dc5df.html",
+    "de": "https://ticketwhistle.com/de/verkauf/trabzonspor-eyupspor-mac-biletleri-satsa-ckt-316dc5df.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/trabzonspor-eyupspor-mac-biletleri-satsa-ckt-316dc5df.html"
+   }
+  }
+ ]
+}
