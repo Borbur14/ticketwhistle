@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-11-28T16:13:56.788721+00:00",
- "last_scan": "2026-11-28T15:50:56.215110+00:00",
+ "generated_at": "2026-11-28T19:16:38.821302+00:00",
+ "last_scan": "2026-11-28T18:53:08.291323+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "club": {
   "id": "villarreal",
@@ -31,7 +31,8 @@
    "it": "https://ticketwhistle.com/it/biglietti/villarreal.html",
    "fr": "https://ticketwhistle.com/fr/billets/villarreal.html",
    "de": "https://ticketwhistle.com/de/tickets/villarreal.html",
-   "pt": "https://ticketwhistle.com/pt/ingressos/villarreal.html"
+   "pt": "https://ticketwhistle.com/pt/ingressos/villarreal.html",
+   "tr": "https://ticketwhistle.com/tr/bilet/villarreal.html"
   },
   "official_alternatives": [
    {
@@ -62,7 +63,7 @@
    "source_kind": "headline",
    "two_sources": false,
    "first_seen": "2026-11-27T00:59:31.059781+00:00",
-   "last_checked": "2026-11-28T15:50:56.215110+00:00",
+   "last_checked": "2026-11-28T18:53:08.291323+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/villarreal.html",
    "official_tickets": "https://villarrealcf.es/es/venta-de-entradas/",
    "slug": "villarreal-venta-entradas-visitantes-sestao-river-351b3aae",
@@ -73,7 +74,8 @@
     "it": "https://ticketwhistle.com/it/vendite/villarreal-venta-entradas-visitantes-sestao-river-351b3aae.html",
     "fr": "https://ticketwhistle.com/fr/ventes/villarreal-venta-entradas-visitantes-sestao-river-351b3aae.html",
     "de": "https://ticketwhistle.com/de/verkauf/villarreal-venta-entradas-visitantes-sestao-river-351b3aae.html",
-    "pt": "https://ticketwhistle.com/pt/vendas/villarreal-venta-entradas-visitantes-sestao-river-351b3aae.html"
+    "pt": "https://ticketwhistle.com/pt/vendas/villarreal-venta-entradas-visitantes-sestao-river-351b3aae.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/villarreal-venta-entradas-visitantes-sestao-river-351b3aae.html"
    }
   }
  ]

@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-11-28T16:13:56.788721+00:00",
- "last_scan": "2026-11-28T15:50:56.215110+00:00",
+ "generated_at": "2026-11-28T19:16:38.821302+00:00",
+ "last_scan": "2026-11-28T18:53:08.291323+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "club": {
   "id": "atalanta",
@@ -31,7 +31,8 @@
    "it": "https://ticketwhistle.com/it/biglietti/atalanta.html",
    "fr": "https://ticketwhistle.com/fr/billets/atalanta.html",
    "de": "https://ticketwhistle.com/de/tickets/atalanta.html",
-   "pt": "https://ticketwhistle.com/pt/ingressos/atalanta.html"
+   "pt": "https://ticketwhistle.com/pt/ingressos/atalanta.html",
+   "tr": "https://ticketwhistle.com/tr/bilet/atalanta.html"
   },
   "official_alternatives": [],
   "sale_patterns": {
@@ -43,6 +44,39 @@
   }
  },
  "windows": [
+  {
+   "id": "5ce069c5519f8007",
+   "club_id": "atalanta",
+   "club": "Atalanta",
+   "title": "Atalanta-Genoa: info biglietti – Serie A Enilive 2026/27 MD15",
+   "phase": "on_sale",
+   "phase_label_en": "On sale",
+   "opens_at": null,
+   "announced_at": "2026-11-28T16:52:50+00:00",
+   "has_time": false,
+   "timezone": "Europe/Rome",
+   "league": "Serie A",
+   "competition": null,
+   "status": "on_sale_or_announced",
+   "source_url": "https://www.atalanta.it/biglietteria",
+   "source_kind": "headline",
+   "two_sources": false,
+   "first_seen": "2026-11-28T18:53:08.291323+00:00",
+   "last_checked": "2026-11-28T18:53:08.291323+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/atalanta.html",
+   "official_tickets": "https://www.atalanta.it/biglietteria",
+   "slug": "atalanta-genoa-info-biglietti-serie-enilive-2026-27-5ce069c5",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/atalanta-genoa-info-biglietti-serie-enilive-2026-27-5ce069c5.html",
+    "en": "https://ticketwhistle.com/en/sales/atalanta-genoa-info-biglietti-serie-enilive-2026-27-5ce069c5.html",
+    "ar": "https://ticketwhistle.com/ar/sales/atalanta-genoa-info-biglietti-serie-enilive-2026-27-5ce069c5.html",
+    "it": "https://ticketwhistle.com/it/vendite/atalanta-genoa-info-biglietti-serie-enilive-2026-27-5ce069c5.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/atalanta-genoa-info-biglietti-serie-enilive-2026-27-5ce069c5.html",
+    "de": "https://ticketwhistle.com/de/verkauf/atalanta-genoa-info-biglietti-serie-enilive-2026-27-5ce069c5.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/atalanta-genoa-info-biglietti-serie-enilive-2026-27-5ce069c5.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/atalanta-genoa-info-biglietti-serie-enilive-2026-27-5ce069c5.html"
+   }
+  },
   {
    "id": "1bcf1fa691891ff2",
    "club_id": "atalanta",
@@ -61,7 +95,7 @@
    "source_kind": "headline",
    "two_sources": false,
    "first_seen": "2026-11-27T09:38:58.890979+00:00",
-   "last_checked": "2026-11-28T15:50:56.215110+00:00",
+   "last_checked": "2026-11-28T18:53:08.291323+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/atalanta.html",
    "official_tickets": "https://www.atalanta.it/biglietteria",
    "slug": "atalanta-lazio-info-tagliandi-settore-ospiti-1bcf1fa6",
@@ -72,7 +106,8 @@
     "it": "https://ticketwhistle.com/it/vendite/atalanta-lazio-info-tagliandi-settore-ospiti-1bcf1fa6.html",
     "fr": "https://ticketwhistle.com/fr/ventes/atalanta-lazio-info-tagliandi-settore-ospiti-1bcf1fa6.html",
     "de": "https://ticketwhistle.com/de/verkauf/atalanta-lazio-info-tagliandi-settore-ospiti-1bcf1fa6.html",
-    "pt": "https://ticketwhistle.com/pt/vendas/atalanta-lazio-info-tagliandi-settore-ospiti-1bcf1fa6.html"
+    "pt": "https://ticketwhistle.com/pt/vendas/atalanta-lazio-info-tagliandi-settore-ospiti-1bcf1fa6.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/atalanta-lazio-info-tagliandi-settore-ospiti-1bcf1fa6.html"
    }
   },
   {
@@ -93,7 +128,7 @@
    "source_kind": "headline",
    "two_sources": false,
    "first_seen": "2026-11-27T09:38:58.890979+00:00",
-   "last_checked": "2026-11-28T15:50:56.215110+00:00",
+   "last_checked": "2026-11-28T18:53:08.291323+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/atalanta.html",
    "official_tickets": "https://www.atalanta.it/biglietteria",
    "slug": "atalanta-lecce-info-tagliandi-settore-ospiti-55abc783",
@@ -104,7 +139,8 @@
     "it": "https://ticketwhistle.com/it/vendite/atalanta-lecce-info-tagliandi-settore-ospiti-55abc783.html",
     "fr": "https://ticketwhistle.com/fr/ventes/atalanta-lecce-info-tagliandi-settore-ospiti-55abc783.html",
     "de": "https://ticketwhistle.com/de/verkauf/atalanta-lecce-info-tagliandi-settore-ospiti-55abc783.html",
-    "pt": "https://ticketwhistle.com/pt/vendas/atalanta-lecce-info-tagliandi-settore-ospiti-55abc783.html"
+    "pt": "https://ticketwhistle.com/pt/vendas/atalanta-lecce-info-tagliandi-settore-ospiti-55abc783.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/atalanta-lecce-info-tagliandi-settore-ospiti-55abc783.html"
    }
   },
   {
@@ -125,7 +161,7 @@
    "source_kind": "headline",
    "two_sources": false,
    "first_seen": "2026-11-27T09:38:58.890979+00:00",
-   "last_checked": "2026-11-28T15:50:56.215110+00:00",
+   "last_checked": "2026-11-28T18:53:08.291323+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/atalanta.html",
    "official_tickets": "https://www.atalanta.it/biglietteria",
    "slug": "atalanta-borac-banja-luka-ultimi-tagliandi-per-il-dc082d9a",
@@ -136,7 +172,8 @@
     "it": "https://ticketwhistle.com/it/vendite/atalanta-borac-banja-luka-ultimi-tagliandi-per-il-dc082d9a.html",
     "fr": "https://ticketwhistle.com/fr/ventes/atalanta-borac-banja-luka-ultimi-tagliandi-per-il-dc082d9a.html",
     "de": "https://ticketwhistle.com/de/verkauf/atalanta-borac-banja-luka-ultimi-tagliandi-per-il-dc082d9a.html",
-    "pt": "https://ticketwhistle.com/pt/vendas/atalanta-borac-banja-luka-ultimi-tagliandi-per-il-dc082d9a.html"
+    "pt": "https://ticketwhistle.com/pt/vendas/atalanta-borac-banja-luka-ultimi-tagliandi-per-il-dc082d9a.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/atalanta-borac-banja-luka-ultimi-tagliandi-per-il-dc082d9a.html"
    }
   },
   {
@@ -157,7 +194,7 @@
    "source_kind": "article",
    "two_sources": true,
    "first_seen": "2026-11-27T09:38:58.890979+00:00",
-   "last_checked": "2026-11-28T15:50:56.215110+00:00",
+   "last_checked": "2026-11-28T18:53:08.291323+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/atalanta.html",
    "official_tickets": "https://www.atalanta.it/biglietteria",
    "slug": "atalanta-mjallby-info-biglietti-league-phase-uecl-md6-32cd20b7",
@@ -168,7 +205,8 @@
     "it": "https://ticketwhistle.com/it/vendite/atalanta-mjallby-info-biglietti-league-phase-uecl-md6-32cd20b7.html",
     "fr": "https://ticketwhistle.com/fr/ventes/atalanta-mjallby-info-biglietti-league-phase-uecl-md6-32cd20b7.html",
     "de": "https://ticketwhistle.com/de/verkauf/atalanta-mjallby-info-biglietti-league-phase-uecl-md6-32cd20b7.html",
-    "pt": "https://ticketwhistle.com/pt/vendas/atalanta-mjallby-info-biglietti-league-phase-uecl-md6-32cd20b7.html"
+    "pt": "https://ticketwhistle.com/pt/vendas/atalanta-mjallby-info-biglietti-league-phase-uecl-md6-32cd20b7.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/atalanta-mjallby-info-biglietti-league-phase-uecl-md6-32cd20b7.html"
    }
   },
   {
@@ -189,7 +227,7 @@
    "source_kind": "article",
    "two_sources": true,
    "first_seen": "2026-11-27T09:38:58.890979+00:00",
-   "last_checked": "2026-11-28T15:50:56.215110+00:00",
+   "last_checked": "2026-11-28T18:53:08.291323+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/atalanta.html",
    "official_tickets": "https://www.atalanta.it/biglietteria",
    "slug": "atalanta-inter-info-biglietti-serie-enilive-2026-27-ea00a108",
@@ -200,7 +238,8 @@
     "it": "https://ticketwhistle.com/it/vendite/atalanta-inter-info-biglietti-serie-enilive-2026-27-ea00a108.html",
     "fr": "https://ticketwhistle.com/fr/ventes/atalanta-inter-info-biglietti-serie-enilive-2026-27-ea00a108.html",
     "de": "https://ticketwhistle.com/de/verkauf/atalanta-inter-info-biglietti-serie-enilive-2026-27-ea00a108.html",
-    "pt": "https://ticketwhistle.com/pt/vendas/atalanta-inter-info-biglietti-serie-enilive-2026-27-ea00a108.html"
+    "pt": "https://ticketwhistle.com/pt/vendas/atalanta-inter-info-biglietti-serie-enilive-2026-27-ea00a108.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/atalanta-inter-info-biglietti-serie-enilive-2026-27-ea00a108.html"
    }
   }
  ]

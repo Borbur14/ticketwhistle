@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-11-28T16:13:56.788721+00:00",
- "last_scan": "2026-11-28T15:50:56.215110+00:00",
+ "generated_at": "2026-11-28T19:16:38.821302+00:00",
+ "last_scan": "2026-11-28T18:53:08.291323+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "club": {
   "id": "kocaelispor",
@@ -31,7 +31,8 @@
    "it": "https://ticketwhistle.com/it/biglietti/kocaelispor.html",
    "fr": "https://ticketwhistle.com/fr/billets/kocaelispor.html",
    "de": "https://ticketwhistle.com/de/tickets/kocaelispor.html",
-   "pt": "https://ticketwhistle.com/pt/ingressos/kocaelispor.html"
+   "pt": "https://ticketwhistle.com/pt/ingressos/kocaelispor.html",
+   "tr": "https://ticketwhistle.com/tr/bilet/kocaelispor.html"
   },
   "official_alternatives": [],
   "sale_patterns": {
@@ -57,7 +58,7 @@
    "source_kind": "headline",
    "two_sources": false,
    "first_seen": "2026-11-28T15:20:56.098505+00:00",
-   "last_checked": "2026-11-28T15:50:56.215110+00:00",
+   "last_checked": "2026-11-28T18:53:08.291323+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/kocaelispor.html",
    "official_tickets": "https://www.passo.com.tr/",
    "slug": "kocaelispor-fenerbahce-ile-oynayacagmz-musabakann-biletleri-on-satsta-8bfa42cd",
@@ -68,7 +69,8 @@
     "it": "https://ticketwhistle.com/it/vendite/kocaelispor-fenerbahce-ile-oynayacagmz-musabakann-biletleri-on-satsta-8bfa42cd.html",
     "fr": "https://ticketwhistle.com/fr/ventes/kocaelispor-fenerbahce-ile-oynayacagmz-musabakann-biletleri-on-satsta-8bfa42cd.html",
     "de": "https://ticketwhistle.com/de/verkauf/kocaelispor-fenerbahce-ile-oynayacagmz-musabakann-biletleri-on-satsta-8bfa42cd.html",
-    "pt": "https://ticketwhistle.com/pt/vendas/kocaelispor-fenerbahce-ile-oynayacagmz-musabakann-biletleri-on-satsta-8bfa42cd.html"
+    "pt": "https://ticketwhistle.com/pt/vendas/kocaelispor-fenerbahce-ile-oynayacagmz-musabakann-biletleri-on-satsta-8bfa42cd.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/kocaelispor-fenerbahce-ile-oynayacagmz-musabakann-biletleri-on-satsta-8bfa42cd.html"
    }
   }
  ]

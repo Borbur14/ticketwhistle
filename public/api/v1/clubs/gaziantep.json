@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-11-28T16:13:56.788721+00:00",
- "last_scan": "2026-11-28T15:50:56.215110+00:00",
+ "generated_at": "2026-11-28T19:16:38.821302+00:00",
+ "last_scan": "2026-11-28T18:53:08.291323+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "club": {
   "id": "gaziantep",
@@ -31,7 +31,8 @@
    "it": "https://ticketwhistle.com/it/biglietti/gaziantep.html",
    "fr": "https://ticketwhistle.com/fr/billets/gaziantep.html",
    "de": "https://ticketwhistle.com/de/tickets/gaziantep.html",
-   "pt": "https://ticketwhistle.com/pt/ingressos/gaziantep.html"
+   "pt": "https://ticketwhistle.com/pt/ingressos/gaziantep.html",
+   "tr": "https://ticketwhistle.com/tr/bilet/gaziantep.html"
   },
   "official_alternatives": [],
   "sale_patterns": {
@@ -43,7 +44,7 @@
    "id": "82d81723f57d0b63",
    "club_id": "gaziantep",
    "club": "Gaziantep FK",
-   "title": "Amed sk maçi bi̇letleri̇ satişta",
+   "title": "Amed SK maçı biletleri satışta",
    "phase": "on_sale",
    "phase_label_en": "On sale",
    "opens_at": null,
@@ -57,18 +58,19 @@
    "source_kind": "headline",
    "two_sources": false,
    "first_seen": "2026-11-28T15:20:56.098505+00:00",
-   "last_checked": "2026-11-28T15:50:56.215110+00:00",
+   "last_checked": "2026-11-28T18:53:08.291323+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/gaziantep.html",
    "official_tickets": "https://www.passo.com.tr/",
-   "slug": "gaziantep-amed-sk-maci-biletleri-satista-82d81723",
+   "slug": "gaziantep-amed-sk-mac-biletleri-satsta-82d81723",
    "pages": {
-    "es": "https://ticketwhistle.com/es/ventas/gaziantep-amed-sk-maci-biletleri-satista-82d81723.html",
-    "en": "https://ticketwhistle.com/en/sales/gaziantep-amed-sk-maci-biletleri-satista-82d81723.html",
-    "ar": "https://ticketwhistle.com/ar/sales/gaziantep-amed-sk-maci-biletleri-satista-82d81723.html",
-    "it": "https://ticketwhistle.com/it/vendite/gaziantep-amed-sk-maci-biletleri-satista-82d81723.html",
-    "fr": "https://ticketwhistle.com/fr/ventes/gaziantep-amed-sk-maci-biletleri-satista-82d81723.html",
-    "de": "https://ticketwhistle.com/de/verkauf/gaziantep-amed-sk-maci-biletleri-satista-82d81723.html",
-    "pt": "https://ticketwhistle.com/pt/vendas/gaziantep-amed-sk-maci-biletleri-satista-82d81723.html"
+    "es": "https://ticketwhistle.com/es/ventas/gaziantep-amed-sk-mac-biletleri-satsta-82d81723.html",
+    "en": "https://ticketwhistle.com/en/sales/gaziantep-amed-sk-mac-biletleri-satsta-82d81723.html",
+    "ar": "https://ticketwhistle.com/ar/sales/gaziantep-amed-sk-mac-biletleri-satsta-82d81723.html",
+    "it": "https://ticketwhistle.com/it/vendite/gaziantep-amed-sk-mac-biletleri-satsta-82d81723.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/gaziantep-amed-sk-mac-biletleri-satsta-82d81723.html",
+    "de": "https://ticketwhistle.com/de/verkauf/gaziantep-amed-sk-mac-biletleri-satsta-82d81723.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/gaziantep-amed-sk-mac-biletleri-satsta-82d81723.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/gaziantep-amed-sk-mac-biletleri-satsta-82d81723.html"
    }
   }
  ]

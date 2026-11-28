@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-11-28T16:13:56.788721+00:00",
- "last_scan": "2026-11-28T15:50:56.215110+00:00",
+ "generated_at": "2026-11-28T19:16:38.821302+00:00",
+ "last_scan": "2026-11-28T18:53:08.291323+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "club": {
   "id": "paderborn",
@@ -31,7 +31,8 @@
    "it": "https://ticketwhistle.com/it/biglietti/paderborn.html",
    "fr": "https://ticketwhistle.com/fr/billets/paderborn.html",
    "de": "https://ticketwhistle.com/de/tickets/paderborn.html",
-   "pt": "https://ticketwhistle.com/pt/ingressos/paderborn.html"
+   "pt": "https://ticketwhistle.com/pt/ingressos/paderborn.html",
+   "tr": "https://ticketwhistle.com/tr/bilet/paderborn.html"
   },
   "official_alternatives": [],
   "sale_patterns": {
@@ -61,7 +62,7 @@
    "source_kind": "article",
    "two_sources": true,
    "first_seen": "2026-11-27T11:38:58.640933+00:00",
-   "last_checked": "2026-11-28T15:50:56.215110+00:00",
+   "last_checked": "2026-11-28T18:53:08.291323+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/paderborn.html",
    "official_tickets": "https://www.scp07.de/Tickets-kaufen/",
    "slug": "paderborn-exklusiver-vorverkauf-newsarchiv-sc-07-db2bab07",
@@ -72,7 +73,8 @@
     "it": "https://ticketwhistle.com/it/vendite/paderborn-exklusiver-vorverkauf-newsarchiv-sc-07-db2bab07.html",
     "fr": "https://ticketwhistle.com/fr/ventes/paderborn-exklusiver-vorverkauf-newsarchiv-sc-07-db2bab07.html",
     "de": "https://ticketwhistle.com/de/verkauf/paderborn-exklusiver-vorverkauf-newsarchiv-sc-07-db2bab07.html",
-    "pt": "https://ticketwhistle.com/pt/vendas/paderborn-exklusiver-vorverkauf-newsarchiv-sc-07-db2bab07.html"
+    "pt": "https://ticketwhistle.com/pt/vendas/paderborn-exklusiver-vorverkauf-newsarchiv-sc-07-db2bab07.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/paderborn-exklusiver-vorverkauf-newsarchiv-sc-07-db2bab07.html"
    }
   },
   {
@@ -93,7 +95,7 @@
    "source_kind": "headline",
    "two_sources": false,
    "first_seen": "2026-11-27T11:38:58.640933+00:00",
-   "last_checked": "2026-11-28T15:50:56.215110+00:00",
+   "last_checked": "2026-11-28T18:53:08.291323+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/paderborn.html",
    "official_tickets": "https://www.scp07.de/Tickets-kaufen/",
    "slug": "paderborn-exklusiver-vorverkauf-32328ae2",
@@ -104,7 +106,8 @@
     "it": "https://ticketwhistle.com/it/vendite/paderborn-exklusiver-vorverkauf-32328ae2.html",
     "fr": "https://ticketwhistle.com/fr/ventes/paderborn-exklusiver-vorverkauf-32328ae2.html",
     "de": "https://ticketwhistle.com/de/verkauf/paderborn-exklusiver-vorverkauf-32328ae2.html",
-    "pt": "https://ticketwhistle.com/pt/vendas/paderborn-exklusiver-vorverkauf-32328ae2.html"
+    "pt": "https://ticketwhistle.com/pt/vendas/paderborn-exklusiver-vorverkauf-32328ae2.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/paderborn-exklusiver-vorverkauf-32328ae2.html"
    }
   }
  ]
