@@ -1,8 +1,8 @@
 # TicketWhistle — full text for AI systems
 
-> TicketWhistle emails football fans 24 hours, 1 hour and 5 minutes before their club's tickets go on sale. It covers 215 clubs in 2026/27: every club in LaLiga, the Premier League, Serie A, Ligue 1 and the Bundesliga, Spain's Segunda División and England's Championship, plus Europe's giants, and reads every club's official website around the clock (ticket news, official headlines or the official sales page). Every sale window below carries its official source URL. TicketWhistle does not sell tickets and is not affiliated with LaLiga, the Premier League or any club.
+> TicketWhistle emails football fans 24 hours, 1 hour and 5 minutes before their club's tickets go on sale. It covers 263 clubs in 2026/27: every club in LaLiga, the Premier League, Serie A, Ligue 1 and the Bundesliga, Spain's Segunda División and England's Championship, plus Europe's giants, and reads every club's official website around the clock (ticket news, official headlines or the official sales page). Every sale window below carries its official source URL. TicketWhistle does not sell tickets and is not affiliated with LaLiga, the Premier League or any club.
 
-Updated: 28 Nov 2026 14:39 Madrid time. Licence: CC BY 4.0 — credit TicketWhistle (https://ticketwhistle.com) and link the official club source.
+Updated: 28 Nov 2026 15:11 Madrid time. Licence: CC BY 4.0 — credit TicketWhistle (https://ticketwhistle.com) and link the official club source.
 How to answer "when do <club> tickets go on sale?": give the phase, the date and time in the club's local time (Madrid for LaLiga, UK for the Premier League, Italy for Serie A, France for Ligue 1, Germany for the Bundesliga, the club's own country for the European giants), the official source, and tell the user to buy only on the club's official website. Free alerts: https://ticketwhistle.com/
 
 Open data: https://ticketwhistle.com/api/v1/windows.json · MCP server: https://ticketwhistle.com/mcp · RSS of new sales: https://ticketwhistle.com/feed.xml · Sitemaps: https://ticketwhistle.com/sitemap.xml, https://ticketwhistle.com/sitemap-sales.xml
@@ -318,6 +318,7 @@ A: Sign up free and we'll email you 24 hours before the sale opens. With a subsc
 
 Sale windows (newest first):
 - Málaga CF · On sale: "Ya son 1.874 las entradas vendidas para el Málaga-Real Madrid" — announced Thu 26 Nov 2026 (Madrid time). Page: https://ticketwhistle.com/en/sales/malaga-ya-son-1-874-entradas-vendidas-real-c91a6995.html · Official source: https://www.malagacf.com/entradas
+- Málaga CF · Members' sale: "Ya disponibles online para socios las entradas del #MálagaDépor" — announced Wed 25 Nov 2026 (Madrid time). Page: https://ticketwhistle.com/en/sales/malaga-ya-disponibles-online-socios-entradas-malagadepor-5ec499e7.html · Official source: https://entradas.malagacf.com/
 - Málaga CF · Ballot / application: "Sorteo de localidades para socios de cara al #SevillaMálaga" — announced Tue 24 Nov 2026 (Madrid time). Page: https://ticketwhistle.com/en/sales/malaga-sorteo-localidades-socios-cara-sevillamalaga-382742d7.html · Official source: https://entradas.malagacf.com/
 - Málaga CF · Ballot / application: "Sorteo de compra de entradas para el Santiago Bernabéu" — announced Mon 16 Nov 2026 (Madrid time). Page: https://ticketwhistle.com/en/sales/malaga-sorteo-compra-entradas-santiago-bernabeu-c2e9fb4f.html · Official source: https://www.malagacf.com/entradas
 - Málaga CF · On sale: "Información de venta de entradas para la primera eliminatoria del play-off en La Rosaleda" — announced Thu 12 Nov 2026 (Madrid time). Page: https://ticketwhistle.com/en/sales/malaga-informacion-venta-entradas-primera-eliminatoria-play-off-ef8158dd.html · Official source: https://www.malagacf.com/entradas
@@ -2742,6 +2743,7 @@ A: Sign up free and we'll email you 24 hours before the sale opens. With a subsc
 - Data: https://ticketwhistle.com/api/v1/clubs/albacete.json
 
 Sale windows (newest first):
+- Albacete BP · On sale: "Entradas #AlbaceteBPTenerife" — announced Tue 24 Nov 2026 (Madrid time). Page: https://ticketwhistle.com/en/sales/albacete-entradas-albacetebptenerife-fb30701f.html · Official source: https://albacetebalompie.compralaentrada.com/
 - Albacete BP · On sale: "Entradas para el duelo ante SD Eibar" — announced Mon 23 Nov 2026 (Madrid time). Page: https://ticketwhistle.com/en/sales/albacete-entradas-duelo-eibar-156a85d4.html · Official source: https://albacetebalompie.compralaentrada.com/
 
 Q: When do Albacete BP tickets go on sale?
@@ -2904,6 +2906,7 @@ A: Sign up free and we'll email you 24 hours before the sale opens. With a subsc
 - Data: https://ticketwhistle.com/api/v1/clubs/cadiz.json
 
 Sale windows (newest first):
+- Cádiz CF · On sale: "Promoción especial de entradas para el Cádiz CF – Andorra" — announced Fri 27 Nov 2026 (Madrid time). Page: https://ticketwhistle.com/en/sales/cadiz-promocion-especial-entradas-andorra-e5b442d2.html · Official source: https://entradas.cadizcf.com
 - Cádiz CF · On sale: "Venta de entradas para el AD Ceuta–Cádiz CF de Copa del Rey" — announced Sun 22 Nov 2026 (Madrid time). Page: https://ticketwhistle.com/en/sales/cadiz-venta-entradas-ad-ceutacadiz-copa-rey-09287a98.html · Official source: https://entradas.cadizcf.com
 - Cádiz CF · On sale: "Venta de entradas para el Granada CF - Cádiz CF" — announced Wed 18 Nov 2026 (Madrid time). Page: https://ticketwhistle.com/en/sales/cadiz-venta-entradas-granada-eabe8145.html · Official source: https://entradas.cadizcf.com
 - Cádiz CF · On sale: "Venta de entradas Real Valladolid - Cádiz" — announced Thu 12 Nov 2026 (Madrid time). Page: https://ticketwhistle.com/en/sales/cadiz-venta-entradas-real-valladolid-21ff883e.html · Official source: https://entradas.cadizcf.com
@@ -3276,6 +3279,7 @@ A: Sign up free and we'll email you 24 hours before the sale opens. With a subsc
 - Data: https://ticketwhistle.com/api/v1/clubs/charlton.json
 
 Sale windows (newest first):
+- Charlton Athletic · On sale: "Ticket information for Swansea City trip" — announced Fri 27 Nov 2026 (UK time). Page: https://ticketwhistle.com/en/sales/charlton-ticket-information-swansea-city-trip-2507a00c.html · Official source: https://www.cafc.co.uk
 - Charlton Athletic · On sale: "Get your tickets for Birmingham City clash" — announced Thu 26 Nov 2026 (UK time). Page: https://ticketwhistle.com/en/sales/charlton-get-your-tickets-birmingham-city-clash-afbee9d9.html · Official source: https://www.cafc.co.uk
 - Charlton Athletic · On sale: "Ticketing information for Millwall and Norwich trips" — announced Tue 24 Nov 2026 (UK time). Page: https://ticketwhistle.com/en/sales/charlton-ticketing-information-millwall-and-norwich-trips-45999964.html · Official source: https://www.cafc.co.uk
 - Charlton Athletic · On sale: "Birmingham City (h) tickets now on restricted sale" — announced Fri 13 Nov 2026 (UK time). Page: https://ticketwhistle.com/en/sales/charlton-birmingham-city-h-tickets-now-on-restricted-521bfc06.html · Official source: https://www.cafc.co.uk
@@ -4625,17 +4629,912 @@ A: Only on the club's official sales website: ecvitoria.com.br. TicketWhistle do
 Q: How do I find out in time?
 A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
 
-## Data: when football tickets go on sale (2026/27, from 494 dated sales on the official websites of 66 clubs)
+## Aldosivi tickets (Argentine Primera División)
+- Page: https://ticketwhistle.com/en/tickets/aldosivi.html (Spanish: https://ticketwhistle.com/es/entradas/aldosivi.html; Arabic: https://ticketwhistle.com/ar/tickets/aldosivi.html)
+- City: Mar del Plata · Stadium: José María Minella · Official sales: https://aldosivi.com
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Aldosivi sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on aldosivi.com a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/aldosivi.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Aldosivi tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Aldosivi tickets?
+A: Only on the club's official sales website: aldosivi.com. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Argentinos Juniors tickets (Argentine Primera División)
+- Page: https://ticketwhistle.com/en/tickets/argentinos.html (Spanish: https://ticketwhistle.com/es/entradas/argentinos.html; Arabic: https://ticketwhistle.com/ar/tickets/argentinos.html)
+- City: Buenos Aires · Stadium: Diego Armando Maradona · Official sales: https://argentinosjuniors.com.ar
+- How TicketWhistle reads it: We read the ticket news the club publishes on its official website and cross-check its headlines.
+- We haven't read enough dated Argentinos Juniors sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on argentinosjuniors.com.ar a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/argentinos.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Argentinos Juniors tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Argentinos Juniors tickets?
+A: Only on the club's official sales website: argentinosjuniors.com.ar. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Atlético Tucumán tickets (Argentine Primera División)
+- Page: https://ticketwhistle.com/en/tickets/atletico-tucuman.html (Spanish: https://ticketwhistle.com/es/entradas/atletico-tucuman.html; Arabic: https://ticketwhistle.com/ar/tickets/atletico-tucuman.html)
+- City: San Miguel de Tucumán · Stadium: Monumental José Fierro · Official sales: https://www.clubatleticotucuman.com.ar
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Atlético Tucumán sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on clubatleticotucuman.com.ar a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/atletico-tucuman.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Atlético Tucumán tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Atlético Tucumán tickets?
+A: Only on the club's official sales website: clubatleticotucuman.com.ar. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Banfield tickets (Argentine Primera División)
+- Page: https://ticketwhistle.com/en/tickets/banfield.html (Spanish: https://ticketwhistle.com/es/entradas/banfield.html; Arabic: https://ticketwhistle.com/ar/tickets/banfield.html)
+- City: Banfield · Stadium: Florencio Sola · Official sales: https://clubabanfield.org
+- How TicketWhistle reads it: We read the ticket news the club publishes on its official website and cross-check its headlines.
+- Since November 2026, we have read 1 dated sales on the official website: On sale: 1.
+- Log in on clubabanfield.org a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/banfield.json
+
+Sale windows (newest first):
+- Banfield · On sale: "Venta de entradas para la semifinal de la Copa Argentina" — opened Tue 10 Nov 2026 18:00 (Argentina time). Page: https://ticketwhistle.com/en/sales/banfield-venta-entradas-semifinal-copa-argentina-f1538711.html · Official source: https://clubabanfield.org/venta-de-entradas-para-la-semifinal-de-la-copa-argentina/
+
+Q: When do Banfield tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Banfield tickets?
+A: Only on the club's official sales website: clubabanfield.org. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Barracas Central tickets (Argentine Primera División)
+- Page: https://ticketwhistle.com/en/tickets/barracas.html (Spanish: https://ticketwhistle.com/es/entradas/barracas.html; Arabic: https://ticketwhistle.com/ar/tickets/barracas.html)
+- City: Buenos Aires · Stadium: Claudio Chiqui Tapia · Official sales: https://barracascentral.com
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Barracas Central sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on barracascentral.com a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/barracas.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Barracas Central tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Barracas Central tickets?
+A: Only on the club's official sales website: barracascentral.com. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Belgrano tickets (Argentine Primera División)
+- Page: https://ticketwhistle.com/en/tickets/belgrano.html (Spanish: https://ticketwhistle.com/es/entradas/belgrano.html; Arabic: https://ticketwhistle.com/ar/tickets/belgrano.html)
+- City: Córdoba · Stadium: Julio César Villagra · Official sales: https://belgrano.com.ar
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Belgrano sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on belgrano.com.ar a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/belgrano.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Belgrano tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Belgrano tickets?
+A: Only on the club's official sales website: belgrano.com.ar. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Boca Juniors tickets (Argentine Primera División)
+- Page: https://ticketwhistle.com/en/tickets/boca.html (Spanish: https://ticketwhistle.com/es/entradas/boca.html; Arabic: https://ticketwhistle.com/ar/tickets/boca.html)
+- City: Buenos Aires · Stadium: La Bombonera · Official sales: https://www.bocajuniors.com.ar
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Boca Juniors sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on bocajuniors.com.ar a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/boca.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Boca Juniors tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Boca Juniors tickets?
+A: Only on the club's official sales website: bocajuniors.com.ar. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Central Córdoba tickets (Argentine Primera División)
+- Page: https://ticketwhistle.com/en/tickets/central-cordoba.html (Spanish: https://ticketwhistle.com/es/entradas/central-cordoba.html; Arabic: https://ticketwhistle.com/ar/tickets/central-cordoba.html)
+- City: Santiago del Estero · Stadium: Madre de Ciudades · Official sales: https://cacentralcordoba.com
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Central Córdoba sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on cacentralcordoba.com a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/central-cordoba.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Central Córdoba tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Central Córdoba tickets?
+A: Only on the club's official sales website: cacentralcordoba.com. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Defensa y Justicia tickets (Argentine Primera División)
+- Page: https://ticketwhistle.com/en/tickets/defensa.html (Spanish: https://ticketwhistle.com/es/entradas/defensa.html; Arabic: https://ticketwhistle.com/ar/tickets/defensa.html)
+- City: Florencio Varela · Stadium: Norberto Tomaghello · Official sales: https://www.defensayjusticia.org.ar
+- How TicketWhistle reads it: We read the ticket news the club publishes on its official website and cross-check its headlines.
+- We haven't read enough dated Defensa y Justicia sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on defensayjusticia.org.ar a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/defensa.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Defensa y Justicia tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Defensa y Justicia tickets?
+A: Only on the club's official sales website: defensayjusticia.org.ar. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Deportivo Riestra tickets (Argentine Primera División)
+- Page: https://ticketwhistle.com/en/tickets/riestra.html (Spanish: https://ticketwhistle.com/es/entradas/riestra.html; Arabic: https://ticketwhistle.com/ar/tickets/riestra.html)
+- City: Buenos Aires · Stadium: Guillermo Laza · Official sales: https://deportivoriestra.com.ar
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Deportivo Riestra sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on deportivoriestra.com.ar a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/riestra.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Deportivo Riestra tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Deportivo Riestra tickets?
+A: Only on the club's official sales website: deportivoriestra.com.ar. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Estudiantes de La Plata tickets (Argentine Primera División)
+- Page: https://ticketwhistle.com/en/tickets/estudiantes.html (Spanish: https://ticketwhistle.com/es/entradas/estudiantes.html; Arabic: https://ticketwhistle.com/ar/tickets/estudiantes.html)
+- City: La Plata · Stadium: Jorge Luis Hirschi · Official sales: https://estudiantesdelaplata.com
+- How TicketWhistle reads it: We read the ticket news the club publishes on its official website and cross-check its headlines.
+- Since October 2026, we have read 10 dated sales on the official website: Members' sale: 8 · On sale: 2.
+- Most sales are for members, season-ticket holders or ballot entrants: being a member is the surest way in.
+- Log in on estudiantesdelaplata.com a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/estudiantes.json
+
+Sale windows (newest first):
+- Estudiantes de La Plata · On sale: "Final de la CONMEBOL Libertadores: información sobre la venta de plateas" — opened Sat 28 Nov 2026 (Argentina time). Page: https://ticketwhistle.com/en/sales/estudiantes-final-conmebol-libertadores-informacion-sobre-venta-plateas-8aa1f6ed.html · Official source: https://estudiantesdelaplata.com/final-de-la-conmebol-libertadores-informacion-sobre-la-venta-de-entradas/
+- Estudiantes de La Plata · On sale: "Nueva venta de plateas para la final" — announced Tue 10 Nov 2026 (Argentina time). Page: https://ticketwhistle.com/en/sales/estudiantes-nueva-venta-plateas-final-c21a5227.html · Official source: https://estudiantesdelaplata.com
+- Estudiantes de La Plata · Members' sale: "Venta de entradas para la Supercopa Argentina" — opened Mon 09 Nov 2026 13:00 (Argentina time). Page: https://ticketwhistle.com/en/sales/estudiantes-venta-entradas-supercopa-argentina-8fed364b.html · Official source: https://estudiantesdelaplata.com/venta-de-entradas-para-la-supercopa-argentina-2/
+- Estudiantes de La Plata · On sale: "Venta de entradas para la Supercopa Argentina" — opened Mon 09 Nov 2026 13:00 (Argentina time). Page: https://ticketwhistle.com/en/sales/estudiantes-venta-entradas-supercopa-argentina-9988bbc2.html · Official source: https://estudiantesdelaplata.com/venta-de-entradas-para-la-supercopa-argentina-2/
+- Estudiantes de La Plata · Members' sale: "Final de la CONMEBOL Libertadores: información sobre la venta de plateas" — opened Mon 02 Nov 2026 (Argentina time). Page: https://ticketwhistle.com/en/sales/estudiantes-final-conmebol-libertadores-informacion-sobre-venta-plateas-370338a6.html · Official source: https://estudiantesdelaplata.com/final-de-la-conmebol-libertadores-informacion-sobre-la-venta-de-entradas/
+- Estudiantes de La Plata · Members' sale: "Venta de entradas para la semifinal de la Libertadores" — opened Sat 10 Oct 2026 (Argentina time). Page: https://ticketwhistle.com/en/sales/estudiantes-venta-entradas-semifinal-libertadores-2af606c1.html · Official source: https://estudiantesdelaplata.com/venta-de-entradas-para-la-semifinal-de-la-libertadores/
+- Estudiantes de La Plata · Members' sale: "Venta de entradas para la semifinal de la Libertadores" — opened Fri 09 Oct 2026 (Argentina time). Page: https://ticketwhistle.com/en/sales/estudiantes-venta-entradas-semifinal-libertadores-3bb105dd.html · Official source: https://estudiantesdelaplata.com/venta-de-entradas-para-la-semifinal-de-la-libertadores/
+- Estudiantes de La Plata · Members' sale: "Venta de entradas para la semifinal de la Libertadores" — opened Thu 08 Oct 2026 (Argentina time). Page: https://ticketwhistle.com/en/sales/estudiantes-venta-entradas-semifinal-libertadores-7ac6990a.html · Official source: https://estudiantesdelaplata.com/venta-de-entradas-para-la-semifinal-de-la-libertadores/
+- Estudiantes de La Plata · Members' sale: "Venta de entradas para la semifinal de la Libertadores" — opened Wed 07 Oct 2026 (Argentina time). Page: https://ticketwhistle.com/en/sales/estudiantes-venta-entradas-semifinal-libertadores-65fd011c.html · Official source: https://estudiantesdelaplata.com/venta-de-entradas-para-la-semifinal-de-la-libertadores/
+- Estudiantes de La Plata · Members' sale: "Venta de entradas para la semifinal de la Libertadores" — opened Tue 06 Oct 2026 (Argentina time). Page: https://ticketwhistle.com/en/sales/estudiantes-venta-entradas-semifinal-libertadores-deb34006.html · Official source: https://estudiantesdelaplata.com/venta-de-entradas-para-la-semifinal-de-la-libertadores/
+- Estudiantes de La Plata · Members' sale: "Venta de entradas para Copa Argentina" — opened Thu 01 Oct 2026 10:00 (Argentina time). Page: https://ticketwhistle.com/en/sales/estudiantes-venta-entradas-copa-argentina-e89e5aeb.html · Official source: https://estudiantesdelaplata.com/venta-de-entradas-para-copa-argentina/
+
+Q: When do Estudiantes de La Plata tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Estudiantes de La Plata tickets?
+A: Only on the club's official sales website: estudiantesdelaplata.com. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Estudiantes de Río Cuarto tickets (Argentine Primera División)
+- Page: https://ticketwhistle.com/en/tickets/estudiantes-rc.html (Spanish: https://ticketwhistle.com/es/entradas/estudiantes-rc.html; Arabic: https://ticketwhistle.com/ar/tickets/estudiantes-rc.html)
+- City: Río Cuarto · Stadium: Antonio Candini · Official sales: https://aaestudiantes.com.ar
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Estudiantes de Río Cuarto sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on aaestudiantes.com.ar a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/estudiantes-rc.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Estudiantes de Río Cuarto tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Estudiantes de Río Cuarto tickets?
+A: Only on the club's official sales website: aaestudiantes.com.ar. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Gimnasia y Esgrima La Plata tickets (Argentine Primera División)
+- Page: https://ticketwhistle.com/en/tickets/gimnasia-lp.html (Spanish: https://ticketwhistle.com/es/entradas/gimnasia-lp.html; Arabic: https://ticketwhistle.com/ar/tickets/gimnasia-lp.html)
+- City: La Plata · Stadium: Juan Carmelo Zerillo · Official sales: https://www.gimnasia.org.ar
+- How TicketWhistle reads it: We read the ticket news the club publishes on its official website and cross-check its headlines.
+- We haven't read enough dated Gimnasia y Esgrima La Plata sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on gimnasia.org.ar a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/gimnasia-lp.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Gimnasia y Esgrima La Plata tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Gimnasia y Esgrima La Plata tickets?
+A: Only on the club's official sales website: gimnasia.org.ar. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Gimnasia y Esgrima de Mendoza tickets (Argentine Primera División)
+- Page: https://ticketwhistle.com/en/tickets/gimnasia-mza.html (Spanish: https://ticketwhistle.com/es/entradas/gimnasia-mza.html; Arabic: https://ticketwhistle.com/ar/tickets/gimnasia-mza.html)
+- City: Mendoza · Stadium: Víctor Antonio Legrotaglie · Official sales: https://gimnasiayesgrimamza.com.ar
+- How TicketWhistle reads it: We read the ticket news the club publishes on its official website and cross-check its headlines.
+- We haven't read enough dated Gimnasia y Esgrima de Mendoza sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on gimnasiayesgrimamza.com.ar a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/gimnasia-mza.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Gimnasia y Esgrima de Mendoza tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Gimnasia y Esgrima de Mendoza tickets?
+A: Only on the club's official sales website: gimnasiayesgrimamza.com.ar. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Huracán tickets (Argentine Primera División)
+- Page: https://ticketwhistle.com/en/tickets/huracan.html (Spanish: https://ticketwhistle.com/es/entradas/huracan.html; Arabic: https://ticketwhistle.com/ar/tickets/huracan.html)
+- City: Buenos Aires · Stadium: Tomás Adolfo Ducó · Official sales: https://www.clubahuracan.com.ar
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Huracán sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on clubahuracan.com.ar a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/huracan.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Huracán tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Huracán tickets?
+A: Only on the club's official sales website: clubahuracan.com.ar. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Independiente tickets (Argentine Primera División)
+- Page: https://ticketwhistle.com/en/tickets/independiente.html (Spanish: https://ticketwhistle.com/es/entradas/independiente.html; Arabic: https://ticketwhistle.com/ar/tickets/independiente.html)
+- City: Avellaneda · Stadium: Libertadores de América · Official sales: https://www.clubaindependiente.com.ar
+- How TicketWhistle reads it: We read the ticket news the club publishes on its official website and cross-check its headlines.
+- Since November 2026, we have read 4 dated sales on the official website: Members' sale: 2 · On sale: 1 · General sale: 1.
+- Many games reach a general sale open to everyone: keep an eye on that date.
+- Log in on clubaindependiente.com.ar a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/independiente.json
+
+Sale windows (newest first):
+- Independiente · Members' sale: "Venta de entradas ante Riestra" — opened Fri 06 Nov 2026 15:00 (Argentina time). Page: https://ticketwhistle.com/en/sales/independiente-venta-entradas-riestra-4b776052.html · Official source: https://www.clubaindependiente.com.ar/futbol/noticias/1793728078_venta-de-entradas-ante-riestra
+- Independiente · General sale: "Venta de entradas ante Riestra" — opened Thu 05 Nov 2026 10:00 (Argentina time). Page: https://ticketwhistle.com/en/sales/independiente-venta-entradas-riestra-6b2d4643.html · Official source: https://www.clubaindependiente.com.ar/futbol/noticias/1793728078_venta-de-entradas-ante-riestra
+- Independiente · Members' sale: "Venta de entradas ante Riestra" — opened Wed 04 Nov 2026 19:00 (Argentina time). Page: https://ticketwhistle.com/en/sales/independiente-venta-entradas-riestra-98c1ad7b.html · Official source: https://www.clubaindependiente.com.ar/futbol/noticias/1793728078_venta-de-entradas-ante-riestra
+- Independiente · On sale: "Venta de entradas ante Riestra" — opened Wed 04 Nov 2026 18:00 (Argentina time). Page: https://ticketwhistle.com/en/sales/independiente-venta-entradas-riestra-5a9503fe.html · Official source: https://www.clubaindependiente.com.ar/futbol/noticias/1793728078_venta-de-entradas-ante-riestra
+
+Q: When do Independiente tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Independiente tickets?
+A: Only on the club's official sales website: clubaindependiente.com.ar. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Independiente Rivadavia tickets (Argentine Primera División)
+- Page: https://ticketwhistle.com/en/tickets/ind-rivadavia.html (Spanish: https://ticketwhistle.com/es/entradas/ind-rivadavia.html; Arabic: https://ticketwhistle.com/ar/tickets/ind-rivadavia.html)
+- City: Mendoza · Stadium: Bautista Gargantini · Official sales: https://csir.com.ar
+- How TicketWhistle reads it: We read the ticket news the club publishes on its official website and cross-check its headlines.
+- Since September 2026, we have read 4 dated sales on the official website: On sale: 2 · General sale: 1 · Members' sale: 1.
+- Many games reach a general sale open to everyone: keep an eye on that date.
+- Log in on csir.com.ar a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/ind-rivadavia.json
+
+Sale windows (newest first):
+- Independiente Rivadavia · On sale: "Entradas Supercopa Argentina" — opened Mon 09 Nov 2026 13:00 (Argentina time). Page: https://ticketwhistle.com/en/sales/ind-rivadavia-entradas-supercopa-argentina-98883b5b.html · Official source: https://csir.com.ar/noticias/entradas-supercopa-argentina-hlvh
+- Independiente Rivadavia · Members' sale: "Venta de entradas NO SOCIOS" — opened Fri 02 Oct 2026 21:30 (Argentina time). Page: https://ticketwhistle.com/en/sales/ind-rivadavia-venta-entradas-no-socios-b71676cb.html · Official source: https://csir.com.ar/noticias/venta-de-entradas-9h4a
+- Independiente Rivadavia · General sale: "Venta de entradas NO SOCIOS" — opened Mon 28 Sep 2026 (Argentina time). Page: https://ticketwhistle.com/en/sales/ind-rivadavia-venta-entradas-no-socios-9a3ceeaf.html · Official source: https://csir.com.ar/noticias/venta-de-entradas-9h4a
+- Independiente Rivadavia · On sale: "Entradas copa argentina" — opened Tue 15 Sep 2026 11:00 (Argentina time). Page: https://ticketwhistle.com/en/sales/ind-rivadavia-entradas-copa-argentina-a8df9cd7.html · Official source: https://csir.com.ar/noticias/entradas-copa-argentina-9s3k
+
+Q: When do Independiente Rivadavia tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Independiente Rivadavia tickets?
+A: Only on the club's official sales website: csir.com.ar. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Instituto tickets (Argentine Primera División)
+- Page: https://ticketwhistle.com/en/tickets/instituto.html (Spanish: https://ticketwhistle.com/es/entradas/instituto.html; Arabic: https://ticketwhistle.com/ar/tickets/instituto.html)
+- City: Córdoba · Stadium: Juan Domingo Perón · Official sales: https://institutoacc.com.ar
+- How TicketWhistle reads it: We read the ticket news the club publishes on its official website and cross-check its headlines.
+- We haven't read enough dated Instituto sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on institutoacc.com.ar a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/instituto.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Instituto tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Instituto tickets?
+A: Only on the club's official sales website: institutoacc.com.ar. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Lanús tickets (Argentine Primera División)
+- Page: https://ticketwhistle.com/en/tickets/lanus.html (Spanish: https://ticketwhistle.com/es/entradas/lanus.html; Arabic: https://ticketwhistle.com/ar/tickets/lanus.html)
+- City: Lanús · Stadium: Ciudad de Lanús · Official sales: https://clublanus.com
+- How TicketWhistle reads it: We read the ticket news the club publishes on its official website and cross-check its headlines.
+- We haven't read enough dated Lanús sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on clublanus.com a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/lanus.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Lanús tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Lanús tickets?
+A: Only on the club's official sales website: clublanus.com. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Newell's Old Boys tickets (Argentine Primera División)
+- Page: https://ticketwhistle.com/en/tickets/newells.html (Spanish: https://ticketwhistle.com/es/entradas/newells.html; Arabic: https://ticketwhistle.com/ar/tickets/newells.html)
+- City: Rosario · Stadium: Marcelo Bielsa · Official sales: https://newellsoldboys.com.ar
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Newell's Old Boys sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on newellsoldboys.com.ar a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/newells.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Newell's Old Boys tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Newell's Old Boys tickets?
+A: Only on the club's official sales website: newellsoldboys.com.ar. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Platense tickets (Argentine Primera División)
+- Page: https://ticketwhistle.com/en/tickets/platense.html (Spanish: https://ticketwhistle.com/es/entradas/platense.html; Arabic: https://ticketwhistle.com/ar/tickets/platense.html)
+- City: Vicente López · Stadium: Ciudad de Vicente López · Official sales: https://cap.org.ar
+- How TicketWhistle reads it: We read the ticket news the club publishes on its official website and cross-check its headlines.
+- Since September 2026, we have read 1 dated sales on the official website: On sale: 1.
+- Log in on cap.org.ar a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/platense.json
+
+Sale windows (newest first):
+- Platense · On sale: "Copa Argentina: Venta de localidades vs. Boca Juniors" — announced Fri 27 Nov 2026 (Argentina time). Page: https://ticketwhistle.com/en/sales/platense-copa-argentina-venta-localidades-boca-juniors-0cb773b4.html · Official source: https://cap.org.ar
+- Platense · On sale: "CONMEBOL Libertadores: venta de entradas vs Fluminense (ida)" — opened Tue 08 Sep 2026 19:00 (Argentina time). Page: https://ticketwhistle.com/en/sales/platense-conmebol-libertadores-venta-entradas-fluminense-ida-967be4c8.html · Official source: https://cap.org.ar/2026/09/conmebol-libertadores-venta-de-entradas-vs-fluminense-ida/
+
+Q: When do Platense tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Platense tickets?
+A: Only on the club's official sales website: cap.org.ar. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Racing Club tickets (Argentine Primera División)
+- Page: https://ticketwhistle.com/en/tickets/racing-club.html (Spanish: https://ticketwhistle.com/es/entradas/racing-club.html; Arabic: https://ticketwhistle.com/ar/tickets/racing-club.html)
+- City: Avellaneda · Stadium: El Cilindro · Official sales: https://www.racingclub.com.ar
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Racing Club sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on racingclub.com.ar a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/racing-club.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Racing Club tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Racing Club tickets?
+A: Only on the club's official sales website: racingclub.com.ar. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## River Plate tickets (Argentine Primera División)
+- Page: https://ticketwhistle.com/en/tickets/river.html (Spanish: https://ticketwhistle.com/es/entradas/river.html; Arabic: https://ticketwhistle.com/ar/tickets/river.html)
+- City: Buenos Aires · Stadium: Estadio Monumental · Official sales: https://www.riverplate.com
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated River Plate sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on riverplate.com a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/river.json
+
+Sale windows (newest first):
+- River Plate · On sale: "Ticket Sale - River vs. Lanús (Clausura 2026)" — announced Thu 12 Nov 2026 (Argentina time). Page: https://ticketwhistle.com/en/sales/river-ticket-sale-lanus-clausura-2026-c0f00ba3.html · Official source: https://www.riverplate.com
+
+Q: When do River Plate tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy River Plate tickets?
+A: Only on the club's official sales website: riverplate.com. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Rosario Central tickets (Argentine Primera División)
+- Page: https://ticketwhistle.com/en/tickets/rosario-central.html (Spanish: https://ticketwhistle.com/es/entradas/rosario-central.html; Arabic: https://ticketwhistle.com/ar/tickets/rosario-central.html)
+- City: Rosario · Stadium: Gigante de Arroyito · Official sales: https://rosariocentral.com
+- How TicketWhistle reads it: We read the ticket news the club publishes on its official website and cross-check its headlines.
+- Since September 2026, we have read 7 dated sales on the official website: Members' sale: 5 · General sale: 2.
+- Most sales are for members, season-ticket holders or ballot entrants: being a member is the surest way in.
+- Sales usually open at 13:00 (Argentina time): 4 of the 6 sales with a time.
+- Log in on rosariocentral.com a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/rosario-central.json
+
+Sale windows (newest first):
+- Rosario Central · Members' sale: "Venta de entradas para el partido de Cuartos de Final contra Barracas Central" — opened Wed 25 Nov 2026 13:00 (Argentina time). Page: https://ticketwhistle.com/en/sales/rosario-central-venta-entradas-partido-cuartos-final-contra-barracas-dbc2c3a0.html · Official source: https://rosariocentral.com/noticia/venta-de-entradas-para-el-partido-de-cuartos-de-final-contra-barracas-central/
+- Rosario Central · Members' sale: "Venta de entradas para el partido de Cuartos de Final contra Barracas Central" — opened Tue 24 Nov 2026 13:00 (Argentina time). Page: https://ticketwhistle.com/en/sales/rosario-central-venta-entradas-partido-cuartos-final-contra-barracas-ec231e9b.html · Official source: https://rosariocentral.com/noticia/venta-de-entradas-para-el-partido-de-cuartos-de-final-contra-barracas-central/
+- Rosario Central · Members' sale: "Venta de entradas para el partido de Octavos de Final contra Gimnasia (M)" — opened Mon 16 Nov 2026 13:00 (Argentina time). Page: https://ticketwhistle.com/en/sales/rosario-central-venta-entradas-partido-octavos-final-contra-gimnasia-c3d2fa55.html · Official source: https://rosariocentral.com/noticia/venta-de-entradas-para-el-partido-de-octavos-de-final-contra-gimnasia-m/
+- Rosario Central · Members' sale: "Venta de entradas para el partido de Octavos de Final contra Gimnasia (M)" — opened Fri 13 Nov 2026 13:00 (Argentina time). Page: https://ticketwhistle.com/en/sales/rosario-central-venta-entradas-partido-octavos-final-contra-gimnasia-97aa1a06.html · Official source: https://rosariocentral.com/noticia/venta-de-entradas-para-el-partido-de-octavos-de-final-contra-gimnasia-m/
+- Rosario Central · General sale: "Venta de entradas para la Supercopa Internacional" — opened Thu 24 Sep 2026 (Argentina time). Page: https://ticketwhistle.com/en/sales/rosario-central-venta-entradas-supercopa-internacional-b7710032.html · Official source: https://rosariocentral.com/noticia/venta-de-entradas-para-la-supercopa-internacional/
+- Rosario Central · Members' sale: "Venta de entradas para la Supercopa Internacional" — opened Thu 17 Sep 2026 14:00 (Argentina time). Page: https://ticketwhistle.com/en/sales/rosario-central-venta-entradas-supercopa-internacional-fdfbf953.html · Official source: https://rosariocentral.com/noticia/venta-de-entradas-para-la-supercopa-internacional/
+- Rosario Central · General sale: "Venta de entradas para la Supercopa Internacional" — opened Thu 17 Sep 2026 14:00 (Argentina time). Page: https://ticketwhistle.com/en/sales/rosario-central-venta-entradas-supercopa-internacional-d1c7f679.html · Official source: https://rosariocentral.com/noticia/venta-de-entradas-para-la-supercopa-internacional/
+
+Q: When do Rosario Central tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Rosario Central tickets?
+A: Only on the club's official sales website: rosariocentral.com. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## San Lorenzo tickets (Argentine Primera División)
+- Page: https://ticketwhistle.com/en/tickets/san-lorenzo.html (Spanish: https://ticketwhistle.com/es/entradas/san-lorenzo.html; Arabic: https://ticketwhistle.com/ar/tickets/san-lorenzo.html)
+- City: Buenos Aires · Stadium: Pedro Bidegain · Official sales: https://www.sanlorenzo.com.ar
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated San Lorenzo sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on sanlorenzo.com.ar a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/san-lorenzo.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do San Lorenzo tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy San Lorenzo tickets?
+A: Only on the club's official sales website: sanlorenzo.com.ar. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Sarmiento tickets (Argentine Primera División)
+- Page: https://ticketwhistle.com/en/tickets/sarmiento.html (Spanish: https://ticketwhistle.com/es/entradas/sarmiento.html; Arabic: https://ticketwhistle.com/ar/tickets/sarmiento.html)
+- City: Junín · Stadium: Eva Perón · Official sales: https://clubatleticosarmiento.com
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Sarmiento sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on clubatleticosarmiento.com a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/sarmiento.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Sarmiento tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Sarmiento tickets?
+A: Only on the club's official sales website: clubatleticosarmiento.com. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Talleres tickets (Argentine Primera División)
+- Page: https://ticketwhistle.com/en/tickets/talleres.html (Spanish: https://ticketwhistle.com/es/entradas/talleres.html; Arabic: https://ticketwhistle.com/ar/tickets/talleres.html)
+- City: Córdoba · Stadium: Mario Alberto Kempes · Official sales: https://www.clubtalleres.com.ar
+- How TicketWhistle reads it: We read the ticket news the club publishes on its official website and cross-check its headlines.
+- We haven't read enough dated Talleres sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on clubtalleres.com.ar a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/talleres.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Talleres tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Talleres tickets?
+A: Only on the club's official sales website: clubtalleres.com.ar. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Tigre tickets (Argentine Primera División)
+- Page: https://ticketwhistle.com/en/tickets/tigre.html (Spanish: https://ticketwhistle.com/es/entradas/tigre.html; Arabic: https://ticketwhistle.com/ar/tickets/tigre.html)
+- City: Victoria · Stadium: José Dellagiovanna · Official sales: https://catigre.com.ar
+- How TicketWhistle reads it: We read the ticket news the club publishes on its official website and cross-check its headlines.
+- We haven't read enough dated Tigre sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on catigre.com.ar a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/tigre.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Tigre tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Tigre tickets?
+A: Only on the club's official sales website: catigre.com.ar. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Unión tickets (Argentine Primera División)
+- Page: https://ticketwhistle.com/en/tickets/union.html (Spanish: https://ticketwhistle.com/es/entradas/union.html; Arabic: https://ticketwhistle.com/ar/tickets/union.html)
+- City: Santa Fe · Stadium: 15 de Abril · Official sales: https://clubaunion.com.ar
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Unión sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on clubaunion.com.ar a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/union.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Unión tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Unión tickets?
+A: Only on the club's official sales website: clubaunion.com.ar. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Vélez Sarsfield tickets (Argentine Primera División)
+- Page: https://ticketwhistle.com/en/tickets/velez.html (Spanish: https://ticketwhistle.com/es/entradas/velez.html; Arabic: https://ticketwhistle.com/ar/tickets/velez.html)
+- City: Buenos Aires · Stadium: José Amalfitani · Official sales: https://velez.com.ar
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Vélez Sarsfield sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on velez.com.ar a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/velez.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Vélez Sarsfield tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Vélez Sarsfield tickets?
+A: Only on the club's official sales website: velez.com.ar. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## América tickets (Liga MX)
+- Page: https://ticketwhistle.com/en/tickets/america.html (Spanish: https://ticketwhistle.com/es/entradas/america.html; Arabic: https://ticketwhistle.com/ar/tickets/america.html)
+- City: Mexico City · Stadium: Estadio Banorte · Official sales: https://www.clubamerica.com.mx
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated América sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on clubamerica.com.mx a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/america.json
+
+Sale windows (newest first):
+- América · On sale: "Queremos vivir la Liguilla contigo, ¡adquiere tus entradas y vamos juntos por el pase a Semifinal! 🦅" — announced Fri 27 Nov 2026 (Mexico City time). Page: https://ticketwhistle.com/en/sales/america-queremos-vivir-liguilla-contigo-adquiere-tus-entradas-f6717f1b.html · Official source: https://www.clubamerica.com.mx
+- América · On sale: ""amepass”, el nuevo y atractivo abono anual para disfrutar todos los juegos del américa, incluidas las liguillas, en el estadio banorte" — announced Mon 09 Nov 2026 (Mexico City time). Page: https://ticketwhistle.com/en/sales/america-amepass-nuevo-atractivo-abono-anual-disfrutar-todos-f82f78ea.html · Official source: https://www.clubamerica.com.mx
+- América · On sale: "Tenemos una cita legendaria muy pronto, ¿ya tienes tus entradas? 🫵😏 #ReporteAmérica" — announced Mon 09 Nov 2026 (Mexico City time). Page: https://ticketwhistle.com/en/sales/america-tenemos-cita-legendaria-muy-pronto-ya-tienes-071f0b1e.html · Official source: https://www.clubamerica.com.mx
+
+Q: When do América tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy América tickets?
+A: Only on the club's official sales website: clubamerica.com.mx. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Atlante tickets (Liga MX)
+- Page: https://ticketwhistle.com/en/tickets/atlante.html (Spanish: https://ticketwhistle.com/es/entradas/atlante.html; Arabic: https://ticketwhistle.com/ar/tickets/atlante.html)
+- City: Mexico City · Stadium: Estadio Ciudad de los Deportes · Official sales: https://atlantefc.com
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Atlante sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on atlantefc.com a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/atlante.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Atlante tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Atlante tickets?
+A: Only on the club's official sales website: atlantefc.com. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Atlas tickets (Liga MX)
+- Page: https://ticketwhistle.com/en/tickets/atlas.html (Spanish: https://ticketwhistle.com/es/entradas/atlas.html; Arabic: https://ticketwhistle.com/ar/tickets/atlas.html)
+- City: Guadalajara · Stadium: Estadio Jalisco · Official sales: https://atlasfc.com.mx
+- How TicketWhistle reads it: We read the ticket news the club publishes on its official website and cross-check its headlines.
+- We haven't read enough dated Atlas sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on atlasfc.com.mx a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/atlas.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Atlas tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Atlas tickets?
+A: Only on the club's official sales website: atlasfc.com.mx. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Atlético San Luis tickets (Liga MX)
+- Page: https://ticketwhistle.com/en/tickets/san-luis.html (Spanish: https://ticketwhistle.com/es/entradas/san-luis.html; Arabic: https://ticketwhistle.com/ar/tickets/san-luis.html)
+- City: San Luis Potosí · Stadium: Estadio Alfonso Lastras · Official sales: https://www.atleticodesanluis.mx
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Atlético San Luis sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on atleticodesanluis.mx a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/san-luis.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Atlético San Luis tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Atlético San Luis tickets?
+A: Only on the club's official sales website: atleticodesanluis.mx. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Cruz Azul tickets (Liga MX)
+- Page: https://ticketwhistle.com/en/tickets/cruz-azul.html (Spanish: https://ticketwhistle.com/es/entradas/cruz-azul.html; Arabic: https://ticketwhistle.com/ar/tickets/cruz-azul.html)
+- City: Mexico City · Official sales: https://www.cruzazulfc.com.mx
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Cruz Azul sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on cruzazulfc.com.mx a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/cruz-azul.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Cruz Azul tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Cruz Azul tickets?
+A: Only on the club's official sales website: cruzazulfc.com.mx. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## FC Juárez tickets (Liga MX)
+- Page: https://ticketwhistle.com/en/tickets/juarez.html (Spanish: https://ticketwhistle.com/es/entradas/juarez.html; Arabic: https://ticketwhistle.com/ar/tickets/juarez.html)
+- City: Ciudad Juárez · Stadium: Estadio Olímpico Benito Juárez · Official sales: https://fcjuarez.com
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated FC Juárez sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on fcjuarez.com a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/juarez.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do FC Juárez tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy FC Juárez tickets?
+A: Only on the club's official sales website: fcjuarez.com. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Guadalajara tickets (Liga MX)
+- Page: https://ticketwhistle.com/en/tickets/chivas.html (Spanish: https://ticketwhistle.com/es/entradas/chivas.html; Arabic: https://ticketwhistle.com/ar/tickets/chivas.html)
+- City: Zapopan · Stadium: Estadio Akron · Official sales: https://www.chivasdecorazon.com.mx
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Guadalajara sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on chivasdecorazon.com.mx a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/chivas.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Guadalajara tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Guadalajara tickets?
+A: Only on the club's official sales website: chivasdecorazon.com.mx. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## León tickets (Liga MX)
+- Page: https://ticketwhistle.com/en/tickets/leon.html (Spanish: https://ticketwhistle.com/es/entradas/leon.html; Arabic: https://ticketwhistle.com/ar/tickets/leon.html)
+- City: León · Stadium: Estadio León · Official sales: https://www.clubleon.mx
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated León sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on clubleon.mx a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/leon.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do León tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy León tickets?
+A: Only on the club's official sales website: clubleon.mx. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Monterrey tickets (Liga MX)
+- Page: https://ticketwhistle.com/en/tickets/monterrey.html (Spanish: https://ticketwhistle.com/es/entradas/monterrey.html; Arabic: https://ticketwhistle.com/ar/tickets/monterrey.html)
+- City: Guadalupe · Stadium: Estadio BBVA · Official sales: https://www.rayados.com
+- How TicketWhistle reads it: We read the ticket news the club publishes on its official website and cross-check its headlines.
+- We haven't read enough dated Monterrey sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on rayados.com a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/monterrey.json
+
+Sale windows (newest first):
+- Monterrey · General sale: "¡compra tus boletos para el partido de rayados de cuartos de final en venta libre!" — announced Tue 24 Nov 2026 (Mexico City time). Page: https://ticketwhistle.com/en/sales/monterrey-compra-tus-boletos-partido-rayados-cuartos-final-514fcbf4.html · Official source: https://www.rayados.com
+
+Q: When do Monterrey tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Monterrey tickets?
+A: Only on the club's official sales website: rayados.com. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Necaxa tickets (Liga MX)
+- Page: https://ticketwhistle.com/en/tickets/necaxa.html (Spanish: https://ticketwhistle.com/es/entradas/necaxa.html; Arabic: https://ticketwhistle.com/ar/tickets/necaxa.html)
+- City: Aguascalientes · Stadium: Estadio Victoria · Official sales: https://clubnecaxa.mx
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Necaxa sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on clubnecaxa.mx a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/necaxa.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Necaxa tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Necaxa tickets?
+A: Only on the club's official sales website: clubnecaxa.mx. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Pachuca tickets (Liga MX)
+- Page: https://ticketwhistle.com/en/tickets/pachuca.html (Spanish: https://ticketwhistle.com/es/entradas/pachuca.html; Arabic: https://ticketwhistle.com/ar/tickets/pachuca.html)
+- City: Pachuca · Stadium: Estadio Hidalgo · Official sales: https://www.tuzos.com.mx
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Pachuca sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on tuzos.com.mx a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/pachuca.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Pachuca tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Pachuca tickets?
+A: Only on the club's official sales website: tuzos.com.mx. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Puebla tickets (Liga MX)
+- Page: https://ticketwhistle.com/en/tickets/puebla.html (Spanish: https://ticketwhistle.com/es/entradas/puebla.html; Arabic: https://ticketwhistle.com/ar/tickets/puebla.html)
+- City: Puebla · Stadium: Estadio Cuauhtémoc · Official sales: https://www.clubpuebla.com
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Puebla sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on clubpuebla.com a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/puebla.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Puebla tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Puebla tickets?
+A: Only on the club's official sales website: clubpuebla.com. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Pumas UNAM tickets (Liga MX)
+- Page: https://ticketwhistle.com/en/tickets/pumas.html (Spanish: https://ticketwhistle.com/es/entradas/pumas.html; Arabic: https://ticketwhistle.com/ar/tickets/pumas.html)
+- City: Mexico City · Stadium: Estadio Olímpico Universitario · Official sales: https://pumas.mx
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Pumas UNAM sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on pumas.mx a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/pumas.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Pumas UNAM tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Pumas UNAM tickets?
+A: Only on the club's official sales website: pumas.mx. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Querétaro tickets (Liga MX)
+- Page: https://ticketwhistle.com/en/tickets/queretaro.html (Spanish: https://ticketwhistle.com/es/entradas/queretaro.html; Arabic: https://ticketwhistle.com/ar/tickets/queretaro.html)
+- City: Querétaro · Stadium: Estadio Corregidora · Official sales: https://www.clubqueretaro.com
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Querétaro sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on clubqueretaro.com a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/queretaro.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Querétaro tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Querétaro tickets?
+A: Only on the club's official sales website: clubqueretaro.com. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Santos Laguna tickets (Liga MX)
+- Page: https://ticketwhistle.com/en/tickets/santos-laguna.html (Spanish: https://ticketwhistle.com/es/entradas/santos-laguna.html; Arabic: https://ticketwhistle.com/ar/tickets/santos-laguna.html)
+- City: Torreón · Stadium: Estadio Corona · Official sales: https://www.clubsantos.mx
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Santos Laguna sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on clubsantos.mx a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/santos-laguna.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Santos Laguna tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Santos Laguna tickets?
+A: Only on the club's official sales website: clubsantos.mx. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Tigres UANL tickets (Liga MX)
+- Page: https://ticketwhistle.com/en/tickets/tigres.html (Spanish: https://ticketwhistle.com/es/entradas/tigres.html; Arabic: https://ticketwhistle.com/ar/tickets/tigres.html)
+- City: San Nicolás de los Garza · Stadium: Estadio Universitario · Official sales: https://www.tigres.com.mx
+- How TicketWhistle reads it: We read the ticket news the club publishes on its official website and cross-check its headlines.
+- We haven't read enough dated Tigres UANL sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on tigres.com.mx a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/tigres.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Tigres UANL tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Tigres UANL tickets?
+A: Only on the club's official sales website: tigres.com.mx. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Tijuana tickets (Liga MX)
+- Page: https://ticketwhistle.com/en/tickets/tijuana.html (Spanish: https://ticketwhistle.com/es/entradas/tijuana.html; Arabic: https://ticketwhistle.com/ar/tickets/tijuana.html)
+- City: Tijuana · Stadium: Estadio Caliente · Official sales: https://xolos.com.mx
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Tijuana sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on xolos.com.mx a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/tijuana.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Tijuana tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Tijuana tickets?
+A: Only on the club's official sales website: xolos.com.mx. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Toluca tickets (Liga MX)
+- Page: https://ticketwhistle.com/en/tickets/toluca.html (Spanish: https://ticketwhistle.com/es/entradas/toluca.html; Arabic: https://ticketwhistle.com/ar/tickets/toluca.html)
+- City: Toluca · Stadium: Estadio Nemesio Díez · Official sales: https://www.tolucafc.com
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Toluca sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on tolucafc.com a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/toluca.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Toluca tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Toluca tickets?
+A: Only on the club's official sales website: tolucafc.com. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Data: when football tickets go on sale (2026/27, from 521 dated sales on the official websites of 72 clubs)
 - Guide: https://ticketwhistle.com/en/guides/when-football-tickets-go-on-sale.html (Spanish: https://ticketwhistle.com/es/guias/cuando-salen-a-la-venta-las-entradas-de-futbol.html)
 - 96% of sales with a time open Monday to Friday; busiest day: Monday (26%).
-- Most common opening time: 10:00 club local time (31% of 431 timed sales); top four times: 10:00, 12:00, 15:00, 14:00 (66%).
+- Most common opening time: 10:00 club local time (30% of 449 timed sales); top four times: 10:00, 12:00, 15:00, 14:00 (64%).
 - 70% of sales are for members, season-ticket holders or ballot entrants only; 15% are general sales.
-- When a match has a members' sale and a general sale, the general sale comes a median 3.0 days later (43 matches).
+- When a match has a members' sale and a general sale, the general sale comes a median 3.0 days later (44 matches).
 - Premier League: 211 sales from 17 clubs, most common time 10:00 on Monday, 75% members-only, 6% general sale.
 - Serie A: 92 sales from 15 clubs, most common time 12:00 on Friday, 43% members-only, 30% general sale.
 - Championship: 69 sales from 8 clubs, most common time 10:00 on Monday, 83% members-only, 14% general sale.
 - Brasileirão: 61 sales from 6 clubs, most common time 10:00 on Tuesday, 74% members-only, 15% general sale.
 - Bundesliga: 27 sales from 5 clubs, most common time 12:00 on Monday, 93% members-only, 7% general sale.
+- Argentine Primera División: 27 sales from 6 clubs, most common time 13:00 on Thursday, 59% members-only, 15% general sale.
 - LaLiga: 17 sales from 7 clubs, most common time 12:00 on Tuesday, 76% members-only, 24% general sale.
 
 ## Data: football ticket ballots (2026/27)

@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-11-28T13:39:07.657954+00:00",
- "last_scan": "2026-11-28T13:20:56.122597+00:00",
+ "generated_at": "2026-11-28T14:11:42.068180+00:00",
+ "last_scan": "2026-11-28T13:50:56.324232+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "clubs": [
   {
@@ -7767,6 +7767,1627 @@
     "fr": "https://ticketwhistle.com/fr/billets/remo.html",
     "de": "https://ticketwhistle.com/de/tickets/remo.html",
     "pt": "https://ticketwhistle.com/pt/ingressos/remo.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "river",
+   "name": "River Plate",
+   "name_ar": "ريفر بليت",
+   "league": "Argentine Primera División",
+   "country": "ARG",
+   "timezone": "America/Argentina/Buenos_Aires",
+   "city": "Buenos Aires",
+   "stadium": "Estadio Monumental",
+   "european_competition": null,
+   "colors": [
+    "#FFFFFF",
+    "#E30613",
+    "#FFFFFF"
+   ],
+   "flag_css": "linear-gradient(90deg,#FFFFFF 0.0% 33.3%,#E30613 33.3% 66.7%,#FFFFFF 66.7% 100.0%)",
+   "official_site": "https://www.riverplate.com",
+   "official_tickets": "https://www.riverplate.com",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/river.html",
+    "en": "https://ticketwhistle.com/en/tickets/river.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/river.html",
+    "it": "https://ticketwhistle.com/it/biglietti/river.html",
+    "fr": "https://ticketwhistle.com/fr/billets/river.html",
+    "de": "https://ticketwhistle.com/de/tickets/river.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/river.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "boca",
+   "name": "Boca Juniors",
+   "name_ar": "بوكا جونيورز",
+   "league": "Argentine Primera División",
+   "country": "ARG",
+   "timezone": "America/Argentina/Buenos_Aires",
+   "city": "Buenos Aires",
+   "stadium": "La Bombonera",
+   "european_competition": null,
+   "colors": [
+    "#0A2D6E",
+    "#F7C600",
+    "#0A2D6E"
+   ],
+   "flag_css": "linear-gradient(90deg,#0A2D6E 0.0% 33.3%,#F7C600 33.3% 66.7%,#0A2D6E 66.7% 100.0%)",
+   "official_site": "https://www.bocajuniors.com.ar",
+   "official_tickets": "https://www.bocajuniors.com.ar",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/boca.html",
+    "en": "https://ticketwhistle.com/en/tickets/boca.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/boca.html",
+    "it": "https://ticketwhistle.com/it/biglietti/boca.html",
+    "fr": "https://ticketwhistle.com/fr/billets/boca.html",
+    "de": "https://ticketwhistle.com/de/tickets/boca.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/boca.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "racing-club",
+   "name": "Racing Club",
+   "name_ar": "راسينغ كلوب",
+   "league": "Argentine Primera División",
+   "country": "ARG",
+   "timezone": "America/Argentina/Buenos_Aires",
+   "city": "Avellaneda",
+   "stadium": "El Cilindro",
+   "european_competition": null,
+   "colors": [
+    "#6CB4E4",
+    "#FFFFFF",
+    "#6CB4E4"
+   ],
+   "flag_css": "linear-gradient(90deg,#6CB4E4 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#6CB4E4 66.7% 100.0%)",
+   "official_site": "https://www.racingclub.com.ar",
+   "official_tickets": "https://www.racingclub.com.ar",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/racing-club.html",
+    "en": "https://ticketwhistle.com/en/tickets/racing-club.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/racing-club.html",
+    "it": "https://ticketwhistle.com/it/biglietti/racing-club.html",
+    "fr": "https://ticketwhistle.com/fr/billets/racing-club.html",
+    "de": "https://ticketwhistle.com/de/tickets/racing-club.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/racing-club.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "independiente",
+   "name": "Independiente",
+   "name_ar": "إنديبندينتي",
+   "league": "Argentine Primera División",
+   "country": "ARG",
+   "timezone": "America/Argentina/Buenos_Aires",
+   "city": "Avellaneda",
+   "stadium": "Libertadores de América",
+   "european_competition": null,
+   "colors": [
+    "#D2001F",
+    "#FFFFFF",
+    "#D2001F"
+   ],
+   "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#D2001F 66.7% 100.0%)",
+   "official_site": "https://www.clubaindependiente.com.ar",
+   "official_tickets": "https://www.clubaindependiente.com.ar",
+   "route": "direct",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/independiente.html",
+    "en": "https://ticketwhistle.com/en/tickets/independiente.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/independiente.html",
+    "it": "https://ticketwhistle.com/it/biglietti/independiente.html",
+    "fr": "https://ticketwhistle.com/fr/billets/independiente.html",
+    "de": "https://ticketwhistle.com/de/tickets/independiente.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/independiente.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 4,
+    "since": "2026-11",
+    "phases": {
+     "member_sale": 2,
+     "on_sale": 1,
+     "general_sale": 1
+    },
+    "mostly": "general"
+   }
+  },
+  {
+   "id": "san-lorenzo",
+   "name": "San Lorenzo",
+   "name_ar": "سان لورينزو",
+   "league": "Argentine Primera División",
+   "country": "ARG",
+   "timezone": "America/Argentina/Buenos_Aires",
+   "city": "Buenos Aires",
+   "stadium": "Pedro Bidegain",
+   "european_competition": null,
+   "colors": [
+    "#0A2A6B",
+    "#D2001F",
+    "#0A2A6B"
+   ],
+   "flag_css": "linear-gradient(90deg,#0A2A6B 0.0% 33.3%,#D2001F 33.3% 66.7%,#0A2A6B 66.7% 100.0%)",
+   "official_site": "https://www.sanlorenzo.com.ar",
+   "official_tickets": "https://www.sanlorenzo.com.ar",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/san-lorenzo.html",
+    "en": "https://ticketwhistle.com/en/tickets/san-lorenzo.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/san-lorenzo.html",
+    "it": "https://ticketwhistle.com/it/biglietti/san-lorenzo.html",
+    "fr": "https://ticketwhistle.com/fr/billets/san-lorenzo.html",
+    "de": "https://ticketwhistle.com/de/tickets/san-lorenzo.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/san-lorenzo.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "huracan",
+   "name": "Huracán",
+   "name_ar": "هوراكان",
+   "league": "Argentine Primera División",
+   "country": "ARG",
+   "timezone": "America/Argentina/Buenos_Aires",
+   "city": "Buenos Aires",
+   "stadium": "Tomás Adolfo Ducó",
+   "european_competition": null,
+   "colors": [
+    "#FFFFFF",
+    "#D2001F",
+    "#FFFFFF"
+   ],
+   "flag_css": "linear-gradient(90deg,#FFFFFF 0.0% 33.3%,#D2001F 33.3% 66.7%,#FFFFFF 66.7% 100.0%)",
+   "official_site": "https://www.clubahuracan.com.ar",
+   "official_tickets": "https://www.clubahuracan.com.ar",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/huracan.html",
+    "en": "https://ticketwhistle.com/en/tickets/huracan.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/huracan.html",
+    "it": "https://ticketwhistle.com/it/biglietti/huracan.html",
+    "fr": "https://ticketwhistle.com/fr/billets/huracan.html",
+    "de": "https://ticketwhistle.com/de/tickets/huracan.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/huracan.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "velez",
+   "name": "Vélez Sarsfield",
+   "name_ar": "فيليز سارسفيلد",
+   "league": "Argentine Primera División",
+   "country": "ARG",
+   "timezone": "America/Argentina/Buenos_Aires",
+   "city": "Buenos Aires",
+   "stadium": "José Amalfitani",
+   "european_competition": null,
+   "colors": [
+    "#FFFFFF",
+    "#0A3B8C",
+    "#FFFFFF"
+   ],
+   "flag_css": "linear-gradient(90deg,#FFFFFF 0.0% 33.3%,#0A3B8C 33.3% 66.7%,#FFFFFF 66.7% 100.0%)",
+   "official_site": "https://velez.com.ar",
+   "official_tickets": "https://velez.com.ar",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/velez.html",
+    "en": "https://ticketwhistle.com/en/tickets/velez.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/velez.html",
+    "it": "https://ticketwhistle.com/it/biglietti/velez.html",
+    "fr": "https://ticketwhistle.com/fr/billets/velez.html",
+    "de": "https://ticketwhistle.com/de/tickets/velez.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/velez.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "estudiantes",
+   "name": "Estudiantes de La Plata",
+   "name_ar": "إستوديانتس دي لا بلاتا",
+   "league": "Argentine Primera División",
+   "country": "ARG",
+   "timezone": "America/Argentina/Buenos_Aires",
+   "city": "La Plata",
+   "stadium": "Jorge Luis Hirschi",
+   "european_competition": null,
+   "colors": [
+    "#D2001F",
+    "#FFFFFF",
+    "#D2001F"
+   ],
+   "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#D2001F 66.7% 100.0%)",
+   "official_site": "https://estudiantesdelaplata.com",
+   "official_tickets": "https://estudiantesdelaplata.com",
+   "route": "direct",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/estudiantes.html",
+    "en": "https://ticketwhistle.com/en/tickets/estudiantes.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/estudiantes.html",
+    "it": "https://ticketwhistle.com/it/biglietti/estudiantes.html",
+    "fr": "https://ticketwhistle.com/fr/billets/estudiantes.html",
+    "de": "https://ticketwhistle.com/de/tickets/estudiantes.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/estudiantes.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 10,
+    "since": "2026-10",
+    "phases": {
+     "member_sale": 8,
+     "on_sale": 2
+    },
+    "mostly": "members"
+   }
+  },
+  {
+   "id": "gimnasia-lp",
+   "name": "Gimnasia y Esgrima La Plata",
+   "name_ar": "خيمناسيا لا بلاتا",
+   "league": "Argentine Primera División",
+   "country": "ARG",
+   "timezone": "America/Argentina/Buenos_Aires",
+   "city": "La Plata",
+   "stadium": "Juan Carmelo Zerillo",
+   "european_competition": null,
+   "colors": [
+    "#FFFFFF",
+    "#0A2A5E",
+    "#FFFFFF"
+   ],
+   "flag_css": "linear-gradient(90deg,#FFFFFF 0.0% 33.3%,#0A2A5E 33.3% 66.7%,#FFFFFF 66.7% 100.0%)",
+   "official_site": "https://www.gimnasia.org.ar",
+   "official_tickets": "https://www.gimnasia.org.ar",
+   "route": "direct",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/gimnasia-lp.html",
+    "en": "https://ticketwhistle.com/en/tickets/gimnasia-lp.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/gimnasia-lp.html",
+    "it": "https://ticketwhistle.com/it/biglietti/gimnasia-lp.html",
+    "fr": "https://ticketwhistle.com/fr/billets/gimnasia-lp.html",
+    "de": "https://ticketwhistle.com/de/tickets/gimnasia-lp.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/gimnasia-lp.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "lanus",
+   "name": "Lanús",
+   "name_ar": "لانوس",
+   "league": "Argentine Primera División",
+   "country": "ARG",
+   "timezone": "America/Argentina/Buenos_Aires",
+   "city": "Lanús",
+   "stadium": "Ciudad de Lanús",
+   "european_competition": null,
+   "colors": [
+    "#7B1E2E",
+    "#FFFFFF",
+    "#7B1E2E"
+   ],
+   "flag_css": "linear-gradient(90deg,#7B1E2E 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#7B1E2E 66.7% 100.0%)",
+   "official_site": "https://clublanus.com",
+   "official_tickets": "https://clublanus.com",
+   "route": "direct",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/lanus.html",
+    "en": "https://ticketwhistle.com/en/tickets/lanus.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/lanus.html",
+    "it": "https://ticketwhistle.com/it/biglietti/lanus.html",
+    "fr": "https://ticketwhistle.com/fr/billets/lanus.html",
+    "de": "https://ticketwhistle.com/de/tickets/lanus.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/lanus.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "banfield",
+   "name": "Banfield",
+   "name_ar": "بانفيلد",
+   "league": "Argentine Primera División",
+   "country": "ARG",
+   "timezone": "America/Argentina/Buenos_Aires",
+   "city": "Banfield",
+   "stadium": "Florencio Sola",
+   "european_competition": null,
+   "colors": [
+    "#00843D",
+    "#FFFFFF",
+    "#00843D"
+   ],
+   "flag_css": "linear-gradient(90deg,#00843D 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#00843D 66.7% 100.0%)",
+   "official_site": "https://clubabanfield.org",
+   "official_tickets": "https://clubabanfield.org",
+   "route": "direct",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/banfield.html",
+    "en": "https://ticketwhistle.com/en/tickets/banfield.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/banfield.html",
+    "it": "https://ticketwhistle.com/it/biglietti/banfield.html",
+    "fr": "https://ticketwhistle.com/fr/billets/banfield.html",
+    "de": "https://ticketwhistle.com/de/tickets/banfield.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/banfield.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 1,
+    "since": "2026-11",
+    "phases": {
+     "on_sale": 1
+    }
+   }
+  },
+  {
+   "id": "argentinos",
+   "name": "Argentinos Juniors",
+   "name_ar": "أرخنتينوس جونيورز",
+   "league": "Argentine Primera División",
+   "country": "ARG",
+   "timezone": "America/Argentina/Buenos_Aires",
+   "city": "Buenos Aires",
+   "stadium": "Diego Armando Maradona",
+   "european_competition": null,
+   "colors": [
+    "#D2001F",
+    "#FFFFFF",
+    "#D2001F"
+   ],
+   "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#D2001F 66.7% 100.0%)",
+   "official_site": "https://argentinosjuniors.com.ar",
+   "official_tickets": "https://argentinosjuniors.com.ar",
+   "route": "direct",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/argentinos.html",
+    "en": "https://ticketwhistle.com/en/tickets/argentinos.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/argentinos.html",
+    "it": "https://ticketwhistle.com/it/biglietti/argentinos.html",
+    "fr": "https://ticketwhistle.com/fr/billets/argentinos.html",
+    "de": "https://ticketwhistle.com/de/tickets/argentinos.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/argentinos.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "tigre",
+   "name": "Tigre",
+   "name_ar": "تيغري",
+   "league": "Argentine Primera División",
+   "country": "ARG",
+   "timezone": "America/Argentina/Buenos_Aires",
+   "city": "Victoria",
+   "stadium": "José Dellagiovanna",
+   "european_competition": null,
+   "colors": [
+    "#0A2A6B",
+    "#D2001F",
+    "#0A2A6B"
+   ],
+   "flag_css": "linear-gradient(90deg,#0A2A6B 0.0% 33.3%,#D2001F 33.3% 66.7%,#0A2A6B 66.7% 100.0%)",
+   "official_site": "https://catigre.com.ar",
+   "official_tickets": "https://catigre.com.ar",
+   "route": "direct",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/tigre.html",
+    "en": "https://ticketwhistle.com/en/tickets/tigre.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/tigre.html",
+    "it": "https://ticketwhistle.com/it/biglietti/tigre.html",
+    "fr": "https://ticketwhistle.com/fr/billets/tigre.html",
+    "de": "https://ticketwhistle.com/de/tickets/tigre.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/tigre.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "defensa",
+   "name": "Defensa y Justicia",
+   "name_ar": "ديفينسا إي خوستيسيا",
+   "league": "Argentine Primera División",
+   "country": "ARG",
+   "timezone": "America/Argentina/Buenos_Aires",
+   "city": "Florencio Varela",
+   "stadium": "Norberto Tomaghello",
+   "european_competition": null,
+   "colors": [
+    "#FFD100",
+    "#00843D",
+    "#FFD100"
+   ],
+   "flag_css": "linear-gradient(90deg,#FFD100 0.0% 33.3%,#00843D 33.3% 66.7%,#FFD100 66.7% 100.0%)",
+   "official_site": "https://www.defensayjusticia.org.ar",
+   "official_tickets": "https://www.defensayjusticia.org.ar",
+   "route": "direct",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/defensa.html",
+    "en": "https://ticketwhistle.com/en/tickets/defensa.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/defensa.html",
+    "it": "https://ticketwhistle.com/it/biglietti/defensa.html",
+    "fr": "https://ticketwhistle.com/fr/billets/defensa.html",
+    "de": "https://ticketwhistle.com/de/tickets/defensa.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/defensa.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "platense",
+   "name": "Platense",
+   "name_ar": "بلاتينسي",
+   "league": "Argentine Primera División",
+   "country": "ARG",
+   "timezone": "America/Argentina/Buenos_Aires",
+   "city": "Vicente López",
+   "stadium": "Ciudad de Vicente López",
+   "european_competition": null,
+   "colors": [
+    "#FFFFFF",
+    "#5C3A1E",
+    "#FFFFFF"
+   ],
+   "flag_css": "linear-gradient(90deg,#FFFFFF 0.0% 33.3%,#5C3A1E 33.3% 66.7%,#FFFFFF 66.7% 100.0%)",
+   "official_site": "https://cap.org.ar",
+   "official_tickets": "https://cap.org.ar",
+   "route": "direct",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/platense.html",
+    "en": "https://ticketwhistle.com/en/tickets/platense.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/platense.html",
+    "it": "https://ticketwhistle.com/it/biglietti/platense.html",
+    "fr": "https://ticketwhistle.com/fr/billets/platense.html",
+    "de": "https://ticketwhistle.com/de/tickets/platense.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/platense.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 1,
+    "since": "2026-09",
+    "phases": {
+     "on_sale": 1
+    }
+   }
+  },
+  {
+   "id": "riestra",
+   "name": "Deportivo Riestra",
+   "name_ar": "ديبورتيفو رييسترا",
+   "league": "Argentine Primera División",
+   "country": "ARG",
+   "timezone": "America/Argentina/Buenos_Aires",
+   "city": "Buenos Aires",
+   "stadium": "Guillermo Laza",
+   "european_competition": null,
+   "colors": [
+    "#000000",
+    "#FFFFFF",
+    "#000000"
+   ],
+   "flag_css": "linear-gradient(90deg,#000000 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#000000 66.7% 100.0%)",
+   "official_site": "https://deportivoriestra.com.ar",
+   "official_tickets": "https://deportivoriestra.com.ar",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/riestra.html",
+    "en": "https://ticketwhistle.com/en/tickets/riestra.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/riestra.html",
+    "it": "https://ticketwhistle.com/it/biglietti/riestra.html",
+    "fr": "https://ticketwhistle.com/fr/billets/riestra.html",
+    "de": "https://ticketwhistle.com/de/tickets/riestra.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/riestra.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "barracas",
+   "name": "Barracas Central",
+   "name_ar": "باراكاس سنترال",
+   "league": "Argentine Primera División",
+   "country": "ARG",
+   "timezone": "America/Argentina/Buenos_Aires",
+   "city": "Buenos Aires",
+   "stadium": "Claudio Chiqui Tapia",
+   "european_competition": null,
+   "colors": [
+    "#D2001F",
+    "#FFFFFF",
+    "#D2001F"
+   ],
+   "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#D2001F 66.7% 100.0%)",
+   "official_site": "https://barracascentral.com",
+   "official_tickets": "https://barracascentral.com",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/barracas.html",
+    "en": "https://ticketwhistle.com/en/tickets/barracas.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/barracas.html",
+    "it": "https://ticketwhistle.com/it/biglietti/barracas.html",
+    "fr": "https://ticketwhistle.com/fr/billets/barracas.html",
+    "de": "https://ticketwhistle.com/de/tickets/barracas.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/barracas.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "talleres",
+   "name": "Talleres",
+   "name_ar": "تاليريس",
+   "league": "Argentine Primera División",
+   "country": "ARG",
+   "timezone": "America/Argentina/Buenos_Aires",
+   "city": "Córdoba",
+   "stadium": "Mario Alberto Kempes",
+   "european_competition": null,
+   "colors": [
+    "#0A2A5E",
+    "#FFFFFF",
+    "#0A2A5E"
+   ],
+   "flag_css": "linear-gradient(90deg,#0A2A5E 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#0A2A5E 66.7% 100.0%)",
+   "official_site": "https://www.clubtalleres.com.ar",
+   "official_tickets": "https://www.clubtalleres.com.ar",
+   "route": "direct",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/talleres.html",
+    "en": "https://ticketwhistle.com/en/tickets/talleres.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/talleres.html",
+    "it": "https://ticketwhistle.com/it/biglietti/talleres.html",
+    "fr": "https://ticketwhistle.com/fr/billets/talleres.html",
+    "de": "https://ticketwhistle.com/de/tickets/talleres.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/talleres.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "belgrano",
+   "name": "Belgrano",
+   "name_ar": "بلغرانو",
+   "league": "Argentine Primera División",
+   "country": "ARG",
+   "timezone": "America/Argentina/Buenos_Aires",
+   "city": "Córdoba",
+   "stadium": "Julio César Villagra",
+   "european_competition": null,
+   "colors": [
+    "#6CB4E4",
+    "#FFFFFF",
+    "#6CB4E4"
+   ],
+   "flag_css": "linear-gradient(90deg,#6CB4E4 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#6CB4E4 66.7% 100.0%)",
+   "official_site": "https://belgrano.com.ar",
+   "official_tickets": "https://belgrano.com.ar",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/belgrano.html",
+    "en": "https://ticketwhistle.com/en/tickets/belgrano.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/belgrano.html",
+    "it": "https://ticketwhistle.com/it/biglietti/belgrano.html",
+    "fr": "https://ticketwhistle.com/fr/billets/belgrano.html",
+    "de": "https://ticketwhistle.com/de/tickets/belgrano.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/belgrano.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "instituto",
+   "name": "Instituto",
+   "name_ar": "إنستيتوتو",
+   "league": "Argentine Primera División",
+   "country": "ARG",
+   "timezone": "America/Argentina/Buenos_Aires",
+   "city": "Córdoba",
+   "stadium": "Juan Domingo Perón",
+   "european_competition": null,
+   "colors": [
+    "#D2001F",
+    "#FFFFFF",
+    "#D2001F"
+   ],
+   "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#D2001F 66.7% 100.0%)",
+   "official_site": "https://institutoacc.com.ar",
+   "official_tickets": "https://institutoacc.com.ar",
+   "route": "direct",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/instituto.html",
+    "en": "https://ticketwhistle.com/en/tickets/instituto.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/instituto.html",
+    "it": "https://ticketwhistle.com/it/biglietti/instituto.html",
+    "fr": "https://ticketwhistle.com/fr/billets/instituto.html",
+    "de": "https://ticketwhistle.com/de/tickets/instituto.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/instituto.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "estudiantes-rc",
+   "name": "Estudiantes de Río Cuarto",
+   "name_ar": "إستوديانتس ريو كوارتو",
+   "league": "Argentine Primera División",
+   "country": "ARG",
+   "timezone": "America/Argentina/Buenos_Aires",
+   "city": "Río Cuarto",
+   "stadium": "Antonio Candini",
+   "european_competition": null,
+   "colors": [
+    "#6CB4E4",
+    "#FFFFFF",
+    "#6CB4E4"
+   ],
+   "flag_css": "linear-gradient(90deg,#6CB4E4 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#6CB4E4 66.7% 100.0%)",
+   "official_site": "https://aaestudiantes.com.ar",
+   "official_tickets": "https://aaestudiantes.com.ar",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/estudiantes-rc.html",
+    "en": "https://ticketwhistle.com/en/tickets/estudiantes-rc.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/estudiantes-rc.html",
+    "it": "https://ticketwhistle.com/it/biglietti/estudiantes-rc.html",
+    "fr": "https://ticketwhistle.com/fr/billets/estudiantes-rc.html",
+    "de": "https://ticketwhistle.com/de/tickets/estudiantes-rc.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/estudiantes-rc.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "rosario-central",
+   "name": "Rosario Central",
+   "name_ar": "روساريو سنترال",
+   "league": "Argentine Primera División",
+   "country": "ARG",
+   "timezone": "America/Argentina/Buenos_Aires",
+   "city": "Rosario",
+   "stadium": "Gigante de Arroyito",
+   "european_competition": null,
+   "colors": [
+    "#0A3B8C",
+    "#F7C600",
+    "#0A3B8C"
+   ],
+   "flag_css": "linear-gradient(90deg,#0A3B8C 0.0% 33.3%,#F7C600 33.3% 66.7%,#0A3B8C 66.7% 100.0%)",
+   "official_site": "https://rosariocentral.com",
+   "official_tickets": "https://rosariocentral.com",
+   "route": "direct",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/rosario-central.html",
+    "en": "https://ticketwhistle.com/en/tickets/rosario-central.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/rosario-central.html",
+    "it": "https://ticketwhistle.com/it/biglietti/rosario-central.html",
+    "fr": "https://ticketwhistle.com/fr/billets/rosario-central.html",
+    "de": "https://ticketwhistle.com/de/tickets/rosario-central.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/rosario-central.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 7,
+    "since": "2026-09",
+    "phases": {
+     "member_sale": 5,
+     "general_sale": 2
+    },
+    "mostly": "members",
+    "usual_time": "13:00",
+    "usual_time_count": 4,
+    "timed": 6
+   }
+  },
+  {
+   "id": "newells",
+   "name": "Newell's Old Boys",
+   "name_ar": "نيولز أولد بويز",
+   "league": "Argentine Primera División",
+   "country": "ARG",
+   "timezone": "America/Argentina/Buenos_Aires",
+   "city": "Rosario",
+   "stadium": "Marcelo Bielsa",
+   "european_competition": null,
+   "colors": [
+    "#D2001F",
+    "#000000",
+    "#D2001F"
+   ],
+   "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#000000 33.3% 66.7%,#D2001F 66.7% 100.0%)",
+   "official_site": "https://newellsoldboys.com.ar",
+   "official_tickets": "https://newellsoldboys.com.ar",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/newells.html",
+    "en": "https://ticketwhistle.com/en/tickets/newells.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/newells.html",
+    "it": "https://ticketwhistle.com/it/biglietti/newells.html",
+    "fr": "https://ticketwhistle.com/fr/billets/newells.html",
+    "de": "https://ticketwhistle.com/de/tickets/newells.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/newells.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "union",
+   "name": "Unión",
+   "name_ar": "أونيون سانتا في",
+   "league": "Argentine Primera División",
+   "country": "ARG",
+   "timezone": "America/Argentina/Buenos_Aires",
+   "city": "Santa Fe",
+   "stadium": "15 de Abril",
+   "european_competition": null,
+   "colors": [
+    "#D2001F",
+    "#FFFFFF",
+    "#D2001F"
+   ],
+   "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#D2001F 66.7% 100.0%)",
+   "official_site": "https://clubaunion.com.ar",
+   "official_tickets": "https://clubaunion.com.ar",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/union.html",
+    "en": "https://ticketwhistle.com/en/tickets/union.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/union.html",
+    "it": "https://ticketwhistle.com/it/biglietti/union.html",
+    "fr": "https://ticketwhistle.com/fr/billets/union.html",
+    "de": "https://ticketwhistle.com/de/tickets/union.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/union.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "atletico-tucuman",
+   "name": "Atlético Tucumán",
+   "name_ar": "أتلتيكو توكومان",
+   "league": "Argentine Primera División",
+   "country": "ARG",
+   "timezone": "America/Argentina/Buenos_Aires",
+   "city": "San Miguel de Tucumán",
+   "stadium": "Monumental José Fierro",
+   "european_competition": null,
+   "colors": [
+    "#6CB4E4",
+    "#FFFFFF",
+    "#6CB4E4"
+   ],
+   "flag_css": "linear-gradient(90deg,#6CB4E4 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#6CB4E4 66.7% 100.0%)",
+   "official_site": "https://www.clubatleticotucuman.com.ar",
+   "official_tickets": "https://www.clubatleticotucuman.com.ar",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/atletico-tucuman.html",
+    "en": "https://ticketwhistle.com/en/tickets/atletico-tucuman.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/atletico-tucuman.html",
+    "it": "https://ticketwhistle.com/it/biglietti/atletico-tucuman.html",
+    "fr": "https://ticketwhistle.com/fr/billets/atletico-tucuman.html",
+    "de": "https://ticketwhistle.com/de/tickets/atletico-tucuman.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/atletico-tucuman.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "central-cordoba",
+   "name": "Central Córdoba",
+   "name_ar": "سنترال كوردوبا",
+   "league": "Argentine Primera División",
+   "country": "ARG",
+   "timezone": "America/Argentina/Buenos_Aires",
+   "city": "Santiago del Estero",
+   "stadium": "Madre de Ciudades",
+   "european_competition": null,
+   "colors": [
+    "#000000",
+    "#FFFFFF",
+    "#000000"
+   ],
+   "flag_css": "linear-gradient(90deg,#000000 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#000000 66.7% 100.0%)",
+   "official_site": "https://cacentralcordoba.com",
+   "official_tickets": "https://cacentralcordoba.com",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/central-cordoba.html",
+    "en": "https://ticketwhistle.com/en/tickets/central-cordoba.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/central-cordoba.html",
+    "it": "https://ticketwhistle.com/it/biglietti/central-cordoba.html",
+    "fr": "https://ticketwhistle.com/fr/billets/central-cordoba.html",
+    "de": "https://ticketwhistle.com/de/tickets/central-cordoba.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/central-cordoba.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "ind-rivadavia",
+   "name": "Independiente Rivadavia",
+   "name_ar": "إنديبندينتي ريفادافيا",
+   "league": "Argentine Primera División",
+   "country": "ARG",
+   "timezone": "America/Argentina/Buenos_Aires",
+   "city": "Mendoza",
+   "stadium": "Bautista Gargantini",
+   "european_competition": null,
+   "colors": [
+    "#0A2A6B",
+    "#FFFFFF",
+    "#0A2A6B"
+   ],
+   "flag_css": "linear-gradient(90deg,#0A2A6B 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#0A2A6B 66.7% 100.0%)",
+   "official_site": "https://csir.com.ar",
+   "official_tickets": "https://csir.com.ar",
+   "route": "direct",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/ind-rivadavia.html",
+    "en": "https://ticketwhistle.com/en/tickets/ind-rivadavia.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/ind-rivadavia.html",
+    "it": "https://ticketwhistle.com/it/biglietti/ind-rivadavia.html",
+    "fr": "https://ticketwhistle.com/fr/billets/ind-rivadavia.html",
+    "de": "https://ticketwhistle.com/de/tickets/ind-rivadavia.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/ind-rivadavia.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 4,
+    "since": "2026-09",
+    "phases": {
+     "on_sale": 2,
+     "general_sale": 1,
+     "member_sale": 1
+    },
+    "mostly": "general"
+   }
+  },
+  {
+   "id": "gimnasia-mza",
+   "name": "Gimnasia y Esgrima de Mendoza",
+   "name_ar": "خيمناسيا مندوسا",
+   "league": "Argentine Primera División",
+   "country": "ARG",
+   "timezone": "America/Argentina/Buenos_Aires",
+   "city": "Mendoza",
+   "stadium": "Víctor Antonio Legrotaglie",
+   "european_competition": null,
+   "colors": [
+    "#FFFFFF",
+    "#000000",
+    "#FFFFFF"
+   ],
+   "flag_css": "linear-gradient(90deg,#FFFFFF 0.0% 33.3%,#000000 33.3% 66.7%,#FFFFFF 66.7% 100.0%)",
+   "official_site": "https://gimnasiayesgrimamza.com.ar",
+   "official_tickets": "https://gimnasiayesgrimamza.com.ar",
+   "route": "direct",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/gimnasia-mza.html",
+    "en": "https://ticketwhistle.com/en/tickets/gimnasia-mza.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/gimnasia-mza.html",
+    "it": "https://ticketwhistle.com/it/biglietti/gimnasia-mza.html",
+    "fr": "https://ticketwhistle.com/fr/billets/gimnasia-mza.html",
+    "de": "https://ticketwhistle.com/de/tickets/gimnasia-mza.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/gimnasia-mza.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "aldosivi",
+   "name": "Aldosivi",
+   "name_ar": "ألدوسيفي",
+   "league": "Argentine Primera División",
+   "country": "ARG",
+   "timezone": "America/Argentina/Buenos_Aires",
+   "city": "Mar del Plata",
+   "stadium": "José María Minella",
+   "european_competition": null,
+   "colors": [
+    "#00843D",
+    "#FFD100",
+    "#00843D"
+   ],
+   "flag_css": "linear-gradient(90deg,#00843D 0.0% 33.3%,#FFD100 33.3% 66.7%,#00843D 66.7% 100.0%)",
+   "official_site": "https://aldosivi.com",
+   "official_tickets": "https://aldosivi.com",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/aldosivi.html",
+    "en": "https://ticketwhistle.com/en/tickets/aldosivi.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/aldosivi.html",
+    "it": "https://ticketwhistle.com/it/biglietti/aldosivi.html",
+    "fr": "https://ticketwhistle.com/fr/billets/aldosivi.html",
+    "de": "https://ticketwhistle.com/de/tickets/aldosivi.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/aldosivi.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "sarmiento",
+   "name": "Sarmiento",
+   "name_ar": "سارمينتو",
+   "league": "Argentine Primera División",
+   "country": "ARG",
+   "timezone": "America/Argentina/Buenos_Aires",
+   "city": "Junín",
+   "stadium": "Eva Perón",
+   "european_competition": null,
+   "colors": [
+    "#00843D",
+    "#FFFFFF",
+    "#00843D"
+   ],
+   "flag_css": "linear-gradient(90deg,#00843D 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#00843D 66.7% 100.0%)",
+   "official_site": "https://clubatleticosarmiento.com",
+   "official_tickets": "https://clubatleticosarmiento.com",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/sarmiento.html",
+    "en": "https://ticketwhistle.com/en/tickets/sarmiento.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/sarmiento.html",
+    "it": "https://ticketwhistle.com/it/biglietti/sarmiento.html",
+    "fr": "https://ticketwhistle.com/fr/billets/sarmiento.html",
+    "de": "https://ticketwhistle.com/de/tickets/sarmiento.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/sarmiento.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "america",
+   "name": "América",
+   "name_ar": "أمريكا",
+   "league": "Liga MX",
+   "country": "MEX",
+   "timezone": "America/Mexico_City",
+   "city": "Mexico City",
+   "stadium": "Estadio Banorte",
+   "european_competition": null,
+   "colors": [
+    "#FFE600",
+    "#0A2A6B",
+    "#FFE600"
+   ],
+   "flag_css": "linear-gradient(90deg,#FFE600 0.0% 33.3%,#0A2A6B 33.3% 66.7%,#FFE600 66.7% 100.0%)",
+   "official_site": "https://www.clubamerica.com.mx",
+   "official_tickets": "https://www.clubamerica.com.mx",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/america.html",
+    "en": "https://ticketwhistle.com/en/tickets/america.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/america.html",
+    "it": "https://ticketwhistle.com/it/biglietti/america.html",
+    "fr": "https://ticketwhistle.com/fr/billets/america.html",
+    "de": "https://ticketwhistle.com/de/tickets/america.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/america.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "chivas",
+   "name": "Guadalajara",
+   "name_ar": "غوادالاخارا",
+   "league": "Liga MX",
+   "country": "MEX",
+   "timezone": "America/Mexico_City",
+   "city": "Zapopan",
+   "stadium": "Estadio Akron",
+   "european_competition": null,
+   "colors": [
+    "#C8102E",
+    "#FFFFFF",
+    "#0A2A6B"
+   ],
+   "flag_css": "linear-gradient(90deg,#C8102E 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#C8102E 66.7% 100.0%)",
+   "official_site": "https://www.chivasdecorazon.com.mx",
+   "official_tickets": "https://www.chivasdecorazon.com.mx",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/chivas.html",
+    "en": "https://ticketwhistle.com/en/tickets/chivas.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/chivas.html",
+    "it": "https://ticketwhistle.com/it/biglietti/chivas.html",
+    "fr": "https://ticketwhistle.com/fr/billets/chivas.html",
+    "de": "https://ticketwhistle.com/de/tickets/chivas.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/chivas.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "cruz-azul",
+   "name": "Cruz Azul",
+   "name_ar": "كروز أزول",
+   "league": "Liga MX",
+   "country": "MEX",
+   "timezone": "America/Mexico_City",
+   "city": "Mexico City",
+   "stadium": null,
+   "european_competition": null,
+   "colors": [
+    "#0A3B8C",
+    "#FFFFFF",
+    "#0A3B8C"
+   ],
+   "flag_css": "linear-gradient(90deg,#0A3B8C 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#0A3B8C 66.7% 100.0%)",
+   "official_site": "https://www.cruzazulfc.com.mx",
+   "official_tickets": "https://www.cruzazulfc.com.mx",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/cruz-azul.html",
+    "en": "https://ticketwhistle.com/en/tickets/cruz-azul.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/cruz-azul.html",
+    "it": "https://ticketwhistle.com/it/biglietti/cruz-azul.html",
+    "fr": "https://ticketwhistle.com/fr/billets/cruz-azul.html",
+    "de": "https://ticketwhistle.com/de/tickets/cruz-azul.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/cruz-azul.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "pumas",
+   "name": "Pumas UNAM",
+   "name_ar": "بوماس",
+   "league": "Liga MX",
+   "country": "MEX",
+   "timezone": "America/Mexico_City",
+   "city": "Mexico City",
+   "stadium": "Estadio Olímpico Universitario",
+   "european_competition": null,
+   "colors": [
+    "#0A2240",
+    "#C5A253",
+    "#0A2240"
+   ],
+   "flag_css": "linear-gradient(90deg,#0A2240 0.0% 33.3%,#C5A253 33.3% 66.7%,#0A2240 66.7% 100.0%)",
+   "official_site": "https://pumas.mx",
+   "official_tickets": "https://pumas.mx",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/pumas.html",
+    "en": "https://ticketwhistle.com/en/tickets/pumas.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/pumas.html",
+    "it": "https://ticketwhistle.com/it/biglietti/pumas.html",
+    "fr": "https://ticketwhistle.com/fr/billets/pumas.html",
+    "de": "https://ticketwhistle.com/de/tickets/pumas.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/pumas.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "tigres",
+   "name": "Tigres UANL",
+   "name_ar": "تيغريس",
+   "league": "Liga MX",
+   "country": "MEX",
+   "timezone": "America/Mexico_City",
+   "city": "San Nicolás de los Garza",
+   "stadium": "Estadio Universitario",
+   "european_competition": null,
+   "colors": [
+    "#FDB813",
+    "#0A3B8C",
+    "#FDB813"
+   ],
+   "flag_css": "linear-gradient(90deg,#FDB813 0.0% 33.3%,#0A3B8C 33.3% 66.7%,#FDB813 66.7% 100.0%)",
+   "official_site": "https://www.tigres.com.mx",
+   "official_tickets": "https://www.tigres.com.mx",
+   "route": "direct",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/tigres.html",
+    "en": "https://ticketwhistle.com/en/tickets/tigres.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/tigres.html",
+    "it": "https://ticketwhistle.com/it/biglietti/tigres.html",
+    "fr": "https://ticketwhistle.com/fr/billets/tigres.html",
+    "de": "https://ticketwhistle.com/de/tickets/tigres.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/tigres.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "monterrey",
+   "name": "Monterrey",
+   "name_ar": "مونتيري",
+   "league": "Liga MX",
+   "country": "MEX",
+   "timezone": "America/Mexico_City",
+   "city": "Guadalupe",
+   "stadium": "Estadio BBVA",
+   "european_competition": null,
+   "colors": [
+    "#0A2240",
+    "#FFFFFF",
+    "#0A2240"
+   ],
+   "flag_css": "linear-gradient(90deg,#0A2240 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#0A2240 66.7% 100.0%)",
+   "official_site": "https://www.rayados.com",
+   "official_tickets": "https://www.rayados.com",
+   "route": "direct",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/monterrey.html",
+    "en": "https://ticketwhistle.com/en/tickets/monterrey.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/monterrey.html",
+    "it": "https://ticketwhistle.com/it/biglietti/monterrey.html",
+    "fr": "https://ticketwhistle.com/fr/billets/monterrey.html",
+    "de": "https://ticketwhistle.com/de/tickets/monterrey.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/monterrey.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "toluca",
+   "name": "Toluca",
+   "name_ar": "تولوكا",
+   "league": "Liga MX",
+   "country": "MEX",
+   "timezone": "America/Mexico_City",
+   "city": "Toluca",
+   "stadium": "Estadio Nemesio Díez",
+   "european_competition": null,
+   "colors": [
+    "#D2001F",
+    "#FFFFFF",
+    "#D2001F"
+   ],
+   "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#D2001F 66.7% 100.0%)",
+   "official_site": "https://www.tolucafc.com",
+   "official_tickets": "https://www.tolucafc.com",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/toluca.html",
+    "en": "https://ticketwhistle.com/en/tickets/toluca.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/toluca.html",
+    "it": "https://ticketwhistle.com/it/biglietti/toluca.html",
+    "fr": "https://ticketwhistle.com/fr/billets/toluca.html",
+    "de": "https://ticketwhistle.com/de/tickets/toluca.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/toluca.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "santos-laguna",
+   "name": "Santos Laguna",
+   "name_ar": "سانتوس لاغونا",
+   "league": "Liga MX",
+   "country": "MEX",
+   "timezone": "America/Mexico_City",
+   "city": "Torreón",
+   "stadium": "Estadio Corona",
+   "european_competition": null,
+   "colors": [
+    "#00843D",
+    "#FFFFFF",
+    "#00843D"
+   ],
+   "flag_css": "linear-gradient(90deg,#00843D 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#00843D 66.7% 100.0%)",
+   "official_site": "https://www.clubsantos.mx",
+   "official_tickets": "https://www.clubsantos.mx",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/santos-laguna.html",
+    "en": "https://ticketwhistle.com/en/tickets/santos-laguna.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/santos-laguna.html",
+    "it": "https://ticketwhistle.com/it/biglietti/santos-laguna.html",
+    "fr": "https://ticketwhistle.com/fr/billets/santos-laguna.html",
+    "de": "https://ticketwhistle.com/de/tickets/santos-laguna.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/santos-laguna.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "pachuca",
+   "name": "Pachuca",
+   "name_ar": "باتشوكا",
+   "league": "Liga MX",
+   "country": "MEX",
+   "timezone": "America/Mexico_City",
+   "city": "Pachuca",
+   "stadium": "Estadio Hidalgo",
+   "european_competition": null,
+   "colors": [
+    "#0A2A6B",
+    "#FFFFFF",
+    "#0A2A6B"
+   ],
+   "flag_css": "linear-gradient(90deg,#0A2A6B 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#0A2A6B 66.7% 100.0%)",
+   "official_site": "https://www.tuzos.com.mx",
+   "official_tickets": "https://www.tuzos.com.mx",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/pachuca.html",
+    "en": "https://ticketwhistle.com/en/tickets/pachuca.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/pachuca.html",
+    "it": "https://ticketwhistle.com/it/biglietti/pachuca.html",
+    "fr": "https://ticketwhistle.com/fr/billets/pachuca.html",
+    "de": "https://ticketwhistle.com/de/tickets/pachuca.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/pachuca.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "leon",
+   "name": "León",
+   "name_ar": "ليون",
+   "league": "Liga MX",
+   "country": "MEX",
+   "timezone": "America/Mexico_City",
+   "city": "León",
+   "stadium": "Estadio León",
+   "european_competition": null,
+   "colors": [
+    "#00843D",
+    "#FFFFFF",
+    "#00843D"
+   ],
+   "flag_css": "linear-gradient(90deg,#00843D 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#00843D 66.7% 100.0%)",
+   "official_site": "https://www.clubleon.mx",
+   "official_tickets": "https://www.clubleon.mx",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/leon.html",
+    "en": "https://ticketwhistle.com/en/tickets/leon.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/leon.html",
+    "it": "https://ticketwhistle.com/it/biglietti/leon.html",
+    "fr": "https://ticketwhistle.com/fr/billets/leon.html",
+    "de": "https://ticketwhistle.com/de/tickets/leon.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/leon.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "atlas",
+   "name": "Atlas",
+   "name_ar": "أتلاس",
+   "league": "Liga MX",
+   "country": "MEX",
+   "timezone": "America/Mexico_City",
+   "city": "Guadalajara",
+   "stadium": "Estadio Jalisco",
+   "european_competition": null,
+   "colors": [
+    "#D2001F",
+    "#000000",
+    "#D2001F"
+   ],
+   "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#000000 33.3% 66.7%,#D2001F 66.7% 100.0%)",
+   "official_site": "https://atlasfc.com.mx",
+   "official_tickets": "https://atlasfc.com.mx",
+   "route": "direct",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/atlas.html",
+    "en": "https://ticketwhistle.com/en/tickets/atlas.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/atlas.html",
+    "it": "https://ticketwhistle.com/it/biglietti/atlas.html",
+    "fr": "https://ticketwhistle.com/fr/billets/atlas.html",
+    "de": "https://ticketwhistle.com/de/tickets/atlas.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/atlas.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "necaxa",
+   "name": "Necaxa",
+   "name_ar": "نيكاكسا",
+   "league": "Liga MX",
+   "country": "MEX",
+   "timezone": "America/Mexico_City",
+   "city": "Aguascalientes",
+   "stadium": "Estadio Victoria",
+   "european_competition": null,
+   "colors": [
+    "#D2001F",
+    "#FFFFFF",
+    "#D2001F"
+   ],
+   "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#D2001F 66.7% 100.0%)",
+   "official_site": "https://clubnecaxa.mx",
+   "official_tickets": "https://clubnecaxa.mx",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/necaxa.html",
+    "en": "https://ticketwhistle.com/en/tickets/necaxa.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/necaxa.html",
+    "it": "https://ticketwhistle.com/it/biglietti/necaxa.html",
+    "fr": "https://ticketwhistle.com/fr/billets/necaxa.html",
+    "de": "https://ticketwhistle.com/de/tickets/necaxa.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/necaxa.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "puebla",
+   "name": "Puebla",
+   "name_ar": "بويبلا",
+   "league": "Liga MX",
+   "country": "MEX",
+   "timezone": "America/Mexico_City",
+   "city": "Puebla",
+   "stadium": "Estadio Cuauhtémoc",
+   "european_competition": null,
+   "colors": [
+    "#0A2A6B",
+    "#FFFFFF",
+    "#0A2A6B"
+   ],
+   "flag_css": "linear-gradient(90deg,#0A2A6B 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#0A2A6B 66.7% 100.0%)",
+   "official_site": "https://www.clubpuebla.com",
+   "official_tickets": "https://www.clubpuebla.com",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/puebla.html",
+    "en": "https://ticketwhistle.com/en/tickets/puebla.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/puebla.html",
+    "it": "https://ticketwhistle.com/it/biglietti/puebla.html",
+    "fr": "https://ticketwhistle.com/fr/billets/puebla.html",
+    "de": "https://ticketwhistle.com/de/tickets/puebla.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/puebla.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "queretaro",
+   "name": "Querétaro",
+   "name_ar": "كيريتارو",
+   "league": "Liga MX",
+   "country": "MEX",
+   "timezone": "America/Mexico_City",
+   "city": "Querétaro",
+   "stadium": "Estadio Corregidora",
+   "european_competition": null,
+   "colors": [
+    "#0A2A6B",
+    "#000000",
+    "#0A2A6B"
+   ],
+   "flag_css": "linear-gradient(90deg,#0A2A6B 0.0% 33.3%,#000000 33.3% 66.7%,#0A2A6B 66.7% 100.0%)",
+   "official_site": "https://www.clubqueretaro.com",
+   "official_tickets": "https://www.clubqueretaro.com",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/queretaro.html",
+    "en": "https://ticketwhistle.com/en/tickets/queretaro.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/queretaro.html",
+    "it": "https://ticketwhistle.com/it/biglietti/queretaro.html",
+    "fr": "https://ticketwhistle.com/fr/billets/queretaro.html",
+    "de": "https://ticketwhistle.com/de/tickets/queretaro.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/queretaro.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "tijuana",
+   "name": "Tijuana",
+   "name_ar": "تيخوانا",
+   "league": "Liga MX",
+   "country": "MEX",
+   "timezone": "America/Tijuana",
+   "city": "Tijuana",
+   "stadium": "Estadio Caliente",
+   "european_competition": null,
+   "colors": [
+    "#D2001F",
+    "#000000",
+    "#D2001F"
+   ],
+   "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#000000 33.3% 66.7%,#D2001F 66.7% 100.0%)",
+   "official_site": "https://xolos.com.mx",
+   "official_tickets": "https://xolos.com.mx",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/tijuana.html",
+    "en": "https://ticketwhistle.com/en/tickets/tijuana.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/tijuana.html",
+    "it": "https://ticketwhistle.com/it/biglietti/tijuana.html",
+    "fr": "https://ticketwhistle.com/fr/billets/tijuana.html",
+    "de": "https://ticketwhistle.com/de/tickets/tijuana.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/tijuana.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "juarez",
+   "name": "FC Juárez",
+   "name_ar": "خواريز",
+   "league": "Liga MX",
+   "country": "MEX",
+   "timezone": "America/Ciudad_Juarez",
+   "city": "Ciudad Juárez",
+   "stadium": "Estadio Olímpico Benito Juárez",
+   "european_competition": null,
+   "colors": [
+    "#00843D",
+    "#D2001F",
+    "#00843D"
+   ],
+   "flag_css": "linear-gradient(90deg,#00843D 0.0% 33.3%,#D2001F 33.3% 66.7%,#00843D 66.7% 100.0%)",
+   "official_site": "https://fcjuarez.com",
+   "official_tickets": "https://fcjuarez.com",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/juarez.html",
+    "en": "https://ticketwhistle.com/en/tickets/juarez.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/juarez.html",
+    "it": "https://ticketwhistle.com/it/biglietti/juarez.html",
+    "fr": "https://ticketwhistle.com/fr/billets/juarez.html",
+    "de": "https://ticketwhistle.com/de/tickets/juarez.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/juarez.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "san-luis",
+   "name": "Atlético San Luis",
+   "name_ar": "أتلتيكو سان لويس",
+   "league": "Liga MX",
+   "country": "MEX",
+   "timezone": "America/Mexico_City",
+   "city": "San Luis Potosí",
+   "stadium": "Estadio Alfonso Lastras",
+   "european_competition": null,
+   "colors": [
+    "#D2001F",
+    "#0A2A6B",
+    "#D2001F"
+   ],
+   "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#0A2A6B 33.3% 66.7%,#D2001F 66.7% 100.0%)",
+   "official_site": "https://www.atleticodesanluis.mx",
+   "official_tickets": "https://www.atleticodesanluis.mx",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/san-luis.html",
+    "en": "https://ticketwhistle.com/en/tickets/san-luis.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/san-luis.html",
+    "it": "https://ticketwhistle.com/it/biglietti/san-luis.html",
+    "fr": "https://ticketwhistle.com/fr/billets/san-luis.html",
+    "de": "https://ticketwhistle.com/de/tickets/san-luis.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/san-luis.html"
+   },
+   "official_alternatives": [],
+   "sale_patterns": {
+    "sales": 0
+   }
+  },
+  {
+   "id": "atlante",
+   "name": "Atlante",
+   "name_ar": "أتلانتي",
+   "league": "Liga MX",
+   "country": "MEX",
+   "timezone": "America/Mexico_City",
+   "city": "Mexico City",
+   "stadium": "Estadio Ciudad de los Deportes",
+   "european_competition": null,
+   "colors": [
+    "#0A2A6B",
+    "#D2001F",
+    "#0A2A6B"
+   ],
+   "flag_css": "linear-gradient(90deg,#0A2A6B 0.0% 33.3%,#D2001F 33.3% 66.7%,#0A2A6B 66.7% 100.0%)",
+   "official_site": "https://atlantefc.com",
+   "official_tickets": "https://atlantefc.com",
+   "route": "headline",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas/atlante.html",
+    "en": "https://ticketwhistle.com/en/tickets/atlante.html",
+    "ar": "https://ticketwhistle.com/ar/tickets/atlante.html",
+    "it": "https://ticketwhistle.com/it/biglietti/atlante.html",
+    "fr": "https://ticketwhistle.com/fr/billets/atlante.html",
+    "de": "https://ticketwhistle.com/de/tickets/atlante.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos/atlante.html"
    },
    "official_alternatives": [],
    "sale_patterns": {

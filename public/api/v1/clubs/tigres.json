@@ -1,0 +1,42 @@
+{
+ "publisher": "TicketWhistle",
+ "site": "https://ticketwhistle.com",
+ "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
+ "generated_at": "2026-11-28T14:11:42.068180+00:00",
+ "last_scan": "2026-11-28T13:50:56.324232+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "club": {
+  "id": "tigres",
+  "name": "Tigres UANL",
+  "name_ar": "تيغريس",
+  "league": "Liga MX",
+  "country": "MEX",
+  "timezone": "America/Mexico_City",
+  "city": "San Nicolás de los Garza",
+  "stadium": "Estadio Universitario",
+  "european_competition": null,
+  "colors": [
+   "#FDB813",
+   "#0A3B8C",
+   "#FDB813"
+  ],
+  "flag_css": "linear-gradient(90deg,#FDB813 0.0% 33.3%,#0A3B8C 33.3% 66.7%,#FDB813 66.7% 100.0%)",
+  "official_site": "https://www.tigres.com.mx",
+  "official_tickets": "https://www.tigres.com.mx",
+  "route": "direct",
+  "pages": {
+   "es": "https://ticketwhistle.com/es/entradas/tigres.html",
+   "en": "https://ticketwhistle.com/en/tickets/tigres.html",
+   "ar": "https://ticketwhistle.com/ar/tickets/tigres.html",
+   "it": "https://ticketwhistle.com/it/biglietti/tigres.html",
+   "fr": "https://ticketwhistle.com/fr/billets/tigres.html",
+   "de": "https://ticketwhistle.com/de/tickets/tigres.html",
+   "pt": "https://ticketwhistle.com/pt/ingressos/tigres.html"
+  },
+  "official_alternatives": [],
+  "sale_patterns": {
+   "sales": 0
+  }
+ },
+ "windows": []
+}

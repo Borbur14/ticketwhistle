@@ -1,0 +1,75 @@
+{
+ "publisher": "TicketWhistle",
+ "site": "https://ticketwhistle.com",
+ "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
+ "generated_at": "2026-11-28T14:11:42.068180+00:00",
+ "last_scan": "2026-11-28T13:50:56.324232+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "club": {
+  "id": "monterrey",
+  "name": "Monterrey",
+  "name_ar": "مونتيري",
+  "league": "Liga MX",
+  "country": "MEX",
+  "timezone": "America/Mexico_City",
+  "city": "Guadalupe",
+  "stadium": "Estadio BBVA",
+  "european_competition": null,
+  "colors": [
+   "#0A2240",
+   "#FFFFFF",
+   "#0A2240"
+  ],
+  "flag_css": "linear-gradient(90deg,#0A2240 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#0A2240 66.7% 100.0%)",
+  "official_site": "https://www.rayados.com",
+  "official_tickets": "https://www.rayados.com",
+  "route": "direct",
+  "pages": {
+   "es": "https://ticketwhistle.com/es/entradas/monterrey.html",
+   "en": "https://ticketwhistle.com/en/tickets/monterrey.html",
+   "ar": "https://ticketwhistle.com/ar/tickets/monterrey.html",
+   "it": "https://ticketwhistle.com/it/biglietti/monterrey.html",
+   "fr": "https://ticketwhistle.com/fr/billets/monterrey.html",
+   "de": "https://ticketwhistle.com/de/tickets/monterrey.html",
+   "pt": "https://ticketwhistle.com/pt/ingressos/monterrey.html"
+  },
+  "official_alternatives": [],
+  "sale_patterns": {
+   "sales": 0
+  }
+ },
+ "windows": [
+  {
+   "id": "514fcbf4de45501b",
+   "club_id": "monterrey",
+   "club": "Monterrey",
+   "title": "¡compra tus boletos para el partido de rayados de cuartos de final en venta libre!",
+   "phase": "general_sale",
+   "phase_label_en": "General sale",
+   "opens_at": null,
+   "announced_at": "2026-11-24T13:57:00+00:00",
+   "has_time": false,
+   "timezone": "America/Mexico_City",
+   "league": "Liga MX",
+   "competition": null,
+   "status": "on_sale_or_announced",
+   "source_url": "https://www.rayados.com",
+   "source_kind": "headline",
+   "two_sources": false,
+   "first_seen": "2026-11-28T13:50:56.324232+00:00",
+   "last_checked": "2026-11-28T13:50:56.324232+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/monterrey.html",
+   "official_tickets": "https://www.rayados.com",
+   "slug": "monterrey-compra-tus-boletos-partido-rayados-cuartos-final-514fcbf4",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/monterrey-compra-tus-boletos-partido-rayados-cuartos-final-514fcbf4.html",
+    "en": "https://ticketwhistle.com/en/sales/monterrey-compra-tus-boletos-partido-rayados-cuartos-final-514fcbf4.html",
+    "ar": "https://ticketwhistle.com/ar/sales/monterrey-compra-tus-boletos-partido-rayados-cuartos-final-514fcbf4.html",
+    "it": "https://ticketwhistle.com/it/vendite/monterrey-compra-tus-boletos-partido-rayados-cuartos-final-514fcbf4.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/monterrey-compra-tus-boletos-partido-rayados-cuartos-final-514fcbf4.html",
+    "de": "https://ticketwhistle.com/de/verkauf/monterrey-compra-tus-boletos-partido-rayados-cuartos-final-514fcbf4.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/monterrey-compra-tus-boletos-partido-rayados-cuartos-final-514fcbf4.html"
+   }
+  }
+ ]
+}

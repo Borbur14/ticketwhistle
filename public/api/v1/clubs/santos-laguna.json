@@ -1,0 +1,42 @@
+{
+ "publisher": "TicketWhistle",
+ "site": "https://ticketwhistle.com",
+ "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
+ "generated_at": "2026-11-28T14:11:42.068180+00:00",
+ "last_scan": "2026-11-28T13:50:56.324232+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "club": {
+  "id": "santos-laguna",
+  "name": "Santos Laguna",
+  "name_ar": "سانتوس لاغونا",
+  "league": "Liga MX",
+  "country": "MEX",
+  "timezone": "America/Mexico_City",
+  "city": "Torreón",
+  "stadium": "Estadio Corona",
+  "european_competition": null,
+  "colors": [
+   "#00843D",
+   "#FFFFFF",
+   "#00843D"
+  ],
+  "flag_css": "linear-gradient(90deg,#00843D 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#00843D 66.7% 100.0%)",
+  "official_site": "https://www.clubsantos.mx",
+  "official_tickets": "https://www.clubsantos.mx",
+  "route": "headline",
+  "pages": {
+   "es": "https://ticketwhistle.com/es/entradas/santos-laguna.html",
+   "en": "https://ticketwhistle.com/en/tickets/santos-laguna.html",
+   "ar": "https://ticketwhistle.com/ar/tickets/santos-laguna.html",
+   "it": "https://ticketwhistle.com/it/biglietti/santos-laguna.html",
+   "fr": "https://ticketwhistle.com/fr/billets/santos-laguna.html",
+   "de": "https://ticketwhistle.com/de/tickets/santos-laguna.html",
+   "pt": "https://ticketwhistle.com/pt/ingressos/santos-laguna.html"
+  },
+  "official_alternatives": [],
+  "sale_patterns": {
+   "sales": 0
+  }
+ },
+ "windows": []
+}

@@ -1,0 +1,42 @@
+{
+ "publisher": "TicketWhistle",
+ "site": "https://ticketwhistle.com",
+ "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
+ "generated_at": "2026-11-28T14:11:42.068180+00:00",
+ "last_scan": "2026-11-28T13:50:56.324232+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "club": {
+  "id": "lanus",
+  "name": "Lanús",
+  "name_ar": "لانوس",
+  "league": "Argentine Primera División",
+  "country": "ARG",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "city": "Lanús",
+  "stadium": "Ciudad de Lanús",
+  "european_competition": null,
+  "colors": [
+   "#7B1E2E",
+   "#FFFFFF",
+   "#7B1E2E"
+  ],
+  "flag_css": "linear-gradient(90deg,#7B1E2E 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#7B1E2E 66.7% 100.0%)",
+  "official_site": "https://clublanus.com",
+  "official_tickets": "https://clublanus.com",
+  "route": "direct",
+  "pages": {
+   "es": "https://ticketwhistle.com/es/entradas/lanus.html",
+   "en": "https://ticketwhistle.com/en/tickets/lanus.html",
+   "ar": "https://ticketwhistle.com/ar/tickets/lanus.html",
+   "it": "https://ticketwhistle.com/it/biglietti/lanus.html",
+   "fr": "https://ticketwhistle.com/fr/billets/lanus.html",
+   "de": "https://ticketwhistle.com/de/tickets/lanus.html",
+   "pt": "https://ticketwhistle.com/pt/ingressos/lanus.html"
+  },
+  "official_alternatives": [],
+  "sale_patterns": {
+   "sales": 0
+  }
+ },
+ "windows": []
+}

@@ -1,0 +1,75 @@
+{
+ "publisher": "TicketWhistle",
+ "site": "https://ticketwhistle.com",
+ "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
+ "generated_at": "2026-11-28T14:11:42.068180+00:00",
+ "last_scan": "2026-11-28T13:50:56.324232+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "club": {
+  "id": "river",
+  "name": "River Plate",
+  "name_ar": "ريفر بليت",
+  "league": "Argentine Primera División",
+  "country": "ARG",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "city": "Buenos Aires",
+  "stadium": "Estadio Monumental",
+  "european_competition": null,
+  "colors": [
+   "#FFFFFF",
+   "#E30613",
+   "#FFFFFF"
+  ],
+  "flag_css": "linear-gradient(90deg,#FFFFFF 0.0% 33.3%,#E30613 33.3% 66.7%,#FFFFFF 66.7% 100.0%)",
+  "official_site": "https://www.riverplate.com",
+  "official_tickets": "https://www.riverplate.com",
+  "route": "headline",
+  "pages": {
+   "es": "https://ticketwhistle.com/es/entradas/river.html",
+   "en": "https://ticketwhistle.com/en/tickets/river.html",
+   "ar": "https://ticketwhistle.com/ar/tickets/river.html",
+   "it": "https://ticketwhistle.com/it/biglietti/river.html",
+   "fr": "https://ticketwhistle.com/fr/billets/river.html",
+   "de": "https://ticketwhistle.com/de/tickets/river.html",
+   "pt": "https://ticketwhistle.com/pt/ingressos/river.html"
+  },
+  "official_alternatives": [],
+  "sale_patterns": {
+   "sales": 0
+  }
+ },
+ "windows": [
+  {
+   "id": "c0f00ba386123990",
+   "club_id": "river",
+   "club": "River Plate",
+   "title": "Ticket Sale - River vs. Lanús (Clausura 2026)",
+   "phase": "on_sale",
+   "phase_label_en": "On sale",
+   "opens_at": null,
+   "announced_at": "2026-11-12T23:20:02+00:00",
+   "has_time": false,
+   "timezone": "America/Argentina/Buenos_Aires",
+   "league": "Argentine Primera División",
+   "competition": null,
+   "status": "on_sale_or_announced",
+   "source_url": "https://www.riverplate.com",
+   "source_kind": "headline",
+   "two_sources": false,
+   "first_seen": "2026-11-28T13:50:56.324232+00:00",
+   "last_checked": "2026-11-28T13:50:56.324232+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/river.html",
+   "official_tickets": "https://www.riverplate.com",
+   "slug": "river-ticket-sale-lanus-clausura-2026-c0f00ba3",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/river-ticket-sale-lanus-clausura-2026-c0f00ba3.html",
+    "en": "https://ticketwhistle.com/en/sales/river-ticket-sale-lanus-clausura-2026-c0f00ba3.html",
+    "ar": "https://ticketwhistle.com/ar/sales/river-ticket-sale-lanus-clausura-2026-c0f00ba3.html",
+    "it": "https://ticketwhistle.com/it/vendite/river-ticket-sale-lanus-clausura-2026-c0f00ba3.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/river-ticket-sale-lanus-clausura-2026-c0f00ba3.html",
+    "de": "https://ticketwhistle.com/de/verkauf/river-ticket-sale-lanus-clausura-2026-c0f00ba3.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/river-ticket-sale-lanus-clausura-2026-c0f00ba3.html"
+   }
+  }
+ ]
+}

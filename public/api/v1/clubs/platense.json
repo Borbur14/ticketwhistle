@@ -1,0 +1,111 @@
+{
+ "publisher": "TicketWhistle",
+ "site": "https://ticketwhistle.com",
+ "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
+ "generated_at": "2026-11-28T14:11:42.068180+00:00",
+ "last_scan": "2026-11-28T13:50:56.324232+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "club": {
+  "id": "platense",
+  "name": "Platense",
+  "name_ar": "بلاتينسي",
+  "league": "Argentine Primera División",
+  "country": "ARG",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "city": "Vicente López",
+  "stadium": "Ciudad de Vicente López",
+  "european_competition": null,
+  "colors": [
+   "#FFFFFF",
+   "#5C3A1E",
+   "#FFFFFF"
+  ],
+  "flag_css": "linear-gradient(90deg,#FFFFFF 0.0% 33.3%,#5C3A1E 33.3% 66.7%,#FFFFFF 66.7% 100.0%)",
+  "official_site": "https://cap.org.ar",
+  "official_tickets": "https://cap.org.ar",
+  "route": "direct",
+  "pages": {
+   "es": "https://ticketwhistle.com/es/entradas/platense.html",
+   "en": "https://ticketwhistle.com/en/tickets/platense.html",
+   "ar": "https://ticketwhistle.com/ar/tickets/platense.html",
+   "it": "https://ticketwhistle.com/it/biglietti/platense.html",
+   "fr": "https://ticketwhistle.com/fr/billets/platense.html",
+   "de": "https://ticketwhistle.com/de/tickets/platense.html",
+   "pt": "https://ticketwhistle.com/pt/ingressos/platense.html"
+  },
+  "official_alternatives": [],
+  "sale_patterns": {
+   "sales": 1,
+   "since": "2026-09",
+   "phases": {
+    "on_sale": 1
+   }
+  }
+ },
+ "windows": [
+  {
+   "id": "0cb773b407fdb793",
+   "club_id": "platense",
+   "club": "Platense",
+   "title": "Copa Argentina: Venta de localidades vs. Boca Juniors",
+   "phase": "on_sale",
+   "phase_label_en": "On sale",
+   "opens_at": null,
+   "announced_at": "2026-11-27T18:16:08+00:00",
+   "has_time": false,
+   "timezone": "America/Argentina/Buenos_Aires",
+   "league": "Argentine Primera División",
+   "competition": null,
+   "status": "on_sale_or_announced",
+   "source_url": "https://cap.org.ar",
+   "source_kind": "headline",
+   "two_sources": false,
+   "first_seen": "2026-11-28T13:50:56.324232+00:00",
+   "last_checked": "2026-11-28T13:50:56.324232+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/platense.html",
+   "official_tickets": "https://cap.org.ar",
+   "slug": "platense-copa-argentina-venta-localidades-boca-juniors-0cb773b4",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/platense-copa-argentina-venta-localidades-boca-juniors-0cb773b4.html",
+    "en": "https://ticketwhistle.com/en/sales/platense-copa-argentina-venta-localidades-boca-juniors-0cb773b4.html",
+    "ar": "https://ticketwhistle.com/ar/sales/platense-copa-argentina-venta-localidades-boca-juniors-0cb773b4.html",
+    "it": "https://ticketwhistle.com/it/vendite/platense-copa-argentina-venta-localidades-boca-juniors-0cb773b4.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/platense-copa-argentina-venta-localidades-boca-juniors-0cb773b4.html",
+    "de": "https://ticketwhistle.com/de/verkauf/platense-copa-argentina-venta-localidades-boca-juniors-0cb773b4.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/platense-copa-argentina-venta-localidades-boca-juniors-0cb773b4.html"
+   }
+  },
+  {
+   "id": "967be4c8742a3c8b",
+   "club_id": "platense",
+   "club": "Platense",
+   "title": "CONMEBOL Libertadores: venta de entradas vs Fluminense (ida)",
+   "phase": "on_sale",
+   "phase_label_en": "On sale",
+   "opens_at": "2026-09-08T19:00:00-03:00",
+   "announced_at": null,
+   "has_time": true,
+   "timezone": "America/Argentina/Buenos_Aires",
+   "league": "Argentine Primera División",
+   "competition": null,
+   "status": "past",
+   "source_url": "https://cap.org.ar/2026/09/conmebol-libertadores-venta-de-entradas-vs-fluminense-ida/",
+   "source_kind": "article",
+   "two_sources": false,
+   "first_seen": "2026-11-28T13:50:56.324232+00:00",
+   "last_checked": "2026-11-28T13:50:56.324232+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/platense.html",
+   "official_tickets": "https://cap.org.ar",
+   "slug": "platense-conmebol-libertadores-venta-entradas-fluminense-ida-967be4c8",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/platense-conmebol-libertadores-venta-entradas-fluminense-ida-967be4c8.html",
+    "en": "https://ticketwhistle.com/en/sales/platense-conmebol-libertadores-venta-entradas-fluminense-ida-967be4c8.html",
+    "ar": "https://ticketwhistle.com/ar/sales/platense-conmebol-libertadores-venta-entradas-fluminense-ida-967be4c8.html",
+    "it": "https://ticketwhistle.com/it/vendite/platense-conmebol-libertadores-venta-entradas-fluminense-ida-967be4c8.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/platense-conmebol-libertadores-venta-entradas-fluminense-ida-967be4c8.html",
+    "de": "https://ticketwhistle.com/de/verkauf/platense-conmebol-libertadores-venta-entradas-fluminense-ida-967be4c8.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/platense-conmebol-libertadores-venta-entradas-fluminense-ida-967be4c8.html"
+   }
+  }
+ ]
+}

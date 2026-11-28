@@ -1,0 +1,42 @@
+{
+ "publisher": "TicketWhistle",
+ "site": "https://ticketwhistle.com",
+ "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
+ "generated_at": "2026-11-28T14:11:42.068180+00:00",
+ "last_scan": "2026-11-28T13:50:56.324232+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "club": {
+  "id": "huracan",
+  "name": "Huracán",
+  "name_ar": "هوراكان",
+  "league": "Argentine Primera División",
+  "country": "ARG",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "city": "Buenos Aires",
+  "stadium": "Tomás Adolfo Ducó",
+  "european_competition": null,
+  "colors": [
+   "#FFFFFF",
+   "#D2001F",
+   "#FFFFFF"
+  ],
+  "flag_css": "linear-gradient(90deg,#FFFFFF 0.0% 33.3%,#D2001F 33.3% 66.7%,#FFFFFF 66.7% 100.0%)",
+  "official_site": "https://www.clubahuracan.com.ar",
+  "official_tickets": "https://www.clubahuracan.com.ar",
+  "route": "headline",
+  "pages": {
+   "es": "https://ticketwhistle.com/es/entradas/huracan.html",
+   "en": "https://ticketwhistle.com/en/tickets/huracan.html",
+   "ar": "https://ticketwhistle.com/ar/tickets/huracan.html",
+   "it": "https://ticketwhistle.com/it/biglietti/huracan.html",
+   "fr": "https://ticketwhistle.com/fr/billets/huracan.html",
+   "de": "https://ticketwhistle.com/de/tickets/huracan.html",
+   "pt": "https://ticketwhistle.com/pt/ingressos/huracan.html"
+  },
+  "official_alternatives": [],
+  "sale_patterns": {
+   "sales": 0
+  }
+ },
+ "windows": []
+}
