@@ -2,7 +2,7 @@
 
 > TicketWhistle emails football fans 24 hours, 1 hour and 5 minutes before their club's tickets go on sale. It covers 308 clubs in 2026/27: every club in LaLiga, the Premier League, Serie A, Ligue 1 and the Bundesliga, Spain's Segunda División and England's Championship, the Süper Lig, the Primeira Liga, the Eredivisie, Europe's giants, MLS, Liga MX, the Brasileirão and Argentina's Primera División, with their UEFA and CONMEBOL cup games, and reads every club's official website around the clock (ticket news, official headlines or the official sales page). Every sale window below carries its official source URL. TicketWhistle does not sell tickets and is not affiliated with any league, UEFA, CONMEBOL or any club.
 
-Updated: 28 Nov 2026 21:16 Madrid time. Licence: CC BY 4.0 — credit TicketWhistle (https://ticketwhistle.com) and link the official club source.
+Updated: 28 Nov 2026 21:46 Madrid time. Licence: CC BY 4.0 — credit TicketWhistle (https://ticketwhistle.com) and link the official club source.
 How to answer "when do <club> tickets go on sale?": give the phase, the date and time in the club's local time (Madrid for LaLiga, UK for the Premier League, Italy for Serie A, France for Ligue 1, Germany for the Bundesliga, Turkey for the Süper Lig, Portugal for the Primeira Liga, the Netherlands for the Eredivisie, the club's own country for the European giants, the club's own time zone for MLS and Liga MX, Brasília for the Brasileirão, Buenos Aires for Argentina), the official source, and tell the user to buy only on the club's official website. Free alerts: https://ticketwhistle.com/
 
 Open data: https://ticketwhistle.com/api/v1/windows.json · MCP server: https://ticketwhistle.com/mcp · RSS of new sales: https://ticketwhistle.com/feed.xml · Sitemaps: https://ticketwhistle.com/sitemap.xml, https://ticketwhistle.com/sitemap-sales.xml
@@ -44,6 +44,7 @@ Open data: https://ticketwhistle.com/api/v1/windows.json · MCP server: https://
 - Watford · General sale: "Away Tickets: QPR Information" — opens Mon 30 Nov 2026 15:00 (UK time). Page: https://ticketwhistle.com/en/sales/watford-away-tickets-qpr-information-7e01e562.html · Official source: https://www.watfordfc.com/news/2026/november/20/away-tickets-qpr-information/
 - Wrexham AFC · Members' sale: "Stoke City vs Wrexham AFC Ticket & Travel Information" — opens Mon 30 Nov 2026 17:00 (UK time). Page: https://ticketwhistle.com/en/sales/wrexham-stoke-city-afc-ticket-travel-information-4e607255.html · Official source: https://www.wrexhamafc.co.uk/news/2026/november/27/stoke-city-vs-wrexham-afc-ticket---travel-information/
 - Crystal Palace · Members' sale: "Tickets now on sale for Carabao Cup quarter-final v Sunderland" — opens Mon 30 Nov 2026 17:30 (UK time). Page: https://ticketwhistle.com/en/sales/crystal-palace-tickets-now-on-sale-carabao-cup-quarter-e7c95e18.html · Official source: https://www.cpfc.co.uk/news/tickets/ticket-details-crystal-palace-sunderland-december-2026-carabao-cup/
+- Fluminense · Members' sale: "Informações de ingressos para Red Bull Bragantino x Fluminense" — opens Mon 30 Nov 2026 15:00 (Brasília time). Page: https://ticketwhistle.com/en/sales/fluminense-informacoes-ingressos-red-bull-bragantino-x-30519822.html · Official source: https://www.fluminense.com.br/noticia/brasileirao-2026-informacoes-de-ingressos-para-red-bull-bragantino-x-fluminense
 - São Paulo · Members' sale: "Ingressos para São Paulo x Corinthians, pelo Brasileirão - SPFC" — opens Mon 30 Nov 2026 16:00 (Brasília time). Page: https://ticketwhistle.com/en/sales/sao-paulo-ingressos-x-corinthians-pelo-brasileirao-spfc-d1d26fc6.html · Official source: https://www.saopaulofc.net/ingressos-para-sao-paulo-x-corinthians-pelo-brasileirao-2/
 - Leeds United · Ballot / application: "Ticket info for Boxing Day Aston Villa trip" — opens Tue 01 Dec 2026 (UK time). Page: https://ticketwhistle.com/en/sales/leeds-ticket-info-boxing-day-aston-villa-trip-e7ce8b05.html · Official source: https://www.leedsunited.com/en/news/ticket-info-for-boxing-day-aston-villa-trip
 - Leeds United · Ballot / application: "Ticket information for Fulham home fixture" — opens Tue 01 Dec 2026 (UK time). Page: https://ticketwhistle.com/en/sales/leeds-ticket-information-fulham-home-fixture-9593e500.html · Official source: https://www.leedsunited.com/en/news/ticket-information-for-fulham-home-fixture
@@ -4236,13 +4237,14 @@ A: Sign up free and we'll email you 24 hours before the sale opens. With a subsc
 - Page: https://ticketwhistle.com/en/tickets/fluminense.html (Spanish: https://ticketwhistle.com/es/entradas/fluminense.html; Arabic: https://ticketwhistle.com/ar/tickets/fluminense.html)
 - City: Rio de Janeiro · Stadium: Maracanã · Official sales: https://www.fluminense.com.br
 - How TicketWhistle reads it: We read the ticket news the club publishes on its official website and cross-check its headlines.
-- Since October 2026, we have read 9 dated sales on the official website: Members' sale: 7 · On sale: 1 · General sale: 1.
+- Since October 2026, we have read 10 dated sales on the official website: Members' sale: 8 · On sale: 1 · General sale: 1.
 - Most sales are for members, season-ticket holders or ballot entrants: being a member is the surest way in.
-- Sales usually open at 10:00 (Brasília time): 4 of the 8 sales with a time.
+- Sales usually open at 10:00 (Brasília time): 4 of the 9 sales with a time.
 - Log in on fluminense.com.br a few minutes before the sale opens, with your account ready.
 - Data: https://ticketwhistle.com/api/v1/clubs/fluminense.json
 
 Sale windows (newest first):
+- Fluminense · Members' sale: "Informações de ingressos para Red Bull Bragantino x Fluminense" — opens Mon 30 Nov 2026 15:00 (Brasília time). Page: https://ticketwhistle.com/en/sales/fluminense-informacoes-ingressos-red-bull-bragantino-x-30519822.html · Official source: https://www.fluminense.com.br/noticia/brasileirao-2026-informacoes-de-ingressos-para-red-bull-bragantino-x-fluminense
 - Fluminense · On sale: "Informações de ingressos para Red Bull Bragantino x Fluminense" — opened Sat 28 Nov 2026 10:00 (Brasília time). Page: https://ticketwhistle.com/en/sales/fluminense-informacoes-ingressos-red-bull-bragantino-x-acc29710.html · Official source: https://www.fluminense.com.br/noticia/brasileirao-2026-informacoes-de-ingressos-para-red-bull-bragantino-x-fluminense
 - Fluminense · General sale: "Informações de ingressos para partidas contra Mirassol e Cruzeiro" — opened Thu 12 Nov 2026 (Brasília time). Page: https://ticketwhistle.com/en/sales/fluminense-informacoes-ingressos-partidas-contra-mirassol-e-cruzeiro-b0ad1e1f.html · Official source: https://www.fluminense.com.br/noticia/brasileirao-2026-informacoes-de-ingressos-para-partidas-contra-mirassol-e-cruzeiro
 - Fluminense · Members' sale: "Informações de ingressos para partidas contra Mirassol e Cruzeiro" — opened Wed 11 Nov 2026 14:00 (Brasília time). Page: https://ticketwhistle.com/en/sales/fluminense-informacoes-ingressos-partidas-contra-mirassol-e-cruzeiro-f1d0addf.html · Official source: https://www.fluminense.com.br/noticia/brasileirao-2026-informacoes-de-ingressos-para-partidas-contra-mirassol-e-cruzeiro
@@ -6360,16 +6362,16 @@ A: Only on the club's official sales website: sc-heerenveen.nl. TicketWhistle do
 Q: How do I find out in time?
 A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
 
-## Data: when football tickets go on sale (2026/27, from 529 dated sales on the official websites of 76 clubs)
+## Data: when football tickets go on sale (2026/27, from 530 dated sales on the official websites of 76 clubs)
 - Guide: https://ticketwhistle.com/en/guides/when-football-tickets-go-on-sale.html (Spanish: https://ticketwhistle.com/es/guias/cuando-salen-a-la-venta-las-entradas-de-futbol.html)
 - 96% of sales with a time open Monday to Friday; busiest day: Monday (26%).
-- Most common opening time: 10:00 club local time (30% of 454 timed sales); top four times: 10:00, 12:00, 15:00, 14:00 (64%).
+- Most common opening time: 10:00 club local time (30% of 455 timed sales); top four times: 10:00, 12:00, 15:00, 14:00 (64%).
 - 70% of sales are for members, season-ticket holders or ballot entrants only; 14% are general sales.
 - When a match has a members' sale and a general sale, the general sale comes a median 3.0 days later (44 matches).
 - Premier League: 211 sales from 17 clubs, most common time 10:00 on Monday, 75% members-only, 6% general sale.
 - Serie A: 92 sales from 15 clubs, most common time 12:00 on Friday, 43% members-only, 30% general sale.
 - Championship: 69 sales from 8 clubs, most common time 10:00 on Monday, 83% members-only, 14% general sale.
-- Brasileirão: 61 sales from 6 clubs, most common time 10:00 on Tuesday, 74% members-only, 15% general sale.
+- Brasileirão: 62 sales from 6 clubs, most common time 10:00 on Tuesday, 74% members-only, 15% general sale.
 - Bundesliga: 27 sales from 5 clubs, most common time 12:00 on Monday, 93% members-only, 7% general sale.
 - Argentine Primera División: 27 sales from 6 clubs, most common time 13:00 on Thursday, 59% members-only, 15% general sale.
 - LaLiga: 17 sales from 7 clubs, most common time 12:00 on Tuesday, 76% members-only, 24% general sale.
