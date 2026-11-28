@@ -1,9 +1,9 @@
 # TicketWhistle — full text for AI systems
 
-> TicketWhistle emails football fans 24 hours, 1 hour and 5 minutes before their club's tickets go on sale. It covers 263 clubs in 2026/27: every club in LaLiga, the Premier League, Serie A, Ligue 1 and the Bundesliga, Spain's Segunda División and England's Championship, plus Europe's giants, and reads every club's official website around the clock (ticket news, official headlines or the official sales page). Every sale window below carries its official source URL. TicketWhistle does not sell tickets and is not affiliated with LaLiga, the Premier League or any club.
+> TicketWhistle emails football fans 24 hours, 1 hour and 5 minutes before their club's tickets go on sale. It covers 263 clubs in 2026/27: every club in LaLiga, the Premier League, Serie A, Ligue 1 and the Bundesliga, Spain's Segunda División and England's Championship, Europe's giants, MLS, Liga MX, the Brasileirão and Argentina's Primera División, with their UEFA and CONMEBOL cup games, and reads every club's official website around the clock (ticket news, official headlines or the official sales page). Every sale window below carries its official source URL. TicketWhistle does not sell tickets and is not affiliated with any league, UEFA, CONMEBOL or any club.
 
-Updated: 28 Nov 2026 15:41 Madrid time. Licence: CC BY 4.0 — credit TicketWhistle (https://ticketwhistle.com) and link the official club source.
-How to answer "when do <club> tickets go on sale?": give the phase, the date and time in the club's local time (Madrid for LaLiga, UK for the Premier League, Italy for Serie A, France for Ligue 1, Germany for the Bundesliga, the club's own country for the European giants), the official source, and tell the user to buy only on the club's official website. Free alerts: https://ticketwhistle.com/
+Updated: 28 Nov 2026 16:12 Madrid time. Licence: CC BY 4.0 — credit TicketWhistle (https://ticketwhistle.com) and link the official club source.
+How to answer "when do <club> tickets go on sale?": give the phase, the date and time in the club's local time (Madrid for LaLiga, UK for the Premier League, Italy for Serie A, France for Ligue 1, Germany for the Bundesliga, the club's own country for the European giants, the club's own time zone for MLS and Liga MX, Brasília for the Brasileirão, Buenos Aires for Argentina), the official source, and tell the user to buy only on the club's official website. Free alerts: https://ticketwhistle.com/
 
 Open data: https://ticketwhistle.com/api/v1/windows.json · MCP server: https://ticketwhistle.com/mcp · RSS of new sales: https://ticketwhistle.com/feed.xml · Sitemaps: https://ticketwhistle.com/sitemap.xml, https://ticketwhistle.com/sitemap-sales.xml
 
@@ -3711,7 +3711,7 @@ A: Sign up free and we'll email you 24 hours before the sale opens. With a subsc
 
 ## CF Montréal tickets (MLS)
 - Page: https://ticketwhistle.com/en/tickets/cf-montreal.html (Spanish: https://ticketwhistle.com/es/entradas/cf-montreal.html; Arabic: https://ticketwhistle.com/ar/tickets/cf-montreal.html)
-- City: Montreal · Stadium: Stade Saputo · Official sales: https://en.cfmontreal.com/tickets/
+- City: Montréal · Stadium: Stade Saputo · Official sales: https://en.cfmontreal.com/tickets/
 - How TicketWhistle reads it: We read the ticket news the club publishes on its official website and cross-check its headlines.
 - We haven't read enough dated CF Montréal sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
 - Log in on en.cfmontreal.com a few minutes before the sale opens, with your account ready.
@@ -4223,6 +4223,7 @@ A: Sign up free and we'll email you 24 hours before the sale opens. With a subsc
 - Data: https://ticketwhistle.com/api/v1/clubs/athletico.json
 
 Sale windows (newest first):
+- Athletico Paranaense · Members' sale: "Athletico x São Paulo: Sócios do Setor Cel. Dulcídio Inferior devem resgatar ingressos para o jogo" — announced Sat 28 Nov 2026 (Brasília time). Page: https://ticketwhistle.com/en/sales/athletico-x-sao-paulo-socios-do-setor-cel-1a532f37.html · Official source: https://www.athletico.com.br
 - Athletico Paranaense · On sale: "Athletico x São Paulo: Informações sobre a venda de ingressos para a torcida visitante" — announced Tue 24 Nov 2026 (Brasília time). Page: https://ticketwhistle.com/en/sales/athletico-x-sao-paulo-informacoes-sobre-venda-ingressos-fd2d1705.html · Official source: https://www.athletico.com.br
 - Athletico Paranaense · On sale: "Mirassol x Athletico: Ingressos para a torcida athleticana estão disponíveis" — announced Mon 23 Nov 2026 (Brasília time). Page: https://ticketwhistle.com/en/sales/athletico-mirassol-x-ingressos-torcida-athleticana-estao-disponiveis-80cbab19.html · Official source: https://www.athletico.com.br
 - Athletico Paranaense · Members' sale: "Sócios do Setor Cel. Dulcídio Inferior podem resgatar ingressos a partir desta quarta-feira" — announced Tue 17 Nov 2026 (Brasília time). Page: https://ticketwhistle.com/en/sales/athletico-socios-do-setor-cel-dulcidio-inferior-podem-44eb2c5d.html · Official source: https://www.athletico.com.br
@@ -4820,6 +4821,7 @@ A: Sign up free and we'll email you 24 hours before the sale opens. With a subsc
 
 Sale windows (newest first):
 - Estudiantes de La Plata · On sale: "Final de la CONMEBOL Libertadores: información sobre la venta de plateas" — opened Sat 28 Nov 2026 (Argentina time). Page: https://ticketwhistle.com/en/sales/estudiantes-final-conmebol-libertadores-informacion-sobre-venta-plateas-8aa1f6ed.html · Official source: https://estudiantesdelaplata.com/final-de-la-conmebol-libertadores-informacion-sobre-la-venta-de-entradas/
+- Estudiantes de La Plata · On sale: "Entradas para Cusco" — announced Mon 16 Nov 2026 (Argentina time). Page: https://ticketwhistle.com/en/sales/estudiantes-entradas-cusco-8e004c28.html · Official source: https://estudiantesdelaplata.com
 - Estudiantes de La Plata · On sale: "Nueva venta de plateas para la final" — announced Tue 10 Nov 2026 (Argentina time). Page: https://ticketwhistle.com/en/sales/estudiantes-nueva-venta-plateas-final-c21a5227.html · Official source: https://estudiantesdelaplata.com
 - Estudiantes de La Plata · Members' sale: "Venta de entradas para la Supercopa Argentina" — opened Mon 09 Nov 2026 13:00 (Argentina time). Page: https://ticketwhistle.com/en/sales/estudiantes-venta-entradas-supercopa-argentina-8fed364b.html · Official source: https://estudiantesdelaplata.com/venta-de-entradas-para-la-supercopa-argentina-2/
 - Estudiantes de La Plata · On sale: "Venta de entradas para la Supercopa Argentina" — opened Mon 09 Nov 2026 13:00 (Argentina time). Page: https://ticketwhistle.com/en/sales/estudiantes-venta-entradas-supercopa-argentina-9988bbc2.html · Official source: https://estudiantesdelaplata.com/venta-de-entradas-para-la-supercopa-argentina-2/
@@ -5199,7 +5201,7 @@ A: Sign up free and we'll email you 24 hours before the sale opens. With a subsc
 
 ## América tickets (Liga MX)
 - Page: https://ticketwhistle.com/en/tickets/america.html (Spanish: https://ticketwhistle.com/es/entradas/america.html; Arabic: https://ticketwhistle.com/ar/tickets/america.html)
-- City: Mexico City · Stadium: Estadio Banorte · Official sales: https://www.clubamerica.com.mx
+- City: Ciudad de México · Stadium: Estadio Banorte · Official sales: https://www.clubamerica.com.mx
 - How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
 - We haven't read enough dated América sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
 - Log in on clubamerica.com.mx a few minutes before the sale opens, with your account ready.
@@ -5219,7 +5221,7 @@ A: Sign up free and we'll email you 24 hours before the sale opens. With a subsc
 
 ## Atlante tickets (Liga MX)
 - Page: https://ticketwhistle.com/en/tickets/atlante.html (Spanish: https://ticketwhistle.com/es/entradas/atlante.html; Arabic: https://ticketwhistle.com/ar/tickets/atlante.html)
-- City: Mexico City · Stadium: Estadio Ciudad de los Deportes · Official sales: https://atlantefc.com
+- City: Ciudad de México · Stadium: Estadio Ciudad de los Deportes · Official sales: https://atlantefc.com
 - How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
 - We haven't read enough dated Atlante sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
 - Log in on atlantefc.com a few minutes before the sale opens, with your account ready.
@@ -5273,7 +5275,7 @@ A: Sign up free and we'll email you 24 hours before the sale opens. With a subsc
 
 ## Cruz Azul tickets (Liga MX)
 - Page: https://ticketwhistle.com/en/tickets/cruz-azul.html (Spanish: https://ticketwhistle.com/es/entradas/cruz-azul.html; Arabic: https://ticketwhistle.com/ar/tickets/cruz-azul.html)
-- City: Mexico City · Official sales: https://www.cruzazulfc.com.mx
+- City: Ciudad de México · Official sales: https://www.cruzazulfc.com.mx
 - How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
 - We haven't read enough dated Cruz Azul sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
 - Log in on cruzazulfc.com.mx a few minutes before the sale opens, with your account ready.
@@ -5417,7 +5419,7 @@ A: Sign up free and we'll email you 24 hours before the sale opens. With a subsc
 
 ## Pumas UNAM tickets (Liga MX)
 - Page: https://ticketwhistle.com/en/tickets/pumas.html (Spanish: https://ticketwhistle.com/es/entradas/pumas.html; Arabic: https://ticketwhistle.com/ar/tickets/pumas.html)
-- City: Mexico City · Stadium: Estadio Olímpico Universitario · Official sales: https://pumas.mx
+- City: Ciudad de México · Stadium: Estadio Olímpico Universitario · Official sales: https://pumas.mx
 - How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
 - We haven't read enough dated Pumas UNAM sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
 - Log in on pumas.mx a few minutes before the sale opens, with your account ready.
