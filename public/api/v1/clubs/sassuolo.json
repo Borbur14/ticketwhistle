@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-11-29T13:19:29.186124+00:00",
- "last_scan": "2026-11-29T12:55:59.031671+00:00",
+ "generated_at": "2026-11-29T17:19:19.162445+00:00",
+ "last_scan": "2026-11-29T16:55:40.699266+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "club": {
   "id": "sassuolo",
@@ -36,17 +36,55 @@
   },
   "official_alternatives": [],
   "sale_patterns": {
-   "sales": 4,
+   "sales": 5,
    "since": "2026-10",
    "phases": {
     "member_sale": 2,
-    "general_sale": 1,
-    "on_sale": 1
+    "on_sale": 2,
+    "general_sale": 1
    },
-   "mostly": "general"
+   "mostly": "general",
+   "usual_time": "19:00",
+   "usual_time_count": 3,
+   "timed": 5
   }
  },
  "windows": [
+  {
+   "id": "ceb2397c16a911ae",
+   "club_id": "sassuolo",
+   "club": "Sassuolo",
+   "title": "Coppa Italia Frecciarossa – Info prevendita Settore Ospiti per Juventus-Sassuolo",
+   "phase": "on_sale",
+   "phase_label_en": "On sale",
+   "opens_at": "2026-12-02T19:00:00+01:00",
+   "announced_at": null,
+   "has_time": true,
+   "timezone": "Europe/Rome",
+   "league": "Serie A",
+   "competition": null,
+   "status": "upcoming",
+   "source_url": "https://www.sassuolocalcio.it/biglietteria/coppa-italia-frecciarossa-info-prevendita-settore-ospiti-per-juventus-sassuolo/",
+   "source_kind": "article",
+   "two_sources": true,
+   "match_at": null,
+   "match_verified": false,
+   "first_seen": "2026-11-29T16:55:40.699266+00:00",
+   "last_checked": "2026-11-29T16:55:40.699266+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/sassuolo.html",
+   "official_tickets": "https://www.sassuolocalcio.it/biglietteria/",
+   "slug": "sassuolo-coppa-italia-frecciarossa-info-prevendita-settore-ospiti-ceb2397c",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/sassuolo-coppa-italia-frecciarossa-info-prevendita-settore-ospiti-ceb2397c.html",
+    "en": "https://ticketwhistle.com/en/sales/sassuolo-coppa-italia-frecciarossa-info-prevendita-settore-ospiti-ceb2397c.html",
+    "ar": "https://ticketwhistle.com/ar/sales/sassuolo-coppa-italia-frecciarossa-info-prevendita-settore-ospiti-ceb2397c.html",
+    "it": "https://ticketwhistle.com/it/vendite/sassuolo-coppa-italia-frecciarossa-info-prevendita-settore-ospiti-ceb2397c.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/sassuolo-coppa-italia-frecciarossa-info-prevendita-settore-ospiti-ceb2397c.html",
+    "de": "https://ticketwhistle.com/de/verkauf/sassuolo-coppa-italia-frecciarossa-info-prevendita-settore-ospiti-ceb2397c.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/sassuolo-coppa-italia-frecciarossa-info-prevendita-settore-ospiti-ceb2397c.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/sassuolo-coppa-italia-frecciarossa-info-prevendita-settore-ospiti-ceb2397c.html"
+   }
+  },
   {
    "id": "9763aec1712f4a3a",
    "club_id": "sassuolo",
@@ -67,7 +105,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-27T09:38:58.890979+00:00",
-   "last_checked": "2026-11-29T12:55:59.031671+00:00",
+   "last_checked": "2026-11-29T16:55:40.699266+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/sassuolo.html",
    "official_tickets": "https://www.sassuolocalcio.it/biglietteria/",
    "slug": "sassuolo-genoa-info-prevendita-promozione-dedicata-agli-abbonati-9763aec1",
@@ -102,7 +140,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-27T09:38:58.890979+00:00",
-   "last_checked": "2026-11-29T12:55:59.031671+00:00",
+   "last_checked": "2026-11-29T16:55:40.699266+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/sassuolo.html",
    "official_tickets": "https://www.sassuolocalcio.it/biglietteria/",
    "slug": "sassuolo-genoa-info-prevendita-promozione-dedicata-agli-abbonati-4d1eadbb",
@@ -137,7 +175,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-27T09:38:58.890979+00:00",
-   "last_checked": "2026-11-29T12:55:59.031671+00:00",
+   "last_checked": "2026-11-29T16:55:40.699266+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/sassuolo.html",
    "official_tickets": "https://www.sassuolocalcio.it/biglietteria/",
    "slug": "sassuolo-roma-info-prevendita-per-il-settore-ospiti-41c8a8ee",
