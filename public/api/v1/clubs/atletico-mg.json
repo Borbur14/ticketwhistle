@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-11-29T02:55:13.788099+00:00",
- "last_scan": "2026-11-29T02:32:01.777061+00:00",
+ "generated_at": "2026-11-29T03:24:57.870113+00:00",
+ "last_scan": "2026-11-29T03:02:02.613185+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "club": {
   "id": "atletico-mg",
@@ -36,14 +36,17 @@
   },
   "official_alternatives": [],
   "sale_patterns": {
-   "sales": 4,
+   "sales": 7,
    "since": "2026-11",
    "phases": {
-    "member_sale": 2,
-    "on_sale": 1,
-    "general_sale": 1
+    "member_sale": 4,
+    "general_sale": 2,
+    "on_sale": 1
    },
-   "mostly": "general"
+   "mostly": "general",
+   "usual_time": "09:00",
+   "usual_time_count": 4,
+   "timed": 7
   }
  },
  "windows": [
@@ -177,6 +180,105 @@
     "de": "https://ticketwhistle.com/de/verkauf/atletico-mg-x-vasco-ingressos-partir-r-29-90-3a33b1cb.html",
     "pt": "https://ticketwhistle.com/pt/vendas/atletico-mg-x-vasco-ingressos-partir-r-29-90-3a33b1cb.html",
     "tr": "https://ticketwhistle.com/tr/satislar/atletico-mg-x-vasco-ingressos-partir-r-29-90-3a33b1cb.html"
+   }
+  },
+  {
+   "id": "6e139555abe584eb",
+   "club_id": "atletico-mg",
+   "club": "Atlético Mineiro",
+   "title": "Atlético x Corinthians: ingressos para o 100º jogo da Arena MRV",
+   "phase": "member_sale",
+   "phase_label_en": "Members' sale",
+   "opens_at": "2026-11-17T09:00:00-03:00",
+   "announced_at": null,
+   "has_time": true,
+   "timezone": "America/Sao_Paulo",
+   "league": "Brasileirão",
+   "competition": null,
+   "status": "past",
+   "source_url": "https://atletico.com.br/atletico-x-corinthians-ingressos-para-o-100o-jogo-da-arena-mrv/",
+   "source_kind": "article",
+   "two_sources": false,
+   "first_seen": "2026-11-29T03:02:02.613185+00:00",
+   "last_checked": "2026-11-29T03:02:02.613185+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/atletico-mg.html",
+   "official_tickets": "https://atletico.com.br",
+   "slug": "atletico-mg-x-corinthians-ingressos-o-100o-jogo-da-6e139555",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/atletico-mg-x-corinthians-ingressos-o-100o-jogo-da-6e139555.html",
+    "en": "https://ticketwhistle.com/en/sales/atletico-mg-x-corinthians-ingressos-o-100o-jogo-da-6e139555.html",
+    "ar": "https://ticketwhistle.com/ar/sales/atletico-mg-x-corinthians-ingressos-o-100o-jogo-da-6e139555.html",
+    "it": "https://ticketwhistle.com/it/vendite/atletico-mg-x-corinthians-ingressos-o-100o-jogo-da-6e139555.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/atletico-mg-x-corinthians-ingressos-o-100o-jogo-da-6e139555.html",
+    "de": "https://ticketwhistle.com/de/verkauf/atletico-mg-x-corinthians-ingressos-o-100o-jogo-da-6e139555.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/atletico-mg-x-corinthians-ingressos-o-100o-jogo-da-6e139555.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/atletico-mg-x-corinthians-ingressos-o-100o-jogo-da-6e139555.html"
+   }
+  },
+  {
+   "id": "e21a9083f413461c",
+   "club_id": "atletico-mg",
+   "club": "Atlético Mineiro",
+   "title": "Atlético x Corinthians: ingressos para o 100º jogo da Arena MRV",
+   "phase": "general_sale",
+   "phase_label_en": "General sale",
+   "opens_at": "2026-11-17T09:00:00-03:00",
+   "announced_at": null,
+   "has_time": true,
+   "timezone": "America/Sao_Paulo",
+   "league": "Brasileirão",
+   "competition": null,
+   "status": "past",
+   "source_url": "https://atletico.com.br/atletico-x-corinthians-ingressos-para-o-100o-jogo-da-arena-mrv/",
+   "source_kind": "article",
+   "two_sources": false,
+   "first_seen": "2026-11-29T03:02:02.613185+00:00",
+   "last_checked": "2026-11-29T03:02:02.613185+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/atletico-mg.html",
+   "official_tickets": "https://atletico.com.br",
+   "slug": "atletico-mg-x-corinthians-ingressos-o-100o-jogo-da-e21a9083",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/atletico-mg-x-corinthians-ingressos-o-100o-jogo-da-e21a9083.html",
+    "en": "https://ticketwhistle.com/en/sales/atletico-mg-x-corinthians-ingressos-o-100o-jogo-da-e21a9083.html",
+    "ar": "https://ticketwhistle.com/ar/sales/atletico-mg-x-corinthians-ingressos-o-100o-jogo-da-e21a9083.html",
+    "it": "https://ticketwhistle.com/it/vendite/atletico-mg-x-corinthians-ingressos-o-100o-jogo-da-e21a9083.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/atletico-mg-x-corinthians-ingressos-o-100o-jogo-da-e21a9083.html",
+    "de": "https://ticketwhistle.com/de/verkauf/atletico-mg-x-corinthians-ingressos-o-100o-jogo-da-e21a9083.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/atletico-mg-x-corinthians-ingressos-o-100o-jogo-da-e21a9083.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/atletico-mg-x-corinthians-ingressos-o-100o-jogo-da-e21a9083.html"
+   }
+  },
+  {
+   "id": "e2ea088fa935a402",
+   "club_id": "atletico-mg",
+   "club": "Atlético Mineiro",
+   "title": "Atlético x Corinthians: ingressos para o 100º jogo da Arena MRV",
+   "phase": "member_sale",
+   "phase_label_en": "Members' sale",
+   "opens_at": "2026-11-16T10:00:00-03:00",
+   "announced_at": null,
+   "has_time": true,
+   "timezone": "America/Sao_Paulo",
+   "league": "Brasileirão",
+   "competition": null,
+   "status": "past",
+   "source_url": "https://atletico.com.br/atletico-x-corinthians-ingressos-para-o-100o-jogo-da-arena-mrv/",
+   "source_kind": "article",
+   "two_sources": false,
+   "first_seen": "2026-11-29T03:02:02.613185+00:00",
+   "last_checked": "2026-11-29T03:02:02.613185+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/atletico-mg.html",
+   "official_tickets": "https://atletico.com.br",
+   "slug": "atletico-mg-x-corinthians-ingressos-o-100o-jogo-da-e2ea088f",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/atletico-mg-x-corinthians-ingressos-o-100o-jogo-da-e2ea088f.html",
+    "en": "https://ticketwhistle.com/en/sales/atletico-mg-x-corinthians-ingressos-o-100o-jogo-da-e2ea088f.html",
+    "ar": "https://ticketwhistle.com/ar/sales/atletico-mg-x-corinthians-ingressos-o-100o-jogo-da-e2ea088f.html",
+    "it": "https://ticketwhistle.com/it/vendite/atletico-mg-x-corinthians-ingressos-o-100o-jogo-da-e2ea088f.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/atletico-mg-x-corinthians-ingressos-o-100o-jogo-da-e2ea088f.html",
+    "de": "https://ticketwhistle.com/de/verkauf/atletico-mg-x-corinthians-ingressos-o-100o-jogo-da-e2ea088f.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/atletico-mg-x-corinthians-ingressos-o-100o-jogo-da-e2ea088f.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/atletico-mg-x-corinthians-ingressos-o-100o-jogo-da-e2ea088f.html"
    }
   }
  ]

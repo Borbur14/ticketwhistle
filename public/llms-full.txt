@@ -2,7 +2,7 @@
 
 > TicketWhistle emails football fans 24 hours, 1 hour and 5 minutes before their club's tickets go on sale. It covers 308 clubs in 2026/27: every club in LaLiga, the Premier League, Serie A, Ligue 1 and the Bundesliga, Spain's Segunda División and England's Championship, the Süper Lig, the Primeira Liga, the Eredivisie, Europe's giants, MLS, Liga MX, the Brasileirão and Argentina's Primera División, with their UEFA and CONMEBOL cup games, and reads every club's official website around the clock (ticket news, official headlines or the official sales page). Every sale window below carries its official source URL. TicketWhistle does not sell tickets and is not affiliated with any league, UEFA, CONMEBOL or any club.
 
-Updated: 29 Nov 2026 03:55 Madrid time. Licence: CC BY 4.0 — credit TicketWhistle (https://ticketwhistle.com) and link the official club source.
+Updated: 29 Nov 2026 04:24 Madrid time. Licence: CC BY 4.0 — credit TicketWhistle (https://ticketwhistle.com) and link the official club source.
 How to answer "when do <club> tickets go on sale?": give the phase, the date and time in the club's local time (Madrid for LaLiga, UK for the Premier League, Italy for Serie A, France for Ligue 1, Germany for the Bundesliga, Turkey for the Süper Lig, Portugal for the Primeira Liga, the Netherlands for the Eredivisie, the club's own country for the European giants, the club's own time zone for MLS and Liga MX, Brasília for the Brasileirão, Buenos Aires for Argentina), the official source, and tell the user to buy only on the club's official website. Free alerts: https://ticketwhistle.com/
 
 Open data: https://ticketwhistle.com/api/v1/windows.json · MCP server: https://ticketwhistle.com/mcp · RSS of new sales: https://ticketwhistle.com/feed.xml · Sitemaps: https://ticketwhistle.com/sitemap.xml, https://ticketwhistle.com/sitemap-sales.xml
@@ -2914,6 +2914,7 @@ A: Sign up free and we'll email you 24 hours before the sale opens. With a subsc
 
 Sale windows (newest first):
 - Real Valladolid · On sale: "Entradas para León" — announced Fri 27 Nov 2026 (Madrid time). Page: https://ticketwhistle.com/en/sales/valladolid-entradas-leon-db4a8153.html · Official source: https://entradas.realvalladolid.es/
+- Real Valladolid · On sale: "Entradas para Gijón" — announced Thu 26 Nov 2026 (Madrid time). Page: https://ticketwhistle.com/en/sales/valladolid-entradas-gijon-bb4adbf8.html · Official source: https://entradas.realvalladolid.es/
 - Real Valladolid · On sale: "Entradas contra el Córdoba CF" — announced Wed 25 Nov 2026 (Madrid time). Page: https://ticketwhistle.com/en/sales/valladolid-entradas-contra-cordoba-2a0a4c27.html · Official source: https://entradas.realvalladolid.es/
 - Real Valladolid · On sale: "900 entradas para el partido copero en Zamora" — announced Tue 24 Nov 2026 (Madrid time). Page: https://ticketwhistle.com/en/sales/valladolid-900-entradas-partido-copero-zamora-f9eac5bd.html · Official source: https://entradas.realvalladolid.es/
 - Real Valladolid · On sale: "Información para la venta de entradas en Montilivi" — announced Tue 24 Nov 2026 (Madrid time). Page: https://ticketwhistle.com/en/sales/valladolid-informacion-venta-entradas-montilivi-49e14974.html · Official source: https://entradas.realvalladolid.es/
@@ -4075,8 +4076,9 @@ A: Sign up free and we'll email you 24 hours before the sale opens. With a subsc
 - Page: https://ticketwhistle.com/en/tickets/atletico-mg.html (Spanish: https://ticketwhistle.com/es/entradas/atletico-mg.html; Arabic: https://ticketwhistle.com/ar/tickets/atletico-mg.html)
 - City: Belo Horizonte · Stadium: Arena MRV · Official sales: https://atletico.com.br
 - How TicketWhistle reads it: We read the ticket news the club publishes on its official website and cross-check its headlines.
-- Since November 2026, we have read 4 dated sales on the official website: Members' sale: 2 · On sale: 1 · General sale: 1.
+- Since November 2026, we have read 7 dated sales on the official website: Members' sale: 4 · General sale: 2 · On sale: 1.
 - Many games reach a general sale open to everyone: keep an eye on that date.
+- Sales usually open at 09:00 (Brasília time): 4 of the 7 sales with a time.
 - Log in on atletico.com.br a few minutes before the sale opens, with your account ready.
 - Data: https://ticketwhistle.com/api/v1/clubs/atletico-mg.json
 
@@ -4085,6 +4087,9 @@ Sale windows (newest first):
 - Atlético Mineiro · General sale: "Atlético x Vasco: ingressos a partir de R$ 29,90" — opened Fri 20 Nov 2026 09:00 (Brasília time). Page: https://ticketwhistle.com/en/sales/atletico-mg-x-vasco-ingressos-partir-r-29-90-c4c78a55.html · Official source: https://atletico.com.br/atletico-x-vasco-ingressos-a-partir-de-r-2990/
 - Atlético Mineiro · On sale: "Atlético x Vasco: ingressos a partir de R$ 29,90" — opened Thu 19 Nov 2026 10:00 (Brasília time). Page: https://ticketwhistle.com/en/sales/atletico-mg-x-vasco-ingressos-partir-r-29-90-512d43ca.html · Official source: https://atletico.com.br/atletico-x-vasco-ingressos-a-partir-de-r-2990/
 - Atlético Mineiro · Members' sale: "Atlético x Vasco: ingressos a partir de R$ 29,90" — opened Thu 19 Nov 2026 10:00 (Brasília time). Page: https://ticketwhistle.com/en/sales/atletico-mg-x-vasco-ingressos-partir-r-29-90-3a33b1cb.html · Official source: https://atletico.com.br/atletico-x-vasco-ingressos-a-partir-de-r-2990/
+- Atlético Mineiro · Members' sale: "Atlético x Corinthians: ingressos para o 100º jogo da Arena MRV" — opened Tue 17 Nov 2026 09:00 (Brasília time). Page: https://ticketwhistle.com/en/sales/atletico-mg-x-corinthians-ingressos-o-100o-jogo-da-6e139555.html · Official source: https://atletico.com.br/atletico-x-corinthians-ingressos-para-o-100o-jogo-da-arena-mrv/
+- Atlético Mineiro · General sale: "Atlético x Corinthians: ingressos para o 100º jogo da Arena MRV" — opened Tue 17 Nov 2026 09:00 (Brasília time). Page: https://ticketwhistle.com/en/sales/atletico-mg-x-corinthians-ingressos-o-100o-jogo-da-e21a9083.html · Official source: https://atletico.com.br/atletico-x-corinthians-ingressos-para-o-100o-jogo-da-arena-mrv/
+- Atlético Mineiro · Members' sale: "Atlético x Corinthians: ingressos para o 100º jogo da Arena MRV" — opened Mon 16 Nov 2026 10:00 (Brasília time). Page: https://ticketwhistle.com/en/sales/atletico-mg-x-corinthians-ingressos-o-100o-jogo-da-e2ea088f.html · Official source: https://atletico.com.br/atletico-x-corinthians-ingressos-para-o-100o-jogo-da-arena-mrv/
 
 Q: When do Atlético Mineiro tickets go on sale?
 A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
@@ -6364,16 +6369,16 @@ A: Only on the club's official sales website: sc-heerenveen.nl. TicketWhistle do
 Q: How do I find out in time?
 A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
 
-## Data: when football tickets go on sale (2026/27, from 530 dated sales on the official websites of 76 clubs)
+## Data: when football tickets go on sale (2026/27, from 533 dated sales on the official websites of 76 clubs)
 - Guide: https://ticketwhistle.com/en/guides/when-football-tickets-go-on-sale.html (Spanish: https://ticketwhistle.com/es/guias/cuando-salen-a-la-venta-las-entradas-de-futbol.html)
 - 96% of sales with a time open Monday to Friday; busiest day: Monday (26%).
-- Most common opening time: 10:00 club local time (30% of 455 timed sales); top four times: 10:00, 12:00, 15:00, 14:00 (64%).
+- Most common opening time: 10:00 club local time (30% of 458 timed sales); top four times: 10:00, 12:00, 15:00, 14:00 (64%).
 - 70% of sales are for members, season-ticket holders or ballot entrants only; 14% are general sales.
-- When a match has a members' sale and a general sale, the general sale comes a median 3.0 days later (44 matches).
+- When a match has a members' sale and a general sale, the general sale comes a median 3.0 days later (45 matches).
 - Premier League: 211 sales from 17 clubs, most common time 10:00 on Monday, 75% members-only, 6% general sale.
 - Serie A: 92 sales from 15 clubs, most common time 12:00 on Friday, 43% members-only, 30% general sale.
 - Championship: 69 sales from 8 clubs, most common time 10:00 on Monday, 83% members-only, 14% general sale.
-- Brasileirão: 62 sales from 6 clubs, most common time 10:00 on Tuesday, 74% members-only, 15% general sale.
+- Brasileirão: 65 sales from 6 clubs, most common time 10:00 on Tuesday, 74% members-only, 15% general sale.
 - Bundesliga: 27 sales from 5 clubs, most common time 12:00 on Monday, 93% members-only, 7% general sale.
 - Argentine Primera División: 27 sales from 6 clubs, most common time 13:00 on Thursday, 59% members-only, 15% general sale.
 - LaLiga: 17 sales from 7 clubs, most common time 12:00 on Tuesday, 76% members-only, 24% general sale.
@@ -6381,6 +6386,14 @@ A: Sign up free and we'll email you 24 hours before the sale opens. With a subsc
 ## Data: football ticket ballots (2026/27)
 - Guide: https://ticketwhistle.com/en/guides/football-ticket-ballots.html
 - 51 ballots read on official club websites (10% of dated sales), from 13 clubs: Leeds United (11), Arsenal (10), Newcastle United (9), Chelsea (4), Nottingham Forest (4), Real Betis (2), Elche CF (2), Aston Villa (2), Sunderland (2), SV Elversberg (2), RC Celta (1), Crystal Palace (1), Everton (1)
+
+
+## Data: do you need a membership to buy football tickets? (2026/27)
+- Guide: https://ticketwhistle.com/en/guides/do-you-need-a-membership-for-football-tickets.html (Spanish: https://ticketwhistle.com/es/guias/hace-falta-ser-socio-para-comprar-entradas.html)
+- Short answer: often yes. 70% of 533 dated sales were only for members, season-ticket holders or ballot entrants; 14% were general sales.
+- Clubs where every dated sale was members-only (min. 4 sales): Tottenham Hotspur, Portsmouth, Brentford, SV Elversberg, Blackburn Rovers.
+- Clubs with the biggest share of general sales: Fiorentina, Watford, Como 1907, Juventus, Shakhtar Donetsk, Fulham, Parma, Napoli.
+- Club by club (members-only % / general %): Tottenham Hotspur 100/0; Portsmouth 100/0; Brentford 100/0; SV Elversberg 100/0; Blackburn Rovers 100/0; Chelsea 93/0; Flamengo 91/9; Borussia Dortmund 90/10; Aston Villa 90/5; FC Augsburg 90/10; Wrexham AFC 88/12; Arsenal 85/0; Sheffield United 85/15; Newcastle United 85/15; Millwall 83/17; Liverpool 82/0; Real Madrid 80/20; Estudiantes de La Plata 80/0; Fluminense 80/10; AFC Bournemouth 80/20; Preston North End 80/0; Leeds United 77/12; Middlesbrough 75/25; Rosario Central 71/29; Sunderland 67/7; São Paulo 65/10; Nottingham Forest 65/0; Inter 62/31; Lazio 62/12; Shakhtar Donetsk 60/40; Atlético Mineiro 57/29; Juventus 54/42; Independiente 50/25; Crystal Palace 50/11; Fulham 50/33; Sassuolo 50/25; Hull City 50/0; Watford 43/43; Parma 33/33; Como 1907 29/43; Manchester City 27/0; Fiorentina 25/50; Independiente Rivadavia 25/25; Napoli 17/33; Frosinone 0/0
 
 
 ## Product and company
