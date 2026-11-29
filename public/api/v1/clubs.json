@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-11-29T17:49:11.868720+00:00",
- "last_scan": "2026-11-29T17:25:40.070972+00:00",
+ "generated_at": "2026-11-29T18:14:38.595658+00:00",
+ "last_scan": "2026-11-29T17:55:40.870207+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "clubs": [
   {
@@ -46,18 +46,18 @@
     }
    ],
    "sale_patterns": {
-    "sales": 13,
+    "sales": 15,
     "since": "2026-08",
     "phases": {
-     "ballot": 10,
-     "resale": 2,
-     "member_sale": 1
+     "ballot": 8,
+     "accessibility": 5,
+     "member_sale": 1,
+     "resale": 1
     },
-    "mostly": "members",
     "usual_time": "12:00",
-    "usual_time_count": 5,
-    "timed": 5,
-    "usual_weekday": 4
+    "usual_time_count": 6,
+    "timed": 11,
+    "usual_weekday": 2
    }
   },
   {
@@ -96,13 +96,12 @@
     }
    ],
    "sale_patterns": {
-    "sales": 21,
+    "sales": 20,
     "since": "2026-11",
     "phases": {
      "member_sale": 17,
      "ballot": 2,
-     "general_sale": 1,
-     "on_sale": 1
+     "general_sale": 1
     },
     "mostly": "members",
     "usual_time": "09:30",
@@ -146,16 +145,16 @@
     }
    ],
    "sale_patterns": {
-    "sales": 10,
-    "since": "2026-11",
+    "sales": 28,
+    "since": "2026-10",
     "phases": {
-     "member_sale": 8,
+     "member_sale": 26,
      "general_sale": 2
     },
     "mostly": "members",
     "usual_time": "10:00",
-    "usual_time_count": 5,
-    "timed": 7
+    "usual_time_count": 20,
+    "timed": 25
    }
   },
   {
@@ -189,16 +188,15 @@
    },
    "official_alternatives": [],
    "sale_patterns": {
-    "sales": 7,
+    "sales": 13,
     "since": "2026-10",
     "phases": {
-     "member_sale": 7
+     "member_sale": 13
     },
     "mostly": "members",
     "usual_time": "14:00",
-    "usual_time_count": 5,
-    "timed": 7,
-    "usual_weekday": 3
+    "usual_time_count": 10,
+    "timed": 13
    }
   },
   {
@@ -280,17 +278,17 @@
     }
    ],
    "sale_patterns": {
-    "sales": 15,
-    "since": "2026-10",
+    "sales": 20,
+    "since": "2026-09",
     "phases": {
-     "member_sale": 10,
-     "ballot": 4,
-     "resale": 1
+     "member_sale": 14,
+     "ballot": 6
     },
     "mostly": "members",
     "usual_time": "12:00",
-    "usual_time_count": 6,
-    "timed": 15
+    "usual_time_count": 8,
+    "timed": 20,
+    "usual_weekday": 3
    }
   },
   {
@@ -329,11 +327,10 @@
     }
    ],
    "sale_patterns": {
-    "sales": 3,
+    "sales": 2,
     "since": "2026-11",
     "phases": {
-     "member_sale": 2,
-     "resale": 1
+     "member_sale": 2
     }
    }
   },
@@ -377,17 +374,17 @@
     }
    ],
    "sale_patterns": {
-    "sales": 18,
+    "sales": 27,
     "since": "2026-08",
     "phases": {
-     "member_sale": 8,
-     "resale": 7,
-     "general_sale": 2,
-     "ballot": 1
+     "member_sale": 17,
+     "resale": 6,
+     "general_sale": 4
     },
     "usual_time": "10:00",
-    "usual_time_count": 14,
-    "timed": 15
+    "usual_time_count": 15,
+    "timed": 25,
+    "usual_weekday": 0
    }
   },
   {
@@ -426,10 +423,11 @@
     }
    ],
    "sale_patterns": {
-    "sales": 1,
-    "since": "2026-12",
+    "sales": 2,
+    "since": "2026-11",
     "phases": {
-     "ballot": 1
+     "ballot": 1,
+     "member_sale": 1
     }
    }
   },
@@ -472,14 +470,13 @@
     "sales": 6,
     "since": "2026-11",
     "phases": {
-     "member_sale": 3,
-     "general_sale": 2,
-     "on_sale": 1
+     "member_sale": 5,
+     "general_sale": 1
     },
-    "mostly": "general",
+    "mostly": "members",
     "usual_time": "09:30",
-    "usual_time_count": 4,
-    "timed": 5
+    "usual_time_count": 5,
+    "timed": 6
    }
   },
   {
@@ -518,11 +515,11 @@
     }
    ],
    "sale_patterns": {
-    "sales": 4,
-    "since": "2026-11",
+    "sales": 5,
+    "since": "2026-08",
     "phases": {
-     "on_sale": 2,
-     "member_sale": 2
+     "member_sale": 3,
+     "on_sale": 2
     },
     "mostly": "general"
    }
@@ -597,16 +594,18 @@
    },
    "official_alternatives": [],
    "sale_patterns": {
-    "sales": 26,
-    "since": "2026-11",
+    "sales": 35,
+    "since": "2026-10",
     "phases": {
-     "ballot": 11,
-     "member_sale": 9,
-     "general_sale": 3,
-     "resale": 3
+     "ballot": 18,
+     "resale": 8,
+     "member_sale": 7,
+     "general_sale": 2
     },
     "mostly": "members",
-    "usual_weekday": 0
+    "usual_time": "10:30",
+    "usual_time_count": 10,
+    "timed": 25
    }
   },
   {
@@ -649,15 +648,14 @@
     }
    ],
    "sale_patterns": {
-    "sales": 17,
+    "sales": 26,
     "since": "2026-11",
     "phases": {
-     "member_sale": 12,
-     "accessibility": 3,
-     "registration": 2
+     "member_sale": 16,
+     "accessibility": 7,
+     "registration": 3
     },
-    "mostly": "members",
-    "usual_weekday": 0
+    "mostly": "members"
    }
   },
   {
@@ -774,17 +772,17 @@
     }
    ],
    "sale_patterns": {
-    "sales": 13,
-    "since": "2026-10",
+    "sales": 16,
+    "since": "2026-09",
     "phases": {
-     "ballot": 9,
+     "ballot": 12,
      "member_sale": 2,
      "general_sale": 2
     },
     "mostly": "members",
     "usual_time": "14:00",
-    "usual_time_count": 7,
-    "timed": 12
+    "usual_time_count": 9,
+    "timed": 14
    }
   },
   {
@@ -827,19 +825,20 @@
     }
    ],
    "sale_patterns": {
-    "sales": 20,
+    "sales": 22,
     "since": "2026-11",
     "phases": {
-     "member_sale": 8,
+     "member_sale": 11,
      "ballot": 5,
      "accessibility": 3,
      "resale": 2,
-     "on_sale": 2
+     "on_sale": 1
     },
+    "mostly": "members",
     "usual_time": "10:00",
-    "usual_time_count": 13,
-    "timed": 19,
-    "usual_weekday": 0
+    "usual_time_count": 14,
+    "timed": 22,
+    "usual_weekday": 2
    }
   },
   {
@@ -1092,17 +1091,17 @@
    },
    "official_alternatives": [],
    "sale_patterns": {
-    "sales": 16,
-    "since": "2026-11",
+    "sales": 21,
+    "since": "2026-10",
     "phases": {
-     "member_sale": 10,
-     "general_sale": 5,
+     "member_sale": 12,
+     "general_sale": 6,
+     "on_sale": 2,
      "accessibility": 1
     },
     "usual_time": "12:00",
-    "usual_time_count": 7,
-    "timed": 15,
-    "usual_weekday": 3
+    "usual_time_count": 9,
+    "timed": 19
    }
   },
   {
@@ -1371,18 +1370,17 @@
    },
    "official_alternatives": [],
    "sale_patterns": {
-    "sales": 6,
+    "sales": 11,
     "since": "2026-11",
     "phases": {
+     "member_sale": 6,
      "accessibility": 2,
      "general_sale": 2,
-     "member_sale": 1,
      "on_sale": 1
     },
-    "mostly": "general",
     "usual_time": "12:00",
-    "usual_time_count": 4,
-    "timed": 6,
+    "usual_time_count": 5,
+    "timed": 11,
     "usual_weekday": 4
    }
   },
@@ -1490,16 +1488,15 @@
    },
    "official_alternatives": [],
    "sale_patterns": {
-    "sales": 5,
+    "sales": 8,
     "since": "2026-10",
     "phases": {
-     "member_sale": 3,
-     "general_sale": 2
+     "member_sale": 5,
+     "general_sale": 3
     },
-    "mostly": "general",
     "usual_time": "10:00",
-    "usual_time_count": 3,
-    "timed": 3
+    "usual_time_count": 5,
+    "timed": 5
    }
   },
   {
@@ -1567,17 +1564,17 @@
    },
    "official_alternatives": [],
    "sale_patterns": {
-    "sales": 7,
+    "sales": 9,
     "since": "2026-06",
     "phases": {
      "general_sale": 3,
-     "on_sale": 2,
-     "member_sale": 2
+     "on_sale": 3,
+     "member_sale": 3
     },
     "mostly": "general",
     "usual_time": "15:00",
-    "usual_time_count": 4,
-    "timed": 7,
+    "usual_time_count": 5,
+    "timed": 8,
     "usual_weekday": 4
    }
   },
@@ -1957,10 +1954,10 @@
    },
    "official_alternatives": [],
    "sale_patterns": {
-    "sales": 2,
+    "sales": 3,
     "since": "2026-08",
     "phases": {
-     "accessibility": 1,
+     "accessibility": 2,
      "member_sale": 1
     }
    }
@@ -2487,10 +2484,11 @@
     }
    ],
    "sale_patterns": {
-    "sales": 1,
+    "sales": 2,
     "since": "2026-11",
     "phases": {
-     "ballot": 1
+     "ballot": 1,
+     "member_sale": 1
     }
    }
   },
@@ -2530,7 +2528,11 @@
     }
    ],
    "sale_patterns": {
-    "sales": 0
+    "sales": 1,
+    "since": "2026-11",
+    "phases": {
+     "member_sale": 1
+    }
    }
   },
   {
@@ -2681,12 +2683,15 @@
    },
    "official_alternatives": [],
    "sale_patterns": {
-    "sales": 2,
+    "sales": 3,
     "since": "2026-11",
     "phases": {
-     "member_sale": 1,
+     "member_sale": 2,
      "general_sale": 1
-    }
+    },
+    "usual_time": "10:00",
+    "usual_time_count": 3,
+    "timed": 3
    }
   },
   {
@@ -2725,16 +2730,17 @@
     }
    ],
    "sale_patterns": {
-    "sales": 3,
-    "since": "2026-11",
+    "sales": 7,
+    "since": "2026-10",
     "phases": {
-     "general_sale": 2,
-     "member_sale": 1
+     "general_sale": 3,
+     "member_sale": 2,
+     "on_sale": 2
     },
     "mostly": "general",
     "usual_time": "09:30",
-    "usual_time_count": 3,
-    "timed": 3
+    "usual_time_count": 4,
+    "timed": 5
    }
   },
   {
@@ -2992,11 +2998,15 @@
    },
    "official_alternatives": [],
    "sale_patterns": {
-    "sales": 2,
+    "sales": 3,
     "since": "2026-11",
     "phases": {
-     "on_sale": 2
-    }
+     "on_sale": 3
+    },
+    "mostly": "general",
+    "usual_time": "10:00",
+    "usual_time_count": 3,
+    "timed": 3
    }
   },
   {
@@ -3105,17 +3115,14 @@
    },
    "official_alternatives": [],
    "sale_patterns": {
-    "sales": 4,
+    "sales": 3,
     "since": "2026-11",
     "phases": {
-     "general_sale": 2,
      "on_sale": 1,
-     "member_sale": 1
+     "member_sale": 1,
+     "general_sale": 1
     },
-    "mostly": "general",
-    "usual_time": "10:00",
-    "usual_time_count": 3,
-    "timed": 4
+    "mostly": "general"
    }
   },
   {
@@ -3149,12 +3156,16 @@
    },
    "official_alternatives": [],
    "sale_patterns": {
-    "sales": 5,
-    "since": "2026-10",
+    "sales": 13,
+    "since": "2026-07",
     "phases": {
-     "on_sale": 5
+     "on_sale": 7,
+     "accessibility": 6
     },
     "mostly": "general",
+    "usual_time": "11:00",
+    "usual_time_count": 7,
+    "timed": 13,
     "usual_weekday": 1
    }
   },
@@ -3789,16 +3800,16 @@
    },
    "official_alternatives": [],
    "sale_patterns": {
-    "sales": 10,
-    "since": "2026-09",
+    "sales": 13,
+    "since": "2026-08",
     "phases": {
-     "member_sale": 9,
+     "member_sale": 12,
      "general_sale": 1
     },
     "mostly": "members",
     "usual_time": "14:00",
-    "usual_time_count": 8,
-    "timed": 10,
+    "usual_time_count": 12,
+    "timed": 13,
     "usual_weekday": 1
    }
   },
@@ -3901,17 +3912,17 @@
    },
    "official_alternatives": [],
    "sale_patterns": {
-    "sales": 5,
-    "since": "2026-10",
+    "sales": 17,
+    "since": "2026-09",
     "phases": {
-     "member_sale": 3,
-     "ballot": 2
+     "member_sale": 12,
+     "ballot": 4,
+     "resale": 1
     },
     "mostly": "members",
-    "usual_time": "15:00",
-    "usual_time_count": 3,
-    "timed": 5,
-    "usual_weekday": 0
+    "usual_time": "10:00",
+    "usual_time_count": 9,
+    "timed": 15
    }
   },
   {
@@ -4293,16 +4304,18 @@
    },
    "official_alternatives": [],
    "sale_patterns": {
-    "sales": 8,
-    "since": "2026-11",
+    "sales": 12,
+    "since": "2026-10",
     "phases": {
      "member_sale": 5,
-     "on_sale": 2,
-     "general_sale": 1
+     "on_sale": 3,
+     "general_sale": 3,
+     "accessibility": 1
     },
+    "mostly": "general",
     "usual_time": "12:00",
-    "usual_time_count": 4,
-    "timed": 7,
+    "usual_time_count": 5,
+    "timed": 11,
     "usual_weekday": 2
    }
   },
@@ -4337,7 +4350,15 @@
    },
    "official_alternatives": [],
    "sale_patterns": {
-    "sales": 0
+    "sales": 6,
+    "since": "2026-08",
+    "phases": {
+     "on_sale": 6
+    },
+    "mostly": "general",
+    "usual_time": "10:00",
+    "usual_time_count": 5,
+    "timed": 5
    }
   },
   {
@@ -4405,11 +4426,7 @@
    },
    "official_alternatives": [],
    "sale_patterns": {
-    "sales": 1,
-    "since": "2026-12",
-    "phases": {
-     "on_sale": 1
-    }
+    "sales": 0
    }
   },
   {
@@ -4532,10 +4549,11 @@
    },
    "official_alternatives": [],
    "sale_patterns": {
-    "sales": 1,
-    "since": "2026-11",
+    "sales": 2,
+    "since": "2026-10",
     "phases": {
-     "on_sale": 1
+     "on_sale": 1,
+     "member_sale": 1
     }
    }
   },
@@ -4608,7 +4626,11 @@
    },
    "official_alternatives": [],
    "sale_patterns": {
-    "sales": 0
+    "sales": 1,
+    "since": "2026-11",
+    "phases": {
+     "on_sale": 1
+    }
    }
   },
   {
@@ -5254,11 +5276,10 @@
    },
    "official_alternatives": [],
    "sale_patterns": {
-    "sales": 3,
+    "sales": 2,
     "since": "2026-09",
     "phases": {
-     "member_sale": 2,
-     "general_sale": 1
+     "member_sale": 2
     }
    }
   },
@@ -5429,15 +5450,16 @@
    },
    "official_alternatives": [],
    "sale_patterns": {
-    "sales": 4,
+    "sales": 5,
     "since": "2026-11",
     "phases": {
-     "member_sale": 4
+     "member_sale": 4,
+     "general_sale": 1
     },
     "mostly": "members",
     "usual_time": "10:00",
-    "usual_time_count": 3,
-    "timed": 4
+    "usual_time_count": 4,
+    "timed": 5
    }
   },
   {
@@ -5709,13 +5731,17 @@
    },
    "official_alternatives": [],
    "sale_patterns": {
-    "sales": 4,
+    "sales": 8,
     "since": "2026-11",
     "phases": {
-     "member_sale": 3,
+     "member_sale": 7,
      "general_sale": 1
     },
-    "mostly": "members"
+    "mostly": "members",
+    "usual_time": "15:00",
+    "usual_time_count": 3,
+    "timed": 7,
+    "usual_weekday": 4
    }
   },
   {
@@ -5749,16 +5775,16 @@
    },
    "official_alternatives": [],
    "sale_patterns": {
-    "sales": 6,
+    "sales": 7,
     "since": "2026-08",
     "phases": {
-     "member_sale": 5,
+     "member_sale": 6,
      "general_sale": 1
     },
     "mostly": "members",
     "usual_time": "09:30",
-    "usual_time_count": 5,
-    "timed": 5
+    "usual_time_count": 6,
+    "timed": 6
    }
   },
   {
@@ -5826,15 +5852,13 @@
    },
    "official_alternatives": [],
    "sale_patterns": {
-    "sales": 8,
+    "sales": 12,
     "since": "2026-11",
     "phases": {
-     "member_sale": 8
+     "member_sale": 10,
+     "general_sale": 2
     },
     "mostly": "members",
-    "usual_time": "10:00",
-    "usual_time_count": 4,
-    "timed": 8,
     "usual_weekday": 3
    }
   },
@@ -5869,13 +5893,16 @@
    },
    "official_alternatives": [],
    "sale_patterns": {
-    "sales": 5,
+    "sales": 6,
     "since": "2026-10",
     "phases": {
-     "member_sale": 4,
+     "member_sale": 5,
      "on_sale": 1
     },
-    "mostly": "members"
+    "mostly": "members",
+    "usual_time": "09:00",
+    "usual_time_count": 3,
+    "timed": 5
    }
   },
   {
@@ -6085,17 +6112,16 @@
    },
    "official_alternatives": [],
    "sale_patterns": {
-    "sales": 7,
+    "sales": 15,
     "since": "2026-11",
     "phases": {
-     "member_sale": 3,
-     "general_sale": 3,
-     "on_sale": 1
+     "member_sale": 12,
+     "general_sale": 3
     },
-    "mostly": "general",
-    "usual_time": "10:00",
-    "usual_time_count": 3,
-    "timed": 7,
+    "mostly": "members",
+    "usual_time": "12:00",
+    "usual_time_count": 9,
+    "timed": 15,
     "usual_weekday": 0
    }
   },
@@ -6232,16 +6258,16 @@
    },
    "official_alternatives": [],
    "sale_patterns": {
-    "sales": 8,
+    "sales": 10,
     "since": "2026-11",
     "phases": {
-     "member_sale": 7,
+     "member_sale": 9,
      "general_sale": 1
     },
     "mostly": "members",
     "usual_time": "10:00",
     "usual_time_count": 4,
-    "timed": 8,
+    "timed": 10,
     "usual_weekday": 0
    }
   },
@@ -7301,11 +7327,11 @@
    },
    "official_alternatives": [],
    "sale_patterns": {
-    "sales": 23,
-    "since": "2026-11",
+    "sales": 40,
+    "since": "2026-10",
     "phases": {
-     "member_sale": 21,
-     "general_sale": 2
+     "member_sale": 37,
+     "general_sale": 3
     },
     "mostly": "members",
     "usual_weekday": 1
@@ -7410,17 +7436,16 @@
    },
    "official_alternatives": [],
    "sale_patterns": {
-    "sales": 16,
+    "sales": 23,
     "since": "2026-10",
     "phases": {
-     "member_sale": 9,
+     "member_sale": 16,
      "on_sale": 5,
      "general_sale": 2
     },
-    "mostly": "general",
     "usual_time": "10:00",
-    "usual_time_count": 16,
-    "timed": 16
+    "usual_time_count": 23,
+    "timed": 23
    }
   },
   {
@@ -7522,12 +7547,12 @@
    },
    "official_alternatives": [],
    "sale_patterns": {
-    "sales": 10,
+    "sales": 11,
     "since": "2026-10",
     "phases": {
      "member_sale": 8,
-     "on_sale": 1,
-     "general_sale": 1
+     "general_sale": 2,
+     "on_sale": 1
     },
     "mostly": "members",
     "usual_time": "10:00",
@@ -8380,11 +8405,15 @@
    },
    "official_alternatives": [],
    "sale_patterns": {
-    "sales": 1,
-    "since": "2026-11",
+    "sales": 3,
+    "since": "2026-08",
     "phases": {
-     "on_sale": 1
-    }
+     "on_sale": 3
+    },
+    "mostly": "general",
+    "usual_time": "18:00",
+    "usual_time_count": 3,
+    "timed": 3
    }
   },
   {
@@ -8762,16 +8791,16 @@
    },
    "official_alternatives": [],
    "sale_patterns": {
-    "sales": 7,
-    "since": "2026-09",
+    "sales": 13,
+    "since": "2026-08",
     "phases": {
-     "member_sale": 5,
+     "member_sale": 11,
      "general_sale": 2
     },
     "mostly": "members",
     "usual_time": "13:00",
-    "usual_time_count": 4,
-    "timed": 6
+    "usual_time_count": 5,
+    "timed": 12
    }
   },
   {
@@ -9647,8 +9676,8 @@
     "#0A2A6B"
    ],
    "flag_css": "linear-gradient(90deg,#0A2A6B 0.0% 33.3%,#D2001F 33.3% 66.7%,#0A2A6B 66.7% 100.0%)",
-   "official_site": "https://atlantefc.com",
-   "official_tickets": "https://atlantefc.com",
+   "official_site": "https://atlantefutbol.com",
+   "official_tickets": "https://atlantefutbol.com",
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/atlante.html",
@@ -10448,7 +10477,11 @@
    },
    "official_alternatives": [],
    "sale_patterns": {
-    "sales": 0
+    "sales": 1,
+    "since": "2026-09",
+    "phases": {
+     "member_sale": 1
+    }
    }
   },
   {
@@ -11107,11 +11140,15 @@
    },
    "official_alternatives": [],
    "sale_patterns": {
-    "sales": 1,
-    "since": "2026-12",
+    "sales": 4,
+    "since": "2026-11",
     "phases": {
-     "member_sale": 1
-    }
+     "member_sale": 4
+    },
+    "mostly": "members",
+    "usual_time": "12:00",
+    "usual_time_count": 4,
+    "timed": 4
    }
   },
   {

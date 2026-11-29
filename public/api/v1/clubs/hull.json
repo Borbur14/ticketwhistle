@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-11-29T17:49:11.868720+00:00",
- "last_scan": "2026-11-29T17:25:40.070972+00:00",
+ "generated_at": "2026-11-29T18:14:38.595658+00:00",
+ "last_scan": "2026-11-29T17:55:40.870207+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "club": {
   "id": "hull",
@@ -41,11 +41,11 @@
    }
   ],
   "sale_patterns": {
-   "sales": 4,
-   "since": "2026-11",
+   "sales": 5,
+   "since": "2026-08",
    "phases": {
-    "on_sale": 2,
-    "member_sale": 2
+    "member_sale": 3,
+    "on_sale": 2
    },
    "mostly": "general"
   }
@@ -71,7 +71,7 @@
    "match_at": "2026-12-05T15:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-11-27T09:38:58.890979+00:00",
-   "last_checked": "2026-11-29T17:25:40.070972+00:00",
+   "last_checked": "2026-11-29T17:55:40.870207+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/hull.html",
    "official_tickets": "https://www.eticketing.co.uk/wearehullcity",
    "slug": "hull-ticket-details-afc-bournemouth-023e449e",
@@ -106,7 +106,7 @@
    "match_at": "2026-12-29T00:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-11-27T09:38:58.890979+00:00",
-   "last_checked": "2026-11-29T17:25:40.070972+00:00",
+   "last_checked": "2026-11-29T17:55:40.870207+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/hull.html",
    "official_tickets": "https://www.eticketing.co.uk/wearehullcity",
    "slug": "hull-ticket-details-leeds-united-h-d0709a03",
@@ -141,7 +141,7 @@
    "match_at": "2026-12-05T15:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-11-27T09:38:58.890979+00:00",
-   "last_checked": "2026-11-29T17:25:40.070972+00:00",
+   "last_checked": "2026-11-29T17:55:40.870207+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/hull.html",
    "official_tickets": "https://www.eticketing.co.uk/wearehullcity",
    "slug": "hull-ticket-details-afc-bournemouth-1bdd4068",
@@ -176,7 +176,7 @@
    "match_at": "2026-12-26T00:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-11-27T09:38:58.890979+00:00",
-   "last_checked": "2026-11-29T17:25:40.070972+00:00",
+   "last_checked": "2026-11-29T17:55:40.870207+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/hull.html",
    "official_tickets": "https://www.eticketing.co.uk/wearehullcity",
    "slug": "hull-ticket-details-liverpool-h-a2caeb98",
@@ -211,7 +211,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-27T06:43:28.919662+00:00",
-   "last_checked": "2026-11-29T17:25:40.070972+00:00",
+   "last_checked": "2026-11-29T17:55:40.870207+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/hull.html",
    "official_tickets": "https://www.eticketing.co.uk/wearehullcity",
    "slug": "hull-liverpool-h-ticketing-e2c14e9d",
@@ -246,7 +246,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-27T06:43:28.919662+00:00",
-   "last_checked": "2026-11-29T17:25:40.070972+00:00",
+   "last_checked": "2026-11-29T17:55:40.870207+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/hull.html",
    "official_tickets": "https://www.eticketing.co.uk/wearehullcity",
    "slug": "hull-city-away-ticketing-686aaecd",
@@ -281,7 +281,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-27T06:43:28.919662+00:00",
-   "last_checked": "2026-11-29T17:25:40.070972+00:00",
+   "last_checked": "2026-11-29T17:55:40.870207+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/hull.html",
    "official_tickets": "https://www.eticketing.co.uk/wearehullcity",
    "slug": "hull-ticket-exchange-3a26f965",
@@ -329,6 +329,41 @@
     "de": "https://ticketwhistle.com/de/verkauf/hull-ticket-details-crystal-palace-934bf7fe.html",
     "pt": "https://ticketwhistle.com/pt/vendas/hull-ticket-details-crystal-palace-934bf7fe.html",
     "tr": "https://ticketwhistle.com/tr/satislar/hull-ticket-details-crystal-palace-934bf7fe.html"
+   }
+  },
+  {
+   "id": "282e2ac6fca7051e",
+   "club_id": "hull",
+   "club": "Hull City",
+   "title": "Ticket Update: Nottingham Forest (H)",
+   "phase": "member_sale",
+   "phase_label_en": "Members' sale",
+   "opens_at": "2026-08-01T00:00:00+01:00",
+   "announced_at": null,
+   "has_time": false,
+   "timezone": "Europe/London",
+   "league": "Premier League",
+   "competition": null,
+   "status": "past",
+   "source_url": "https://www.wearehullcity.co.uk/news/2026/november/17/ticket-update-nottingham-forest-h/",
+   "source_kind": "article",
+   "two_sources": false,
+   "match_at": "2026-12-02T19:30:00+00:00",
+   "match_verified": false,
+   "first_seen": "2026-11-29T17:55:40.870207+00:00",
+   "last_checked": "2026-11-29T17:55:40.870207+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/hull.html",
+   "official_tickets": "https://www.eticketing.co.uk/wearehullcity",
+   "slug": "hull-ticket-update-nottingham-forest-h-282e2ac6",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/hull-ticket-update-nottingham-forest-h-282e2ac6.html",
+    "en": "https://ticketwhistle.com/en/sales/hull-ticket-update-nottingham-forest-h-282e2ac6.html",
+    "ar": "https://ticketwhistle.com/ar/sales/hull-ticket-update-nottingham-forest-h-282e2ac6.html",
+    "it": "https://ticketwhistle.com/it/vendite/hull-ticket-update-nottingham-forest-h-282e2ac6.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/hull-ticket-update-nottingham-forest-h-282e2ac6.html",
+    "de": "https://ticketwhistle.com/de/verkauf/hull-ticket-update-nottingham-forest-h-282e2ac6.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/hull-ticket-update-nottingham-forest-h-282e2ac6.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/hull-ticket-update-nottingham-forest-h-282e2ac6.html"
    }
   }
  ]

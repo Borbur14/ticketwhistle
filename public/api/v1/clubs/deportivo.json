@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-11-29T17:49:11.868720+00:00",
- "last_scan": "2026-11-29T17:25:40.070972+00:00",
+ "generated_at": "2026-11-29T18:14:38.595658+00:00",
+ "last_scan": "2026-11-29T17:55:40.870207+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "club": {
   "id": "deportivo",
@@ -41,7 +41,11 @@
    }
   ],
   "sale_patterns": {
-   "sales": 0
+   "sales": 1,
+   "since": "2026-11",
+   "phases": {
+    "member_sale": 1
+   }
   }
  },
  "windows": [
@@ -65,7 +69,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-29T08:25:59.593327+00:00",
-   "last_checked": "2026-11-29T17:25:40.070972+00:00",
+   "last_checked": "2026-11-29T17:55:40.870207+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/deportivo.html",
    "official_tickets": "https://ticketing.rcdeportivo.es/",
    "slug": "deportivo-depor-voa-agota-entradas-su-sesion-estreno-b4be2bcd",
@@ -100,7 +104,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-26T13:39:03.898096+00:00",
-   "last_checked": "2026-11-29T17:25:40.070972+00:00",
+   "last_checked": "2026-11-29T17:55:40.870207+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/deportivo.html",
    "official_tickets": "https://ticketing.rcdeportivo.es/",
    "slug": "deportivo-abierto-plazo-solicitud-entradas-partido-alaves-sabado-9637eea9",
@@ -116,38 +120,38 @@
    }
   },
   {
-   "id": "fc736347191bc84d",
+   "id": "8ef7627f2ad50367",
    "club_id": "deportivo",
    "club": "RC Deportivo",
-   "title": "Agotadas las entradas de público para el FC Barcelona, a partir de ahora solo saldrán a la venta las liberadas por los abonados y abonadas",
+   "title": "Este miércoles 11 de noviembre salen a la venta exclusivamente para abonados, abonadas, Deportivistas+ y Deportivistas las entradas de público para el",
    "phase": "member_sale",
    "phase_label_en": "Members' sale",
-   "opens_at": null,
-   "announced_at": "2026-11-11T08:00:00+00:00",
+   "opens_at": "2026-11-11T00:00:00+01:00",
+   "announced_at": null,
    "has_time": false,
    "timezone": "Europe/Madrid",
    "league": "LaLiga",
    "competition": null,
-   "status": "on_sale_or_announced",
-   "source_url": "https://ticketing.rcdeportivo.es/",
-   "source_kind": "headline",
-   "two_sources": false,
-   "match_at": null,
+   "status": "past",
+   "source_url": "https://www.rcdeportivo.es/es/noticias/este-miercoles-11-de-noviembre-salen-a-la-venta-exclusivamente-para-abonados-abonadas-deportivis",
+   "source_kind": "article",
+   "two_sources": true,
+   "match_at": "2026-11-29T00:00:00+01:00",
    "match_verified": false,
-   "first_seen": "2026-11-27T11:08:58.908075+00:00",
-   "last_checked": "2026-11-28T21:23:08.831273+00:00",
+   "first_seen": "2026-11-29T17:55:40.870207+00:00",
+   "last_checked": "2026-11-29T17:55:40.870207+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/deportivo.html",
    "official_tickets": "https://ticketing.rcdeportivo.es/",
-   "slug": "deportivo-agotadas-entradas-publico-barcelona-partir-ahora-solo-fc736347",
+   "slug": "deportivo-este-miercoles-11-noviembre-salen-venta-exclusivamente-8ef7627f",
    "pages": {
-    "es": "https://ticketwhistle.com/es/ventas/deportivo-agotadas-entradas-publico-barcelona-partir-ahora-solo-fc736347.html",
-    "en": "https://ticketwhistle.com/en/sales/deportivo-agotadas-entradas-publico-barcelona-partir-ahora-solo-fc736347.html",
-    "ar": "https://ticketwhistle.com/ar/sales/deportivo-agotadas-entradas-publico-barcelona-partir-ahora-solo-fc736347.html",
-    "it": "https://ticketwhistle.com/it/vendite/deportivo-agotadas-entradas-publico-barcelona-partir-ahora-solo-fc736347.html",
-    "fr": "https://ticketwhistle.com/fr/ventes/deportivo-agotadas-entradas-publico-barcelona-partir-ahora-solo-fc736347.html",
-    "de": "https://ticketwhistle.com/de/verkauf/deportivo-agotadas-entradas-publico-barcelona-partir-ahora-solo-fc736347.html",
-    "pt": "https://ticketwhistle.com/pt/vendas/deportivo-agotadas-entradas-publico-barcelona-partir-ahora-solo-fc736347.html",
-    "tr": "https://ticketwhistle.com/tr/satislar/deportivo-agotadas-entradas-publico-barcelona-partir-ahora-solo-fc736347.html"
+    "es": "https://ticketwhistle.com/es/ventas/deportivo-este-miercoles-11-noviembre-salen-venta-exclusivamente-8ef7627f.html",
+    "en": "https://ticketwhistle.com/en/sales/deportivo-este-miercoles-11-noviembre-salen-venta-exclusivamente-8ef7627f.html",
+    "ar": "https://ticketwhistle.com/ar/sales/deportivo-este-miercoles-11-noviembre-salen-venta-exclusivamente-8ef7627f.html",
+    "it": "https://ticketwhistle.com/it/vendite/deportivo-este-miercoles-11-noviembre-salen-venta-exclusivamente-8ef7627f.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/deportivo-este-miercoles-11-noviembre-salen-venta-exclusivamente-8ef7627f.html",
+    "de": "https://ticketwhistle.com/de/verkauf/deportivo-este-miercoles-11-noviembre-salen-venta-exclusivamente-8ef7627f.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/deportivo-este-miercoles-11-noviembre-salen-venta-exclusivamente-8ef7627f.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/deportivo-este-miercoles-11-noviembre-salen-venta-exclusivamente-8ef7627f.html"
    }
   },
   {
