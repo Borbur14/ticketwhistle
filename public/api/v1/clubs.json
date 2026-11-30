@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-11-30T16:57:10.309909+00:00",
- "last_scan": "2026-11-30T16:38:19.012735+00:00",
+ "generated_at": "2026-11-30T17:27:10.492692+00:00",
+ "last_scan": "2026-11-30T17:08:19.031802+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "clubs": [
   {
@@ -11465,6 +11465,418 @@
     "de": "https://ticketwhistle.com/de/copa-sudamericana-tickets.html",
     "pt": "https://ticketwhistle.com/pt/ingressos-sul-americana.html",
     "tr": "https://ticketwhistle.com/tr/copa-sudamericana-biletleri.html"
+   }
+  }
+ ],
+ "tournaments": [
+  {
+   "id": "wwc-2027",
+   "name": "FIFA Women's World Cup 2027",
+   "name_ar": "كأس العالم للسيدات 2027",
+   "names": {
+    "es": "Mundial Femenino 2027",
+    "en": "FIFA Women's World Cup 2027",
+    "ar": "كأس العالم للسيدات 2027",
+    "it": "Mondiali femminili 2027",
+    "fr": "Coupe du monde féminine 2027",
+    "de": "Frauen-WM 2027",
+    "pt": "Copa do Mundo Feminina 2027",
+    "tr": "2027 Kadınlar Dünya Kupası"
+   },
+   "kind": "tournament",
+   "organiser": "FIFA",
+   "women": true,
+   "dates": [
+    "2027-06-24",
+    "2027-07-25"
+   ],
+   "league": "National teams",
+   "timezone": "America/Sao_Paulo",
+   "colors": [
+    "#326295",
+    "#FFFFFF"
+   ],
+   "official_tickets": "https://www.fifa.com/en/tickets",
+   "official_source": "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-ticket-sales-1-december",
+   "ticket_status": "opens",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas-mundial-femenino-2027.html",
+    "en": "https://ticketwhistle.com/en/womens-world-cup-2027-tickets.html",
+    "ar": "https://ticketwhistle.com/ar/womens-world-cup-2027-tickets.html",
+    "it": "https://ticketwhistle.com/it/biglietti-mondiali-femminili-2027.html",
+    "fr": "https://ticketwhistle.com/fr/billets-coupe-du-monde-feminine-2027.html",
+    "de": "https://ticketwhistle.com/de/frauen-wm-2027-tickets.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos-copa-do-mundo-feminina-2027.html",
+    "tr": "https://ticketwhistle.com/tr/kadinlar-dunya-kupasi-2027-biletleri.html"
+   }
+  },
+  {
+   "id": "cnl-2027",
+   "name": "Concacaf Nations League Finals 2027",
+   "name_ar": "نهائيات دوري أمم الكونكاكاف 2027",
+   "names": {
+    "es": "Final Four de la Liga de Naciones de Concacaf 2027",
+    "en": "Concacaf Nations League Finals 2027",
+    "ar": "نهائيات دوري أمم الكونكاكاف 2027",
+    "it": "Final Four di Concacaf Nations League 2027",
+    "fr": "Finales de la Ligue des nations de la Concacaf 2027",
+    "de": "Concacaf-Nations-League-Finals 2027",
+    "pt": "Finais da Liga das Nações da Concacaf 2027",
+    "tr": "Concacaf Uluslar Ligi Finalleri 2027"
+   },
+   "kind": "tournament",
+   "organiser": "Concacaf",
+   "women": false,
+   "dates": [
+    "2027-03-25",
+    "2027-03-28"
+   ],
+   "league": "National teams",
+   "timezone": "UTC",
+   "colors": [
+    "#000000",
+    "#C4A15A"
+   ],
+   "official_tickets": "https://www.concacaf.com/competitions/nations-league/tickets",
+   "official_source": "https://www.concacaf.com/competitions/nations-league/news/2027-concacaf-nations-league-semifinal-matchups-and-schedule-confirmed",
+   "ticket_status": "open",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas-liga-de-naciones-concacaf-2027.html",
+    "en": "https://ticketwhistle.com/en/concacaf-nations-league-finals-2027-tickets.html",
+    "ar": "https://ticketwhistle.com/ar/concacaf-nations-league-finals-2027-tickets.html",
+    "it": "https://ticketwhistle.com/it/biglietti-concacaf-nations-league-2027.html",
+    "fr": "https://ticketwhistle.com/fr/billets-ligue-des-nations-concacaf-2027.html",
+    "de": "https://ticketwhistle.com/de/concacaf-nations-league-2027-tickets.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos-liga-das-nacoes-concacaf-2027.html",
+    "tr": "https://ticketwhistle.com/tr/concacaf-uluslar-ligi-2027-biletleri.html"
+   }
+  },
+  {
+   "id": "asian-2027",
+   "name": "AFC Asian Cup 2027",
+   "name_ar": "كأس آسيا 2027",
+   "names": {
+    "es": "Copa Asiática 2027",
+    "en": "AFC Asian Cup 2027",
+    "ar": "كأس آسيا 2027",
+    "it": "Coppa d'Asia 2027",
+    "fr": "Coupe d'Asie 2027",
+    "de": "Asienmeisterschaft 2027",
+    "pt": "Copa da Ásia 2027",
+    "tr": "2027 Asya Kupası"
+   },
+   "kind": "tournament",
+   "organiser": "AFC",
+   "women": false,
+   "dates": [
+    "2027-01-07",
+    "2027-02-05"
+   ],
+   "league": "National teams",
+   "timezone": "UTC",
+   "colors": [
+    "#0D4C92",
+    "#E7B10A"
+   ],
+   "official_tickets": "https://ahlan.sa",
+   "official_source": "https://www.the-afc.com/en/national/afc_asian_cup.html/news/tickets-for-afc-asian-cup-saudi-arabia-2027™-to-launch-with-exclusive-48-hour-window-for-visa-cardholders",
+   "ticket_status": "open",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas-copa-asiatica-2027.html",
+    "en": "https://ticketwhistle.com/en/asian-cup-2027-tickets.html",
+    "ar": "https://ticketwhistle.com/ar/asian-cup-2027-tickets.html",
+    "it": "https://ticketwhistle.com/it/biglietti-coppa-d-asia-2027.html",
+    "fr": "https://ticketwhistle.com/fr/billets-coupe-d-asie-2027.html",
+    "de": "https://ticketwhistle.com/de/asienmeisterschaft-2027-tickets.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos-copa-da-asia-2027.html",
+    "tr": "https://ticketwhistle.com/tr/asya-kupasi-2027-biletleri.html"
+   }
+  },
+  {
+   "id": "euro-2028",
+   "name": "EURO 2028",
+   "name_ar": "يورو 2028",
+   "names": {
+    "es": "Eurocopa 2028",
+    "en": "EURO 2028",
+    "ar": "يورو 2028",
+    "it": "EURO 2028",
+    "fr": "Euro 2028",
+    "de": "EM 2028",
+    "pt": "Euro 2028",
+    "tr": "EURO 2028"
+   },
+   "kind": "tournament",
+   "organiser": "UEFA",
+   "women": false,
+   "dates": [
+    "2028-06-09",
+    "2028-07-09"
+   ],
+   "league": "National teams",
+   "timezone": "UTC",
+   "colors": [
+    "#0B1D51",
+    "#E8ECF4"
+   ],
+   "official_tickets": "https://www.uefa.com/tickets/",
+   "official_source": "https://www.uefa.com/euro2028/news/02a0-1f55506ebc73-bd595aa88468-1000--uefa-euro-2028-puts-fans-first-with-fair-and-transparent-",
+   "ticket_status": "tba",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas-eurocopa-2028.html",
+    "en": "https://ticketwhistle.com/en/euro-2028-tickets.html",
+    "ar": "https://ticketwhistle.com/ar/euro-2028-tickets.html",
+    "it": "https://ticketwhistle.com/it/biglietti-euro-2028.html",
+    "fr": "https://ticketwhistle.com/fr/billets-euro-2028.html",
+    "de": "https://ticketwhistle.com/de/em-2028-tickets.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos-euro-2028.html",
+    "tr": "https://ticketwhistle.com/tr/euro-2028-biletleri.html"
+   }
+  },
+  {
+   "id": "unl-2027",
+   "name": "Nations League Finals 2027",
+   "name_ar": "نهائيات دوري الأمم 2027",
+   "names": {
+    "es": "Final Four de la Nations League 2027",
+    "en": "Nations League Finals 2027",
+    "ar": "نهائيات دوري الأمم 2027",
+    "it": "Final Four di Nations League 2027",
+    "fr": "Finales de la Ligue des nations 2027",
+    "de": "Nations-League-Finalturnier 2027",
+    "pt": "Finais da Liga das Nações 2027",
+    "tr": "Uluslar Ligi Finalleri 2027"
+   },
+   "kind": "tournament",
+   "organiser": "UEFA",
+   "women": false,
+   "dates": [
+    "2027-06",
+    "2027-06"
+   ],
+   "league": "National teams",
+   "timezone": "UTC",
+   "colors": [
+    "#0B1D51",
+    "#E8ECF4"
+   ],
+   "official_tickets": "https://www.uefa.com/tickets/",
+   "official_source": "https://www.uefa.com/uefanationsleague/",
+   "ticket_status": "tba",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas-nations-league-2027.html",
+    "en": "https://ticketwhistle.com/en/nations-league-finals-2027-tickets.html",
+    "ar": "https://ticketwhistle.com/ar/nations-league-finals-2027-tickets.html",
+    "it": "https://ticketwhistle.com/it/biglietti-nations-league-2027.html",
+    "fr": "https://ticketwhistle.com/fr/billets-ligue-des-nations-2027.html",
+    "de": "https://ticketwhistle.com/de/nations-league-2027-tickets.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos-liga-das-nacoes-2027.html",
+    "tr": "https://ticketwhistle.com/tr/uluslar-ligi-finalleri-2027-biletleri.html"
+   }
+  },
+  {
+   "id": "gold-2027",
+   "name": "Gold Cup 2027",
+   "name_ar": "الكأس الذهبية 2027",
+   "names": {
+    "es": "Copa Oro 2027",
+    "en": "Gold Cup 2027",
+    "ar": "الكأس الذهبية 2027",
+    "it": "Gold Cup 2027",
+    "fr": "Gold Cup 2027",
+    "de": "Gold Cup 2027",
+    "pt": "Copa Ouro 2027",
+    "tr": "Gold Cup 2027"
+   },
+   "kind": "tournament",
+   "organiser": "Concacaf",
+   "women": false,
+   "dates": [
+    "2027-06-17",
+    "2027-07-11"
+   ],
+   "league": "National teams",
+   "timezone": "UTC",
+   "colors": [
+    "#000000",
+    "#C4A15A"
+   ],
+   "official_tickets": "https://www.concacaf.com/competitions/gold-cup/index",
+   "official_source": "https://www.concacaf.com/competitions/gold-cup/news/concacaf-sets-stage-for-2027-gold-cup-with-exciting-new-format-and-dates",
+   "ticket_status": "tba",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas-copa-oro-2027.html",
+    "en": "https://ticketwhistle.com/en/gold-cup-2027-tickets.html",
+    "ar": "https://ticketwhistle.com/ar/gold-cup-2027-tickets.html",
+    "it": "https://ticketwhistle.com/it/biglietti-gold-cup-2027.html",
+    "fr": "https://ticketwhistle.com/fr/billets-gold-cup-2027.html",
+    "de": "https://ticketwhistle.com/de/gold-cup-2027-tickets.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos-copa-ouro-2027.html",
+    "tr": "https://ticketwhistle.com/tr/gold-cup-2027-biletleri.html"
+   }
+  },
+  {
+   "id": "afcon-2027",
+   "name": "Africa Cup of Nations 2027",
+   "name_ar": "كأس الأمم الأفريقية 2027",
+   "names": {
+    "es": "Copa Africana de Naciones 2027",
+    "en": "Africa Cup of Nations 2027",
+    "ar": "كأس الأمم الأفريقية 2027",
+    "it": "Coppa d'Africa 2027",
+    "fr": "Coupe d'Afrique des nations 2027",
+    "de": "Afrika-Cup 2027",
+    "pt": "Copa Africana de Nações 2027",
+    "tr": "2027 Afrika Uluslar Kupası"
+   },
+   "kind": "tournament",
+   "organiser": "CAF",
+   "women": false,
+   "dates": [
+    "2027-06-19",
+    "2027-07-17"
+   ],
+   "league": "National teams",
+   "timezone": "UTC",
+   "colors": [
+    "#1E7B3A",
+    "#F2C200"
+   ],
+   "official_tickets": "https://www.cafonline.com",
+   "official_source": "https://www.cafonline.com/afcon2025/news/road-to-east-africa-caf-announces-kick-off-final-and-qualifiers-dates-for-the-totalenergies-caf-africa-cup-of-nations-pamoja-2027/",
+   "ticket_status": "tba",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas-copa-africa-2027.html",
+    "en": "https://ticketwhistle.com/en/afcon-2027-tickets.html",
+    "ar": "https://ticketwhistle.com/ar/afcon-2027-tickets.html",
+    "it": "https://ticketwhistle.com/it/biglietti-coppa-d-africa-2027.html",
+    "fr": "https://ticketwhistle.com/fr/billets-can-2027.html",
+    "de": "https://ticketwhistle.com/de/afrika-cup-2027-tickets.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos-copa-africana-2027.html",
+    "tr": "https://ticketwhistle.com/tr/afrika-uluslar-kupasi-2027-biletleri.html"
+   }
+  },
+  {
+   "id": "copa-2028",
+   "name": "Copa América 2028",
+   "name_ar": "كوبا أمريكا 2028",
+   "names": {
+    "es": "Copa América 2028",
+    "en": "Copa América 2028",
+    "ar": "كوبا أمريكا 2028",
+    "it": "Copa América 2028",
+    "fr": "Copa América 2028",
+    "de": "Copa América 2028",
+    "pt": "Copa América 2028",
+    "tr": "Copa América 2028"
+   },
+   "kind": "tournament",
+   "organiser": "CONMEBOL",
+   "women": false,
+   "dates": [
+    "2028-06-09",
+    "2028-07-09"
+   ],
+   "league": "National teams",
+   "timezone": "UTC",
+   "colors": [
+    "#0B1F3A",
+    "#C9A227"
+   ],
+   "official_tickets": "https://www.conmebol.com",
+   "official_source": "https://www.conmebol.com/noticias/conmebol-and-concacaf-extend-strategic-partnership-to-jointly-organize-conmebol-copa-america-2028-in-the-united-states/",
+   "ticket_status": "tba",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas-copa-america-2028.html",
+    "en": "https://ticketwhistle.com/en/copa-america-2028-tickets.html",
+    "ar": "https://ticketwhistle.com/ar/copa-america-2028-tickets.html",
+    "it": "https://ticketwhistle.com/it/biglietti-copa-america-2028.html",
+    "fr": "https://ticketwhistle.com/fr/billets-copa-america-2028.html",
+    "de": "https://ticketwhistle.com/de/copa-america-2028-tickets.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos-copa-america-2028.html",
+    "tr": "https://ticketwhistle.com/tr/copa-america-2028-biletleri.html"
+   }
+  },
+  {
+   "id": "weuro-2029",
+   "name": "Women's EURO 2029",
+   "name_ar": "يورو السيدات 2029",
+   "names": {
+    "es": "Eurocopa Femenina 2029",
+    "en": "Women's EURO 2029",
+    "ar": "يورو السيدات 2029",
+    "it": "Europei femminili 2029",
+    "fr": "Euro féminin 2029",
+    "de": "Frauen-EM 2029",
+    "pt": "Euro Feminina 2029",
+    "tr": "Kadınlar EURO 2029"
+   },
+   "kind": "tournament",
+   "organiser": "UEFA",
+   "women": true,
+   "dates": [
+    "2029-06",
+    "2029-07"
+   ],
+   "league": "National teams",
+   "timezone": "UTC",
+   "colors": [
+    "#0B1D51",
+    "#E8ECF4"
+   ],
+   "official_tickets": "https://www.uefa.com/tickets/",
+   "official_source": "https://www.uefa.com/womenseuro/news/02a2-1fda09d464bd-38334f35f773-1000--women-s-euro-2029-all-you-need-to-know/",
+   "ticket_status": "tba",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas-eurocopa-femenina-2029.html",
+    "en": "https://ticketwhistle.com/en/womens-euro-2029-tickets.html",
+    "ar": "https://ticketwhistle.com/ar/womens-euro-2029-tickets.html",
+    "it": "https://ticketwhistle.com/it/biglietti-europei-femminili-2029.html",
+    "fr": "https://ticketwhistle.com/fr/billets-euro-feminin-2029.html",
+    "de": "https://ticketwhistle.com/de/frauen-em-2029-tickets.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos-euro-feminina-2029.html",
+    "tr": "https://ticketwhistle.com/tr/kadinlar-euro-2029-biletleri.html"
+   }
+  },
+  {
+   "id": "wc-2030",
+   "name": "FIFA World Cup 2030",
+   "name_ar": "كأس العالم 2030",
+   "names": {
+    "es": "Mundial 2030",
+    "en": "FIFA World Cup 2030",
+    "ar": "كأس العالم 2030",
+    "it": "Mondiali 2030",
+    "fr": "Coupe du monde 2030",
+    "de": "WM 2030",
+    "pt": "Copa do Mundo 2030",
+    "tr": "2030 Dünya Kupası"
+   },
+   "kind": "tournament",
+   "organiser": "FIFA",
+   "women": false,
+   "dates": [
+    "2030-06",
+    "2030-07"
+   ],
+   "league": "National teams",
+   "timezone": "UTC",
+   "colors": [
+    "#326295",
+    "#FFFFFF"
+   ],
+   "official_tickets": "https://www.fifa.com/en/tickets",
+   "official_source": "https://www.fifa.com/en/tickets",
+   "ticket_status": "tba",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas-mundial-2030.html",
+    "en": "https://ticketwhistle.com/en/world-cup-2030-tickets.html",
+    "ar": "https://ticketwhistle.com/ar/world-cup-2030-tickets.html",
+    "it": "https://ticketwhistle.com/it/biglietti-mondiali-2030.html",
+    "fr": "https://ticketwhistle.com/fr/billets-coupe-du-monde-2030.html",
+    "de": "https://ticketwhistle.com/de/wm-2030-tickets.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos-copa-do-mundo-2030.html",
+    "tr": "https://ticketwhistle.com/tr/dunya-kupasi-2030-biletleri.html"
    }
   }
  ]
