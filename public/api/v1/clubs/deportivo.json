@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-11-30T03:31:07.683636+00:00",
- "last_scan": "2026-11-30T02:36:07.541013+00:00",
+ "generated_at": "2026-11-30T03:53:30.639922+00:00",
+ "last_scan": "2026-11-30T03:36:06.934728+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "club": {
   "id": "deportivo",
@@ -41,10 +41,11 @@
    }
   ],
   "sale_patterns": {
-   "sales": 1,
+   "sales": 2,
    "since": "2026-11",
    "phases": {
-    "member_sale": 1
+    "member_sale": 1,
+    "resale": 1
    }
   }
  },
@@ -69,7 +70,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-29T08:25:59.593327+00:00",
-   "last_checked": "2026-11-30T02:36:07.541013+00:00",
+   "last_checked": "2026-11-30T03:36:06.934728+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/deportivo.html",
    "official_tickets": "https://ticketing.rcdeportivo.es/",
    "slug": "deportivo-depor-voa-agota-entradas-su-sesion-estreno-b4be2bcd",
@@ -104,7 +105,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-26T13:39:03.898096+00:00",
-   "last_checked": "2026-11-30T02:36:07.541013+00:00",
+   "last_checked": "2026-11-30T03:36:06.934728+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/deportivo.html",
    "official_tickets": "https://ticketing.rcdeportivo.es/",
    "slug": "deportivo-abierto-plazo-solicitud-entradas-partido-alaves-sabado-9637eea9",
@@ -139,7 +140,7 @@
    "match_at": "2026-11-29T00:00:00+01:00",
    "match_verified": false,
    "first_seen": "2026-11-29T17:55:40.870207+00:00",
-   "last_checked": "2026-11-30T02:36:07.541013+00:00",
+   "last_checked": "2026-11-30T03:36:06.934728+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/deportivo.html",
    "official_tickets": "https://ticketing.rcdeportivo.es/",
    "slug": "deportivo-este-miercoles-11-noviembre-salen-venta-exclusivamente-8ef7627f",
@@ -152,6 +153,76 @@
     "de": "https://ticketwhistle.com/de/verkauf/deportivo-este-miercoles-11-noviembre-salen-venta-exclusivamente-8ef7627f.html",
     "pt": "https://ticketwhistle.com/pt/vendas/deportivo-este-miercoles-11-noviembre-salen-venta-exclusivamente-8ef7627f.html",
     "tr": "https://ticketwhistle.com/tr/satislar/deportivo-este-miercoles-11-noviembre-salen-venta-exclusivamente-8ef7627f.html"
+   }
+  },
+  {
+   "id": "00acc42ba2f28e4a",
+   "club_id": "deportivo",
+   "club": "RC Deportivo",
+   "title": "El RC Deportivo tomará medidas ante la reventa de abonos y entradas",
+   "phase": "resale",
+   "phase_label_en": "Official resale",
+   "opens_at": "2026-11-11T00:00:00+01:00",
+   "announced_at": null,
+   "has_time": false,
+   "timezone": "Europe/Madrid",
+   "league": "LaLiga",
+   "competition": null,
+   "status": "past",
+   "source_url": "https://www.rcdeportivo.es/es/noticias/el-rc-deportivo-tomara-medidas-ante-la-reventa-de-abonos-y-entradas",
+   "source_kind": "article",
+   "two_sources": false,
+   "match_at": null,
+   "match_verified": false,
+   "first_seen": "2026-11-30T03:36:06.934728+00:00",
+   "last_checked": "2026-11-30T03:36:06.934728+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/deportivo.html",
+   "official_tickets": "https://ticketing.rcdeportivo.es/",
+   "slug": "deportivo-rc-tomara-medidas-reventa-abonos-entradas-00acc42b",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/deportivo-rc-tomara-medidas-reventa-abonos-entradas-00acc42b.html",
+    "en": "https://ticketwhistle.com/en/sales/deportivo-rc-tomara-medidas-reventa-abonos-entradas-00acc42b.html",
+    "ar": "https://ticketwhistle.com/ar/sales/deportivo-rc-tomara-medidas-reventa-abonos-entradas-00acc42b.html",
+    "it": "https://ticketwhistle.com/it/vendite/deportivo-rc-tomara-medidas-reventa-abonos-entradas-00acc42b.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/deportivo-rc-tomara-medidas-reventa-abonos-entradas-00acc42b.html",
+    "de": "https://ticketwhistle.com/de/verkauf/deportivo-rc-tomara-medidas-reventa-abonos-entradas-00acc42b.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/deportivo-rc-tomara-medidas-reventa-abonos-entradas-00acc42b.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/deportivo-rc-tomara-medidas-reventa-abonos-entradas-00acc42b.html"
+   }
+  },
+  {
+   "id": "1797419bafb2f95d",
+   "club_id": "deportivo",
+   "club": "RC Deportivo",
+   "title": "Agotadas las entradas de público para el FC Barcelona, a partir de ahora solo saldrán a la venta las liberadas por los abonados y abonadas | RC Deport",
+   "phase": "member_sale",
+   "phase_label_en": "Members' sale",
+   "opens_at": "2026-11-11T00:00:00+01:00",
+   "announced_at": null,
+   "has_time": false,
+   "timezone": "Europe/Madrid",
+   "league": "LaLiga",
+   "competition": null,
+   "status": "past",
+   "source_url": "https://www.rcdeportivo.es/es/noticias/agotadas-las-entradas-de-publico-para-el-fc-barcelona-a-partir-de-ahora-solo-saldran-a-la-venta-",
+   "source_kind": "article",
+   "two_sources": true,
+   "match_at": null,
+   "match_verified": false,
+   "first_seen": "2026-11-30T03:36:06.934728+00:00",
+   "last_checked": "2026-11-30T03:36:06.934728+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/deportivo.html",
+   "official_tickets": "https://ticketing.rcdeportivo.es/",
+   "slug": "deportivo-agotadas-entradas-publico-barcelona-partir-ahora-solo-1797419b",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/deportivo-agotadas-entradas-publico-barcelona-partir-ahora-solo-1797419b.html",
+    "en": "https://ticketwhistle.com/en/sales/deportivo-agotadas-entradas-publico-barcelona-partir-ahora-solo-1797419b.html",
+    "ar": "https://ticketwhistle.com/ar/sales/deportivo-agotadas-entradas-publico-barcelona-partir-ahora-solo-1797419b.html",
+    "it": "https://ticketwhistle.com/it/vendite/deportivo-agotadas-entradas-publico-barcelona-partir-ahora-solo-1797419b.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/deportivo-agotadas-entradas-publico-barcelona-partir-ahora-solo-1797419b.html",
+    "de": "https://ticketwhistle.com/de/verkauf/deportivo-agotadas-entradas-publico-barcelona-partir-ahora-solo-1797419b.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/deportivo-agotadas-entradas-publico-barcelona-partir-ahora-solo-1797419b.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/deportivo-agotadas-entradas-publico-barcelona-partir-ahora-solo-1797419b.html"
    }
   },
   {
