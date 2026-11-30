@@ -6,7 +6,7 @@ name: engine
 on:
   schedule: [{ cron: "7,37 * * * *" }]
   workflow_dispatch: {}
-permissions: { contents: write }
+permissions: { contents: write, actions: write }
 concurrency: { group: engine, cancel-in-progress: false }
 jobs:
   scan:
@@ -45,3 +45,9 @@ jobs:
             [ $NEXT -ge $END ] && break
             sleep $(( NEXT - $(date +%s) > 0 ? NEXT - $(date +%s) : 0 ))
           done
+      # (30 Nov) GitHub's own schedule often skips starts for 5-8 hours. Each run now starts the next one itself when it ends,
+      # so the scanner reads the clubs non-stop; the schedule above stays as a safety net (the concurrency group queues them).
+      - name: Start the next run
+        if: always()
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh workflow run engine.yml --ref main || echo "could not start the next run"
