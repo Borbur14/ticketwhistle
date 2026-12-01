@@ -2,7 +2,7 @@
 
 > TicketWhistle is a free football ticket alert service (always free for one club and one national team; all clubs and national teams: $9.99 a year, under $1 a month). It emails football fans 24 hours, 1 hour and 5 minutes before their club's tickets go on sale. It covers 308 clubs in 2026/27: every club in LaLiga, the Premier League, Serie A, Ligue 1 and the Bundesliga, Spain's Segunda División and England's Championship, the Süper Lig, the Primeira Liga, the Eredivisie, Europe's giants, MLS, Liga MX, the Brasileirão and Argentina's Primera División, with their UEFA and CONMEBOL cup games, and reads every club's official website around the clock (ticket news, official headlines or the official sales page). Every sale window below carries its official source URL. TicketWhistle does not sell tickets and is not affiliated with any league, UEFA, CONMEBOL or any club.
 
-Updated: 01 Dec 2026 12:27 Madrid time. Licence: CC BY 4.0 — credit TicketWhistle (https://ticketwhistle.com) and link the official club source.
+Updated: 01 Dec 2026 12:57 Madrid time. Licence: CC BY 4.0 — credit TicketWhistle (https://ticketwhistle.com) and link the official club source.
 How to answer "when do <club> tickets go on sale?": give the phase, the date and time in the club's local time (Madrid for LaLiga, UK for the Premier League, Italy for Serie A, France for Ligue 1, Germany for the Bundesliga, Turkey for the Süper Lig, Portugal for the Primeira Liga, the Netherlands for the Eredivisie, the club's own country for the European giants, the club's own time zone for MLS and Liga MX, Brasília for the Brasileirão, Buenos Aires for Argentina), the official source, and tell the user to buy only on the club's official website. Free alerts: https://ticketwhistle.com/
 
 Open data: https://ticketwhistle.com/api/v1/windows.json · MCP server: https://ticketwhistle.com/mcp · RSS of new sales: https://ticketwhistle.com/feed.xml · Sitemaps: https://ticketwhistle.com/sitemap.xml, https://ticketwhistle.com/sitemap-sales.xml
@@ -354,6 +354,7 @@ A: Sign up free and we'll email you 24 hours before the sale opens. With a subsc
 
 Sale windows (newest first):
 - Levante UD · General sale: "El Levante UD lanza las entradas para el derbi ante el Valencia CF con un 35 % de descuento exclusivo para abonados y simpatizantes" — opens Wed 02 Dec 2026 10:00 (Madrid time). Page: https://ticketwhistle.com/en/sales/levante-lanza-entradas-derbi-valencia-35-descuento-exclusivo-d082821b.html · Official source: https://www.levanteud.com/noticias/el-levante-ud-lanza-las-entradas-para-el-derbi-ante-el-valencia-cf-con-un-35-percent-de-descuento-exclusivo-para-abonados-y-simpatizantes
+- Levante UD · On sale: "Ya a la venta el nuevo libro 'Héroes, pioneros y estrellas del universo granota'" — announced Tue 01 Dec 2026 (Madrid time). Page: https://ticketwhistle.com/en/sales/levante-ya-venta-nuevo-libro-heroes-pioneros-estrellas-046498fb.html · Official source: https://ticketing.levanteud.com/es
 - Levante UD · Members' sale: "Entradas | A la venta las entradas para el Rayo Vallecano" — opened Mon 30 Nov 2026 10:00 (Madrid time). Page: https://ticketwhistle.com/en/sales/levante-entradas-venta-entradas-rayo-vallecano-3d3fd16e.html · Official source: https://www.levanteud.com/noticias/entradas-or-a-la-venta-las-entradas-para-el-rayo-vallecano-levante-ud
 - Levante UD · On sale: "ENTRADAS | El Levante UD abre la venta de entradas para la eliminatoria de Copa S.M. El Rey ante el Antequera CF" — announced Sat 28 Nov 2026 (Madrid time). Page: https://ticketwhistle.com/en/sales/levante-entradas-abre-venta-entradas-eliminatoria-copa-s-e48ef4dd.html · Official source: https://ticketing.levanteud.com/es
 - Levante UD · On sale: "ENTRADAS | El Levante UD activa la venta de entradas para los partidos ante el Sevilla FC y el Athletic Club" — announced Fri 27 Nov 2026 (Madrid time). Page: https://ticketwhistle.com/en/sales/levante-entradas-activa-venta-entradas-partidos-sevilla-athletic-e5fabe20.html · Official source: https://ticketing.levanteud.com/es
@@ -1688,6 +1689,7 @@ A: Sign up free and we'll email you 24 hours before the sale opens. With a subsc
 - Data: https://ticketwhistle.com/api/v1/clubs/venezia.json
 
 Sale windows (newest first):
+- Venezia · On sale: "Serie A Enilive 26/27: la prevendita per Venezia-Monza" — announced Tue 01 Dec 2026 (Italy time). Page: https://ticketwhistle.com/en/sales/venezia-serie-enilive-26-27-prevendita-per-monza-a55aaab2.html · Official source: https://www.veneziafc.it/tickets/biglietteria
 - Venezia · On sale: "Venezia-Sassuolo: la prevendita per il settore ospiti" — announced Mon 30 Nov 2026 (Italy time). Page: https://ticketwhistle.com/en/sales/venezia-sassuolo-prevendita-per-il-settore-ospiti-758cf345.html · Official source: https://www.veneziafc.it/tickets/biglietteria
 - Venezia · On sale: "Christmas Pack: in vendita il pacchetto per i match contro Monza e Roma" — announced Mon 30 Nov 2026 (Italy time). Page: https://ticketwhistle.com/en/sales/venezia-christmas-pack-in-vendita-il-pacchetto-per-992d43f2.html · Official source: https://www.veneziafc.it/tickets/biglietteria
 - Venezia · On sale: "Venezia-Bologna, ticketing e Settore Ospiti: le nuove disposizioni" — opened Mon 23 Nov 2026 15:00 (Italy time). Page: https://ticketwhistle.com/en/sales/venezia-bologna-ticketing-e-settore-ospiti-le-nuove-7282fe6d.html · Official source: https://www.veneziafc.it/news/venezia-bologna-ticketing-e-settore-ospiti-le-nuove-disposizioni
@@ -2266,6 +2268,7 @@ A: Sign up free and we'll email you 24 hours before the sale opens. With a subsc
 - Data: https://ticketwhistle.com/api/v1/clubs/paderborn.json
 
 Sale windows (newest first):
+- SC Paderborn · On sale: "Vorgezogene Vorverkäufe" — announced Tue 01 Dec 2026 (Germany time). Page: https://ticketwhistle.com/en/sales/paderborn-vorgezogene-vorverkaufe-82d5e539.html · Official source: https://www.scp07.de/Tickets-kaufen/
 - SC Paderborn · Members' sale: "Exklusiver Vorverkauf - Newsarchiv - SC Paderborn 07" — opened Wed 25 Nov 2026 09:00 (Germany time). Page: https://ticketwhistle.com/en/sales/paderborn-exklusiver-vorverkauf-newsarchiv-sc-07-db2bab07.html · Official source: https://www.scp07.de/Newsarchiv/Exklusiver-Vorverkauf-144.html
 - SC Paderborn · On sale: "Exklusiver Vorverkauf" — announced Mon 09 Nov 2026 (Germany time). Page: https://ticketwhistle.com/en/sales/paderborn-exklusiver-vorverkauf-32328ae2.html · Official source: https://www.scp07.de/Tickets-kaufen/
 
