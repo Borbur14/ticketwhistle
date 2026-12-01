@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-12-01T11:57:36.743540+00:00",
- "last_scan": "2026-12-01T11:37:48.858859+00:00",
+ "generated_at": "2026-12-01T12:26:50.392353+00:00",
+ "last_scan": "2026-12-01T12:07:48.790037+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "clubs": [
   {
@@ -58,7 +58,8 @@
     "usual_time_count": 7,
     "timed": 15,
     "usual_weekday": 2
-   }
+   },
+   "popularity_rank": 6
   },
   {
    "id": "aston-villa",
@@ -107,7 +108,8 @@
     "usual_time": "09:30",
     "usual_time_count": 14,
     "timed": 23
-   }
+   },
+   "popularity_rank": 106
   },
   {
    "id": "bournemouth",
@@ -155,7 +157,8 @@
     "usual_time": "10:00",
     "usual_time_count": 28,
     "timed": 35
-   }
+   },
+   "popularity_rank": 130
   },
   {
    "id": "brentford",
@@ -197,7 +200,8 @@
     "usual_time": "14:00",
     "usual_time_count": 11,
     "timed": 14
-   }
+   },
+   "popularity_rank": 154
   },
   {
    "id": "brighton",
@@ -236,7 +240,8 @@
    ],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 155
   },
   {
    "id": "chelsea",
@@ -289,7 +294,8 @@
     "usual_time_count": 8,
     "timed": 20,
     "usual_weekday": 3
-   }
+   },
+   "popularity_rank": 7
   },
   {
    "id": "coventry",
@@ -332,7 +338,8 @@
     "phases": {
      "member_sale": 2
     }
-   }
+   },
+   "popularity_rank": 179
   },
   {
    "id": "crystal-palace",
@@ -385,7 +392,8 @@
     "usual_time_count": 17,
     "timed": 27,
     "usual_weekday": 0
-   }
+   },
+   "popularity_rank": 181
   },
   {
    "id": "everton",
@@ -429,7 +437,8 @@
      "ballot": 1,
      "member_sale": 1
     }
-   }
+   },
+   "popularity_rank": 194
   },
   {
    "id": "fulham",
@@ -477,7 +486,8 @@
     "usual_time": "09:30",
     "usual_time_count": 5,
     "timed": 6
-   }
+   },
+   "popularity_rank": 207
   },
   {
    "id": "hull",
@@ -522,7 +532,8 @@
      "on_sale": 2
     },
     "mostly": "general"
-   }
+   },
+   "popularity_rank": 218
   },
   {
    "id": "ipswich",
@@ -561,7 +572,8 @@
    ],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 223
   },
   {
    "id": "leeds",
@@ -606,7 +618,8 @@
     "usual_time": "10:00",
     "usual_time_count": 16,
     "timed": 37
-   }
+   },
+   "popularity_rank": 230
   },
   {
    "id": "liverpool",
@@ -656,7 +669,8 @@
      "registration": 3
     },
     "mostly": "members"
-   }
+   },
+   "popularity_rank": 4
   },
   {
    "id": "man-city",
@@ -700,7 +714,8 @@
      "accessibility": 39,
      "member_sale": 33
     }
-   }
+   },
+   "popularity_rank": 5
   },
   {
    "id": "man-utd",
@@ -734,7 +749,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 3
   },
   {
    "id": "newcastle",
@@ -783,7 +799,8 @@
     "usual_time": "14:00",
     "usual_time_count": 9,
     "timed": 14
-   }
+   },
+   "popularity_rank": 96
   },
   {
    "id": "forest",
@@ -838,7 +855,8 @@
     "usual_time": "10:00",
     "usual_time_count": 14,
     "timed": 24
-   }
+   },
+   "popularity_rank": 247
   },
   {
    "id": "sunderland",
@@ -889,7 +907,8 @@
     "usual_time_count": 45,
     "timed": 57,
     "usual_weekday": 1
-   }
+   },
+   "popularity_rank": 286
   },
   {
    "id": "spurs",
@@ -941,7 +960,8 @@
     "usual_time_count": 14,
     "timed": 28,
     "usual_weekday": 0
-   }
+   },
+   "popularity_rank": 15
   },
   {
    "id": "psg",
@@ -975,7 +995,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 9
   },
   {
    "id": "bayern",
@@ -1009,7 +1030,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 8
   },
   {
    "id": "real-madrid",
@@ -1058,7 +1080,8 @@
     "usual_time_count": 4,
     "timed": 5,
     "usual_weekday": 1
-   }
+   },
+   "popularity_rank": 1
   },
   {
    "id": "inter",
@@ -1102,7 +1125,8 @@
     "usual_time": "12:00",
     "usual_time_count": 12,
     "timed": 24
-   }
+   },
+   "popularity_rank": 11
   },
   {
    "id": "barcelona",
@@ -1141,7 +1165,8 @@
    ],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 2
   },
   {
    "id": "atletico",
@@ -1175,7 +1200,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 13
   },
   {
    "id": "dortmund",
@@ -1219,7 +1245,8 @@
     "usual_time_count": 10,
     "timed": 10,
     "usual_weekday": 0
-   }
+   },
+   "popularity_rank": 14
   },
   {
    "id": "roma",
@@ -1260,7 +1287,8 @@
      "general_sale": 1
     },
     "mostly": "general"
-   }
+   },
+   "popularity_rank": 63
   },
   {
    "id": "betis",
@@ -1303,7 +1331,8 @@
     "phases": {
      "ballot": 2
     }
-   }
+   },
+   "popularity_rank": 70
   },
   {
    "id": "lille",
@@ -1337,7 +1366,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 68
   },
   {
    "id": "napoli",
@@ -1382,7 +1412,8 @@
     "usual_time_count": 5,
     "timed": 11,
     "usual_weekday": 4
-   }
+   },
+   "popularity_rank": 16
   },
   {
    "id": "leipzig",
@@ -1416,7 +1447,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 56
   },
   {
    "id": "villarreal",
@@ -1455,7 +1487,8 @@
    ],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 301
   },
   {
    "id": "shakhtar",
@@ -1497,7 +1530,8 @@
     "usual_time": "10:00",
     "usual_time_count": 5,
     "timed": 5
-   }
+   },
+   "popularity_rank": 103
   },
   {
    "id": "stuttgart",
@@ -1531,7 +1565,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 90
   },
   {
    "id": "como",
@@ -1576,7 +1611,8 @@
     "usual_time_count": 5,
     "timed": 8,
     "usual_weekday": 4
-   }
+   },
+   "popularity_rank": 177
   },
   {
    "id": "lens",
@@ -1615,7 +1651,8 @@
      "member_sale": 1,
      "general_sale": 1
     }
-   }
+   },
+   "popularity_rank": 57
   },
   {
    "id": "benfica",
@@ -1654,7 +1691,8 @@
      "member_sale": 1,
      "general_sale": 1
     }
-   }
+   },
+   "popularity_rank": 17
   },
   {
    "id": "porto",
@@ -1688,7 +1726,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 18
   },
   {
    "id": "sporting",
@@ -1722,7 +1761,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 49
   },
   {
    "id": "ajax",
@@ -1756,7 +1796,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 19
   },
   {
    "id": "psv",
@@ -1790,7 +1831,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 34
   },
   {
    "id": "feyenoord",
@@ -1824,7 +1866,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 42
   },
   {
    "id": "galatasaray",
@@ -1858,7 +1901,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 20
   },
   {
    "id": "fenerbahce",
@@ -1892,7 +1936,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 21
   },
   {
    "id": "besiktas",
@@ -1926,7 +1971,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 39
   },
   {
    "id": "celtic",
@@ -1965,7 +2011,8 @@
      "accessibility": 2,
      "member_sale": 1
     }
-   }
+   },
+   "popularity_rank": 25
   },
   {
    "id": "rangers",
@@ -1999,7 +2046,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 36
   },
   {
    "id": "red-star",
@@ -2033,7 +2081,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 47
   },
   {
    "id": "partizan",
@@ -2067,7 +2116,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 54
   },
   {
    "id": "anderlecht",
@@ -2101,7 +2151,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 69
   },
   {
    "id": "olympiacos",
@@ -2135,7 +2186,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 86
   },
   {
    "id": "dynamo-kyiv",
@@ -2169,7 +2221,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 109
   },
   {
    "id": "dinamo-zagreb",
@@ -2203,7 +2256,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 121
   },
   {
    "id": "copenhagen",
@@ -2237,7 +2291,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 122
   },
   {
    "id": "brondby",
@@ -2271,7 +2326,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 123
   },
   {
    "id": "malmo",
@@ -2305,7 +2361,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 124
   },
   {
    "id": "bodo-glimt",
@@ -2339,7 +2396,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 125
   },
   {
    "id": "rosenborg",
@@ -2373,7 +2431,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 126
   },
   {
    "id": "alaves",
@@ -2412,7 +2471,8 @@
    ],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 185
   },
   {
    "id": "athletic",
@@ -2451,7 +2511,8 @@
    ],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 51
   },
   {
    "id": "celta",
@@ -2496,7 +2557,8 @@
      "member_sale": 1
     },
     "mostly": "members"
-   }
+   },
+   "popularity_rank": 261
   },
   {
    "id": "deportivo",
@@ -2540,7 +2602,8 @@
      "member_sale": 1,
      "resale": 1
     }
-   }
+   },
+   "popularity_rank": 262
   },
   {
    "id": "elche",
@@ -2580,7 +2643,8 @@
      "member_sale": 1
     },
     "mostly": "members"
-   }
+   },
+   "popularity_rank": 189
   },
   {
    "id": "espanyol",
@@ -2623,7 +2687,8 @@
     "phases": {
      "member_sale": 1
     }
-   }
+   },
+   "popularity_rank": 264
   },
   {
    "id": "getafe",
@@ -2657,7 +2722,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 211
   },
   {
    "id": "levante",
@@ -2699,7 +2765,8 @@
     "usual_time": "10:00",
     "usual_time_count": 3,
     "timed": 3
-   }
+   },
+   "popularity_rank": 231
   },
   {
    "id": "osasuna",
@@ -2748,7 +2815,8 @@
     "usual_time": "09:30",
     "usual_time_count": 4,
     "timed": 5
-   }
+   },
+   "popularity_rank": 158
   },
   {
    "id": "racing",
@@ -2782,7 +2850,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 266
   },
   {
    "id": "rayo",
@@ -2816,7 +2885,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 265
   },
   {
    "id": "real-sociedad",
@@ -2855,7 +2925,8 @@
    ],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 98
   },
   {
    "id": "sevilla",
@@ -2894,7 +2965,8 @@
    ],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 88
   },
   {
    "id": "valencia",
@@ -2933,7 +3005,8 @@
    ],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 117
   },
   {
    "id": "malaga",
@@ -2972,7 +3045,8 @@
    ],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 240
   },
   {
    "id": "atalanta",
@@ -3014,7 +3088,8 @@
     "usual_time": "10:00",
     "usual_time_count": 3,
     "timed": 3
-   }
+   },
+   "popularity_rank": 91
   },
   {
    "id": "bologna",
@@ -3055,7 +3130,8 @@
      "on_sale": 1
     },
     "mostly": "general"
-   }
+   },
+   "popularity_rank": 151
   },
   {
    "id": "cagliari",
@@ -3089,7 +3165,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 166
   },
   {
    "id": "fiorentina",
@@ -3130,7 +3207,8 @@
      "general_sale": 1
     },
     "mostly": "general"
-   }
+   },
+   "popularity_rank": 110
   },
   {
    "id": "frosinone",
@@ -3174,7 +3252,8 @@
     "usual_time_count": 8,
     "timed": 14,
     "usual_weekday": 1
-   }
+   },
+   "popularity_rank": 206
   },
   {
    "id": "genoa",
@@ -3208,7 +3287,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 209
   },
   {
    "id": "juventus",
@@ -3252,7 +3332,8 @@
     "usual_time": "15:00",
     "usual_time_count": 14,
     "timed": 24
-   }
+   },
+   "popularity_rank": 10
   },
   {
    "id": "angers",
@@ -3286,7 +3367,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 137
   },
   {
    "id": "auxerre",
@@ -3320,7 +3402,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 131
   },
   {
    "id": "brest",
@@ -3354,7 +3437,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 284
   },
   {
    "id": "le-havre",
@@ -3388,7 +3472,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 227
   },
   {
    "id": "le-mans",
@@ -3422,7 +3507,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 228
   },
   {
    "id": "lorient",
@@ -3460,7 +3546,8 @@
     "phases": {
      "on_sale": 1
     }
-   }
+   },
+   "popularity_rank": 204
   },
   {
    "id": "lyon",
@@ -3494,7 +3581,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 44
   },
   {
    "id": "marseille",
@@ -3528,7 +3616,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 33
   },
   {
    "id": "monaco",
@@ -3562,7 +3651,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 77
   },
   {
    "id": "nice",
@@ -3596,7 +3686,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 97
   },
   {
    "id": "paris-fc",
@@ -3634,7 +3725,8 @@
     "phases": {
      "on_sale": 1
     }
-   }
+   },
+   "popularity_rank": 251
   },
   {
    "id": "rennes",
@@ -3668,7 +3760,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 116
   },
   {
    "id": "strasbourg",
@@ -3702,7 +3795,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 263
   },
   {
    "id": "toulouse",
@@ -3736,7 +3830,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 294
   },
   {
    "id": "troyes",
@@ -3774,7 +3869,8 @@
     "phases": {
      "general_sale": 1
     }
-   }
+   },
+   "popularity_rank": 188
   },
   {
    "id": "augsburg",
@@ -3818,7 +3914,8 @@
     "usual_time_count": 12,
     "timed": 12,
     "usual_weekday": 1
-   }
+   },
+   "popularity_rank": 200
   },
   {
    "id": "union-berlin",
@@ -3863,7 +3960,8 @@
     "usual_time_count": 4,
     "timed": 6,
     "usual_weekday": 3
-   }
+   },
+   "popularity_rank": 297
   },
   {
    "id": "bremen",
@@ -3897,7 +3995,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 304
   },
   {
    "id": "elversberg",
@@ -3941,7 +4040,8 @@
     "usual_time": "10:00",
     "usual_time_count": 9,
     "timed": 15
-   }
+   },
+   "popularity_rank": 275
   },
   {
    "id": "frankfurt",
@@ -3975,7 +4075,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 66
   },
   {
    "id": "freiburg",
@@ -4009,7 +4110,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 272
   },
   {
    "id": "hamburg",
@@ -4043,7 +4145,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 112
   },
   {
    "id": "hoffenheim",
@@ -4077,7 +4180,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 288
   },
   {
    "id": "koeln",
@@ -4111,7 +4215,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 127
   },
   {
    "id": "leverkusen",
@@ -4149,7 +4254,8 @@
     "phases": {
      "registration": 1
     }
-   }
+   },
+   "popularity_rank": 38
   },
   {
    "id": "mainz",
@@ -4183,7 +4289,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 234
   },
   {
    "id": "gladbach",
@@ -4217,7 +4324,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 153
   },
   {
    "id": "paderborn",
@@ -4255,7 +4363,8 @@
     "phases": {
      "member_sale": 1
     }
-   }
+   },
+   "popularity_rank": 273
   },
   {
    "id": "schalke",
@@ -4289,7 +4398,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 102
   },
   {
    "id": "lazio",
@@ -4335,7 +4445,8 @@
     "usual_time_count": 5,
     "timed": 11,
     "usual_weekday": 2
-   }
+   },
+   "popularity_rank": 82
   },
   {
    "id": "lecce",
@@ -4377,7 +4488,8 @@
     "usual_time": "10:00",
     "usual_time_count": 5,
     "timed": 5
-   }
+   },
+   "popularity_rank": 229
   },
   {
    "id": "milan",
@@ -4411,7 +4523,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 12
   },
   {
    "id": "monza",
@@ -4445,7 +4558,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 238
   },
   {
    "id": "parma",
@@ -4490,7 +4604,8 @@
     "usual_time_count": 3,
     "timed": 6,
     "usual_weekday": 0
-   }
+   },
+   "popularity_rank": 252
   },
   {
    "id": "sassuolo",
@@ -4531,7 +4646,8 @@
      "on_sale": 1
     },
     "mostly": "general"
-   }
+   },
+   "popularity_rank": 280
   },
   {
    "id": "torino",
@@ -4572,7 +4688,8 @@
      "general_sale": 1
     },
     "mostly": "general"
-   }
+   },
+   "popularity_rank": 293
   },
   {
    "id": "udinese",
@@ -4610,7 +4727,8 @@
     "phases": {
      "member_sale": 2
     }
-   }
+   },
+   "popularity_rank": 296
   },
   {
    "id": "venezia",
@@ -4648,7 +4766,8 @@
     "phases": {
      "on_sale": 1
     }
-   }
+   },
+   "popularity_rank": 300
   },
   {
    "id": "albacete",
@@ -4682,7 +4801,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 134
   },
   {
    "id": "almeria",
@@ -4716,7 +4836,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 295
   },
   {
    "id": "andorra",
@@ -4750,7 +4871,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 198
   },
   {
    "id": "burgos",
@@ -4784,7 +4906,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 157
   },
   {
    "id": "cadiz",
@@ -4818,7 +4941,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 92
   },
   {
    "id": "castellon",
@@ -4852,7 +4976,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 159
   },
   {
    "id": "celta-b",
@@ -4886,7 +5011,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 169
   },
   {
    "id": "ceuta",
@@ -4920,7 +5046,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 128
   },
   {
    "id": "cordoba",
@@ -4954,7 +5081,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 182
   },
   {
    "id": "eibar",
@@ -4988,7 +5116,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 274
   },
   {
    "id": "eldense",
@@ -5022,7 +5151,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 160
   },
   {
    "id": "girona",
@@ -5056,7 +5186,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 30
   },
   {
    "id": "granada",
@@ -5090,7 +5221,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 111
   },
   {
    "id": "las-palmas",
@@ -5124,7 +5256,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 62
   },
   {
    "id": "leganes",
@@ -5158,7 +5291,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 161
   },
   {
    "id": "mallorca",
@@ -5192,7 +5326,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 28
   },
   {
    "id": "oviedo",
@@ -5226,7 +5361,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 87
   },
   {
    "id": "real-sociedad-b",
@@ -5260,7 +5396,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 268
   },
   {
    "id": "sabadell",
@@ -5298,7 +5435,8 @@
     "phases": {
      "member_sale": 2
     }
-   }
+   },
+   "popularity_rank": 164
   },
   {
    "id": "sporting-gijon",
@@ -5332,7 +5470,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 71
   },
   {
    "id": "tenerife",
@@ -5366,7 +5505,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 163
   },
   {
    "id": "valladolid",
@@ -5400,7 +5540,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 46
   },
   {
    "id": "birmingham",
@@ -5434,7 +5575,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 149
   },
   {
    "id": "blackburn",
@@ -5477,7 +5619,8 @@
     "usual_time": "10:00",
     "usual_time_count": 8,
     "timed": 9
-   }
+   },
+   "popularity_rank": 150
   },
   {
    "id": "bolton",
@@ -5511,7 +5654,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 152
   },
   {
    "id": "bristol-city",
@@ -5545,7 +5689,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 156
   },
   {
    "id": "burnley",
@@ -5585,7 +5730,8 @@
      "general_sale": 1
     },
     "mostly": "members"
-   }
+   },
+   "popularity_rank": 52
   },
   {
    "id": "cardiff",
@@ -5619,7 +5765,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 167
   },
   {
    "id": "charlton",
@@ -5653,7 +5800,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 173
   },
   {
    "id": "derby",
@@ -5687,7 +5835,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 187
   },
   {
    "id": "lincoln",
@@ -5721,7 +5870,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 233
   },
   {
    "id": "middlesbrough",
@@ -5765,7 +5915,8 @@
     "usual_time_count": 3,
     "timed": 7,
     "usual_weekday": 4
-   }
+   },
+   "popularity_rank": 95
   },
   {
    "id": "millwall",
@@ -5808,7 +5959,8 @@
     "usual_time": "09:30",
     "usual_time_count": 6,
     "timed": 6
-   }
+   },
+   "popularity_rank": 235
   },
   {
    "id": "norwich",
@@ -5850,7 +6002,8 @@
     "usual_time": "09:30",
     "usual_time_count": 20,
     "timed": 20
-   }
+   },
+   "popularity_rank": 85
   },
   {
    "id": "portsmouth",
@@ -5891,7 +6044,8 @@
     },
     "mostly": "members",
     "usual_weekday": 3
-   }
+   },
+   "popularity_rank": 256
   },
   {
    "id": "preston",
@@ -5934,7 +6088,8 @@
     "usual_time": "09:00",
     "usual_time_count": 3,
     "timed": 5
-   }
+   },
+   "popularity_rank": 257
   },
   {
    "id": "qpr",
@@ -5968,7 +6123,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 259
   },
   {
    "id": "sheffield-utd",
@@ -6008,7 +6164,8 @@
      "general_sale": 4
     },
     "mostly": "members"
-   }
+   },
+   "popularity_rank": 74
   },
   {
    "id": "southampton",
@@ -6042,7 +6199,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 48
   },
   {
    "id": "stoke",
@@ -6076,7 +6234,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 285
   },
   {
    "id": "swansea",
@@ -6110,7 +6269,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 287
   },
   {
    "id": "watford",
@@ -6154,7 +6314,8 @@
     "usual_time_count": 9,
     "timed": 15,
     "usual_weekday": 0
-   }
+   },
+   "popularity_rank": 303
   },
   {
    "id": "west-brom",
@@ -6188,7 +6349,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 305
   },
   {
    "id": "west-ham",
@@ -6222,7 +6384,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 29
   },
   {
    "id": "wolves",
@@ -6256,7 +6419,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 37
   },
   {
    "id": "wrexham",
@@ -6300,7 +6464,8 @@
     "usual_time_count": 4,
     "timed": 10,
     "usual_weekday": 0
-   }
+   },
+   "popularity_rank": 119
   },
   {
    "id": "inter-miami",
@@ -6334,7 +6499,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 26
   },
   {
    "id": "la-galaxy",
@@ -6368,7 +6534,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 43
   },
   {
    "id": "lafc",
@@ -6402,7 +6569,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 32
   },
   {
    "id": "nycfc",
@@ -6436,7 +6604,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 84
   },
   {
    "id": "ny-red-bulls",
@@ -6470,7 +6639,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 245
   },
   {
    "id": "seattle",
@@ -6504,7 +6674,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 59
   },
   {
    "id": "atlanta-utd",
@@ -6538,7 +6709,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 64
   },
   {
    "id": "toronto-fc",
@@ -6572,7 +6744,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 105
   },
   {
    "id": "cf-montreal",
@@ -6606,7 +6779,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 165
   },
   {
    "id": "portland",
@@ -6640,7 +6814,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 255
   },
   {
    "id": "austin",
@@ -6674,7 +6849,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 144
   },
   {
    "id": "cincinnati",
@@ -6708,7 +6884,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 201
   },
   {
    "id": "columbus",
@@ -6742,7 +6919,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 176
   },
   {
    "id": "nashville",
@@ -6776,7 +6954,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 242
   },
   {
    "id": "orlando",
@@ -6810,7 +6989,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 248
   },
   {
    "id": "philadelphia",
@@ -6844,7 +7024,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 253
   },
   {
    "id": "chicago-fire",
@@ -6878,7 +7059,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 174
   },
   {
    "id": "dc-united",
@@ -6912,7 +7094,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 183
   },
   {
    "id": "new-england",
@@ -6946,7 +7129,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 244
   },
   {
    "id": "charlotte",
@@ -6980,7 +7164,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 172
   },
   {
    "id": "st-louis",
@@ -7014,7 +7199,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 283
   },
   {
    "id": "sporting-kc",
@@ -7048,7 +7234,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 282
   },
   {
    "id": "minnesota",
@@ -7082,7 +7269,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 236
   },
   {
    "id": "colorado",
@@ -7116,7 +7304,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 175
   },
   {
    "id": "real-salt-lake",
@@ -7150,7 +7339,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 267
   },
   {
    "id": "houston",
@@ -7184,7 +7374,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 217
   },
   {
    "id": "fc-dallas",
@@ -7218,7 +7409,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 202
   },
   {
    "id": "san-jose",
@@ -7257,7 +7449,8 @@
      "member_sale": 1,
      "general_sale": 1
     }
-   }
+   },
+   "popularity_rank": 276
   },
   {
    "id": "vancouver",
@@ -7291,7 +7484,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 299
   },
   {
    "id": "san-diego",
@@ -7325,7 +7519,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 115
   },
   {
    "id": "flamengo",
@@ -7366,7 +7561,8 @@
     },
     "mostly": "members",
     "usual_weekday": 1
-   }
+   },
+   "popularity_rank": 24
   },
   {
    "id": "palmeiras",
@@ -7400,7 +7596,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 35
   },
   {
    "id": "corinthians",
@@ -7434,7 +7631,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 40
   },
   {
    "id": "sao-paulo",
@@ -7477,7 +7675,8 @@
     "usual_time": "10:00",
     "usual_time_count": 23,
     "timed": 23
-   }
+   },
+   "popularity_rank": 60
   },
   {
    "id": "santos",
@@ -7511,7 +7710,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 73
   },
   {
    "id": "vasco",
@@ -7545,7 +7745,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 89
   },
   {
    "id": "fluminense",
@@ -7589,7 +7790,8 @@
     "usual_time": "10:00",
     "usual_time_count": 4,
     "timed": 9
-   }
+   },
+   "popularity_rank": 94
   },
   {
    "id": "botafogo",
@@ -7623,7 +7825,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 108
   },
   {
    "id": "gremio",
@@ -7657,7 +7860,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 216
   },
   {
    "id": "internacional",
@@ -7696,7 +7900,8 @@
      "member_sale": 2,
      "general_sale": 1
     }
-   }
+   },
+   "popularity_rank": 222
   },
   {
    "id": "atletico-mg",
@@ -7740,7 +7945,8 @@
     "usual_time": "09:00",
     "usual_time_count": 4,
     "timed": 7
-   }
+   },
+   "popularity_rank": 141
   },
   {
    "id": "cruzeiro",
@@ -7774,7 +7980,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 180
   },
   {
    "id": "bahia",
@@ -7808,7 +8015,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 145
   },
   {
    "id": "athletico",
@@ -7842,7 +8050,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 139
   },
   {
    "id": "coritiba",
@@ -7876,7 +8085,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 178
   },
   {
    "id": "vitoria",
@@ -7910,7 +8120,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 302
   },
   {
    "id": "bragantino",
@@ -7948,7 +8159,8 @@
     "phases": {
      "general_sale": 2
     }
-   }
+   },
+   "popularity_rank": 269
   },
   {
    "id": "mirassol",
@@ -7982,7 +8194,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 237
   },
   {
    "id": "chapecoense",
@@ -8016,7 +8229,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 171
   },
   {
    "id": "remo",
@@ -8050,7 +8264,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 270
   },
   {
    "id": "river",
@@ -8084,7 +8299,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 23
   },
   {
    "id": "boca",
@@ -8118,7 +8334,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 22
   },
   {
    "id": "racing-club",
@@ -8152,7 +8369,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 45
   },
   {
    "id": "independiente",
@@ -8193,7 +8411,8 @@
      "general_sale": 1
     },
     "mostly": "general"
-   }
+   },
+   "popularity_rank": 53
   },
   {
    "id": "san-lorenzo",
@@ -8227,7 +8446,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 72
   },
   {
    "id": "huracan",
@@ -8261,7 +8481,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 219
   },
   {
    "id": "velez",
@@ -8295,7 +8516,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 118
   },
   {
    "id": "estudiantes",
@@ -8335,7 +8557,8 @@
      "on_sale": 2
     },
     "mostly": "members"
-   }
+   },
+   "popularity_rank": 78
   },
   {
    "id": "gimnasia-lp",
@@ -8369,7 +8592,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 213
   },
   {
    "id": "lanus",
@@ -8403,7 +8627,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 226
   },
   {
    "id": "banfield",
@@ -8445,7 +8670,8 @@
     "usual_time": "18:00",
     "usual_time_count": 3,
     "timed": 3
-   }
+   },
+   "popularity_rank": 146
   },
   {
    "id": "argentinos",
@@ -8479,7 +8705,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 138
   },
   {
    "id": "tigre",
@@ -8513,7 +8740,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 291
   },
   {
    "id": "defensa",
@@ -8547,7 +8775,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 184
   },
   {
    "id": "platense",
@@ -8585,7 +8814,8 @@
     "phases": {
      "on_sale": 1
     }
-   }
+   },
+   "popularity_rank": 254
   },
   {
    "id": "riestra",
@@ -8619,7 +8849,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 186
   },
   {
    "id": "barracas",
@@ -8653,7 +8884,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 147
   },
   {
    "id": "talleres",
@@ -8687,7 +8919,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 289
   },
   {
    "id": "belgrano",
@@ -8721,7 +8954,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 148
   },
   {
    "id": "instituto",
@@ -8755,7 +8989,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 221
   },
   {
    "id": "estudiantes-rc",
@@ -8789,7 +9024,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 193
   },
   {
    "id": "rosario-central",
@@ -8832,7 +9068,8 @@
     "usual_time": "13:00",
     "usual_time_count": 7,
     "timed": 14
-   }
+   },
+   "popularity_rank": 100
   },
   {
    "id": "newells",
@@ -8866,7 +9103,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 246
   },
   {
    "id": "union",
@@ -8900,7 +9138,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 298
   },
   {
    "id": "atletico-tucuman",
@@ -8934,7 +9173,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 143
   },
   {
    "id": "central-cordoba",
@@ -8968,7 +9208,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 170
   },
   {
    "id": "ind-rivadavia",
@@ -9009,7 +9250,8 @@
      "member_sale": 1
     },
     "mostly": "general"
-   }
+   },
+   "popularity_rank": 220
   },
   {
    "id": "gimnasia-mza",
@@ -9043,7 +9285,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 214
   },
   {
    "id": "aldosivi",
@@ -9077,7 +9320,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 135
   },
   {
    "id": "sarmiento",
@@ -9111,7 +9355,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 279
   },
   {
    "id": "america",
@@ -9145,7 +9390,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 27
   },
   {
    "id": "chivas",
@@ -9179,7 +9425,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 31
   },
   {
    "id": "cruz-azul",
@@ -9213,7 +9460,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 41
   },
   {
    "id": "pumas",
@@ -9247,7 +9495,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 55
   },
   {
    "id": "tigres",
@@ -9281,7 +9530,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 75
   },
   {
    "id": "monterrey",
@@ -9315,7 +9565,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 83
   },
   {
    "id": "toluca",
@@ -9349,7 +9600,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 104
   },
   {
    "id": "santos-laguna",
@@ -9383,7 +9635,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 278
   },
   {
    "id": "pachuca",
@@ -9417,7 +9670,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 250
   },
   {
    "id": "leon",
@@ -9451,7 +9705,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 232
   },
   {
    "id": "atlas",
@@ -9485,7 +9740,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 107
   },
   {
    "id": "necaxa",
@@ -9519,7 +9775,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 243
   },
   {
    "id": "puebla",
@@ -9553,7 +9810,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 258
   },
   {
    "id": "queretaro",
@@ -9587,7 +9845,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 260
   },
   {
    "id": "tijuana",
@@ -9621,7 +9880,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 292
   },
   {
    "id": "juarez",
@@ -9655,7 +9915,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 203
   },
   {
    "id": "san-luis",
@@ -9689,7 +9950,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 142
   },
   {
    "id": "atlante",
@@ -9723,7 +9985,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 140
   },
   {
    "id": "alanyaspor",
@@ -9757,7 +10020,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 133
   },
   {
    "id": "amedspor",
@@ -9791,7 +10055,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 136
   },
   {
    "id": "basaksehir",
@@ -9825,7 +10090,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 65
   },
   {
    "id": "corum",
@@ -9859,7 +10125,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 308
   },
   {
    "id": "erzurumspor",
@@ -9893,7 +10160,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 190
   },
   {
    "id": "eyupspor",
@@ -9927,7 +10195,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 196
   },
   {
    "id": "gaziantep",
@@ -9961,7 +10230,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 208
   },
   {
    "id": "genclerbirligi",
@@ -9995,7 +10265,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 210
   },
   {
    "id": "goztepe",
@@ -10033,7 +10304,8 @@
     "phases": {
      "on_sale": 1
     }
-   }
+   },
+   "popularity_rank": 81
   },
   {
    "id": "kasimpasa",
@@ -10067,7 +10339,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 224
   },
   {
    "id": "kocaelispor",
@@ -10101,7 +10374,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 225
   },
   {
    "id": "konyaspor",
@@ -10135,7 +10409,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 113
   },
   {
    "id": "rizespor",
@@ -10169,7 +10444,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 307
   },
   {
    "id": "samsunspor",
@@ -10203,7 +10479,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 101
   },
   {
    "id": "trabzonspor",
@@ -10237,7 +10514,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 61
   },
   {
    "id": "academico-viseu",
@@ -10271,7 +10549,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 132
   },
   {
    "id": "alverca",
@@ -10305,7 +10584,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 197
   },
   {
    "id": "arouca",
@@ -10339,7 +10619,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 199
   },
   {
    "id": "braga",
@@ -10373,7 +10654,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 58
   },
   {
    "id": "casa-pia",
@@ -10407,7 +10689,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 168
   },
   {
    "id": "estoril",
@@ -10441,7 +10724,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 191
   },
   {
    "id": "estrela-amadora",
@@ -10475,7 +10759,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 192
   },
   {
    "id": "famalicao",
@@ -10513,7 +10798,8 @@
     "phases": {
      "member_sale": 1
     }
-   }
+   },
+   "popularity_rank": 79
   },
   {
    "id": "gil-vicente",
@@ -10547,7 +10833,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 212
   },
   {
    "id": "maritimo",
@@ -10581,7 +10868,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 114
   },
   {
    "id": "moreirense",
@@ -10615,7 +10903,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 239
   },
   {
    "id": "nacional",
@@ -10649,7 +10938,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 162
   },
   {
    "id": "rio-ave",
@@ -10688,7 +10978,8 @@
      "member_sale": 3
     },
     "mostly": "members"
-   }
+   },
+   "popularity_rank": 99
   },
   {
    "id": "santa-clara",
@@ -10722,7 +11013,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 277
   },
   {
    "id": "vitoria-guimaraes",
@@ -10756,7 +11048,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 76
   },
   {
    "id": "ado-den-haag",
@@ -10790,7 +11083,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 129
   },
   {
    "id": "az",
@@ -10824,7 +11118,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 50
   },
   {
    "id": "cambuur",
@@ -10858,7 +11153,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 271
   },
   {
    "id": "excelsior",
@@ -10892,7 +11188,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 195
   },
   {
    "id": "fortuna-sittard",
@@ -10926,7 +11223,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 205
   },
   {
    "id": "go-ahead-eagles",
@@ -10960,7 +11258,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 215
   },
   {
    "id": "groningen",
@@ -10994,7 +11293,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 93
   },
   {
    "id": "heerenveen",
@@ -11028,7 +11328,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 120
   },
   {
    "id": "nec",
@@ -11070,7 +11371,8 @@
     "usual_time": "18:00",
     "usual_time_count": 4,
     "timed": 4
-   }
+   },
+   "popularity_rank": 241
   },
   {
    "id": "pec-zwolle",
@@ -11112,7 +11414,8 @@
     "usual_time": "09:00",
     "usual_time_count": 3,
     "timed": 3
-   }
+   },
+   "popularity_rank": 249
   },
   {
    "id": "sparta-rotterdam",
@@ -11146,7 +11449,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 281
   },
   {
    "id": "telstar",
@@ -11188,7 +11492,8 @@
     "usual_time": "12:00",
     "usual_time_count": 4,
     "timed": 4
-   }
+   },
+   "popularity_rank": 290
   },
   {
    "id": "twente",
@@ -11222,7 +11527,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 67
   },
   {
    "id": "utrecht",
@@ -11256,7 +11562,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 80
   },
   {
    "id": "willem-ii",
@@ -11290,7 +11597,8 @@
    "official_alternatives": [],
    "sale_patterns": {
     "sales": 0
-   }
+   },
+   "popularity_rank": 306
   }
  ],
  "competitions": [
@@ -11302,35 +11610,35 @@
    "name_ar": "دوري أبطال أوروبا",
    "season": "2026-27",
    "clubs": [
-    "arsenal",
-    "aston-villa",
-    "liverpool",
-    "man-city",
-    "man-utd",
     "real-madrid",
     "barcelona",
-    "atletico",
-    "betis",
-    "villarreal",
-    "inter",
-    "napoli",
-    "roma",
-    "como",
-    "psg",
-    "lille",
-    "lens",
+    "man-utd",
+    "liverpool",
+    "man-city",
+    "arsenal",
     "bayern",
+    "psg",
+    "inter",
+    "atletico",
     "dortmund",
-    "leipzig",
-    "stuttgart",
+    "napoli",
     "porto",
-    "sporting",
-    "psv",
-    "feyenoord",
     "galatasaray",
     "fenerbahce",
+    "psv",
+    "feyenoord",
+    "sporting",
+    "leipzig",
+    "lens",
+    "roma",
+    "lille",
+    "betis",
+    "stuttgart",
     "shakhtar",
-    "bodo-glimt"
+    "aston-villa",
+    "bodo-glimt",
+    "como",
+    "villarreal"
    ],
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas-champions-league.html",
@@ -11351,26 +11659,26 @@
    "name_ar": "الدوري الأوروبي",
    "season": "2026-27",
    "clubs": [
-    "bournemouth",
-    "crystal-palace",
-    "sunderland",
-    "real-sociedad",
-    "celta",
     "juventus",
     "milan",
-    "lyon",
-    "marseille",
-    "rennes",
-    "hoffenheim",
-    "leverkusen",
     "benfica",
-    "besiktas",
     "celtic",
+    "marseille",
+    "leverkusen",
+    "besiktas",
+    "lyon",
+    "az",
     "anderlecht",
     "olympiacos",
+    "real-sociedad",
+    "rennes",
     "dinamo-zagreb",
-    "az",
-    "nec"
+    "bournemouth",
+    "crystal-palace",
+    "nec",
+    "celta",
+    "sunderland",
+    "hoffenheim"
    ],
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas-europa-league.html",
@@ -11391,17 +11699,17 @@
    "name_ar": "دوري المؤتمر الأوروبي",
    "season": "2026-27",
    "clubs": [
-    "brighton",
-    "getafe",
-    "atalanta",
-    "monaco",
-    "freiburg",
     "ajax",
     "red-star",
-    "copenhagen",
     "braga",
+    "trabzonspor",
     "twente",
-    "trabzonspor"
+    "monaco",
+    "atalanta",
+    "copenhagen",
+    "brighton",
+    "getafe",
+    "freiburg"
    ],
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas-conference-league.html",
@@ -11422,16 +11730,16 @@
    "name_ar": "كأس ليبرتادوريس",
    "season": "2026-27",
    "clubs": [
+    "boca",
     "flamengo",
     "palmeiras",
-    "cruzeiro",
     "fluminense",
-    "athletico",
-    "bahia",
-    "boca",
-    "belgrano",
     "rosario-central",
     "argentinos",
+    "athletico",
+    "bahia",
+    "belgrano",
+    "cruzeiro",
     "ind-rivadavia",
     "platense"
    ],
@@ -11455,11 +11763,11 @@
    "season": "2026-27",
    "clubs": [
     "river",
-    "velez",
     "estudiantes",
-    "lanus",
+    "velez",
     "gimnasia-lp",
-    "instituto"
+    "instituto",
+    "lanus"
    ],
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas-copa-sudamericana.html",
@@ -11918,7 +12226,8 @@
     "de": "https://ticketwhistle.com/de/spanien-nationalmannschaft-tickets.html",
     "pt": "https://ticketwhistle.com/pt/ingressos-selecao-espanha.html",
     "tr": "https://ticketwhistle.com/tr/ispanya-milli-takim-biletleri.html"
-   }
+   },
+   "popularity_rank": 3
   },
   {
    "id": "nt-eng",
@@ -11954,7 +12263,8 @@
     "de": "https://ticketwhistle.com/de/england-nationalmannschaft-tickets.html",
     "pt": "https://ticketwhistle.com/pt/ingressos-selecao-inglaterra.html",
     "tr": "https://ticketwhistle.com/tr/ingiltere-milli-takim-biletleri.html"
-   }
+   },
+   "popularity_rank": 5
   },
   {
    "id": "nt-fra",
@@ -11990,7 +12300,8 @@
     "de": "https://ticketwhistle.com/de/frankreich-nationalmannschaft-tickets.html",
     "pt": "https://ticketwhistle.com/pt/ingressos-selecao-franca.html",
     "tr": "https://ticketwhistle.com/tr/fransa-milli-takim-biletleri.html"
-   }
+   },
+   "popularity_rank": 4
   },
   {
    "id": "nt-ger",
@@ -12026,7 +12337,8 @@
     "de": "https://ticketwhistle.com/de/deutschland-nationalmannschaft-tickets.html",
     "pt": "https://ticketwhistle.com/pt/ingressos-selecao-alemanha.html",
     "tr": "https://ticketwhistle.com/tr/almanya-milli-takim-biletleri.html"
-   }
+   },
+   "popularity_rank": 6
   },
   {
    "id": "nt-ita",
@@ -12062,7 +12374,8 @@
     "de": "https://ticketwhistle.com/de/italien-nationalmannschaft-tickets.html",
     "pt": "https://ticketwhistle.com/pt/ingressos-selecao-italia.html",
     "tr": "https://ticketwhistle.com/tr/italya-milli-takim-biletleri.html"
-   }
+   },
+   "popularity_rank": 8
   },
   {
    "id": "nt-por",
@@ -12098,7 +12411,8 @@
     "de": "https://ticketwhistle.com/de/portugal-nationalmannschaft-tickets.html",
     "pt": "https://ticketwhistle.com/pt/ingressos-selecao-portugal.html",
     "tr": "https://ticketwhistle.com/tr/portekiz-milli-takim-biletleri.html"
-   }
+   },
+   "popularity_rank": 7
   },
   {
    "id": "nt-ned",
@@ -12134,7 +12448,8 @@
     "de": "https://ticketwhistle.com/de/niederlande-nationalmannschaft-tickets.html",
     "pt": "https://ticketwhistle.com/pt/ingressos-selecao-paises-baixos.html",
     "tr": "https://ticketwhistle.com/tr/hollanda-milli-takim-biletleri.html"
-   }
+   },
+   "popularity_rank": 9
   },
   {
    "id": "nt-bel",
@@ -12170,7 +12485,8 @@
     "de": "https://ticketwhistle.com/de/belgien-nationalmannschaft-tickets.html",
     "pt": "https://ticketwhistle.com/pt/ingressos-selecao-belgica.html",
     "tr": "https://ticketwhistle.com/tr/belcika-milli-takim-biletleri.html"
-   }
+   },
+   "popularity_rank": 10
   },
   {
    "id": "nt-cro",
@@ -12206,7 +12522,8 @@
     "de": "https://ticketwhistle.com/de/kroatien-nationalmannschaft-tickets.html",
     "pt": "https://ticketwhistle.com/pt/ingressos-selecao-croacia.html",
     "tr": "https://ticketwhistle.com/tr/hrvatistan-milli-takim-biletleri.html"
-   }
+   },
+   "popularity_rank": 13
   },
   {
    "id": "nt-sui",
@@ -12242,7 +12559,8 @@
     "de": "https://ticketwhistle.com/de/schweiz-nationalmannschaft-tickets.html",
     "pt": "https://ticketwhistle.com/pt/ingressos-selecao-suica.html",
     "tr": "https://ticketwhistle.com/tr/isvicre-milli-takim-biletleri.html"
-   }
+   },
+   "popularity_rank": 19
   },
   {
    "id": "nt-tur",
@@ -12278,7 +12596,8 @@
     "de": "https://ticketwhistle.com/de/turkei-nationalmannschaft-tickets.html",
     "pt": "https://ticketwhistle.com/pt/ingressos-selecao-turquia.html",
     "tr": "https://ticketwhistle.com/tr/turkiye-milli-takim-biletleri.html"
-   }
+   },
+   "popularity_rank": 18
   },
   {
    "id": "nt-bra",
@@ -12314,7 +12633,8 @@
     "de": "https://ticketwhistle.com/de/brasilien-nationalmannschaft-tickets.html",
     "pt": "https://ticketwhistle.com/pt/ingressos-selecao-brasil.html",
     "tr": "https://ticketwhistle.com/tr/brezilya-milli-takim-biletleri.html"
-   }
+   },
+   "popularity_rank": 2
   },
   {
    "id": "nt-arg",
@@ -12350,7 +12670,8 @@
     "de": "https://ticketwhistle.com/de/argentinien-nationalmannschaft-tickets.html",
     "pt": "https://ticketwhistle.com/pt/ingressos-selecao-argentina.html",
     "tr": "https://ticketwhistle.com/tr/arjantin-milli-takim-biletleri.html"
-   }
+   },
+   "popularity_rank": 1
   },
   {
    "id": "nt-usa",
@@ -12386,7 +12707,8 @@
     "de": "https://ticketwhistle.com/de/usa-nationalmannschaft-tickets.html",
     "pt": "https://ticketwhistle.com/pt/ingressos-selecao-estados-unidos.html",
     "tr": "https://ticketwhistle.com/tr/abd-milli-takim-biletleri.html"
-   }
+   },
+   "popularity_rank": 12
   },
   {
    "id": "nt-mex",
@@ -12422,7 +12744,8 @@
     "de": "https://ticketwhistle.com/de/mexiko-nationalmannschaft-tickets.html",
     "pt": "https://ticketwhistle.com/pt/ingressos-selecao-mexico.html",
     "tr": "https://ticketwhistle.com/tr/meksika-milli-takim-biletleri.html"
-   }
+   },
+   "popularity_rank": 11
   },
   {
    "id": "nt-can",
@@ -12458,7 +12781,8 @@
     "de": "https://ticketwhistle.com/de/kanada-nationalmannschaft-tickets.html",
     "pt": "https://ticketwhistle.com/pt/ingressos-selecao-canada.html",
     "tr": "https://ticketwhistle.com/tr/kanada-milli-takim-biletleri.html"
-   }
+   },
+   "popularity_rank": 20
   },
   {
    "id": "nt-col",
@@ -12494,7 +12818,8 @@
     "de": "https://ticketwhistle.com/de/kolumbien-nationalmannschaft-tickets.html",
     "pt": "https://ticketwhistle.com/pt/ingressos-selecao-colombia.html",
     "tr": "https://ticketwhistle.com/tr/kolombiya-milli-takim-biletleri.html"
-   }
+   },
+   "popularity_rank": 15
   },
   {
    "id": "nt-uru",
@@ -12530,7 +12855,8 @@
     "de": "https://ticketwhistle.com/de/uruguay-nationalmannschaft-tickets.html",
     "pt": "https://ticketwhistle.com/pt/ingressos-selecao-uruguai.html",
     "tr": "https://ticketwhistle.com/tr/uruguay-milli-takim-biletleri.html"
-   }
+   },
+   "popularity_rank": 14
   },
   {
    "id": "nt-mar",
@@ -12566,7 +12892,8 @@
     "de": "https://ticketwhistle.com/de/marokko-nationalmannschaft-tickets.html",
     "pt": "https://ticketwhistle.com/pt/ingressos-selecao-marrocos.html",
     "tr": "https://ticketwhistle.com/tr/fas-milli-takim-biletleri.html"
-   }
+   },
+   "popularity_rank": 16
   },
   {
    "id": "nt-jpn",
@@ -12602,7 +12929,8 @@
     "de": "https://ticketwhistle.com/de/japan-nationalmannschaft-tickets.html",
     "pt": "https://ticketwhistle.com/pt/ingressos-selecao-japao.html",
     "tr": "https://ticketwhistle.com/tr/japonya-milli-takim-biletleri.html"
-   }
+   },
+   "popularity_rank": 17
   },
   {
    "id": "nt-esp-w",
@@ -12638,7 +12966,8 @@
     "de": "https://ticketwhistle.com/de/spanien-frauen-nationalmannschaft-tickets.html",
     "pt": "https://ticketwhistle.com/pt/ingressos-selecao-feminina-espanha.html",
     "tr": "https://ticketwhistle.com/tr/ispanya-kadin-milli-takim-biletleri.html"
-   }
+   },
+   "popularity_rank": 21
   },
   {
    "id": "nt-eng-w",
@@ -12674,7 +13003,8 @@
     "de": "https://ticketwhistle.com/de/england-frauen-nationalmannschaft-tickets.html",
     "pt": "https://ticketwhistle.com/pt/ingressos-selecao-feminina-inglaterra.html",
     "tr": "https://ticketwhistle.com/tr/ingiltere-kadin-milli-takim-biletleri.html"
-   }
+   },
+   "popularity_rank": 23
   },
   {
    "id": "nt-fra-w",
@@ -12710,7 +13040,8 @@
     "de": "https://ticketwhistle.com/de/frankreich-frauen-nationalmannschaft-tickets.html",
     "pt": "https://ticketwhistle.com/pt/ingressos-selecao-feminina-franca.html",
     "tr": "https://ticketwhistle.com/tr/fransa-kadin-milli-takim-biletleri.html"
-   }
+   },
+   "popularity_rank": 25
   },
   {
    "id": "nt-ger-w",
@@ -12746,7 +13077,8 @@
     "de": "https://ticketwhistle.com/de/deutschland-frauen-nationalmannschaft-tickets.html",
     "pt": "https://ticketwhistle.com/pt/ingressos-selecao-feminina-alemanha.html",
     "tr": "https://ticketwhistle.com/tr/almanya-kadin-milli-takim-biletleri.html"
-   }
+   },
+   "popularity_rank": 26
   },
   {
    "id": "nt-ned-w",
@@ -12782,7 +13114,8 @@
     "de": "https://ticketwhistle.com/de/niederlande-frauen-nationalmannschaft-tickets.html",
     "pt": "https://ticketwhistle.com/pt/ingressos-selecao-feminina-paises-baixos.html",
     "tr": "https://ticketwhistle.com/tr/hollanda-kadin-milli-takim-biletleri.html"
-   }
+   },
+   "popularity_rank": 27
   },
   {
    "id": "nt-ita-w",
@@ -12818,7 +13151,8 @@
     "de": "https://ticketwhistle.com/de/italien-frauen-nationalmannschaft-tickets.html",
     "pt": "https://ticketwhistle.com/pt/ingressos-selecao-feminina-italia.html",
     "tr": "https://ticketwhistle.com/tr/italya-kadin-milli-takim-biletleri.html"
-   }
+   },
+   "popularity_rank": 29
   },
   {
    "id": "nt-swe-w",
@@ -12854,7 +13188,8 @@
     "de": "https://ticketwhistle.com/de/schweden-frauen-nationalmannschaft-tickets.html",
     "pt": "https://ticketwhistle.com/pt/ingressos-selecao-feminina-suecia.html",
     "tr": "https://ticketwhistle.com/tr/isvec-kadin-milli-takim-biletleri.html"
-   }
+   },
+   "popularity_rank": 28
   },
   {
    "id": "nt-nor-w",
@@ -12890,7 +13225,8 @@
     "de": "https://ticketwhistle.com/de/norwegen-frauen-nationalmannschaft-tickets.html",
     "pt": "https://ticketwhistle.com/pt/ingressos-selecao-feminina-noruega.html",
     "tr": "https://ticketwhistle.com/tr/norvec-kadin-milli-takim-biletleri.html"
-   }
+   },
+   "popularity_rank": 30
   },
   {
    "id": "nt-bra-w",
@@ -12926,7 +13262,8 @@
     "de": "https://ticketwhistle.com/de/brasilien-frauen-nationalmannschaft-tickets.html",
     "pt": "https://ticketwhistle.com/pt/ingressos-selecao-feminina-brasil.html",
     "tr": "https://ticketwhistle.com/tr/brezilya-kadin-milli-takim-biletleri.html"
-   }
+   },
+   "popularity_rank": 24
   },
   {
    "id": "nt-usa-w",
@@ -12962,7 +13299,8 @@
     "de": "https://ticketwhistle.com/de/usa-frauen-nationalmannschaft-tickets.html",
     "pt": "https://ticketwhistle.com/pt/ingressos-selecao-feminina-estados-unidos.html",
     "tr": "https://ticketwhistle.com/tr/abd-kadin-milli-takim-biletleri.html"
-   }
+   },
+   "popularity_rank": 22
   },
   {
    "id": "nt-can-w",
@@ -12998,7 +13336,8 @@
     "de": "https://ticketwhistle.com/de/kanada-frauen-nationalmannschaft-tickets.html",
     "pt": "https://ticketwhistle.com/pt/ingressos-selecao-feminina-canada.html",
     "tr": "https://ticketwhistle.com/tr/kanada-kadin-milli-takim-biletleri.html"
-   }
+   },
+   "popularity_rank": 31
   },
   {
    "id": "nt-jpn-w",
@@ -13034,7 +13373,8 @@
     "de": "https://ticketwhistle.com/de/japan-frauen-nationalmannschaft-tickets.html",
     "pt": "https://ticketwhistle.com/pt/ingressos-selecao-feminina-japao.html",
     "tr": "https://ticketwhistle.com/tr/japonya-kadin-milli-takim-biletleri.html"
-   }
+   },
+   "popularity_rank": 32
   }
  ]
 }
