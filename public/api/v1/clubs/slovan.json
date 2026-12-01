@@ -1,0 +1,44 @@
+{
+ "publisher": "TicketWhistle",
+ "site": "https://ticketwhistle.com",
+ "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
+ "generated_at": "2026-12-01T14:48:28.193245+00:00",
+ "last_scan": "2026-12-01T14:27:48.618971+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "club": {
+  "id": "slovan",
+  "name": "Slovan Bratislava",
+  "name_ar": "سلوفان براتيسلافا",
+  "league": "Europe's giants",
+  "country": "SVK",
+  "timezone": "Europe/Bratislava",
+  "city": "Bratislava",
+  "stadium": "Tehelné pole",
+  "european_competition": "UCL",
+  "colors": [
+   "#6CACE4",
+   "#FFFFFF",
+   "#6CACE4"
+  ],
+  "flag_css": "linear-gradient(90deg,#6CACE4 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#6CACE4 66.7% 100.0%)",
+  "official_site": "https://www.skslovan.com",
+  "official_tickets": "https://www.skslovan.com/vstupenky/",
+  "route": "headline",
+  "pages": {
+   "es": "https://ticketwhistle.com/es/entradas/slovan.html",
+   "en": "https://ticketwhistle.com/en/tickets/slovan.html",
+   "ar": "https://ticketwhistle.com/ar/tickets/slovan.html",
+   "it": "https://ticketwhistle.com/it/biglietti/slovan.html",
+   "fr": "https://ticketwhistle.com/fr/billets/slovan.html",
+   "de": "https://ticketwhistle.com/de/tickets/slovan.html",
+   "pt": "https://ticketwhistle.com/pt/ingressos/slovan.html",
+   "tr": "https://ticketwhistle.com/tr/bilet/slovan.html"
+  },
+  "official_alternatives": [],
+  "sale_patterns": {
+   "sales": 0
+  },
+  "popularity_rank": 132
+ },
+ "windows": []
+}
