@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-12-01T13:48:11.342430+00:00",
- "last_scan": "2026-12-01T13:27:48.324890+00:00",
+ "generated_at": "2026-12-01T14:18:03.842977+00:00",
+ "last_scan": "2026-12-01T13:57:48.639848+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "club": {
   "id": "fulham",
@@ -41,16 +41,16 @@
    }
   ],
   "sale_patterns": {
-   "sales": 6,
+   "sales": 7,
    "since": "2026-11",
    "phases": {
-    "member_sale": 5,
+    "member_sale": 6,
     "general_sale": 1
    },
    "mostly": "members",
    "usual_time": "09:30",
-   "usual_time_count": 5,
-   "timed": 6
+   "usual_time_count": 6,
+   "timed": 7
   },
   "popularity_rank": 207
  },
@@ -75,7 +75,7 @@
    "match_at": "2027-01-02T15:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-11-29T17:55:40.870207+00:00",
-   "last_checked": "2026-12-01T13:27:48.324890+00:00",
+   "last_checked": "2026-12-01T13:57:48.639848+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/fulham.html",
    "official_tickets": "https://www.fulhamfc.com/tickets-and-hospitality",
    "slug": "fulham-nottingham-forest-tickets-85e207a6",
@@ -110,7 +110,7 @@
    "match_at": "2027-01-02T15:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-11-29T17:55:40.870207+00:00",
-   "last_checked": "2026-12-01T13:27:48.324890+00:00",
+   "last_checked": "2026-12-01T13:57:48.639848+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/fulham.html",
    "official_tickets": "https://www.fulhamfc.com/tickets-and-hospitality",
    "slug": "fulham-nottingham-forest-tickets-0dcd8799",
@@ -145,7 +145,7 @@
    "match_at": "2027-01-02T15:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-11-27T19:56:43.543531+00:00",
-   "last_checked": "2026-12-01T13:27:48.324890+00:00",
+   "last_checked": "2026-12-01T13:57:48.639848+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/fulham.html",
    "official_tickets": "https://www.fulhamfc.com/tickets-and-hospitality",
    "slug": "fulham-nottingham-forest-tickets-78cfdf3e",
@@ -193,6 +193,41 @@
     "de": "https://ticketwhistle.com/de/verkauf/fulham-arsenal-h-tickets-b93ec88a.html",
     "pt": "https://ticketwhistle.com/pt/vendas/fulham-arsenal-h-tickets-b93ec88a.html",
     "tr": "https://ticketwhistle.com/tr/satislar/fulham-arsenal-h-tickets-b93ec88a.html"
+   }
+  },
+  {
+   "id": "e10f371c0bf0a0fb",
+   "club_id": "fulham",
+   "club": "Fulham",
+   "title": "Arsenal: Assigning Tickets",
+   "phase": "member_sale",
+   "phase_label_en": "Members' sale",
+   "opens_at": "2026-11-24T09:30:00+00:00",
+   "announced_at": null,
+   "has_time": true,
+   "timezone": "Europe/London",
+   "league": "Premier League",
+   "competition": null,
+   "status": "past",
+   "source_url": "https://www.fulhamfc.com/news/2026/november/25/arsenal-assigning-tickets/",
+   "source_kind": "article",
+   "two_sources": false,
+   "match_at": null,
+   "match_verified": false,
+   "first_seen": "2026-12-01T13:57:48.639848+00:00",
+   "last_checked": "2026-12-01T13:57:48.639848+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/fulham.html",
+   "official_tickets": "https://www.fulhamfc.com/tickets-and-hospitality",
+   "slug": "fulham-arsenal-assigning-tickets-e10f371c",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/fulham-arsenal-assigning-tickets-e10f371c.html",
+    "en": "https://ticketwhistle.com/en/sales/fulham-arsenal-assigning-tickets-e10f371c.html",
+    "ar": "https://ticketwhistle.com/ar/sales/fulham-arsenal-assigning-tickets-e10f371c.html",
+    "it": "https://ticketwhistle.com/it/vendite/fulham-arsenal-assigning-tickets-e10f371c.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/fulham-arsenal-assigning-tickets-e10f371c.html",
+    "de": "https://ticketwhistle.com/de/verkauf/fulham-arsenal-assigning-tickets-e10f371c.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/fulham-arsenal-assigning-tickets-e10f371c.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/fulham-arsenal-assigning-tickets-e10f371c.html"
    }
   },
   {
