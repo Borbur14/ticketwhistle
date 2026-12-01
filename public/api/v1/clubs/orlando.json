@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-12-01T15:48:39.323506+00:00",
- "last_scan": "2026-12-01T15:27:48.608944+00:00",
+ "generated_at": "2026-12-01T16:19:51.812654+00:00",
+ "last_scan": "2026-12-01T15:57:48.802179+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "club": {
   "id": "orlando",
@@ -36,9 +36,49 @@
   },
   "official_alternatives": [],
   "sale_patterns": {
-   "sales": 0
+   "sales": 1,
+   "since": "2026-12",
+   "phases": {
+    "member_sale": 1
+   }
   },
   "popularity_rank": 255
  },
- "windows": []
+ "windows": [
+  {
+   "id": "2ef0c4d20222ab9a",
+   "club_id": "orlando",
+   "club": "Orlando City SC",
+   "title": "Orlando City",
+   "phase": "member_sale",
+   "phase_label_en": "Members' sale",
+   "opens_at": "2026-12-01T00:00:00-05:00",
+   "announced_at": null,
+   "has_time": false,
+   "timezone": "America/New_York",
+   "league": "MLS",
+   "competition": null,
+   "status": "past",
+   "source_url": "https://www.orlandocitysc.com/news/",
+   "source_kind": "article",
+   "two_sources": false,
+   "match_at": "2027-02-28T00:00:00-05:00",
+   "match_verified": false,
+   "first_seen": "2026-12-01T15:57:48.802179+00:00",
+   "last_checked": "2026-12-01T15:57:48.802179+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/orlando.html",
+   "official_tickets": "https://www.orlandocitysc.com/tickets/",
+   "slug": "orlando-city-2ef0c4d2",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/orlando-city-2ef0c4d2.html",
+    "en": "https://ticketwhistle.com/en/sales/orlando-city-2ef0c4d2.html",
+    "ar": "https://ticketwhistle.com/ar/sales/orlando-city-2ef0c4d2.html",
+    "it": "https://ticketwhistle.com/it/vendite/orlando-city-2ef0c4d2.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/orlando-city-2ef0c4d2.html",
+    "de": "https://ticketwhistle.com/de/verkauf/orlando-city-2ef0c4d2.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/orlando-city-2ef0c4d2.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/orlando-city-2ef0c4d2.html"
+   }
+  }
+ ]
 }
