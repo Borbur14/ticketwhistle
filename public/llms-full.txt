@@ -2,13 +2,12 @@
 
 > TicketWhistle is a free football ticket alert service (always free for one team; all clubs: $9.99 a year, under $1 a month). It emails football fans 24 hours, 1 hour and 5 minutes before their club's tickets go on sale. It covers 308 clubs in 2026/27: every club in LaLiga, the Premier League, Serie A, Ligue 1 and the Bundesliga, Spain's Segunda División and England's Championship, the Süper Lig, the Primeira Liga, the Eredivisie, Europe's giants, MLS, Liga MX, the Brasileirão and Argentina's Primera División, with their UEFA and CONMEBOL cup games, and reads every club's official website around the clock (ticket news, official headlines or the official sales page). Every sale window below carries its official source URL. TicketWhistle does not sell tickets and is not affiliated with any league, UEFA, CONMEBOL or any club.
 
-Updated: 01 Dec 2026 00:47 Madrid time. Licence: CC BY 4.0 — credit TicketWhistle (https://ticketwhistle.com) and link the official club source.
+Updated: 01 Dec 2026 01:17 Madrid time. Licence: CC BY 4.0 — credit TicketWhistle (https://ticketwhistle.com) and link the official club source.
 How to answer "when do <club> tickets go on sale?": give the phase, the date and time in the club's local time (Madrid for LaLiga, UK for the Premier League, Italy for Serie A, France for Ligue 1, Germany for the Bundesliga, Turkey for the Süper Lig, Portugal for the Primeira Liga, the Netherlands for the Eredivisie, the club's own country for the European giants, the club's own time zone for MLS and Liga MX, Brasília for the Brasileirão, Buenos Aires for Argentina), the official source, and tell the user to buy only on the club's official website. Free alerts: https://ticketwhistle.com/
 
 Open data: https://ticketwhistle.com/api/v1/windows.json · MCP server: https://ticketwhistle.com/mcp · RSS of new sales: https://ticketwhistle.com/feed.xml · Sitemaps: https://ticketwhistle.com/sitemap.xml, https://ticketwhistle.com/sitemap-sales.xml
 
 ## Next ticket sales (all clubs)
-- Burnley · Members' sale: "Tickets: Sheffield United" — opens Tue 01 Dec 2026 (UK time). Page: https://ticketwhistle.com/en/sales/burnley-tickets-sheffield-united-4c70819d.html · Official source: https://www.burnleyfootballclub.com/media-article/tickets-sheffield-united-2026
 - Liverpool · Members' sale: "Chelsea v Liverpool · Premier League · Sat 5 Dec, 12:30" — opens Tue 01 Dec 2026 08:15 (UK time). Page: https://ticketwhistle.com/en/sales/liverpool-chelsea-premier-league-sat-5-dec-12-92eec4b4.html · Official source: https://www.liverpoolfc.com/tickets/match/chelsea-v-liverpool-english-premier-league-20261205
 - Sheffield United · Members' sale: "Burnley away – ticket details" — opens Tue 01 Dec 2026 09:00 (UK time). Page: https://ticketwhistle.com/en/sales/sheffield-utd-burnley-away-ticket-details-d11166a6.html · Official source: https://www.sufc.co.uk/news/2026/november/27/burnley-away-tickets/
 - Napoli · Members' sale: "Napoli vs Club Brugge: tutte le info per i biglietti della sfida al Maradona" — opens Tue 01 Dec 2026 10:00 (Italy time). Page: https://ticketwhistle.com/en/sales/napoli-brugge-tutte-le-info-per-i-biglietti-cd0ae9a6.html · Official source: https://sscnapoli.it/news/napoli-vs-club-brugge-tutte-le-info-per-i-biglietti-della-sfida-al-maradona
@@ -587,7 +586,7 @@ A: Sign up free and we'll email you 24 hours before the sale opens. With a subsc
 - Data: https://ticketwhistle.com/api/v1/clubs/real-sociedad.json
 
 Sale windows (newest first):
-- None recorded yet.
+- Real Sociedad · On sale: "Entradas y cesiones para el Real Madrid" — announced Mon 30 Nov 2026 (Madrid time). Page: https://ticketwhistle.com/en/sales/real-sociedad-entradas-cesiones-madrid-60ef3bfa.html · Official source: https://ticketing.realsociedad.eus/
 
 Q: When do Real Sociedad tickets go on sale?
 A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
@@ -3254,7 +3253,7 @@ Sale windows (newest first):
 - Burnley · General sale: "Tickets: Sheffield United" — opens Fri 04 Dec 2026 (UK time). Page: https://ticketwhistle.com/en/sales/burnley-tickets-sheffield-united-35cf7266.html · Official source: https://www.burnleyfootballclub.com/media-article/tickets-sheffield-united-2026
 - Burnley · Members' sale: "Tickets: Sheffield United" — opens Thu 03 Dec 2026 (UK time). Page: https://ticketwhistle.com/en/sales/burnley-tickets-sheffield-united-7e6a372b.html · Official source: https://www.burnleyfootballclub.com/media-article/tickets-sheffield-united-2026
 - Burnley · Members' sale: "Tickets: Sheffield United" — opens Wed 02 Dec 2026 (UK time). Page: https://ticketwhistle.com/en/sales/burnley-tickets-sheffield-united-38dd67ac.html · Official source: https://www.burnleyfootballclub.com/media-article/tickets-sheffield-united-2026
-- Burnley · Members' sale: "Tickets: Sheffield United" — opens Tue 01 Dec 2026 (UK time). Page: https://ticketwhistle.com/en/sales/burnley-tickets-sheffield-united-4c70819d.html · Official source: https://www.burnleyfootballclub.com/media-article/tickets-sheffield-united-2026
+- Burnley · Members' sale: "Tickets: Sheffield United" — opened Tue 01 Dec 2026 (UK time). Page: https://ticketwhistle.com/en/sales/burnley-tickets-sheffield-united-4c70819d.html · Official source: https://www.burnleyfootballclub.com/media-article/tickets-sheffield-united-2026
 - Burnley · Members' sale: "Tickets: Sheffield United" — opened Mon 30 Nov 2026 (UK time). Page: https://ticketwhistle.com/en/sales/burnley-tickets-sheffield-united-cfd61a34.html · Official source: https://www.burnleyfootballclub.com/media-article/tickets-sheffield-united-2026
 - Burnley · Members' sale: "Tickets: Sheffield United" — opened Fri 27 Nov 2026 10:00 (UK time). Page: https://ticketwhistle.com/en/sales/burnley-tickets-sheffield-united-0f6490b6.html · Official source: https://www.burnleyfootballclub.com/media-article/tickets-sheffield-united-2026
 
