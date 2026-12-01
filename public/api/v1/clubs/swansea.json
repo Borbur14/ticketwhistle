@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-12-01T08:06:54.253249+00:00",
- "last_scan": "2026-12-01T07:47:56.420372+00:00",
+ "generated_at": "2026-12-01T08:26:49.213168+00:00",
+ "last_scan": "2026-12-01T08:07:48.807651+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "club": {
   "id": "swansea",
@@ -40,6 +40,41 @@
   }
  },
  "windows": [
+  {
+   "id": "928abf2a4b341e9d",
+   "club_id": "swansea",
+   "club": "Swansea City",
+   "title": "Tickets on sale for Preston North End (H)",
+   "phase": "on_sale",
+   "phase_label_en": "On sale",
+   "opens_at": null,
+   "announced_at": "2026-11-17T08:00:00+00:00",
+   "has_time": false,
+   "timezone": "Europe/London",
+   "league": "Championship",
+   "competition": null,
+   "status": "on_sale_or_announced",
+   "source_url": "https://www.swanseacity.com/ticketing-information",
+   "source_kind": "headline",
+   "two_sources": false,
+   "match_at": null,
+   "match_verified": false,
+   "first_seen": "2026-12-01T08:07:48.807651+00:00",
+   "last_checked": "2026-12-01T08:07:48.807651+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/swansea.html",
+   "official_tickets": "https://www.swanseacity.com/ticketing-information",
+   "slug": "swansea-tickets-on-sale-preston-north-end-h-928abf2a",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/swansea-tickets-on-sale-preston-north-end-h-928abf2a.html",
+    "en": "https://ticketwhistle.com/en/sales/swansea-tickets-on-sale-preston-north-end-h-928abf2a.html",
+    "ar": "https://ticketwhistle.com/ar/sales/swansea-tickets-on-sale-preston-north-end-h-928abf2a.html",
+    "it": "https://ticketwhistle.com/it/vendite/swansea-tickets-on-sale-preston-north-end-h-928abf2a.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/swansea-tickets-on-sale-preston-north-end-h-928abf2a.html",
+    "de": "https://ticketwhistle.com/de/verkauf/swansea-tickets-on-sale-preston-north-end-h-928abf2a.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/swansea-tickets-on-sale-preston-north-end-h-928abf2a.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/swansea-tickets-on-sale-preston-north-end-h-928abf2a.html"
+   }
+  },
   {
    "id": "501c5cb63be1f3f1",
    "club_id": "swansea",
