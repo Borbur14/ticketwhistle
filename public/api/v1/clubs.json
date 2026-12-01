@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-12-01T12:57:01.191859+00:00",
- "last_scan": "2026-12-01T12:37:48.602093+00:00",
+ "generated_at": "2026-12-01T13:27:13.525937+00:00",
+ "last_scan": "2026-12-01T13:07:49.363384+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "clubs": [
   {
@@ -11810,7 +11810,7 @@
    ],
    "official_tickets": "https://www.fifa.com/en/tickets",
    "official_source": "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-ticket-sales-1-december",
-   "ticket_status": "opens",
+   "ticket_status": "open",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas-mundial-femenino-2027.html",
     "en": "https://ticketwhistle.com/en/womens-world-cup-2027-tickets.html",
@@ -12559,7 +12559,7 @@
     "pt": "https://ticketwhistle.com/pt/ingressos-selecao-suica.html",
     "tr": "https://ticketwhistle.com/tr/isvicre-milli-takim-biletleri.html"
    },
-   "popularity_rank": 19
+   "popularity_rank": 25
   },
   {
    "id": "nt-tur",
@@ -12596,7 +12596,81 @@
     "pt": "https://ticketwhistle.com/pt/ingressos-selecao-turquia.html",
     "tr": "https://ticketwhistle.com/tr/turkiye-milli-takim-biletleri.html"
    },
-   "popularity_rank": 18
+   "popularity_rank": 24
+  },
+  {
+   "id": "nt-den",
+   "name": "Denmark",
+   "name_ar": "الدنمارك",
+   "names": {
+    "es": "Dinamarca",
+    "en": "Denmark",
+    "ar": "الدنمارك",
+    "it": "Danimarca",
+    "fr": "Danemark",
+    "de": "Dänemark",
+    "pt": "Dinamarca",
+    "tr": "Danimarka"
+   },
+   "kind": "national_team",
+   "federation": "DBU",
+   "women": false,
+   "league": "National teams",
+   "timezone": "Europe/Copenhagen",
+   "colors": [
+    "#11402c",
+    "#f3c33c"
+   ],
+   "official_tickets": "https://www.dbu.dk/landshold/",
+   "official_source": "https://www.dbu.dk/landshold/",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas-seleccion-dinamarca.html",
+    "en": "https://ticketwhistle.com/en/denmark-national-team-tickets.html",
+    "ar": "https://ticketwhistle.com/ar/denmark-national-team-tickets.html",
+    "it": "https://ticketwhistle.com/it/biglietti-nazionale-danimarca.html",
+    "fr": "https://ticketwhistle.com/fr/billets-equipe-danemark.html",
+    "de": "https://ticketwhistle.com/de/danemark-nationalmannschaft-tickets.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos-selecao-dinamarca.html",
+    "tr": "https://ticketwhistle.com/tr/danimarka-milli-takim-biletleri.html"
+   },
+   "popularity_rank": 19
+  },
+  {
+   "id": "nt-pol",
+   "name": "Poland",
+   "name_ar": "بولندا",
+   "names": {
+    "es": "Polonia",
+    "en": "Poland",
+    "ar": "بولندا",
+    "it": "Polonia",
+    "fr": "Pologne",
+    "de": "Polen",
+    "pt": "Polônia",
+    "tr": "Polonya"
+   },
+   "kind": "national_team",
+   "federation": "PZPN",
+   "women": false,
+   "league": "National teams",
+   "timezone": "Europe/Warsaw",
+   "colors": [
+    "#11402c",
+    "#f3c33c"
+   ],
+   "official_tickets": "https://bilety.laczynaspilka.pl",
+   "official_source": "https://www.pzpn.pl",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas-seleccion-polonia.html",
+    "en": "https://ticketwhistle.com/en/poland-national-team-tickets.html",
+    "ar": "https://ticketwhistle.com/ar/poland-national-team-tickets.html",
+    "it": "https://ticketwhistle.com/it/biglietti-nazionale-polonia.html",
+    "fr": "https://ticketwhistle.com/fr/billets-equipe-pologne.html",
+    "de": "https://ticketwhistle.com/de/polen-nationalmannschaft-tickets.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos-selecao-polonia.html",
+    "tr": "https://ticketwhistle.com/tr/polonya-milli-takim-biletleri.html"
+   },
+   "popularity_rank": 20
   },
   {
    "id": "nt-bra",
@@ -12781,7 +12855,7 @@
     "pt": "https://ticketwhistle.com/pt/ingressos-selecao-canada.html",
     "tr": "https://ticketwhistle.com/tr/kanada-milli-takim-biletleri.html"
    },
-   "popularity_rank": 20
+   "popularity_rank": 26
   },
   {
    "id": "nt-col",
@@ -12932,6 +13006,154 @@
    "popularity_rank": 17
   },
   {
+   "id": "nt-kor",
+   "name": "South Korea",
+   "name_ar": "كوريا الجنوبية",
+   "names": {
+    "es": "Corea del Sur",
+    "en": "South Korea",
+    "ar": "كوريا الجنوبية",
+    "it": "Corea del Sud",
+    "fr": "Corée du Sud",
+    "de": "Südkorea",
+    "pt": "Coreia do Sul",
+    "tr": "Güney Kore"
+   },
+   "kind": "national_team",
+   "federation": "KFA",
+   "women": false,
+   "league": "National teams",
+   "timezone": "Asia/Seoul",
+   "colors": [
+    "#11402c",
+    "#f3c33c"
+   ],
+   "official_tickets": "https://www.playkfa.com",
+   "official_source": "https://www.kfa.or.kr",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas-seleccion-corea-del-sur.html",
+    "en": "https://ticketwhistle.com/en/south-korea-national-team-tickets.html",
+    "ar": "https://ticketwhistle.com/ar/south-korea-national-team-tickets.html",
+    "it": "https://ticketwhistle.com/it/biglietti-nazionale-corea-del-sud.html",
+    "fr": "https://ticketwhistle.com/fr/billets-equipe-coree-du-sud.html",
+    "de": "https://ticketwhistle.com/de/sudkorea-nationalmannschaft-tickets.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos-selecao-coreia-do-sul.html",
+    "tr": "https://ticketwhistle.com/tr/guney-kore-milli-takim-biletleri.html"
+   },
+   "popularity_rank": 18
+  },
+  {
+   "id": "nt-ksa",
+   "name": "Saudi Arabia",
+   "name_ar": "السعودية",
+   "names": {
+    "es": "Arabia Saudí",
+    "en": "Saudi Arabia",
+    "ar": "السعودية",
+    "it": "Arabia Saudita",
+    "fr": "Arabie saoudite",
+    "de": "Saudi-Arabien",
+    "pt": "Arábia Saudita",
+    "tr": "Suudi Arabistan"
+   },
+   "kind": "national_team",
+   "federation": "SAFF",
+   "women": false,
+   "league": "National teams",
+   "timezone": "Asia/Riyadh",
+   "colors": [
+    "#11402c",
+    "#f3c33c"
+   ],
+   "official_tickets": "https://webook.com",
+   "official_source": "https://www.saff.com.sa/en/",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas-seleccion-arabia-saudi.html",
+    "en": "https://ticketwhistle.com/en/saudi-arabia-national-team-tickets.html",
+    "ar": "https://ticketwhistle.com/ar/saudi-arabia-national-team-tickets.html",
+    "it": "https://ticketwhistle.com/it/biglietti-nazionale-arabia-saudita.html",
+    "fr": "https://ticketwhistle.com/fr/billets-equipe-arabie-saoudite.html",
+    "de": "https://ticketwhistle.com/de/saudi-arabien-nationalmannschaft-tickets.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos-selecao-arabia-saudita.html",
+    "tr": "https://ticketwhistle.com/tr/suudi-arabistan-milli-takim-biletleri.html"
+   },
+   "popularity_rank": 21
+  },
+  {
+   "id": "nt-egy",
+   "name": "Egypt",
+   "name_ar": "مصر",
+   "names": {
+    "es": "Egipto",
+    "en": "Egypt",
+    "ar": "مصر",
+    "it": "Egitto",
+    "fr": "Égypte",
+    "de": "Ägypten",
+    "pt": "Egito",
+    "tr": "Mısır"
+   },
+   "kind": "national_team",
+   "federation": "EFA",
+   "women": false,
+   "league": "National teams",
+   "timezone": "Africa/Cairo",
+   "colors": [
+    "#11402c",
+    "#f3c33c"
+   ],
+   "official_tickets": "https://www.tazkarti.com",
+   "official_source": "https://www.efa.com.eg",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas-seleccion-egipto.html",
+    "en": "https://ticketwhistle.com/en/egypt-national-team-tickets.html",
+    "ar": "https://ticketwhistle.com/ar/egypt-national-team-tickets.html",
+    "it": "https://ticketwhistle.com/it/biglietti-nazionale-egitto.html",
+    "fr": "https://ticketwhistle.com/fr/billets-equipe-egypte.html",
+    "de": "https://ticketwhistle.com/de/agypten-nationalmannschaft-tickets.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos-selecao-egito.html",
+    "tr": "https://ticketwhistle.com/tr/msr-milli-takim-biletleri.html"
+   },
+   "popularity_rank": 22
+  },
+  {
+   "id": "nt-nga",
+   "name": "Nigeria",
+   "name_ar": "نيجيريا",
+   "names": {
+    "es": "Nigeria",
+    "en": "Nigeria",
+    "ar": "نيجيريا",
+    "it": "Nigeria",
+    "fr": "Nigeria",
+    "de": "Nigeria",
+    "pt": "Nigéria",
+    "tr": "Nijerya"
+   },
+   "kind": "national_team",
+   "federation": "NFF",
+   "women": false,
+   "league": "National teams",
+   "timezone": "Africa/Lagos",
+   "colors": [
+    "#11402c",
+    "#f3c33c"
+   ],
+   "official_tickets": "https://thenff.com",
+   "official_source": "https://thenff.com",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas-seleccion-nigeria.html",
+    "en": "https://ticketwhistle.com/en/nigeria-national-team-tickets.html",
+    "ar": "https://ticketwhistle.com/ar/nigeria-national-team-tickets.html",
+    "it": "https://ticketwhistle.com/it/biglietti-nazionale-nigeria.html",
+    "fr": "https://ticketwhistle.com/fr/billets-equipe-nigeria.html",
+    "de": "https://ticketwhistle.com/de/nigeria-nationalmannschaft-tickets.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos-selecao-nigeria.html",
+    "tr": "https://ticketwhistle.com/tr/nijerya-milli-takim-biletleri.html"
+   },
+   "popularity_rank": 23
+  },
+  {
    "id": "nt-esp-w",
    "name": "Spain (women)",
    "name_ar": "إسبانيا (سيدات)",
@@ -12966,7 +13188,7 @@
     "pt": "https://ticketwhistle.com/pt/ingressos-selecao-feminina-espanha.html",
     "tr": "https://ticketwhistle.com/tr/ispanya-kadin-milli-takim-biletleri.html"
    },
-   "popularity_rank": 21
+   "popularity_rank": 27
   },
   {
    "id": "nt-eng-w",
@@ -13003,7 +13225,7 @@
     "pt": "https://ticketwhistle.com/pt/ingressos-selecao-feminina-inglaterra.html",
     "tr": "https://ticketwhistle.com/tr/ingiltere-kadin-milli-takim-biletleri.html"
    },
-   "popularity_rank": 23
+   "popularity_rank": 29
   },
   {
    "id": "nt-fra-w",
@@ -13040,7 +13262,7 @@
     "pt": "https://ticketwhistle.com/pt/ingressos-selecao-feminina-franca.html",
     "tr": "https://ticketwhistle.com/tr/fransa-kadin-milli-takim-biletleri.html"
    },
-   "popularity_rank": 25
+   "popularity_rank": 31
   },
   {
    "id": "nt-ger-w",
@@ -13077,7 +13299,7 @@
     "pt": "https://ticketwhistle.com/pt/ingressos-selecao-feminina-alemanha.html",
     "tr": "https://ticketwhistle.com/tr/almanya-kadin-milli-takim-biletleri.html"
    },
-   "popularity_rank": 26
+   "popularity_rank": 32
   },
   {
    "id": "nt-ned-w",
@@ -13114,7 +13336,7 @@
     "pt": "https://ticketwhistle.com/pt/ingressos-selecao-feminina-paises-baixos.html",
     "tr": "https://ticketwhistle.com/tr/hollanda-kadin-milli-takim-biletleri.html"
    },
-   "popularity_rank": 27
+   "popularity_rank": 33
   },
   {
    "id": "nt-ita-w",
@@ -13151,7 +13373,7 @@
     "pt": "https://ticketwhistle.com/pt/ingressos-selecao-feminina-italia.html",
     "tr": "https://ticketwhistle.com/tr/italya-kadin-milli-takim-biletleri.html"
    },
-   "popularity_rank": 29
+   "popularity_rank": 35
   },
   {
    "id": "nt-swe-w",
@@ -13188,7 +13410,7 @@
     "pt": "https://ticketwhistle.com/pt/ingressos-selecao-feminina-suecia.html",
     "tr": "https://ticketwhistle.com/tr/isvec-kadin-milli-takim-biletleri.html"
    },
-   "popularity_rank": 28
+   "popularity_rank": 34
   },
   {
    "id": "nt-nor-w",
@@ -13225,7 +13447,7 @@
     "pt": "https://ticketwhistle.com/pt/ingressos-selecao-feminina-noruega.html",
     "tr": "https://ticketwhistle.com/tr/norvec-kadin-milli-takim-biletleri.html"
    },
-   "popularity_rank": 30
+   "popularity_rank": 36
   },
   {
    "id": "nt-bra-w",
@@ -13262,7 +13484,7 @@
     "pt": "https://ticketwhistle.com/pt/ingressos-selecao-feminina-brasil.html",
     "tr": "https://ticketwhistle.com/tr/brezilya-kadin-milli-takim-biletleri.html"
    },
-   "popularity_rank": 24
+   "popularity_rank": 30
   },
   {
    "id": "nt-usa-w",
@@ -13299,7 +13521,7 @@
     "pt": "https://ticketwhistle.com/pt/ingressos-selecao-feminina-estados-unidos.html",
     "tr": "https://ticketwhistle.com/tr/abd-kadin-milli-takim-biletleri.html"
    },
-   "popularity_rank": 22
+   "popularity_rank": 28
   },
   {
    "id": "nt-can-w",
@@ -13336,7 +13558,7 @@
     "pt": "https://ticketwhistle.com/pt/ingressos-selecao-feminina-canada.html",
     "tr": "https://ticketwhistle.com/tr/kanada-kadin-milli-takim-biletleri.html"
    },
-   "popularity_rank": 31
+   "popularity_rank": 37
   },
   {
    "id": "nt-jpn-w",
@@ -13373,7 +13595,7 @@
     "pt": "https://ticketwhistle.com/pt/ingressos-selecao-feminina-japao.html",
     "tr": "https://ticketwhistle.com/tr/japonya-kadin-milli-takim-biletleri.html"
    },
-   "popularity_rank": 32
+   "popularity_rank": 38
   }
  ]
 }
