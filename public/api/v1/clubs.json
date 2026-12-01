@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-12-01T05:06:52.378453+00:00",
- "last_scan": "2026-12-01T04:47:55.808784+00:00",
+ "generated_at": "2026-12-01T05:36:50.623024+00:00",
+ "last_scan": "2026-12-01T05:17:55.883233+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "clubs": [
   {
@@ -12142,6 +12142,150 @@
    }
   },
   {
+   "id": "nt-bel",
+   "name": "Belgium",
+   "name_ar": "بلجيكا",
+   "names": {
+    "es": "Bélgica",
+    "en": "Belgium",
+    "ar": "بلجيكا",
+    "it": "Belgio",
+    "fr": "Belgique",
+    "de": "Belgien",
+    "pt": "Bélgica",
+    "tr": "Belçika"
+   },
+   "kind": "national_team",
+   "federation": "RBFA",
+   "women": false,
+   "league": "National teams",
+   "timezone": "Europe/Brussels",
+   "colors": [
+    "#11402c",
+    "#f3c33c"
+   ],
+   "official_tickets": "https://tickets.rbfa.be",
+   "official_source": "https://www.rbfa.be/en/news",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas-seleccion-belgica.html",
+    "en": "https://ticketwhistle.com/en/belgium-national-team-tickets.html",
+    "ar": "https://ticketwhistle.com/ar/belgium-national-team-tickets.html",
+    "it": "https://ticketwhistle.com/it/biglietti-nazionale-belgio.html",
+    "fr": "https://ticketwhistle.com/fr/billets-equipe-belgique.html",
+    "de": "https://ticketwhistle.com/de/belgien-nationalmannschaft-tickets.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos-selecao-belgica.html",
+    "tr": "https://ticketwhistle.com/tr/belcika-milli-takim-biletleri.html"
+   }
+  },
+  {
+   "id": "nt-cro",
+   "name": "Croatia",
+   "name_ar": "كرواتيا",
+   "names": {
+    "es": "Croacia",
+    "en": "Croatia",
+    "ar": "كرواتيا",
+    "it": "Croazia",
+    "fr": "Croatie",
+    "de": "Kroatien",
+    "pt": "Croácia",
+    "tr": "Hırvatistan"
+   },
+   "kind": "national_team",
+   "federation": "HNS",
+   "women": false,
+   "league": "National teams",
+   "timezone": "Europe/Zagreb",
+   "colors": [
+    "#11402c",
+    "#f3c33c"
+   ],
+   "official_tickets": "https://hns.family/",
+   "official_source": "https://hns.family/",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas-seleccion-croacia.html",
+    "en": "https://ticketwhistle.com/en/croatia-national-team-tickets.html",
+    "ar": "https://ticketwhistle.com/ar/croatia-national-team-tickets.html",
+    "it": "https://ticketwhistle.com/it/biglietti-nazionale-croazia.html",
+    "fr": "https://ticketwhistle.com/fr/billets-equipe-croatie.html",
+    "de": "https://ticketwhistle.com/de/kroatien-nationalmannschaft-tickets.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos-selecao-croacia.html",
+    "tr": "https://ticketwhistle.com/tr/hrvatistan-milli-takim-biletleri.html"
+   }
+  },
+  {
+   "id": "nt-sui",
+   "name": "Switzerland",
+   "name_ar": "سويسرا",
+   "names": {
+    "es": "Suiza",
+    "en": "Switzerland",
+    "ar": "سويسرا",
+    "it": "Svizzera",
+    "fr": "Suisse",
+    "de": "Schweiz",
+    "pt": "Suíça",
+    "tr": "İsviçre"
+   },
+   "kind": "national_team",
+   "federation": "SFV",
+   "women": false,
+   "league": "National teams",
+   "timezone": "Europe/Zurich",
+   "colors": [
+    "#11402c",
+    "#f3c33c"
+   ],
+   "official_tickets": "https://www.ticketcorner.ch",
+   "official_source": "https://www.football.ch",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas-seleccion-suiza.html",
+    "en": "https://ticketwhistle.com/en/switzerland-national-team-tickets.html",
+    "ar": "https://ticketwhistle.com/ar/switzerland-national-team-tickets.html",
+    "it": "https://ticketwhistle.com/it/biglietti-nazionale-svizzera.html",
+    "fr": "https://ticketwhistle.com/fr/billets-equipe-suisse.html",
+    "de": "https://ticketwhistle.com/de/schweiz-nationalmannschaft-tickets.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos-selecao-suica.html",
+    "tr": "https://ticketwhistle.com/tr/isvicre-milli-takim-biletleri.html"
+   }
+  },
+  {
+   "id": "nt-tur",
+   "name": "Türkiye",
+   "name_ar": "تركيا",
+   "names": {
+    "es": "Turquía",
+    "en": "Türkiye",
+    "ar": "تركيا",
+    "it": "Turchia",
+    "fr": "Turquie",
+    "de": "Türkei",
+    "pt": "Turquia",
+    "tr": "Türkiye"
+   },
+   "kind": "national_team",
+   "federation": "TFF",
+   "women": false,
+   "league": "National teams",
+   "timezone": "Europe/Istanbul",
+   "colors": [
+    "#11402c",
+    "#f3c33c"
+   ],
+   "official_tickets": "https://www.tff.org/default.aspx?pageID=1155",
+   "official_source": "https://www.tff.org",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas-seleccion-turquia.html",
+    "en": "https://ticketwhistle.com/en/turkiye-national-team-tickets.html",
+    "ar": "https://ticketwhistle.com/ar/turkiye-national-team-tickets.html",
+    "it": "https://ticketwhistle.com/it/biglietti-nazionale-turchia.html",
+    "fr": "https://ticketwhistle.com/fr/billets-equipe-turquie.html",
+    "de": "https://ticketwhistle.com/de/turkei-nationalmannschaft-tickets.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos-selecao-turquia.html",
+    "tr": "https://ticketwhistle.com/tr/turkiye-milli-takim-biletleri.html"
+   }
+  },
+  {
    "id": "nt-bra",
    "name": "Brazil",
    "name_ar": "البرازيل",
@@ -12322,6 +12466,150 @@
    }
   },
   {
+   "id": "nt-col",
+   "name": "Colombia",
+   "name_ar": "كولومبيا",
+   "names": {
+    "es": "Colombia",
+    "en": "Colombia",
+    "ar": "كولومبيا",
+    "it": "Colombia",
+    "fr": "Colombie",
+    "de": "Kolumbien",
+    "pt": "Colômbia",
+    "tr": "Kolombiya"
+   },
+   "kind": "national_team",
+   "federation": "FCF",
+   "women": false,
+   "league": "National teams",
+   "timezone": "America/Bogota",
+   "colors": [
+    "#11402c",
+    "#f3c33c"
+   ],
+   "official_tickets": "https://www.tuboleta.com",
+   "official_source": "https://fcf.com.co/",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas-seleccion-colombia.html",
+    "en": "https://ticketwhistle.com/en/colombia-national-team-tickets.html",
+    "ar": "https://ticketwhistle.com/ar/colombia-national-team-tickets.html",
+    "it": "https://ticketwhistle.com/it/biglietti-nazionale-colombia.html",
+    "fr": "https://ticketwhistle.com/fr/billets-equipe-colombie.html",
+    "de": "https://ticketwhistle.com/de/kolumbien-nationalmannschaft-tickets.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos-selecao-colombia.html",
+    "tr": "https://ticketwhistle.com/tr/kolombiya-milli-takim-biletleri.html"
+   }
+  },
+  {
+   "id": "nt-uru",
+   "name": "Uruguay",
+   "name_ar": "الأوروغواي",
+   "names": {
+    "es": "Uruguay",
+    "en": "Uruguay",
+    "ar": "الأوروغواي",
+    "it": "Uruguay",
+    "fr": "Uruguay",
+    "de": "Uruguay",
+    "pt": "Uruguai",
+    "tr": "Uruguay"
+   },
+   "kind": "national_team",
+   "federation": "AUF",
+   "women": false,
+   "league": "National teams",
+   "timezone": "America/Montevideo",
+   "colors": [
+    "#11402c",
+    "#f3c33c"
+   ],
+   "official_tickets": "https://auftickets.uy",
+   "official_source": "https://www.auf.org.uy/",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas-seleccion-uruguay.html",
+    "en": "https://ticketwhistle.com/en/uruguay-national-team-tickets.html",
+    "ar": "https://ticketwhistle.com/ar/uruguay-national-team-tickets.html",
+    "it": "https://ticketwhistle.com/it/biglietti-nazionale-uruguay.html",
+    "fr": "https://ticketwhistle.com/fr/billets-equipe-uruguay.html",
+    "de": "https://ticketwhistle.com/de/uruguay-nationalmannschaft-tickets.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos-selecao-uruguai.html",
+    "tr": "https://ticketwhistle.com/tr/uruguay-milli-takim-biletleri.html"
+   }
+  },
+  {
+   "id": "nt-mar",
+   "name": "Morocco",
+   "name_ar": "المغرب",
+   "names": {
+    "es": "Marruecos",
+    "en": "Morocco",
+    "ar": "المغرب",
+    "it": "Marocco",
+    "fr": "Maroc",
+    "de": "Marokko",
+    "pt": "Marrocos",
+    "tr": "Fas"
+   },
+   "kind": "national_team",
+   "federation": "FRMF",
+   "women": false,
+   "league": "National teams",
+   "timezone": "Africa/Casablanca",
+   "colors": [
+    "#11402c",
+    "#f3c33c"
+   ],
+   "official_tickets": "https://webook.com",
+   "official_source": "https://www.frmf.ma",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas-seleccion-marruecos.html",
+    "en": "https://ticketwhistle.com/en/morocco-national-team-tickets.html",
+    "ar": "https://ticketwhistle.com/ar/morocco-national-team-tickets.html",
+    "it": "https://ticketwhistle.com/it/biglietti-nazionale-marocco.html",
+    "fr": "https://ticketwhistle.com/fr/billets-equipe-maroc.html",
+    "de": "https://ticketwhistle.com/de/marokko-nationalmannschaft-tickets.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos-selecao-marrocos.html",
+    "tr": "https://ticketwhistle.com/tr/fas-milli-takim-biletleri.html"
+   }
+  },
+  {
+   "id": "nt-jpn",
+   "name": "Japan",
+   "name_ar": "اليابان",
+   "names": {
+    "es": "Japón",
+    "en": "Japan",
+    "ar": "اليابان",
+    "it": "Giappone",
+    "fr": "Japon",
+    "de": "Japan",
+    "pt": "Japão",
+    "tr": "Japonya"
+   },
+   "kind": "national_team",
+   "federation": "JFA",
+   "women": false,
+   "league": "National teams",
+   "timezone": "Asia/Tokyo",
+   "colors": [
+    "#11402c",
+    "#f3c33c"
+   ],
+   "official_tickets": "https://ticket.jfa.jp",
+   "official_source": "https://www.jfa.jp/samuraiblue/",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas-seleccion-japon.html",
+    "en": "https://ticketwhistle.com/en/japan-national-team-tickets.html",
+    "ar": "https://ticketwhistle.com/ar/japan-national-team-tickets.html",
+    "it": "https://ticketwhistle.com/it/biglietti-nazionale-giappone.html",
+    "fr": "https://ticketwhistle.com/fr/billets-equipe-japon.html",
+    "de": "https://ticketwhistle.com/de/japan-nationalmannschaft-tickets.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos-selecao-japao.html",
+    "tr": "https://ticketwhistle.com/tr/japonya-milli-takim-biletleri.html"
+   }
+  },
+  {
    "id": "nt-esp-w",
    "name": "Spain (women)",
    "name_ar": "إسبانيا (سيدات)",
@@ -12466,6 +12754,150 @@
    }
   },
   {
+   "id": "nt-ned-w",
+   "name": "Netherlands (women)",
+   "name_ar": "هولندا (سيدات)",
+   "names": {
+    "es": "Países Bajos (femenina)",
+    "en": "Netherlands (women)",
+    "ar": "هولندا (سيدات)",
+    "it": "Paesi Bassi (femminile)",
+    "fr": "Pays-Bas (féminine)",
+    "de": "Niederlande (Frauen)",
+    "pt": "Países Baixos (feminina)",
+    "tr": "Hollanda (kadınlar)"
+   },
+   "kind": "national_team",
+   "federation": "KNVB",
+   "women": true,
+   "league": "National teams",
+   "timezone": "Europe/Amsterdam",
+   "colors": [
+    "#11402c",
+    "#f3c33c"
+   ],
+   "official_tickets": "https://www.onsoranje.nl/tickets",
+   "official_source": "https://www.onsoranje.nl/nieuws",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas-seleccion-femenina-paises-bajos.html",
+    "en": "https://ticketwhistle.com/en/netherlands-womens-national-team-tickets.html",
+    "ar": "https://ticketwhistle.com/ar/netherlands-womens-national-team-tickets.html",
+    "it": "https://ticketwhistle.com/it/biglietti-nazionale-femminile-paesi-bassi.html",
+    "fr": "https://ticketwhistle.com/fr/billets-equipe-feminine-pays-bas.html",
+    "de": "https://ticketwhistle.com/de/niederlande-frauen-nationalmannschaft-tickets.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos-selecao-feminina-paises-baixos.html",
+    "tr": "https://ticketwhistle.com/tr/hollanda-kadin-milli-takim-biletleri.html"
+   }
+  },
+  {
+   "id": "nt-ita-w",
+   "name": "Italy (women)",
+   "name_ar": "إيطاليا (سيدات)",
+   "names": {
+    "es": "Italia (femenina)",
+    "en": "Italy (women)",
+    "ar": "إيطاليا (سيدات)",
+    "it": "Italia (femminile)",
+    "fr": "Italie (féminine)",
+    "de": "Italien (Frauen)",
+    "pt": "Itália (feminina)",
+    "tr": "İtalya (kadınlar)"
+   },
+   "kind": "national_team",
+   "federation": "FIGC",
+   "women": true,
+   "league": "National teams",
+   "timezone": "Europe/Rome",
+   "colors": [
+    "#11402c",
+    "#f3c33c"
+   ],
+   "official_tickets": "https://www.figc.it/it/nazionali/biglietteria",
+   "official_source": "https://www.figc.it/it/nazionali/news/",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas-seleccion-femenina-italia.html",
+    "en": "https://ticketwhistle.com/en/italy-womens-national-team-tickets.html",
+    "ar": "https://ticketwhistle.com/ar/italy-womens-national-team-tickets.html",
+    "it": "https://ticketwhistle.com/it/biglietti-nazionale-femminile-italia.html",
+    "fr": "https://ticketwhistle.com/fr/billets-equipe-feminine-italie.html",
+    "de": "https://ticketwhistle.com/de/italien-frauen-nationalmannschaft-tickets.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos-selecao-feminina-italia.html",
+    "tr": "https://ticketwhistle.com/tr/italya-kadin-milli-takim-biletleri.html"
+   }
+  },
+  {
+   "id": "nt-swe-w",
+   "name": "Sweden (women)",
+   "name_ar": "السويد (سيدات)",
+   "names": {
+    "es": "Suecia (femenina)",
+    "en": "Sweden (women)",
+    "ar": "السويد (سيدات)",
+    "it": "Svezia (femminile)",
+    "fr": "Suède (féminine)",
+    "de": "Schweden (Frauen)",
+    "pt": "Suécia (feminina)",
+    "tr": "İsveç (kadınlar)"
+   },
+   "kind": "national_team",
+   "federation": "SvFF",
+   "women": true,
+   "league": "National teams",
+   "timezone": "Europe/Stockholm",
+   "colors": [
+    "#11402c",
+    "#f3c33c"
+   ],
+   "official_tickets": "https://www.axs.com/se/teams/1100694?skin=svff",
+   "official_source": "https://www.svenskfotboll.se",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas-seleccion-femenina-suecia.html",
+    "en": "https://ticketwhistle.com/en/sweden-womens-national-team-tickets.html",
+    "ar": "https://ticketwhistle.com/ar/sweden-womens-national-team-tickets.html",
+    "it": "https://ticketwhistle.com/it/biglietti-nazionale-femminile-svezia.html",
+    "fr": "https://ticketwhistle.com/fr/billets-equipe-feminine-suede.html",
+    "de": "https://ticketwhistle.com/de/schweden-frauen-nationalmannschaft-tickets.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos-selecao-feminina-suecia.html",
+    "tr": "https://ticketwhistle.com/tr/isvec-kadin-milli-takim-biletleri.html"
+   }
+  },
+  {
+   "id": "nt-nor-w",
+   "name": "Norway (women)",
+   "name_ar": "النرويج (سيدات)",
+   "names": {
+    "es": "Noruega (femenina)",
+    "en": "Norway (women)",
+    "ar": "النرويج (سيدات)",
+    "it": "Norvegia (femminile)",
+    "fr": "Norvège (féminine)",
+    "de": "Norwegen (Frauen)",
+    "pt": "Noruega (feminina)",
+    "tr": "Norveç (kadınlar)"
+   },
+   "kind": "national_team",
+   "federation": "NFF",
+   "women": true,
+   "league": "National teams",
+   "timezone": "Europe/Oslo",
+   "colors": [
+    "#11402c",
+    "#f3c33c"
+   ],
+   "official_tickets": "https://www.fotball.no/landslag/",
+   "official_source": "https://www.fotball.no/landslag/",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas-seleccion-femenina-noruega.html",
+    "en": "https://ticketwhistle.com/en/norway-womens-national-team-tickets.html",
+    "ar": "https://ticketwhistle.com/ar/norway-womens-national-team-tickets.html",
+    "it": "https://ticketwhistle.com/it/biglietti-nazionale-femminile-norvegia.html",
+    "fr": "https://ticketwhistle.com/fr/billets-equipe-feminine-norvege.html",
+    "de": "https://ticketwhistle.com/de/norwegen-frauen-nationalmannschaft-tickets.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos-selecao-feminina-noruega.html",
+    "tr": "https://ticketwhistle.com/tr/norvec-kadin-milli-takim-biletleri.html"
+   }
+  },
+  {
    "id": "nt-bra-w",
    "name": "Brazil (women)",
    "name_ar": "البرازيل (سيدات)",
@@ -12535,6 +12967,78 @@
     "de": "https://ticketwhistle.com/de/usa-frauen-nationalmannschaft-tickets.html",
     "pt": "https://ticketwhistle.com/pt/ingressos-selecao-feminina-estados-unidos.html",
     "tr": "https://ticketwhistle.com/tr/abd-kadin-milli-takim-biletleri.html"
+   }
+  },
+  {
+   "id": "nt-can-w",
+   "name": "Canada (women)",
+   "name_ar": "كندا (سيدات)",
+   "names": {
+    "es": "Canadá (femenina)",
+    "en": "Canada (women)",
+    "ar": "كندا (سيدات)",
+    "it": "Canada (femminile)",
+    "fr": "Canada (féminine)",
+    "de": "Kanada (Frauen)",
+    "pt": "Canadá (feminina)",
+    "tr": "Kanada (kadınlar)"
+   },
+   "kind": "national_team",
+   "federation": "Canada Soccer",
+   "women": true,
+   "league": "National teams",
+   "timezone": "America/Toronto",
+   "colors": [
+    "#11402c",
+    "#f3c33c"
+   ],
+   "official_tickets": "https://canadasoccer.com/matches-results/",
+   "official_source": "https://canadasoccer.com/news/",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas-seleccion-femenina-canada.html",
+    "en": "https://ticketwhistle.com/en/canada-womens-national-team-tickets.html",
+    "ar": "https://ticketwhistle.com/ar/canada-womens-national-team-tickets.html",
+    "it": "https://ticketwhistle.com/it/biglietti-nazionale-femminile-canada.html",
+    "fr": "https://ticketwhistle.com/fr/billets-equipe-feminine-canada.html",
+    "de": "https://ticketwhistle.com/de/kanada-frauen-nationalmannschaft-tickets.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos-selecao-feminina-canada.html",
+    "tr": "https://ticketwhistle.com/tr/kanada-kadin-milli-takim-biletleri.html"
+   }
+  },
+  {
+   "id": "nt-jpn-w",
+   "name": "Japan (women)",
+   "name_ar": "اليابان (سيدات)",
+   "names": {
+    "es": "Japón (femenina)",
+    "en": "Japan (women)",
+    "ar": "اليابان (سيدات)",
+    "it": "Giappone (femminile)",
+    "fr": "Japon (féminine)",
+    "de": "Japan (Frauen)",
+    "pt": "Japão (feminina)",
+    "tr": "Japonya (kadınlar)"
+   },
+   "kind": "national_team",
+   "federation": "JFA",
+   "women": true,
+   "league": "National teams",
+   "timezone": "Asia/Tokyo",
+   "colors": [
+    "#11402c",
+    "#f3c33c"
+   ],
+   "official_tickets": "https://ticket.jfa.jp",
+   "official_source": "https://www.jfa.jp/nadeshiko/",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas-seleccion-femenina-japon.html",
+    "en": "https://ticketwhistle.com/en/japan-womens-national-team-tickets.html",
+    "ar": "https://ticketwhistle.com/ar/japan-womens-national-team-tickets.html",
+    "it": "https://ticketwhistle.com/it/biglietti-nazionale-femminile-giappone.html",
+    "fr": "https://ticketwhistle.com/fr/billets-equipe-feminine-japon.html",
+    "de": "https://ticketwhistle.com/de/japan-frauen-nationalmannschaft-tickets.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos-selecao-feminina-japao.html",
+    "tr": "https://ticketwhistle.com/tr/japonya-kadin-milli-takim-biletleri.html"
    }
   }
  ]
