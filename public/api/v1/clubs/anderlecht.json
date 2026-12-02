@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-12-02T05:51:55.806623+00:00",
- "last_scan": "2026-12-02T05:31:48.094710+00:00",
+ "generated_at": "2026-12-02T06:22:10.879291+00:00",
+ "last_scan": "2026-12-02T06:01:47.853117+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "club": {
   "id": "anderlecht",
@@ -41,6 +41,41 @@
   "popularity_rank": 69
  },
  "windows": [
+  {
+   "id": "1f79a1cd64d2fac1",
+   "club_id": "anderlecht",
+   "club": "RSC Anderlecht",
+   "title": "Ticketinfo voor de wedstrijden tegen Mechelen en Sint-Truiden",
+   "phase": "on_sale",
+   "phase_label_en": "On sale",
+   "opens_at": null,
+   "announced_at": "2026-12-01T02:15:16+00:00",
+   "has_time": false,
+   "timezone": "Europe/Brussels",
+   "league": "Europe's giants",
+   "competition": null,
+   "status": "on_sale_or_announced",
+   "source_url": "https://www.rsca.be/nl/ticketing/match-tickets",
+   "source_kind": "headline",
+   "two_sources": false,
+   "match_at": null,
+   "match_verified": false,
+   "first_seen": "2026-12-02T06:01:47.853117+00:00",
+   "last_checked": "2026-12-02T06:01:47.853117+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/anderlecht.html",
+   "official_tickets": "https://www.rsca.be/nl/ticketing/match-tickets",
+   "slug": "anderlecht-ticketinfo-voor-wedstrijden-tegen-mechelen-sint-truiden-1f79a1cd",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/anderlecht-ticketinfo-voor-wedstrijden-tegen-mechelen-sint-truiden-1f79a1cd.html",
+    "en": "https://ticketwhistle.com/en/sales/anderlecht-ticketinfo-voor-wedstrijden-tegen-mechelen-sint-truiden-1f79a1cd.html",
+    "ar": "https://ticketwhistle.com/ar/sales/anderlecht-ticketinfo-voor-wedstrijden-tegen-mechelen-sint-truiden-1f79a1cd.html",
+    "it": "https://ticketwhistle.com/it/vendite/anderlecht-ticketinfo-voor-wedstrijden-tegen-mechelen-sint-truiden-1f79a1cd.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/anderlecht-ticketinfo-voor-wedstrijden-tegen-mechelen-sint-truiden-1f79a1cd.html",
+    "de": "https://ticketwhistle.com/de/verkauf/anderlecht-ticketinfo-voor-wedstrijden-tegen-mechelen-sint-truiden-1f79a1cd.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/anderlecht-ticketinfo-voor-wedstrijden-tegen-mechelen-sint-truiden-1f79a1cd.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/anderlecht-ticketinfo-voor-wedstrijden-tegen-mechelen-sint-truiden-1f79a1cd.html"
+   }
+  },
   {
    "id": "116b19187ddda2bd",
    "club_id": "anderlecht",
