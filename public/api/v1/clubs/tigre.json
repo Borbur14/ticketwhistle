@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-12-02T15:44:31.623665+00:00",
- "last_scan": "2026-12-02T15:23:09.448775+00:00",
+ "generated_at": "2026-12-02T16:14:30.741067+00:00",
+ "last_scan": "2026-12-02T15:53:09.145990+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "club": {
   "id": "tigre",
@@ -36,9 +36,49 @@
   },
   "official_alternatives": [],
   "sale_patterns": {
-   "sales": 0
+   "sales": 1,
+   "since": "2026-07",
+   "phases": {
+    "on_sale": 1
+   }
   },
   "popularity_rank": 298
  },
- "windows": []
+ "windows": [
+  {
+   "id": "36609cdab84d8d58",
+   "club_id": "tigre",
+   "club": "Tigre",
+   "title": "Venta de entradas tigre – nacional: parcialidad visitante",
+   "phase": "on_sale",
+   "phase_label_en": "On sale",
+   "opens_at": "2026-07-25T13:00:00-03:00",
+   "announced_at": null,
+   "has_time": true,
+   "timezone": "America/Argentina/Buenos_Aires",
+   "league": "Argentine Primera División",
+   "competition": null,
+   "status": "past",
+   "source_url": "https://catigre.com.ar/noticias/venta-de-entradas-tigre-nacional-parcialidad-visitante/",
+   "source_kind": "article",
+   "two_sources": false,
+   "match_at": null,
+   "match_verified": false,
+   "first_seen": "2026-12-02T15:53:09.145990+00:00",
+   "last_checked": "2026-12-02T15:53:09.145990+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/tigre.html",
+   "official_tickets": "https://catigre.com.ar",
+   "slug": "tigre-venta-entradas-nacional-parcialidad-visitante-36609cda",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/tigre-venta-entradas-nacional-parcialidad-visitante-36609cda.html",
+    "en": "https://ticketwhistle.com/en/sales/tigre-venta-entradas-nacional-parcialidad-visitante-36609cda.html",
+    "ar": "https://ticketwhistle.com/ar/sales/tigre-venta-entradas-nacional-parcialidad-visitante-36609cda.html",
+    "it": "https://ticketwhistle.com/it/vendite/tigre-venta-entradas-nacional-parcialidad-visitante-36609cda.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/tigre-venta-entradas-nacional-parcialidad-visitante-36609cda.html",
+    "de": "https://ticketwhistle.com/de/verkauf/tigre-venta-entradas-nacional-parcialidad-visitante-36609cda.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/tigre-venta-entradas-nacional-parcialidad-visitante-36609cda.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/tigre-venta-entradas-nacional-parcialidad-visitante-36609cda.html"
+   }
+  }
+ ]
 }

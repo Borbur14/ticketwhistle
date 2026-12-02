@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-12-02T15:44:31.623665+00:00",
- "last_scan": "2026-12-02T15:23:09.448775+00:00",
+ "generated_at": "2026-12-02T16:14:30.741067+00:00",
+ "last_scan": "2026-12-02T15:53:09.145990+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "clubs": [
   {
@@ -525,17 +525,16 @@
     }
    ],
    "sale_patterns": {
-    "sales": 7,
+    "sales": 26,
     "since": "2026-08",
     "phases": {
-     "member_sale": 5,
+     "member_sale": 24,
      "on_sale": 2
     },
     "mostly": "members",
     "usual_time": "09:30",
-    "usual_time_count": 3,
-    "timed": 6,
-    "usual_weekday": 3
+    "usual_time_count": 13,
+    "timed": 25
    },
    "popularity_rank": 225
   },
@@ -1117,17 +1116,17 @@
    },
    "official_alternatives": [],
    "sale_patterns": {
-    "sales": 28,
+    "sales": 30,
     "since": "2026-10",
     "phases": {
-     "member_sale": 16,
+     "member_sale": 18,
      "general_sale": 7,
      "on_sale": 4,
      "accessibility": 1
     },
     "usual_time": "12:00",
-    "usual_time_count": 12,
-    "timed": 25
+    "usual_time_count": 14,
+    "timed": 27
    },
    "popularity_rank": 11
   },
@@ -1688,11 +1687,7 @@
    },
    "official_alternatives": [],
    "sale_patterns": {
-    "sales": 1,
-    "since": "2026-12",
-    "phases": {
-     "general_sale": 1
-    }
+    "sales": 0
    },
    "popularity_rank": 17
   },
@@ -1889,7 +1884,7 @@
    "flag_css": "linear-gradient(90deg,#A90432 0.0% 33.3%,#FDB912 33.3% 66.7%,#A90432 66.7% 100.0%)",
    "official_site": "https://www.galatasaray.org",
    "official_tickets": "https://www.passo.com.tr/",
-   "route": "headline",
+   "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/galatasaray.html",
     "en": "https://ticketwhistle.com/en/tickets/galatasaray.html",
@@ -1902,7 +1897,16 @@
    },
    "official_alternatives": [],
    "sale_patterns": {
-    "sales": 0
+    "sales": 20,
+    "since": "2026-09",
+    "phases": {
+     "member_sale": 19,
+     "on_sale": 1
+    },
+    "mostly": "members",
+    "usual_time": "11:00",
+    "usual_time_count": 11,
+    "timed": 20
    },
    "popularity_rank": 20
   },
@@ -3003,16 +3007,15 @@
    },
    "official_alternatives": [],
    "sale_patterns": {
-    "sales": 4,
+    "sales": 3,
     "since": "2026-11",
     "phases": {
-     "member_sale": 3,
+     "member_sale": 2,
      "general_sale": 1
     },
-    "mostly": "members",
     "usual_time": "10:00",
     "usual_time_count": 3,
-    "timed": 4
+    "timed": 3
    },
    "popularity_rank": 238
   },
@@ -3292,10 +3295,11 @@
     }
    ],
    "sale_patterns": {
-    "sales": 1,
+    "sales": 2,
     "since": "2026-12",
     "phases": {
-     "general_sale": 1
+     "general_sale": 1,
+     "member_sale": 1
     }
    },
    "popularity_rank": 247
@@ -4200,10 +4204,10 @@
    },
    "official_alternatives": [],
    "sale_patterns": {
-    "sales": 10,
+    "sales": 9,
     "since": "2026-11",
     "phases": {
-     "ballot": 5,
+     "ballot": 4,
      "member_sale": 3,
      "resale": 2
     },
@@ -5682,11 +5686,12 @@
    },
    "official_alternatives": [],
    "sale_patterns": {
-    "sales": 2,
+    "sales": 3,
     "since": "2026-09",
     "phases": {
-     "member_sale": 2
-    }
+     "member_sale": 3
+    },
+    "mostly": "members"
    },
    "popularity_rank": 171
   },
@@ -5975,10 +5980,10 @@
    },
    "official_alternatives": [],
    "sale_patterns": {
-    "sales": 13,
+    "sales": 12,
     "since": "2026-11",
     "phases": {
-     "member_sale": 11,
+     "member_sale": 10,
      "general_sale": 2
     },
     "mostly": "members"
@@ -8995,7 +9000,11 @@
    },
    "official_alternatives": [],
    "sale_patterns": {
-    "sales": 0
+    "sales": 1,
+    "since": "2026-07",
+    "phases": {
+     "on_sale": 1
+    }
    },
    "popularity_rank": 298
   },
@@ -9314,16 +9323,17 @@
    },
    "official_alternatives": [],
    "sale_patterns": {
-    "sales": 15,
+    "sales": 18,
     "since": "2026-08",
     "phases": {
-     "member_sale": 13,
-     "general_sale": 2
+     "member_sale": 14,
+     "general_sale": 3,
+     "on_sale": 1
     },
     "mostly": "members",
     "usual_time": "13:00",
-    "usual_time_count": 7,
-    "timed": 14
+    "usual_time_count": 8,
+    "timed": 16
    },
    "popularity_rank": 100
   },

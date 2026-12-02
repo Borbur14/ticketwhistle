@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-12-02T15:44:31.623665+00:00",
- "last_scan": "2026-12-02T15:23:09.448775+00:00",
+ "generated_at": "2026-12-02T16:14:30.741067+00:00",
+ "last_scan": "2026-12-02T15:53:09.145990+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "club": {
   "id": "malaga",
@@ -41,10 +41,11 @@
    }
   ],
   "sale_patterns": {
-   "sales": 1,
+   "sales": 2,
    "since": "2026-12",
    "phases": {
-    "general_sale": 1
+    "general_sale": 1,
+    "member_sale": 1
    }
   },
   "popularity_rank": 247
@@ -70,7 +71,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-02T10:31:46.927828+00:00",
-   "last_checked": "2026-12-02T15:23:09.448775+00:00",
+   "last_checked": "2026-12-02T15:53:09.145990+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/malaga.html",
    "official_tickets": "https://entradas.malagacf.com/",
    "slug": "malaga-venta-entradas-barcelona-jornada-16-laliga-ea-d7aac945",
@@ -83,6 +84,41 @@
     "de": "https://ticketwhistle.com/de/verkauf/malaga-venta-entradas-barcelona-jornada-16-laliga-ea-d7aac945.html",
     "pt": "https://ticketwhistle.com/pt/vendas/malaga-venta-entradas-barcelona-jornada-16-laliga-ea-d7aac945.html",
     "tr": "https://ticketwhistle.com/tr/satislar/malaga-venta-entradas-barcelona-jornada-16-laliga-ea-d7aac945.html"
+   }
+  },
+  {
+   "id": "abf0c8b79bf68e0c",
+   "club_id": "malaga",
+   "club": "Málaga CF",
+   "title": "Venta de Entradas para el Málaga CF - FC Barcelona, jornada 16 LaLiga EA Sports",
+   "phase": "member_sale",
+   "phase_label_en": "Members' sale",
+   "opens_at": "2026-12-02T12:00:00+01:00",
+   "announced_at": null,
+   "has_time": true,
+   "timezone": "Europe/Madrid",
+   "league": "LaLiga",
+   "competition": null,
+   "status": "past",
+   "source_url": "https://www.malagacf.com/noticias/ya-disponibles-online-las-entradas-del-malagabarca-para-malaguistas",
+   "source_kind": "article",
+   "two_sources": true,
+   "match_at": null,
+   "match_verified": false,
+   "first_seen": "2026-12-02T15:53:09.145990+00:00",
+   "last_checked": "2026-12-02T15:53:09.145990+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/malaga.html",
+   "official_tickets": "https://entradas.malagacf.com/",
+   "slug": "malaga-venta-entradas-barcelona-jornada-16-laliga-ea-abf0c8b7",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/malaga-venta-entradas-barcelona-jornada-16-laliga-ea-abf0c8b7.html",
+    "en": "https://ticketwhistle.com/en/sales/malaga-venta-entradas-barcelona-jornada-16-laliga-ea-abf0c8b7.html",
+    "ar": "https://ticketwhistle.com/ar/sales/malaga-venta-entradas-barcelona-jornada-16-laliga-ea-abf0c8b7.html",
+    "it": "https://ticketwhistle.com/it/vendite/malaga-venta-entradas-barcelona-jornada-16-laliga-ea-abf0c8b7.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/malaga-venta-entradas-barcelona-jornada-16-laliga-ea-abf0c8b7.html",
+    "de": "https://ticketwhistle.com/de/verkauf/malaga-venta-entradas-barcelona-jornada-16-laliga-ea-abf0c8b7.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/malaga-venta-entradas-barcelona-jornada-16-laliga-ea-abf0c8b7.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/malaga-venta-entradas-barcelona-jornada-16-laliga-ea-abf0c8b7.html"
    }
   },
   {
@@ -175,7 +211,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-27T09:38:58.890979+00:00",
-   "last_checked": "2026-12-02T15:23:09.448775+00:00",
+   "last_checked": "2026-12-02T15:53:09.145990+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/malaga.html",
    "official_tickets": "https://entradas.malagacf.com/",
    "slug": "malaga-sorteo-localidades-socios-cara-sevillamalaga-382742d7",
@@ -210,7 +246,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-26T13:39:03.898096+00:00",
-   "last_checked": "2026-12-02T15:23:09.448775+00:00",
+   "last_checked": "2026-12-02T15:53:09.145990+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/malaga.html",
    "official_tickets": "https://entradas.malagacf.com/",
    "slug": "malaga-sorteo-compra-entradas-santiago-bernabeu-c2e9fb4f",

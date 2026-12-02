@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-12-02T15:44:31.623665+00:00",
- "last_scan": "2026-12-02T15:23:09.448775+00:00",
+ "generated_at": "2026-12-02T16:14:30.741067+00:00",
+ "last_scan": "2026-12-02T15:53:09.145990+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "club": {
   "id": "sabadell",
@@ -36,11 +36,12 @@
   },
   "official_alternatives": [],
   "sale_patterns": {
-   "sales": 2,
+   "sales": 3,
    "since": "2026-09",
    "phases": {
-    "member_sale": 2
-   }
+    "member_sale": 3
+   },
+   "mostly": "members"
   },
   "popularity_rank": 171
  },
@@ -65,7 +66,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-27T19:26:43.211697+00:00",
-   "last_checked": "2026-12-02T15:23:09.448775+00:00",
+   "last_checked": "2026-12-02T15:53:09.145990+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/sabadell.html",
    "official_tickets": "https://www.cesabadellfc.com",
    "slug": "sabadell-informacion-entradas-partido-copa-rey-contra-real-056f75a9",
@@ -100,7 +101,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-27T19:26:43.211697+00:00",
-   "last_checked": "2026-12-02T15:23:09.448775+00:00",
+   "last_checked": "2026-12-02T15:53:09.145990+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/sabadell.html",
    "official_tickets": "https://www.cesabadellfc.com",
    "slug": "sabadell-ce-venta-socios-c201d860",
@@ -113,6 +114,41 @@
     "de": "https://ticketwhistle.com/de/verkauf/sabadell-ce-venta-socios-c201d860.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sabadell-ce-venta-socios-c201d860.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sabadell-ce-venta-socios-c201d860.html"
+   }
+  },
+  {
+   "id": "4e617f64ff2f21fc",
+   "club_id": "sabadell",
+   "club": "CE Sabadell",
+   "title": "CE Sabadell: venta para socios",
+   "phase": "member_sale",
+   "phase_label_en": "Members' sale",
+   "opens_at": "2026-09-16T14:00:00+02:00",
+   "announced_at": null,
+   "has_time": true,
+   "timezone": "Europe/Madrid",
+   "league": "Segunda División",
+   "competition": null,
+   "status": "past",
+   "source_url": "https://www.cesabadellfc.com/es/informacion-de-entradas-para-el-celta-fortuna-sabadell/",
+   "source_kind": "article",
+   "two_sources": false,
+   "match_at": null,
+   "match_verified": false,
+   "first_seen": "2026-12-02T15:53:09.145990+00:00",
+   "last_checked": "2026-12-02T15:53:09.145990+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/sabadell.html",
+   "official_tickets": "https://www.cesabadellfc.com",
+   "slug": "sabadell-ce-venta-socios-4e617f64",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/sabadell-ce-venta-socios-4e617f64.html",
+    "en": "https://ticketwhistle.com/en/sales/sabadell-ce-venta-socios-4e617f64.html",
+    "ar": "https://ticketwhistle.com/ar/sales/sabadell-ce-venta-socios-4e617f64.html",
+    "it": "https://ticketwhistle.com/it/vendite/sabadell-ce-venta-socios-4e617f64.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/sabadell-ce-venta-socios-4e617f64.html",
+    "de": "https://ticketwhistle.com/de/verkauf/sabadell-ce-venta-socios-4e617f64.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/sabadell-ce-venta-socios-4e617f64.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/sabadell-ce-venta-socios-4e617f64.html"
    }
   },
   {
