@@ -1,0 +1,661 @@
+diff -ruN -x __pycache__ -x netlify.toml -x package.json tw-orig/site-builder/assets/site.css tw/site-builder/assets/site.css
+--- tw-orig/site-builder/assets/site.css	2026-12-03 07:58:55.633827454 +0000
++++ tw/site-builder/assets/site.css	2026-12-03 08:03:36.689474340 +0000
+@@ -857,3 +857,6 @@
+ /* (1 Dec 2026) national-team chips in the signup picker show the country flag */
+ .signup .chip .chip-flag { flex: none; display: inline-flex; width: 24px; height: 16px; border-radius: 2px; overflow: hidden; box-shadow: 0 0 0 1px rgba(0,0,0,.18); }
+ .signup .chip .chip-flag svg { width: 24px; height: 16px; display: block; }
++
++/* calendar subscription (3 Dec 2026) */
++.calsub{margin:14px 0 4px}.calsub-h{font-weight:800;margin:0 0 6px}.calsub-links{display:flex;flex-wrap:wrap;gap:8px;margin:0}.calsub-sub{font-size:.85rem;opacity:.8;margin:6px 0 0}
+diff -ruN -x __pycache__ -x netlify.toml -x package.json tw-orig/site-builder/build.py tw/site-builder/build.py
+--- tw-orig/site-builder/build.py	2026-12-03 07:58:55.634617958 +0000
++++ tw/site-builder/build.py	2026-12-03 08:03:36.688972306 +0000
+@@ -942,7 +942,7 @@
+ <div><a class="brand" href="{url_for(lang, 'home', depth)}">{LOGO}<span class="brand-word">Ticket<i>Whistle</i></span></a><p>{t["f_about"]}</p>
+ <p class="contact"><a href="mailto:{EMAIL}">{EMAIL}</a></p>
+ <p><a class="devcta" href="/account?l={lang}">{ {"es": "Mis avisos", "en": "My alerts", "ar": "تنبيهاتي", "it": "I miei avvisi", "fr": "Mes alertes", "de": "Meine Alarme", "pt": "Meus alertas", "tr": "Uyarılarım"}[lang] } →</a></p></div>
+-<div><h4>{ {"es": "Competiciones", "en": "Competitions", "ar": "البطولات", "it": "Competizioni", "fr": "Compétitions", "de": "Wettbewerbe", "pt": "Competições", "tr": "Turnuvalar"}[lang] }</h4><div class="list-short fcomp-short"><ul class="f-comps"><li><a href="{url_for(lang, ("nat", "_hub"), depth)}">{E(nations.HUB[lang]["crumb"])}</a></li>{"".join(f'<li><a href="{url_for(lang, ("league", k), depth)}">{E(lname(k, lang))}</a></li>' for k in LIVE_LEAGUES)}{"".join(f'<li><a href="{url_for(lang, ("euro", k), depth)}">{E(lname(k, lang))}</a></li>' for k in EUROS)}</ul>{fcomp_more(lang, 1 + len(LIVE_LEAGUES) + len(EUROS))}</div></div>
++<div><h4>{ {"es": "Competiciones", "en": "Competitions", "ar": "البطولات", "it": "Competizioni", "fr": "Compétitions", "de": "Wettbewerbe", "pt": "Competições", "tr": "Turnuvalar"}[lang] }</h4><div class="list-short fcomp-short"><ul class="f-comps"><li><a href="{url_for(lang, ("nat", "_finals"), depth)}">{E(nations.FHUB[lang]["crumb"])}</a></li><li><a href="{url_for(lang, ("nat", "_hub"), depth)}">{E(nations.HUB[lang]["crumb"])}</a></li>{"".join(f'<li><a href="{url_for(lang, ("league", k), depth)}">{E(lname(k, lang))}</a></li>' for k in LIVE_LEAGUES)}{"".join(f'<li><a href="{url_for(lang, ("euro", k), depth)}">{E(lname(k, lang))}</a></li>' for k in EUROS)}</ul>{fcomp_more(lang, 2 + len(LIVE_LEAGUES) + len(EUROS))}</div></div>
+ <div><h4>{t["f_legal"]}</h4><ul><li><a href="{lg('terms')}">{t["terms"]}</a></li><li><a href="{lg('privacy')}">{t["privacy"]}</a></li><li><a href="{lg('refunds')}">{t["refunds"]}</a></li></ul></div>
+ <div><h4>{guides.W[lang]["crumb"]}</h4><ul>{"".join(f'<li><a href="{url_for(lang, ("guide", k), depth)}">{E(guide_h(k, lang))}</a></li>' for k in guides.GUIDE)}<li><a href="{url_for(lang, ("howto", "_hub"), depth)}">{E(HOWTO_HUB[lang]["h"])}</a></li></ul>
+ <h4 style="margin-top:18px">{t["f_data"]}</h4><a class="devcta" href="{lg('developers')}">{t["dev_h"]} →</a><p class="devsub">API · MCP · llms.txt</p></div>
+@@ -969,7 +969,7 @@
+ NT_TOUR = {"es": "Torneos de selecciones", "en": "National-team tournaments", "ar": "بطولات المنتخبات", "it": "Tornei per nazionali", "fr": "Tournois de sélections", "de": "Turniere der Nationalteams", "pt": "Torneios de seleções", "tr": "Milli takım turnuvaları"}
+ 
+ 
+-def signup(lang, depth, clubs, preselect=None, compact=False, first_lg=None, nat_only=False):
++def signup(lang, depth, clubs, preselect=None, compact=False, first_lg=None, nat_only=False, fin_only=False):
+     """Email + one or more clubs. The chips write a comma list into the hidden "club" field that Netlify Forms stores."""
+     t = T[lang]
+     # (1 Dec 2026, Borja) clubs AND national teams in one picker; nat_only = the national-teams hub ("choose your national team")
+@@ -978,6 +978,11 @@
+     if nat_only:
+         PICK = {"es": ("Tu selección", "Elige tu selección"), "en": ("Your national team", "Choose your national team"), "ar": ("منتخبك", "اختر منتخبك"),
+                 "it": ("La tua nazionale", "Scegli la tua nazionale"), "fr": ("Votre sélection", "Choisissez votre sélection"), "de": ("Deine Nationalmannschaft", "Wähle deine Nationalmannschaft"), "pt": ("Sua seleção", "Escolha sua seleção"), "tr": ("Milli takımın", "Milli takımını seç")}[lang]
++    if fin_only:  # the finals hub (finals.py, 3 Dec 2026): pick finals only
++        nat_only = True
++        PICK = {"es": ("Tus finales", "Elige una o varias"), "en": ("Your finals", "Pick one or more"), "ar": ("نهائياتك", "اختر واحدًا أو أكثر"),
++                "it": ("Le tue finali", "Scegline una o più"), "fr": ("Vos finales", "Choisissez-en une ou plusieurs"), "de": ("Deine Endspiele", "Wähle eines oder mehrere"),
++                "pt": ("Suas finais", "Escolha uma ou várias"), "tr": ("Finallerin", "Bir ya da birkaç tane seç")}[lang]
+     fid = "f-" + (preselect or "home").replace(",", "-")
+     pre_set = set((preselect or "").split(","))
+     chip = lambda c: (f'<label class="chip"><input type="checkbox" value="{c["id"]}"{" checked" if c["id"] in pre_set else ""}>'
+@@ -1007,11 +1012,18 @@
+         for t in nations.TEAM_ORDER)) + (f'<span class="pick-lg">{E(NT_TOUR[lang])}</span>' + "".join(
+         f'<label class="chip eu"><input type="checkbox" value="{t}"{" checked" if t in pre_set else ""}>{star}<span>{E(nations.name(t, lang))}</span></label>'
+         for t in nations.ORDER))
++    # finals and big games first (finals.py, 3 Dec 2026): the biggest tickets of the season
++    fin_chips = (f'<span class="pick-lg">{E(nations.FHUB[lang]["crumb"])}</span>' + "".join(
++        f'<label class="chip eu"><input type="checkbox" value="{t}"{" checked" if t in pre_set else ""}>{star}<span>{E(nations.name(t, lang))}</span></label>'
++        for t in nations.FINALS))
++    nat_chips = fin_chips + nat_chips
+     lg_html = [(f'<span class="pick-lg">{E(lname(k, lang))}</span>' if len(groups) > 1 else "") + "".join(chip(c) for c in popsort(cs, lang))
+                for k, cs in groups]
+     eu_first = bool(preselect and preselect.startswith("@"))
+-    nat_pre = any(x in pre_set for x in list(nations.ORDER) + list(nations.TEAM_ORDER))
+-    if nat_only:
++    nat_pre = any(x in pre_set for x in list(nations.FINALS) + list(nations.ORDER) + list(nations.TEAM_ORDER))
++    if fin_only:
++        chips = fin_chips
++    elif nat_only:
+         chips = nat_chips
+     elif nat_pre:
+         chips = f'<label class="chip all"><input type="checkbox" value="*"><span>{t["f_all"]}</span></label>' + nat_chips + "".join(lg_html) + eu_chips
+@@ -1020,8 +1032,9 @@
+                  + (eu_chips + "".join(lg_html[:1]) + nat_chips + "".join(lg_html[1:]) if eu_first else "".join(lg_html[:1]) + nat_chips + "".join(lg_html[1:]) + eu_chips))
+     pre = (et["eu_all"].format(comp=lname(preselect[1:], lang)) if eu_first else
+            ", ".join(cname(c, lang) for c in clubs if c["id"] in pre_set))
+-    pre = ", ".join([pre] * bool(pre) + [nations.name(t, lang) for t in nations.ORDER if t in pre_set] + [nations.team_short(t, lang) for t in nations.TEAM_ORDER if t in pre_set])
+-    psearch = ({"es": "Busca una selección…", "en": "Search a national team…", "ar": "ابحث عن منتخب…", "it": "Cerca una nazionale…", "fr": "Cherchez une sélection…", "de": "Nationalmannschaft suchen…", "pt": "Busque uma seleção…", "tr": "Milli takım ara…"}[lang]
++    pre = ", ".join([pre] * bool(pre) + [nations.name(t, lang) for t in nations.FINALS + nations.ORDER if t in pre_set] + [nations.team_short(t, lang) for t in nations.TEAM_ORDER if t in pre_set])
++    psearch = ({"es": "Busca una final…", "en": "Search a final…", "ar": "ابحث عن نهائي…", "it": "Cerca una finale…", "fr": "Cherchez une finale…", "de": "Endspiel suchen…", "pt": "Busque uma final…", "tr": "Final ara…"}[lang]
++               if fin_only else {"es": "Busca una selección…", "en": "Search a national team…", "ar": "ابحث عن منتخب…", "it": "Cerca una nazionale…", "fr": "Cherchez une sélection…", "de": "Nationalmannschaft suchen…", "pt": "Busque uma seleção…", "tr": "Milli takım ara…"}[lang]
+                if nat_only else t["pick_search"])
+     return f"""<form class="signup{' nat-su' if nat_only else ''}" name="alerts" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+ <input type="hidden" name="form-name" value="alerts"><input type="hidden" name="lang" value="{lang}"><input type="hidden" name="tz" value="">
+@@ -1053,6 +1066,28 @@
+ }
+ 
+ 
++CALSUB = {"en": ("Add every sale to my calendar", "Apple / Outlook", "Google Calendar", "Subscribe once: new ticket sales appear in your calendar on their own."),
++          "es": ("Añadir todas las ventas a mi calendario", "Apple / Outlook", "Google Calendar", "Te suscribes una vez: las nuevas ventas aparecen solas en tu calendario."),
++          "ar": ("أضف كل مواعيد البيع إلى تقويمي", "Apple / Outlook", "تقويم Google", "اشترك مرة واحدة: تظهر مواعيد البيع الجديدة في تقويمك تلقائيًا."),
++          "it": ("Aggiungi tutte le vendite al mio calendario", "Apple / Outlook", "Google Calendar", "Ti iscrivi una volta: le nuove vendite compaiono da sole nel tuo calendario."),
++          "fr": ("Ajouter toutes les ventes à mon agenda", "Apple / Outlook", "Google Agenda", "Abonnez-vous une fois : les nouvelles ventes apparaissent seules dans votre agenda."),
++          "de": ("Alle Verkäufe in meinen Kalender", "Apple / Outlook", "Google Kalender", "Einmal abonnieren: neue Ticketverkäufe erscheinen von selbst in deinem Kalender."),
++          "pt": ("Adicionar todas as vendas ao meu calendário", "Apple / Outlook", "Google Agenda", "Assine uma vez: as novas vendas aparecem sozinhas no seu calendário."),
++          "tr": ("Tüm satışları takvimime ekle", "Apple / Outlook", "Google Takvim", "Bir kez abone ol: yeni bilet satışları takviminde kendiliğinden görünür.")}
++
++
++def cal_sub(lang, fid):
++    """Calendar SUBSCRIPTION for a club / national team / final (3 Dec 2026): webcal feed served by netlify/functions/calfeed.mjs."""
++    from urllib.parse import quote
++    c = CALSUB[lang]
++    feed = f"ticketwhistle.com/feeds/{fid}.ics?l={lang}"
++    g = "https://calendar.google.com/calendar/render?cid=" + quote("webcal://" + feed, safe="")
++    return (f'<div class="calsub"><p class="calsub-h">📅 {E(c[0])}</p><p class="calsub-links">'
++            f'<a class="calbtn" href="webcal://{E(feed)}" rel="nofollow">{E(c[1])}</a> '
++            f'<a class="calbtn" href="{E(g)}" target="_blank" rel="nofollow noopener">{E(c[2])}</a></p>'
++            f'<p class="calsub-sub">{E(c[3])}</p></div>')
++
++
+ def quick_signup(lang, depth, club_value, club_html, sticky_html):
+     """One-field signup (club pre-filled) + a sticky "Alert me" bar for phones. club_html/sticky_html are already escaped."""
+     t, q = T[lang], QUICK[lang]
+@@ -2202,6 +2237,7 @@
+ <p class="answer" data-live="answer" data-club="{c['id']}">{answer}</p>
+ <p class="calbar" data-live="cal">{cal_btn(lang, up[0]) if up else ""}</p>
+ {quick_signup(lang, depth, c["id"], E(name), E(t["c_alert"].format(club=name)))}
++{cal_sub(lang, c["id"])}
+ <h2>{E(t["c_windows"].format(club=name))}</h2><div data-live="ctable" data-all="{E(LIST_MORE[lang][0])}" data-less="{E(LIST_MORE[lang][1])}">{table}</div>
+ <h2>{E(t["c_how"].format(club=name))}</h2><p>{route_note(t, lang, c, r)}</p>
+ {howbuy_html}
+@@ -2889,6 +2925,10 @@
+ 
+ Every sale also has its own page: {b}/en/sales/<slug>.html (Spanish: /es/ventas/, Arabic: /ar/sales/). All of them: {b}/sitemap-sales.xml
+ 
++## Finals and big games: when tickets go on sale (read on the organisers' official pages: UEFA, RFEF)
++- [{nations.FHUB['en']['h1']}]({abs_url(base, 'en', ('nat', '_finals'))}) · [ES]({abs_url(base, 'es', ('nat', '_finals'))}) · [AR]({abs_url(base, 'ar', ('nat', '_finals'))})
++{chr(10).join(f"- [{nations.name(t, 'en')} tickets]({abs_url(base, 'en', ('nat', t))}) — {nations.answer(t, 'en', now, _zl)} Venue: {nations.HOSTS[t]['en']}. Official: {nations.T[t]['buy']}" for t in nations.ordered(now, nations.FINALS))}
++
+ ## National teams: when tournament tickets go on sale (men's and women's; read on the organisers' official pages)
+ - [{nations.HUB['en']['h1']}]({abs_url(base, 'en', ('nat', '_hub'))}) · [ES]({abs_url(base, 'es', ('nat', '_hub'))}) · [AR]({abs_url(base, 'ar', ('nat', '_hub'))})
+ {chr(10).join(f"- [{nations.name(t, 'en')} tickets]({abs_url(base, 'en', ('nat', t))}) — {nations.answer(t, 'en', now, _zl)} Official: {nations.T[t]['buy']}" for t in nations.ordered(now))}
+@@ -3189,7 +3229,7 @@
+         for hk in HOWTO_PAGES:
+             write(os.path.join(a.out, l, f"{url_for(l, ('howto', hk), 0)[len(l) + 1:]}"), howto_page(l, hk, clubs, windows, now, a.base))
+         for nk in NAT_PAGES:  # national teams hub + tournaments
+-            write(os.path.join(a.out, l, f"{nations.seg(l, nk)}.html"), nat_hub(l, a.base, now) if nk == "_hub" else team_page(l, nk, a.base, now) if nk in nations.TEAMS else nat_page(l, nk, a.base, now))
++            write(os.path.join(a.out, l, f"{nations.seg(l, nk)}.html"), nat_hub(l, a.base, now) if nk == "_hub" else finals_hub(l, a.base, now) if nk == "_finals" else team_page(l, nk, a.base, now) if nk in nations.TEAMS else nat_page(l, nk, a.base, now))
+     # /api/v1/guides.json: the club guides, for the daily X post (x-guide.mjs) and for AI agents
+     _sid = {c["id"]: c for c in clubs}
+     _gl = []
+@@ -3259,7 +3299,7 @@
+     txt, st = nations.card_status(t, lang, now, _zl)
+     fl = nations.FLAGS[t]
+     arrow = "←" if lang == "ar" else "→"
+-    tag = f'{nations.T[t]["org"]} · {g["women"] if nations.T[t]["sex"] == "w" else g["men"]}'
++    tag = nations.T[t]["org"] if t in nations.FINALS else f'{nations.T[t]["org"]} · {g["women"] if nations.T[t]["sex"] == "w" else g["men"]}'
+     return (f'<a class="comp-card nat nat-{st}" href="{url_for(lang, ("nat", t), depth)}">'
+             f'<span class="cc-flag{" multi" if len(fl) > 1 else ""}" aria-hidden="true">{NAT_FLAG(fl)}</span>'
+             f'<span class="cc-tag">{E(tag)}</span><span class="cc-name">{E(nations.name(t, lang))}</span>'
+@@ -3329,21 +3369,25 @@
+     notes = "".join(f"<li>{E(nations.phrase(lang, k, p, _zl))}</li>" for k, p in T_["notes"])
+     faqs = [(g["q1"].format(t=nm, dt=nations.dt_of(t, lang)), ans), (g["q2"].format(t=nm, dt=nations.dt_of(t, lang)), g["a2"].format(t=nm, site=T_["site"], dt=nations.dt_of(t, lang))), (g["q3"].format(t=nm, dt=nations.dt_of(t, lang)), g["a3"])]
+     faq_html = "".join(f"<details><summary>{E(q)}</summary><p>{E(a)}</p></details>" for q, a in faqs)
+-    others = "".join(nat_card(lang, x, depth, now) for x in nations.ordered(now) if x != t)
++    fin = t in nations.FINALS  # a final or big game (finals.py): its own hub, "other finals", no national-team strip
++    hk = "_finals" if fin else "_hub"
++    hcrumb = nations.FHUB[lang]["crumb"] if fin else h["crumb"]
++    others = "".join(nat_card(lang, x, depth, now) for x in nations.ordered(now, nations.FINALS if fin else None) if x != t)
+     fl = nations.FLAGS[t]
+     chip = (f'<p class="comp-chip"><span class="chip-flags" aria-hidden="true">{NAT_FLAG(fl)}</span>'
+-            f'<span class="chip-txt">{E(T_["org"])} · {E(g["women"] if T_["sex"] == "w" else g["men"])}</span></p>')
++            f'<span class="chip-txt">{E(T_["org"])}{"" if fin else " · " + E(g["women"] if T_["sex"] == "w" else g["men"])}</span></p>')
+     body = f"""
+ <section class="hero"><div class="wrap">
+-<div><p class="crumbs light"><a href="{url_for(lang, 'home', depth)}">{tt["crumb_home"]}</a> / <a href="{url_for(lang, ('nat', '_hub'), depth)}">{E(h["crumb"])}</a> / {E(nm)}</p>
++<div><p class="crumbs light"><a href="{url_for(lang, 'home', depth)}">{tt["crumb_home"]}</a> / <a href="{url_for(lang, ('nat', hk), depth)}">{E(hcrumb)}</a> / {E(nm)}</p>
+ {chip}
+ <h1>{E(g["h1"].format(t=nm, dt=nations.dt_of(t, lang)))}</h1>
+ <p class="lede">{E(ans)}</p>
+ {quick_signup(lang, depth, t, E(nm), E(nm))}
++{cal_sub(lang, t)}
+ </div>
+ <div>{facts}<p><a class="btn ghost" href="{E(T_["buy"])}" target="_blank" rel="noopener">{E(g["go"])} ↗</a></p></div>
+ </div></section>
+-{(lambda xs: f'<section class="band np-band"><div class="wrap">{team_pills(lang, depth, xs)}</div></section>' if xs else "")([x for x in nations.TEAM_ORDER if nations.TEAMS[x][1] == T_["sex"] and (T_["conf"] == "FIFA" or nations.TEAMS[x][2] == T_["conf"])])}
++{(lambda xs: f'<section class="band np-band"><div class="wrap">{team_pills(lang, depth, xs)}</div></section>' if xs else "")([] if fin else [x for x in nations.TEAM_ORDER if nations.TEAMS[x][1] == T_["sex"] and (T_["conf"] == "FIFA" or nations.TEAMS[x][2] == T_["conf"])])}
+ <section class="band" id="ventas"><div class="wrap">
+ <h2>{E(g["tl_h"])}</h2><p class="sub">{E(g["tl_sub"])} {E(g["src"])}: <a href="{E(T_["src"])}" target="_blank" rel="noopener">{E(host(T_["src"]))}</a></p>
+ {_nat_timeline(lang, t)}
+@@ -3352,7 +3396,7 @@
+ <hr class="chalk-rule">
+ <section class="band" id="faq"><div class="wrap"><h2>{tt["faq_h"]}</h2><div class="faq">{faq_html}</div></div></section>
+ <hr class="chalk-rule">
+-<section class="band"><div class="wrap"><h2>{E(g["others"])}</h2><div class="comp-cards">{others}</div></div></section>
++<section class="band"><div class="wrap"><h2>{E(nations.FHUB[lang]["others"] if fin else g["others"])}</h2><div class="comp-cards">{others}</div></div></section>
+ <section class="band share-band"><div class="wrap"><div class="share-card"><div><h2>{tt["sh_h"]}</h2><p class="sub">{tt["sh_p"]}</p></div>
+ {share_bar(lang, abs_url(base, lang, page), g["h1"].format(t=nm, dt=nations.dt_of(t, lang)))}</div></div></section>
+ """
+@@ -3361,7 +3405,7 @@
+               {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]},
+           {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+               {"@type": "ListItem", "position": 1, "name": "TicketWhistle", "item": abs_url(base, lang, "home")},
+-              {"@type": "ListItem", "position": 2, "name": h["crumb"], "item": abs_url(base, lang, ("nat", "_hub"))},
++              {"@type": "ListItem", "position": 2, "name": hcrumb, "item": abs_url(base, lang, ("nat", hk))},
+               {"@type": "ListItem", "position": 3, "name": nm, "item": abs_url(base, lang, page)}]}]
+     title = g["h1"].format(t=nm, dt=nations.dt_of(t, lang))
+     if len(title) + len(" · TicketWhistle") <= 62:
+@@ -3415,7 +3459,44 @@
+     return shell(lang, depth, page, title, h["desc"], body, base, ld)
+ 
+ 
+-NAT_PAGES = ["_hub"] + nations.ORDER + nations.TEAM_ORDER
++def finals_hub(lang, base, now):
++    """Finals and big games hub (finals.py, 3 Dec 2026): every final, soonest sale first, with the same follow box."""
++    depth = 1
++    tt, h, g = T[lang], nations.FHUB[lang], nations.G[lang]
++    page = ("nat", "_finals")
++    order = nations.ordered(now, nations.FINALS)
++    soon = [t for t in order if nations.status_of(t, now)[0] != "tba"] or order[:3]
++    rows = "".join(f'<li><a class="nn-name" href="{url_for(lang, ("nat", t), depth)}">{E(nations.name(t, lang))}</a>'
++                   f'<span class="nn-st nat-{nations.status_of(t, now)[0]}">{E(nations.card_status(t, lang, now, _zl)[0])}</span>'
++                   f'<a class="nn-buy" href="{E(nations.T[t]["buy"])}" target="_blank" rel="noopener">{E(nations.T[t]["site"])} ↗</a></li>' for t in soon)
++    cards = "".join(nat_card(lang, t, depth, now) for t in order)
++    body = f"""
++<section class="hero"><div class="wrap">
++<div><p class="crumbs light"><a href="{url_for(lang, 'home', depth)}">{tt["crumb_home"]}</a> / {E(h["crumb"])}</p>
++<p class="comp-chip"><span class="chip-flags" aria-hidden="true">{NAT_FLAG(["ES", "DE", "TR"])}</span><span class="chip-txt">UEFA · RFEF</span></p>
++<h1>{E(h["h1"])}</h1>
++<p class="lede">{E(h["lede"])}</p>
++<div class="nat-su-box">{signup(lang, depth, [], fin_only=True)}</div>
++</div>
++<div class="nat-next"><h2 class="nn-h">{E(h["next_h"])}</h2><ul>{rows}</ul></div>
++</div></section>
++<section class="band" id="finales"><div class="wrap"><h2>{E(h["all_h"])}</h2><div class="comp-cards">{cards}</div></div></section>
++<section class="band share-band"><div class="wrap"><div class="share-card"><div><h2>{tt["sh_h"]}</h2><p class="sub">{tt["sh_p"]}</p></div>
++{share_bar(lang, abs_url(base, lang, page), h["h1"])}</div></div></section>
++"""
++    ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": h["h1"], "url": abs_url(base, lang, page), "inLanguage": lang,
++           "mainEntity": {"@type": "ItemList", "numberOfItems": len(order), "itemListElement": [
++               {"@type": "ListItem", "position": i + 1, "item": _nat_ld_event(lang, t, base)} for i, t in enumerate(order)]}},
++          {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
++              {"@type": "ListItem", "position": 1, "name": "TicketWhistle", "item": abs_url(base, lang, "home")},
++              {"@type": "ListItem", "position": 2, "name": h["crumb"], "item": abs_url(base, lang, page)}]}]
++    title = h["h1"]
++    if len(title) + len(" · TicketWhistle") <= 62:
++        title += " · TicketWhistle"
++    return shell(lang, depth, page, title, h["desc"], body, base, ld)
++
++
++NAT_PAGES = ["_hub"] + nations.ORDER + nations.TEAM_ORDER + ["_finals"] + nations.FINALS
+ 
+ 
+ def team_card(lang, t, depth, now):
+diff -ruN -x __pycache__ -x netlify.toml -x package.json tw-orig/site-builder/finals.py tw/site-builder/finals.py
+--- tw-orig/site-builder/finals.py	1970-01-01 00:00:00.000000000 +0000
++++ tw/site-builder/finals.py	2026-12-03 08:00:23.329969545 +0000
+@@ -0,0 +1,236 @@
++# Finals and big games (Borja, 3 Dec 2026: "go ahead with the UCL final, make it the default for all big games and tournaments").
++# Same model as the national-team tournaments in nations.py: one page per final in 8 languages, followable like a club
++# (its id goes in the signup "club" field), and a sale with a date becomes a window in /api/v1/windows.json.
++# Every fact below was read on the organiser's own pages on 3 Dec 2026 (source of each final in "src"):
++#   UCL final  — uefa.com: Estadio Metropolitano, Madrid, Saturday 5 June 2027
++#   UEL final  — uefa.com: Stadion Frankfurt, Wednesday 26 May 2027; semi-finals 29 April & 6 May 2027
++#   UECL final — uefa.com: Beşiktaş Stadium, Istanbul, Wednesday 2 June 2027; semi-finals 29 April & 6 May 2027
++#   Supercopa  — rfef.es (17 Sep 2026): Istanbul, semis 2 & 3 Feb, final 6 Feb 2027, 20:00 Spanish time; tickets on sale from 1 Nov 2026 on tickets.rfef.es
++#   Copa final — rfef.es: La Cartuja (Seville) hosts the 2026, 2027 and 2028 finals; month April 2027 (exact date: RFEF calendar)
++# ADDING A NEW BIG GAME (the default from now on): add it to FT, FINALS, FN, FHOSTS, FFLAGS (+ FDT for es/pt/de), rebuild.
++# When an organiser announces a sale date, change its "status" to ("opens", utc_iso, has_time, tz) and add a "window": the
++# alerts job then emails every follower 24 h / 1 h / 5 min before, exactly like a club sale.
++
++FT = {
++    "ucl-final-2027": {"org": "UEFA", "conf": "UEFA", "sex": "m", "start": "2027-06-05", "end": "2027-06-05",
++                       "buy": "https://www.uefa.com/tickets/", "site": "UEFA.com/tickets",
++                       "src": "https://www.uefa.com/uefachampionsleague/news/029d-1eb2d5faf53c-d67c9fed04fa-1000--2027-uefa-champions-league-final-estadio-metropolitano-madrid/",
++                       "status": ("tba",),
++                       "timeline": [(("s", "spring-2027"), "fin_ballot", {}),
++                                    (("m", "2027-05"), "fin_sf", {}),
++                                    (("d", "2027-06-05"), "fin_day", {})],
++                       "notes": [("fin_alloc", {}), ("only_site", {})]},
++    "uel-final-2027": {"org": "UEFA", "conf": "UEFA", "sex": "m", "start": "2027-05-26", "end": "2027-05-26",
++                       "buy": "https://www.uefa.com/tickets/", "site": "UEFA.com/tickets",
++                       "src": "https://www.uefa.com/uefaeuropaleague/final/",
++                       "status": ("tba",),
++                       "timeline": [(("s", "spring-2027"), "fin_ballot", {}),
++                                    (("d", "2027-05-06"), "fin_sf", {}),
++                                    (("d", "2027-05-26"), "fin_day", {})],
++                       "notes": [("fin_alloc", {}), ("only_site", {})]},
++    "uecl-final-2027": {"org": "UEFA", "conf": "UEFA", "sex": "m", "start": "2027-06-02", "end": "2027-06-02",
++                        "buy": "https://www.uefa.com/tickets/", "site": "UEFA.com/tickets",
++                        "src": "https://www.uefa.com/uefaconferenceleague/final/",
++                        "status": ("tba",),
++                        "timeline": [(("s", "spring-2027"), "fin_ballot", {}),
++                                     (("d", "2027-05-06"), "fin_sf", {}),
++                                     (("d", "2027-06-02"), "fin_day", {})],
++                        "notes": [("fin_alloc", {}), ("only_site", {})]},
++    "supercopa-2027": {"org": "RFEF", "conf": "RFEF", "sex": "m", "start": "2027-02-02", "end": "2027-02-06",
++                       "buy": "https://tickets.rfef.es/", "site": "tickets.rfef.es",
++                       "src": "https://rfef.es/es/noticias/estambul-sede-de-la-supercopa-de-espana-2027",
++                       "status": ("open", "2026-11-01"),
++                       "timeline": [(("d", "2026-11-01"), "gen_open", {}),
++                                    (("dt", "2027-02-02T19:00:00+00:00", "Europe/Madrid"), "sc_sf1", {}),
++                                    (("dt", "2027-02-03T19:00:00+00:00", "Europe/Madrid"), "sc_sf2", {}),
++                                    (("dt", "2027-02-06T19:00:00+00:00", "Europe/Madrid"), "sc_final", {})],
++                       "notes": [("sc_portal", {}), ("only_site", {})]},
++    "copa-final-2027": {"org": "RFEF", "conf": "RFEF", "sex": "m", "start": "2027-04", "end": "2027-04",
++                        "buy": "https://tickets.rfef.es/", "site": "tickets.rfef.es",
++                        "src": "https://rfef.es/es/noticias/la-cartuja-de-sevilla-sera-la-sede-de-las-proximas-tres-finales-de-la-copa-del-rey-mapfre",
++                        "status": ("tba",),
++                        "timeline": [(("m", "2027-03"), "cdr_sf", {}),
++                                     (("m", "2027-04"), "cdr_final", {})],
++                        "notes": [("cdr_alloc", {}), ("only_site", {})]},
++}
++FINALS = ["supercopa-2027", "copa-final-2027", "uel-final-2027", "uecl-final-2027", "ucl-final-2027"]
++
++FFLAGS = {"ucl-final-2027": ["ES"], "uel-final-2027": ["DE"], "uecl-final-2027": ["TR"], "supercopa-2027": ["ES", "TR"], "copa-final-2027": ["ES"]}
++
++FN = {  # name, url segment (no clash with the club-competition hubs such as champions-league-tickets)
++    "ucl-final-2027": {"en": ("Champions League final 2027", "champions-league-final-2027-tickets"), "es": ("Final de la Champions League 2027", "entradas-final-champions-league-2027"),
++                       "pt": ("Final da Champions League 2027", "ingressos-final-champions-league-2027"), "it": ("Finale di Champions League 2027", "biglietti-finale-champions-league-2027"),
++                       "fr": ("Finale de la Ligue des champions 2027", "billets-finale-ligue-des-champions-2027"), "de": ("Champions-League-Finale 2027", "champions-league-finale-2027-tickets"),
++                       "tr": ("2027 Şampiyonlar Ligi finali", "sampiyonlar-ligi-finali-2027-biletleri"), "ar": ("نهائي دوري أبطال أوروبا 2027", "champions-league-final-2027-tickets")},
++    "uel-final-2027": {"en": ("Europa League final 2027", "europa-league-final-2027-tickets"), "es": ("Final de la Europa League 2027", "entradas-final-europa-league-2027"),
++                       "pt": ("Final da Liga Europa 2027", "ingressos-final-liga-europa-2027"), "it": ("Finale di Europa League 2027", "biglietti-finale-europa-league-2027"),
++                       "fr": ("Finale de la Ligue Europa 2027", "billets-finale-ligue-europa-2027"), "de": ("Europa-League-Finale 2027", "europa-league-finale-2027-tickets"),
++                       "tr": ("2027 Avrupa Ligi finali", "avrupa-ligi-finali-2027-biletleri"), "ar": ("نهائي الدوري الأوروبي 2027", "europa-league-final-2027-tickets")},
++    "uecl-final-2027": {"en": ("Conference League final 2027", "conference-league-final-2027-tickets"), "es": ("Final de la Conference League 2027", "entradas-final-conference-league-2027"),
++                        "pt": ("Final da Conference League 2027", "ingressos-final-conference-league-2027"), "it": ("Finale di Conference League 2027", "biglietti-finale-conference-league-2027"),
++                        "fr": ("Finale de la Ligue Conférence 2027", "billets-finale-ligue-conference-2027"), "de": ("Conference-League-Finale 2027", "conference-league-finale-2027-tickets"),
++                        "tr": ("2027 Konferans Ligi finali", "konferans-ligi-finali-2027-biletleri"), "ar": ("نهائي دوري المؤتمر الأوروبي 2027", "conference-league-final-2027-tickets")},
++    "supercopa-2027": {"en": ("Spanish Super Cup 2027", "spanish-super-cup-2027-tickets"), "es": ("Supercopa de España 2027", "entradas-supercopa-de-espana-2027"),
++                       "pt": ("Supercopa da Espanha 2027", "ingressos-supercopa-da-espanha-2027"), "it": ("Supercoppa di Spagna 2027", "biglietti-supercoppa-di-spagna-2027"),
++                       "fr": ("Supercoupe d'Espagne 2027", "billets-supercoupe-d-espagne-2027"), "de": ("Spanischer Supercup 2027", "spanischer-supercup-2027-tickets"),
++                       "tr": ("2027 İspanya Süper Kupası", "ispanya-super-kupasi-2027-biletleri"), "ar": ("كأس السوبر الإسباني 2027", "spanish-super-cup-2027-tickets")},
++    "copa-final-2027": {"en": ("Copa del Rey final 2027", "copa-del-rey-final-2027-tickets"), "es": ("Final de la Copa del Rey 2027", "entradas-final-copa-del-rey-2027"),
++                        "pt": ("Final da Copa do Rei 2027", "ingressos-final-copa-do-rei-2027"), "it": ("Finale di Copa del Rey 2027", "biglietti-finale-copa-del-rey-2027"),
++                        "fr": ("Finale de la Coupe du Roi 2027", "billets-finale-coupe-du-roi-2027"), "de": ("Copa-del-Rey-Finale 2027", "copa-del-rey-finale-2027-tickets"),
++                        "tr": ("2027 İspanya Kral Kupası finali", "ispanya-kral-kupasi-finali-2027-biletleri"), "ar": ("نهائي كأس ملك إسبانيا 2027", "copa-del-rey-final-2027-tickets")},
++}
++
++FDT = {  # "of the <final>" with the right article (es/pt templates use {dt}; de: accusative after "für")
++    "es": {"ucl-final-2027": "de la final de la Champions League 2027", "uel-final-2027": "de la final de la Europa League 2027",
++           "uecl-final-2027": "de la final de la Conference League 2027", "supercopa-2027": "de la Supercopa de España 2027", "copa-final-2027": "de la final de la Copa del Rey 2027"},
++    "pt": {"ucl-final-2027": "da final da Champions League 2027", "uel-final-2027": "da final da Liga Europa 2027",
++           "uecl-final-2027": "da final da Conference League 2027", "supercopa-2027": "da Supercopa da Espanha 2027", "copa-final-2027": "da final da Copa do Rei 2027"},
++    "de": {"ucl-final-2027": "das Champions-League-Finale 2027", "uel-final-2027": "das Europa-League-Finale 2027",
++           "uecl-final-2027": "das Conference-League-Finale 2027", "supercopa-2027": "den Spanischen Supercup 2027", "copa-final-2027": "das Copa-del-Rey-Finale 2027"},
++}
++
++FHOSTS = {
++    "ucl-final-2027": {"en": "Estadio Metropolitano, Madrid (home of Atlético de Madrid)", "es": "Estadio Metropolitano, Madrid (estadio del Atlético de Madrid)",
++                       "pt": "Estádio Metropolitano, Madri (casa do Atlético de Madrid)", "it": "Estadio Metropolitano, Madrid (stadio dell'Atlético de Madrid)",
++                       "fr": "Estadio Metropolitano, Madrid (stade de l'Atlético de Madrid)", "de": "Estadio Metropolitano, Madrid (Stadion von Atlético Madrid)",
++                       "tr": "Estadio Metropolitano, Madrid (Atlético Madrid'in stadı)", "ar": "ملعب ميتروبوليتانو، مدريد (ملعب أتلتيكو مدريد)"},
++    "uel-final-2027": {"en": "Stadion Frankfurt, Frankfurt (home of Eintracht Frankfurt)", "es": "Stadion Frankfurt, Fráncfort (estadio del Eintracht)",
++                       "pt": "Stadion Frankfurt, Frankfurt (casa do Eintracht)", "it": "Stadion Frankfurt, Francoforte (stadio dell'Eintracht)",
++                       "fr": "Stadion Frankfurt, Francfort (stade de l'Eintracht)", "de": "Stadion Frankfurt, Frankfurt am Main (Heimat der Eintracht)",
++                       "tr": "Stadion Frankfurt, Frankfurt (Eintracht Frankfurt'un stadı)", "ar": "ملعب فرانكفورت، فرانكفورت (ملعب آينتراخت فرانكفورت)"},
++    "uecl-final-2027": {"en": "Beşiktaş Stadium, Istanbul", "es": "Estadio del Beşiktaş, Estambul", "pt": "Estádio do Beşiktaş, Istambul",
++                        "it": "Stadio del Beşiktaş, Istanbul", "fr": "Stade de Beşiktaş, Istanbul", "de": "Beşiktaş-Stadion, Istanbul",
++                        "tr": "Beşiktaş Stadyumu, İstanbul", "ar": "ملعب بشكتاش، إسطنبول"},
++    "supercopa-2027": {"en": "Istanbul: Fenerbahçe and Beşiktaş stadiums (semi-finals), RAMS Park, Galatasaray (final)",
++                       "es": "Estambul: estadios del Fenerbahçe y del Beşiktaş (semifinales), RAMS Park del Galatasaray (final)",
++                       "pt": "Istambul: estádios do Fenerbahçe e do Beşiktaş (semifinais), RAMS Park do Galatasaray (final)",
++                       "it": "Istanbul: stadi di Fenerbahçe e Beşiktaş (semifinali), RAMS Park del Galatasaray (finale)",
++                       "fr": "Istanbul : stades de Fenerbahçe et de Beşiktaş (demi-finales), RAMS Park de Galatasaray (finale)",
++                       "de": "Istanbul: Stadien von Fenerbahçe und Beşiktaş (Halbfinale), RAMS Park von Galatasaray (Finale)",
++                       "tr": "İstanbul: Fenerbahçe ve Beşiktaş stadyumları (yarı finaller), Galatasaray'ın RAMS Park'ı (final)",
++                       "ar": "إسطنبول: ملعبا فنربخشة وبشكتاش (نصف النهائي)، وملعب رامس بارك لغلطة سراي (النهائي)"},
++    "copa-final-2027": {"en": "Estadio de La Cartuja, Seville", "es": "Estadio de La Cartuja, Sevilla", "pt": "Estádio de La Cartuja, Sevilha",
++                        "it": "Estadio de La Cartuja, Siviglia", "fr": "Stade de La Cartuja, Séville", "de": "Estadio de La Cartuja, Sevilla",
++                        "tr": "La Cartuja Stadyumu, Sevilla", "ar": "ملعب لا كارتوخا، إشبيلية"},
++}
++
++FSEASON = {"spring-2027": {"en": "spring 2027", "es": "primavera de 2027", "pt": "primeiro semestre de 2027", "it": "primavera 2027",
++                           "fr": "printemps 2027", "de": "Frühjahr 2027", "tr": "2027 baharı", "ar": "ربيع 2027"}}
++
++FP = {  # timeline phrases and notes for the finals (merged into nations.P)
++    "en": {"fin_ballot": "UEFA public ballot on UEFA.com: usually opens in spring (dates not announced yet)",
++           "fin_sf": "Semi-finals end: the two finalists are known and each club sells its own tickets to its members",
++           "fin_day": "The final",
++           "fin_alloc": "Most tickets go to the two finalist clubs, which sell them to their members; UEFA sells the rest to the public through a ballot on UEFA.com.",
++           "sc_sf1": "Semi-final 1: FC Barcelona – Atlético de Madrid (Fenerbahçe stadium)", "sc_sf2": "Semi-final 2: Real Sociedad – Real Madrid (Beşiktaş stadium)",
++           "sc_final": "Final (RAMS Park, Galatasaray)", "sc_portal": "Tickets for all three matches are sold on the RFEF's official portal, tickets.rfef.es.",
++           "cdr_sf": "Semi-finals: the two finalists are known", "cdr_final": "Final at La Cartuja, Seville",
++           "cdr_alloc": "Most tickets go to the two finalist clubs, which sell them to their members; each club announces its own sale."},
++    "es": {"fin_ballot": "Sorteo público de la UEFA en UEFA.com: suele abrir en primavera (fechas aún sin anunciar)",
++           "fin_sf": "Terminan las semifinales: se conocen los dos finalistas y cada club vende sus entradas a sus socios",
++           "fin_day": "La final",
++           "fin_alloc": "La mayoría de las entradas son para los dos clubes finalistas, que las venden a sus socios; la UEFA vende el resto al público mediante un sorteo en UEFA.com.",
++           "sc_sf1": "Semifinal 1: FC Barcelona – Atlético de Madrid (estadio del Fenerbahçe)", "sc_sf2": "Semifinal 2: Real Sociedad – Real Madrid (estadio del Beşiktaş)",
++           "sc_final": "Final (RAMS Park, Galatasaray)", "sc_portal": "Las entradas de los tres partidos se venden en el portal oficial de la RFEF, tickets.rfef.es.",
++           "cdr_sf": "Semifinales: se conocen los dos finalistas", "cdr_final": "Final en La Cartuja, Sevilla",
++           "cdr_alloc": "La mayoría de las entradas son para los dos clubes finalistas, que las venden a sus socios; cada club anuncia su propia venta."},
++    "pt": {"fin_ballot": "Sorteio público da UEFA no UEFA.com: costuma abrir no primeiro semestre (datas ainda não anunciadas)",
++           "fin_sf": "Fim das semifinais: os dois finalistas são conhecidos e cada clube vende os seus ingressos aos sócios",
++           "fin_day": "A final",
++           "fin_alloc": "A maioria dos ingressos vai para os dois clubes finalistas, que os vendem aos sócios; a UEFA vende o resto ao público por sorteio no UEFA.com.",
++           "sc_sf1": "Semifinal 1: FC Barcelona – Atlético de Madrid (estádio do Fenerbahçe)", "sc_sf2": "Semifinal 2: Real Sociedad – Real Madrid (estádio do Beşiktaş)",
++           "sc_final": "Final (RAMS Park, Galatasaray)", "sc_portal": "Os ingressos dos três jogos são vendidos no portal oficial da RFEF, tickets.rfef.es.",
++           "cdr_sf": "Semifinais: os dois finalistas são conhecidos", "cdr_final": "Final em La Cartuja, Sevilha",
++           "cdr_alloc": "A maioria dos ingressos vai para os dois clubes finalistas, que os vendem aos sócios; cada clube anuncia a sua própria venda."},
++    "it": {"fin_ballot": "Sorteggio pubblico UEFA su UEFA.com: di solito apre in primavera (date non ancora annunciate)",
++           "fin_sf": "Finiscono le semifinali: si conoscono le due finaliste e ogni club vende i suoi biglietti ai propri soci",
++           "fin_day": "La finale",
++           "fin_alloc": "La maggior parte dei biglietti va ai due club finalisti, che li vendono ai propri soci; la UEFA vende il resto al pubblico con un sorteggio su UEFA.com.",
++           "sc_sf1": "Semifinale 1: FC Barcelona – Atlético de Madrid (stadio del Fenerbahçe)", "sc_sf2": "Semifinale 2: Real Sociedad – Real Madrid (stadio del Beşiktaş)",
++           "sc_final": "Finale (RAMS Park, Galatasaray)", "sc_portal": "I biglietti delle tre partite si vendono sul portale ufficiale della RFEF, tickets.rfef.es.",
++           "cdr_sf": "Semifinali: si conoscono le due finaliste", "cdr_final": "Finale a La Cartuja, Siviglia",
++           "cdr_alloc": "La maggior parte dei biglietti va ai due club finalisti, che li vendono ai propri soci; ogni club annuncia la propria vendita."},
++    "fr": {"fin_ballot": "Tirage au sort public de l'UEFA sur UEFA.com : ouvre en général au printemps (dates pas encore annoncées)",
++           "fin_sf": "Fin des demi-finales : les deux finalistes sont connus et chaque club vend ses billets à ses abonnés et membres",
++           "fin_day": "La finale",
++           "fin_alloc": "La plupart des billets vont aux deux clubs finalistes, qui les vendent à leurs membres ; l'UEFA vend le reste au public par tirage au sort sur UEFA.com.",
++           "sc_sf1": "Demi-finale 1 : FC Barcelone – Atlético de Madrid (stade de Fenerbahçe)", "sc_sf2": "Demi-finale 2 : Real Sociedad – Real Madrid (stade de Beşiktaş)",
++           "sc_final": "Finale (RAMS Park, Galatasaray)", "sc_portal": "Les billets des trois matchs sont vendus sur le portail officiel de la RFEF, tickets.rfef.es.",
++           "cdr_sf": "Demi-finales : les deux finalistes sont connus", "cdr_final": "Finale à La Cartuja, Séville",
++           "cdr_alloc": "La plupart des billets vont aux deux clubs finalistes, qui les vendent à leurs membres ; chaque club annonce sa propre vente."},
++    "de": {"fin_ballot": "Öffentliche UEFA-Verlosung auf UEFA.com: startet meist im Frühjahr (Termine noch nicht bekannt)",
++           "fin_sf": "Ende der Halbfinals: Die beiden Finalisten stehen fest, jeder Klub verkauft seine Tickets an die eigenen Mitglieder",
++           "fin_day": "Das Finale",
++           "fin_alloc": "Die meisten Tickets gehen an die beiden Finalisten, die sie an ihre Mitglieder verkaufen; den Rest verkauft die UEFA per Verlosung auf UEFA.com.",
++           "sc_sf1": "Halbfinale 1: FC Barcelona – Atlético Madrid (Fenerbahçe-Stadion)", "sc_sf2": "Halbfinale 2: Real Sociedad – Real Madrid (Beşiktaş-Stadion)",
++           "sc_final": "Finale (RAMS Park, Galatasaray)", "sc_portal": "Tickets für alle drei Spiele gibt es im offiziellen RFEF-Portal tickets.rfef.es.",
++           "cdr_sf": "Halbfinale: Die beiden Finalisten stehen fest", "cdr_final": "Finale in La Cartuja, Sevilla",
++           "cdr_alloc": "Die meisten Tickets gehen an die beiden Finalisten, die sie an ihre Mitglieder verkaufen; jeder Klub gibt seinen eigenen Verkauf bekannt."},
++    "tr": {"fin_ballot": "UEFA.com'da UEFA genel bilet çekilişi: genelde baharda açılır (tarihler henüz açıklanmadı)",
++           "fin_sf": "Yarı finaller biter: iki finalist belli olur, her kulüp kendi biletlerini üyelerine satar",
++           "fin_day": "Final",
++           "fin_alloc": "Biletlerin çoğu iki finalist kulübe gider ve kulüpler bunları üyelerine satar; kalanını UEFA, UEFA.com'daki çekilişle seyircilere satar.",
++           "sc_sf1": "Yarı final 1: FC Barcelona – Atlético Madrid (Fenerbahçe stadı)", "sc_sf2": "Yarı final 2: Real Sociedad – Real Madrid (Beşiktaş stadı)",
++           "sc_final": "Final (RAMS Park, Galatasaray)", "sc_portal": "Üç maçın biletleri de RFEF'in resmî portalı tickets.rfef.es'te satılıyor.",
++           "cdr_sf": "Yarı finaller: iki finalist belli olur", "cdr_final": "Final, La Cartuja (Sevilla)",
++           "cdr_alloc": "Biletlerin çoğu iki finalist kulübe gider ve kulüpler bunları üyelerine satar; her kulüp kendi satışını duyurur."},
++    "ar": {"fin_ballot": "سحب الاتحاد الأوروبي العام على UEFA.com: يُفتح عادةً في الربيع (لم تُعلن المواعيد بعد)",
++           "fin_sf": "نهاية نصف النهائي: يُعرف المتأهلان ويبيع كل نادٍ تذاكره لأعضائه",
++           "fin_day": "المباراة النهائية",
++           "fin_alloc": "تذهب معظم التذاكر إلى الناديين المتأهلين ليبيعاها لأعضائهما، ويبيع الاتحاد الأوروبي الباقي للجمهور عبر سحب على UEFA.com.",
++           "sc_sf1": "نصف النهائي 1: برشلونة ضد أتلتيكو مدريد (ملعب فنربخشة)", "sc_sf2": "نصف النهائي 2: ريال سوسيداد ضد ريال مدريد (ملعب بشكتاش)",
++           "sc_final": "النهائي (رامس بارك، غلطة سراي)", "sc_portal": "تُباع تذاكر المباريات الثلاث عبر البوابة الرسمية للاتحاد الإسباني tickets.rfef.es.",
++           "cdr_sf": "نصف النهائي: يُعرف المتأهلان", "cdr_final": "النهائي في لا كارتوخا، إشبيلية",
++           "cdr_alloc": "تذهب معظم التذاكر إلى الناديين المتأهلين ليبيعاها لأعضائهما، ويعلن كل نادٍ موعد بيعه."},
++}
++
++FHUB = {  # the "Finals and big games" hub
++    "en": {"seg": "finals-tickets", "crumb": "Finals and big games", "h1": "Football finals tickets: when they go on sale",
++           "lede": "Champions League, Europa League and Conference League finals, Copa del Rey final and Spanish Super Cup. We read the organisers' official ticket pages and email you before each sale or ballot opens.",
++           "desc": "When tickets for the big football finals go on sale: Champions League final 2027 in Madrid, Europa League, Conference League, Copa del Rey, Spanish Super Cup. Free email alerts.",
++           "next_h": "Tickets on sale now or soon", "all_h": "Every final", "others": "Other finals and big games", "hub_card_sub": "{n} finals and big games"},
++    "es": {"seg": "entradas-finales", "crumb": "Finales y grandes partidos", "h1": "Entradas para las finales: cuándo salen a la venta",
++           "lede": "Finales de la Champions, la Europa League y la Conference League, final de la Copa del Rey y Supercopa de España. Leemos las webs oficiales de entradas de los organizadores y te avisamos por email antes de que abra cada venta o sorteo.",
++           "desc": "Cuándo salen las entradas de las grandes finales: final de la Champions 2027 en Madrid, Europa League, Conference League, Copa del Rey y Supercopa. Avisos gratis por email.",
++           "next_h": "A la venta ya o muy pronto", "all_h": "Todas las finales", "others": "Otras finales y grandes partidos", "hub_card_sub": "{n} finales y grandes partidos"},
++    "pt": {"seg": "ingressos-finais", "crumb": "Finais e grandes jogos", "h1": "Ingressos para as finais: quando saem à venda",
++           "lede": "Finais da Champions League, da Liga Europa e da Conference League, final da Copa do Rei e Supercopa da Espanha. Lemos os sites oficiais de ingressos dos organizadores e avisamos você por e-mail antes de cada venda ou sorteio abrir.",
++           "desc": "Quando saem os ingressos das grandes finais: final da Champions 2027 em Madri, Liga Europa, Conference League, Copa do Rei e Supercopa da Espanha. Alertas grátis por e-mail.",
++           "next_h": "À venda agora ou em breve", "all_h": "Todas as finais", "others": "Outras finais e grandes jogos", "hub_card_sub": "{n} finais e grandes jogos"},
++    "it": {"seg": "biglietti-finali", "crumb": "Finali e big match", "h1": "Biglietti per le finali: quando escono",
++           "lede": "Finali di Champions League, Europa League e Conference League, finale di Copa del Rey e Supercoppa di Spagna. Leggiamo le pagine ufficiali dei biglietti degli organizzatori e ti scriviamo prima che apra ogni vendita o sorteggio.",
++           "desc": "Quando escono i biglietti delle grandi finali: finale di Champions 2027 a Madrid, Europa League, Conference League, Copa del Rey e Supercoppa di Spagna. Avvisi gratis.",
++           "next_h": "In vendita ora o a breve", "all_h": "Tutte le finali", "others": "Altre finali e big match", "hub_card_sub": "{n} finali e big match"},
++    "fr": {"seg": "billets-finales", "crumb": "Finales et grands matchs", "h1": "Billets pour les finales : quand ils sont mis en vente",
++           "lede": "Finales de la Ligue des champions, de la Ligue Europa et de la Ligue Conférence, finale de la Coupe du Roi et Supercoupe d'Espagne. Nous lisons les pages billetterie officielles des organisateurs et vous écrivons avant chaque vente ou tirage au sort.",
++           "desc": "Quand les billets des grandes finales sont mis en vente : finale de la Ligue des champions 2027 à Madrid, Ligue Europa, Ligue Conférence, Coupe du Roi, Supercoupe d'Espagne. Alertes gratuites.",
++           "next_h": "En vente maintenant ou bientôt", "all_h": "Toutes les finales", "others": "Autres finales et grands matchs", "hub_card_sub": "{n} finales et grands matchs"},
++    "de": {"seg": "finale-tickets", "crumb": "Endspiele und Topspiele", "h1": "Tickets für die Endspiele: wann der Verkauf startet",
++           "lede": "Finale der Champions League, der Europa League und der Conference League, Copa-del-Rey-Finale und Spanischer Supercup. Wir lesen die offiziellen Ticketseiten der Veranstalter und schreiben dir, bevor ein Verkauf oder eine Verlosung startet.",
++           "desc": "Wann es Tickets für die großen Endspiele gibt: Champions-League-Finale 2027 in Madrid, Europa League, Conference League, Copa del Rey, Spanischer Supercup. Kostenlose E-Mail-Alerts.",
++           "next_h": "Jetzt oder bald im Verkauf", "all_h": "Alle Endspiele", "others": "Weitere Endspiele und Topspiele", "hub_card_sub": "{n} Endspiele und Topspiele"},
++    "tr": {"seg": "final-biletleri", "crumb": "Finaller ve büyük maçlar", "h1": "Final biletleri ne zaman satışa çıkıyor",
++           "lede": "Şampiyonlar Ligi, Avrupa Ligi ve Konferans Ligi finalleri, İspanya Kral Kupası finali ve İspanya Süper Kupası. Organizatörlerin resmî bilet sayfalarını okuyor, her satış veya çekiliş açılmadan önce sana e-posta gönderiyoruz.",
++           "desc": "Büyük finallerin biletleri ne zaman satışa çıkıyor: Madrid'deki 2027 Şampiyonlar Ligi finali, Avrupa Ligi, Konferans Ligi, Kral Kupası, İspanya Süper Kupası. Ücretsiz uyarılar.",
++           "next_h": "Şimdi veya yakında satışta", "all_h": "Tüm finaller", "others": "Diğer finaller ve büyük maçlar", "hub_card_sub": "{n} final ve büyük maç"},
++    "ar": {"seg": "finals-tickets", "crumb": "النهائيات والمباريات الكبرى", "h1": "تذاكر النهائيات: متى تُطرح للبيع",
++           "lede": "نهائيات دوري أبطال أوروبا والدوري الأوروبي ودوري المؤتمر، ونهائي كأس ملك إسبانيا، وكأس السوبر الإسباني. نقرأ صفحات التذاكر الرسمية للمنظمين ونراسلك قبل فتح كل بيع أو سحب.",
++           "desc": "متى تُطرح تذاكر النهائيات الكبرى: نهائي دوري الأبطال 2027 في مدريد، والدوري الأوروبي، ودوري المؤتمر، وكأس الملك، والسوبر الإسباني. تنبيهات مجانية بالبريد.",
++           "next_h": "متاحة الآن أو قريبًا", "all_h": "كل النهائيات", "others": "نهائيات ومباريات كبرى أخرى", "hub_card_sub": "{n} نهائيات ومباريات كبرى"},
++}
++
++FORG_AR = {"RFEF": "الاتحاد الإسباني لكرة القدم"}
++
++
++def register(n):
++    """Merge the finals into the nations module (called at the end of nations.py)."""
++    n.T.update(FT)
++    n.N.update(FN)
++    n.HOSTS.update(FHOSTS)
++    n.FLAGS.update(FFLAGS)
++    n.SEASON.update(FSEASON)
++    n.ORG_AR.update(FORG_AR)
++    for lang, d in FDT.items():
++        n.DT.setdefault(lang, {}).update(d)
++    for lang, d in FP.items():
++        n.P[lang].update(d)
+diff -ruN -x __pycache__ -x netlify.toml -x package.json tw-orig/site-builder/nations.py tw/site-builder/nations.py
+--- tw-orig/site-builder/nations.py	2026-12-03 07:58:55.634244664 +0000
++++ tw/site-builder/nations.py	2026-12-03 08:02:16.649576769 +0000
+@@ -202,6 +202,8 @@
+             return fmonth(ya, ma, lang)
+         return f"{MON[lang][ma - 1]} – {fmonth(yb, mb, lang)}"
+     da, db = _d(a), _d(b)
++    if da == db:  # a one-day final (finals.py)
++        return fday(da, lang)
+     return f"{fday(da, lang, year=da.year != db.year)} – {fday(db, lang)}"
+ 
+ 
+@@ -229,6 +231,8 @@
+ def seg(lang, key):
+     if key in TEAMS:
+         return team_seg(lang, key)
++    if key == "_finals":
++        return FHUB[lang]["seg"]
+     return HUB[lang]["seg"] if key == "_hub" else N[key][lang][1]
+ 
+ 
+@@ -511,9 +515,10 @@
+     return "tba", None
+ 
+ 
+-def ordered(now):
++def ordered(now, keys=None):
++    keys = ORDER if keys is None else keys
+     rank = {"opens": 0, "open": 1, "tba": 2}
+-    return sorted(ORDER, key=lambda t: (rank[status_of(t, now)[0]], ORDER.index(t)))
++    return sorted(keys, key=lambda t: (rank[status_of(t, now)[0]], keys.index(t)))
+ 
+ 
+ def card_status(t, lang, now, zone_label):
+@@ -549,7 +554,7 @@
+ # ---------------------------------------------------------------- alerts: windows for /api/v1/windows.json, followable entries for clubs.json
+ def windows(now, base, abs_url, langs):
+     out = []
+-    for t in ORDER:
++    for t in ORDER + FINALS:  # national-team tournaments + finals and big games (finals.py, 3 Dec 2026)
+         s, w = T[t]["status"], T[t].get("window")
+         if s[0] != "opens" or not w:
+             continue
+@@ -557,7 +562,7 @@
+         st = "upcoming" if opens > now else "past"
+         out.append({"id": f"nt-{t}-1", "club_id": t, "club": N[t]["en"][0], "title": w["title"], "phase": w["phase"],
+                     "phase_label_en": "general sale", "opens_at": opens.isoformat(), "announced_at": None, "has_time": bool(s[2]),
+-                    "timezone": s[3], "league": "National teams", "competition": None, "status": st,
++                    "timezone": s[3], "league": "Finals" if t in FINALS else "National teams", "competition": None, "status": st,
+                     "source_url": T[t]["src"], "source_kind": "official", "two_sources": False, "match_at": None, "match_verified": False,
+                     "first_seen": "2026-11-30T16:00:00+00:00", "last_checked": now.isoformat(),
+                     "club_page": abs_url(base, "en", ("nat", t)), "official_tickets": T[t]["buy"],
+@@ -568,9 +573,9 @@
+ def followables(base, abs_url, langs, now):
+     return [{"id": t, "name": N[t]["en"][0], "name_ar": N[t]["ar"][0], "names": {l: N[t][l][0] for l in langs},
+              "kind": "tournament", "organiser": T[t]["org"], "women": T[t]["sex"] == "w", "dates": [T[t]["start"], T[t]["end"]],
+-             "league": "National teams", "timezone": (T[t]["status"][3] if T[t]["status"][0] == "opens" else "UTC"),
++             "league": "Finals" if t in FINALS else "National teams", "timezone": (T[t]["status"][3] if T[t]["status"][0] == "opens" else "UTC"),
+              "colors": list(COL[T[t]["conf"]]), "official_tickets": T[t]["buy"], "official_source": T[t]["src"],
+-             "ticket_status": status_of(t, now)[0], "pages": {l: abs_url(base, l, ("nat", t)) for l in langs}} for t in ORDER]
++             "ticket_status": status_of(t, now)[0], "pages": {l: abs_url(base, l, ("nat", t)) for l in langs}} for t in ORDER + FINALS]
+ 
+ 
+ # ---------------------------------------------------------------- national teams (30 Nov 2026, Borja: "lets work on the 2 pending points")
+@@ -933,3 +938,12 @@
+ REGION_T = {"eu": {"en": "Europe", "es": "Europa", "pt": "Europa", "it": "Europa", "fr": "Europe", "de": "Europa", "tr": "Avrupa", "ar": "أوروبا"},
+             "am": {"en": "Americas", "es": "América", "pt": "Américas", "it": "Americhe", "fr": "Amériques", "de": "Amerika", "tr": "Amerika", "ar": "الأمريكتان"},
+             "af": {"en": "Africa & Asia", "es": "África y Asia", "pt": "África e Ásia", "it": "Africa e Asia", "fr": "Afrique et Asie", "de": "Afrika & Asien", "tr": "Afrika ve Asya", "ar": "أفريقيا وآسيا"}}
++
++
++# ---------------------------------------------------------------- finals and big games (finals.py, 3 Dec 2026)
++import finals as _finals  # noqa: E402
++import sys as _sys  # noqa: E402
++COL["RFEF"] = ("#AA151B", "#F1BF00")
++_finals.register(_sys.modules[__name__])
++FINALS = list(_finals.FINALS)
++FHUB = _finals.FHUB
+diff -ruN -x __pycache__ -x netlify.toml -x package.json tw-orig/site-builder/netlify/functions/calfeed.mjs tw/site-builder/netlify/functions/calfeed.mjs
+--- tw-orig/site-builder/netlify/functions/calfeed.mjs	1970-01-01 00:00:00.000000000 +0000
++++ tw/site-builder/netlify/functions/calfeed.mjs	2026-12-03 08:03:19.614248184 +0000
+@@ -0,0 +1,104 @@
++// Calendar subscription feed (Borja, 3 Dec 2026: "the calendar subscription, how would that work?").
++// A fan subscribes ONCE to https://ticketwhistle.com/feeds/<id>.ics (webcal:// on iPhone/Mac/Outlook, "From URL" in Google Calendar):
++// every ticket sale we read for that club, national team or final then appears in their own calendar on its own, and the
++// calendar app re-reads the feed by itself (we ask for every hour). Each event links back to the sale page and the official site.
++// <id> is any club_id from /api/v1/clubs.json, a tournament or final id (e.g. ucl-final-2027), or several joined by commas.
++// No database, no sign-up: the feed is built from the public /api/v1/windows.json that the engine refreshes every 30 minutes.
++// Not the same as cal.mjs: that one serves a single sale as a one-off .ics download (/cal/<sale>.ics).
++
++const LANGS = ["en", "es", "ar", "it", "fr", "de", "pt", "tr"];
++const T = {
++  en: { cal: "{n} ticket sales · TicketWhistle", ev: "🎟 {c}: {p}", more: "Official tickets", page: "Details" },
++  es: { cal: "Ventas de entradas de {n} · TicketWhistle", ev: "🎟 {c}: {p}", more: "Entradas oficiales", page: "Detalles" },
++  ar: { cal: "مواعيد بيع تذاكر {n} · TicketWhistle", ev: "🎟 {c}: {p}", more: "التذاكر الرسمية", page: "التفاصيل" },
++  it: { cal: "Vendite biglietti {n} · TicketWhistle", ev: "🎟 {c}: {p}", more: "Biglietti ufficiali", page: "Dettagli" },
++  fr: { cal: "Ventes de billets {n} · TicketWhistle", ev: "🎟 {c} : {p}", more: "Billets officiels", page: "Détails" },
++  de: { cal: "Ticketverkäufe {n} · TicketWhistle", ev: "🎟 {c}: {p}", more: "Offizielle Tickets", page: "Details" },
++  pt: { cal: "Vendas de ingressos {n} · TicketWhistle", ev: "🎟 {c}: {p}", more: "Ingressos oficiais", page: "Detalhes" },
++  tr: { cal: "{n} bilet satışları · TicketWhistle", ev: "🎟 {c}: {p}", more: "Resmî biletler", page: "Ayrıntılar" },
++};
++
++// sale phase labels (same wording as the site: i18n.py PHASE; pt/tr added here)
++const PH = {"general_sale": {"es": "Venta general", "en": "General sale", "ar": "البيع العام", "it": "Vendita libera", "fr": "Vente grand public", "de": "Freier Verkauf", "pt": "Venda geral", "tr": "Genel satış"},
++  "member_sale": {"es": "Socios y abonados", "en": "Members' sale", "ar": "بيع الأعضاء", "it": "Abbonati e membri", "fr": "Abonnés et membres", "de": "Mitglieder & Dauerkarten", "pt": "Sócios", "tr": "Üye satışı"},
++  "ballot": {"es": "Sorteo / solicitud", "en": "Ballot / application", "ar": "قرعة / طلب", "it": "Sorteggio / richiesta", "fr": "Tirage / demande", "de": "Verlosung / Antrag", "pt": "Sorteio / pedido", "tr": "Çekiliş / başvuru"},
++  "registration": {"es": "Inscripción", "en": "Registration", "ar": "التسجيل", "it": "Pre-registrazione", "fr": "Inscription", "de": "Registrierung", "pt": "Inscrição", "tr": "Kayıt"},
++  "on_sale": {"es": "A la venta", "en": "On sale", "ar": "متاحة للبيع", "it": "In vendita", "fr": "En vente", "de": "Im Verkauf", "pt": "À venda", "tr": "Satışta"},
++  "resale": {"es": "Reventa oficial", "en": "Official resale", "ar": "إعادة البيع الرسمية", "it": "Rivendita ufficiale", "fr": "Revente officielle", "de": "Offizieller Zweitmarkt", "pt": "Revenda oficial", "tr": "Resmî ikinci el"},
++  "accessibility": {"es": "Movilidad reducida", "en": "Accessible seats", "ar": "مقاعد ميسّرة", "it": "Posti per disabili", "fr": "Places PMR", "de": "Plätze für Menschen mit Behinderung", "pt": "Lugares acessíveis", "tr": "Engelli tribünü"},
++  "sold_out": {"es": "Agotado", "en": "Sold out", "ar": "نفدت", "it": "Esaurito", "fr": "Complet", "de": "Ausverkauft", "pt": "Esgotado", "tr": "Tükendi"}};
++
++// RFC 5545: escape text, fold lines at 75 octets
++const esc = (s) => String(s ?? "").replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,").replace(/\r?\n/g, "\\n");
++const fold = (line) => {
++  const out = [];
++  let cur = "";
++  for (const ch of line) {
++    if (new TextEncoder().encode(cur + ch).length > 74) {
++      out.push(cur);
++      cur = " " + ch;
++    } else cur += ch;
++  }
++  out.push(cur);
++  return out.join("\r\n");
++};
++const stamp = (d) => d.toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, "");
++const day = (d) => d.toISOString().slice(0, 10).replace(/-/g, "");
++
++export default async (req) => {
++  const url = new URL(req.url);
++  const m = url.pathname.match(/^\/feeds\/([a-z0-9,@._-]+)\.ics$/i);
++  if (!m) return new Response("Not found", { status: 404 });
++  const ids = [...new Set(m[1].toLowerCase().split(",").filter(Boolean))].slice(0, 30);
++  const lang = LANGS.includes(url.searchParams.get("l")) ? url.searchParams.get("l") : "en";
++  const t = T[lang];
++
++  let data;
++  try {
++    const r = await fetch(new URL("/api/v1/windows.json", url.origin));
++    data = await r.json();
++  } catch (e) {
++    return new Response("Feed temporarily unavailable", { status: 503, headers: { "retry-after": "600" } });
++  }
++  const all = [...(data.upcoming || []), ...(data.recent || []), ...(data.all || [])];
++  const seen = new Set();
++  const wins = all.filter((w) => w && ids.includes(String(w.club_id).toLowerCase()) && w.opens_at && w.phase !== "sold_out" && !seen.has(w.id) && seen.add(w.id));
++
++  const names = [...new Set(wins.map((w) => w.club))];
++  const label = names.length ? names.slice(0, 3).join(", ") + (names.length > 3 ? "…" : "") : ids.join(", ");
++  const now = new Date();
++  const lines = [
++    "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//TicketWhistle//Ticket sales//EN", "CALSCALE:GREGORIAN", "METHOD:PUBLISH",
++    `X-WR-CALNAME:${esc(t.cal.replace("{n}", label))}`,
++    "X-WR-CALDESC:Football ticket sales read from official club and organiser websites. ticketwhistle.com",
++    "REFRESH-INTERVAL;VALUE=DURATION:PT1H", "X-PUBLISHED-TTL:PT1H",
++  ];
++  for (const w of wins) {
++    const opens = new Date(w.opens_at);
++    if (isNaN(opens)) continue;
++    const page = (w.pages && w.pages[lang]) || w.club_page || "https://ticketwhistle.com/";
++    const phase = (PH[w.phase] && PH[w.phase][lang]) || w.phase_label_en || "tickets";
++    const desc = `${w.title || ""}\n\n${t.page}: ${page}\n${t.more}: ${w.official_tickets || w.source_url || ""}`;
++    lines.push("BEGIN:VEVENT", `UID:${esc(w.id)}@ticketwhistle.com`, `DTSTAMP:${stamp(now)}`);
++    if (w.has_time) {
++      lines.push(`DTSTART:${stamp(opens)}`, `DTEND:${stamp(new Date(opens.getTime() + 30 * 60000))}`);
++      // a reminder 1 hour before the sale opens (apps that support alarms on subscribed calendars show it)
++      lines.push("BEGIN:VALARM", "ACTION:DISPLAY", `DESCRIPTION:${esc(w.club)}`, "TRIGGER:-PT1H", "END:VALARM");
++    } else {
++      const next = new Date(opens.getTime() + 86400000);
++      lines.push(`DTSTART;VALUE=DATE:${day(opens)}`, `DTEND;VALUE=DATE:${day(next)}`);
++    }
++    lines.push(`SUMMARY:${esc(t.ev.replace("{c}", w.club).replace("{p}", phase))}`, `DESCRIPTION:${esc(desc)}`, `URL:${esc(page)}`,
++      "STATUS:CONFIRMED", "TRANSP:TRANSPARENT", "END:VEVENT");
++  }
++  lines.push("END:VCALENDAR");
++  return new Response(lines.map(fold).join("\r\n") + "\r\n", {
++    headers: {
++      "content-type": "text/calendar; charset=utf-8",
++      "content-disposition": `inline; filename="ticketwhistle-${ids[0]}.ics"`,
++      "cache-control": "public, max-age=900",
++    },
++  });
++};
++
++export const config = { path: "/feeds/*" };
