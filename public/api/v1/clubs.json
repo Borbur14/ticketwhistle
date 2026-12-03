@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-12-03T10:40:45.679400+00:00",
- "last_scan": "2026-12-03T10:20:29.924609+00:00",
+ "generated_at": "2026-12-03T11:10:41.719264+00:00",
+ "last_scan": "2026-12-03T10:50:30.365219+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "clubs": [
   {
@@ -1281,11 +1281,11 @@
    },
    "official_alternatives": [],
    "sale_patterns": {
-    "sales": 5,
+    "sales": 6,
     "since": "2026-11",
     "phases": {
+     "on_sale": 3,
      "member_sale": 2,
-     "on_sale": 2,
      "general_sale": 1
     },
     "mostly": "general"
@@ -12024,6 +12024,7 @@
     "boca",
     "flamengo",
     "palmeiras",
+    "santos",
     "fluminense",
     "rosario-central",
     "argentinos",
@@ -12031,6 +12032,7 @@
     "bahia",
     "belgrano",
     "cruzeiro",
+    "gremio",
     "ind-rivadavia",
     "platense"
    ],
@@ -12054,11 +12056,17 @@
    "season": "2026-27",
    "clubs": [
     "river",
+    "corinthians",
+    "sao-paulo",
     "estudiantes",
+    "vasco",
     "velez",
+    "atletico-mg",
+    "coritiba",
     "gimnasia-lp",
     "instituto",
-    "lanus"
+    "lanus",
+    "bragantino"
    ],
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas-copa-sudamericana.html",
