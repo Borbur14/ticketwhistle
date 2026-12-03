@@ -1,0 +1,44 @@
+{
+ "publisher": "TicketWhistle",
+ "site": "https://ticketwhistle.com",
+ "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
+ "generated_at": "2026-12-03T12:10:41.381767+00:00",
+ "last_scan": "2026-12-03T11:50:29.885548+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "club": {
+  "id": "botafogo-sp",
+  "name": "Botafogo-SP",
+  "name_ar": "بوتافوغو ريبيراو بريتو",
+  "league": "Brasileirão Série B",
+  "country": "BRA",
+  "timezone": "America/Sao_Paulo",
+  "city": "Ribeirão Preto",
+  "stadium": "Santa Cruz",
+  "european_competition": null,
+  "colors": [
+   "#E30613",
+   "#FFFFFF",
+   "#000000"
+  ],
+  "flag_css": "linear-gradient(90deg,#E30613 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#E30613 66.7% 100.0%)",
+  "official_site": "https://botafogofutebolsa.com.br",
+  "official_tickets": "https://botafogofutebolsa.com.br",
+  "route": "direct",
+  "pages": {
+   "es": "https://ticketwhistle.com/es/entradas/botafogo-sp.html",
+   "en": "https://ticketwhistle.com/en/tickets/botafogo-sp.html",
+   "ar": "https://ticketwhistle.com/ar/tickets/botafogo-sp.html",
+   "it": "https://ticketwhistle.com/it/biglietti/botafogo-sp.html",
+   "fr": "https://ticketwhistle.com/fr/billets/botafogo-sp.html",
+   "de": "https://ticketwhistle.com/de/tickets/botafogo-sp.html",
+   "pt": "https://ticketwhistle.com/pt/ingressos/botafogo-sp.html",
+   "tr": "https://ticketwhistle.com/tr/bilet/botafogo-sp.html"
+  },
+  "official_alternatives": [],
+  "sale_patterns": {
+   "sales": 0
+  },
+  "popularity_rank": 171
+ },
+ "windows": []
+}

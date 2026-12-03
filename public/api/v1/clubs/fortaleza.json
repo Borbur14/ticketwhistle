@@ -1,0 +1,119 @@
+{
+ "publisher": "TicketWhistle",
+ "site": "https://ticketwhistle.com",
+ "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
+ "generated_at": "2026-12-03T12:10:41.381767+00:00",
+ "last_scan": "2026-12-03T11:50:29.885548+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "club": {
+  "id": "fortaleza",
+  "name": "Fortaleza",
+  "name_ar": "فورتاليزا",
+  "league": "Brasileirão",
+  "country": "BRA",
+  "timezone": "America/Sao_Paulo",
+  "city": "Fortaleza",
+  "stadium": "Arena Castelão",
+  "european_competition": null,
+  "colors": [
+   "#E30613",
+   "#FFFFFF",
+   "#0033A0"
+  ],
+  "flag_css": "linear-gradient(90deg,#E30613 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#E30613 66.7% 100.0%)",
+  "official_site": "https://fortaleza1918.com.br",
+  "official_tickets": "https://fortaleza1918.com.br",
+  "route": "direct",
+  "pages": {
+   "es": "https://ticketwhistle.com/es/entradas/fortaleza.html",
+   "en": "https://ticketwhistle.com/en/tickets/fortaleza.html",
+   "ar": "https://ticketwhistle.com/ar/tickets/fortaleza.html",
+   "it": "https://ticketwhistle.com/it/biglietti/fortaleza.html",
+   "fr": "https://ticketwhistle.com/fr/billets/fortaleza.html",
+   "de": "https://ticketwhistle.com/de/tickets/fortaleza.html",
+   "pt": "https://ticketwhistle.com/pt/ingressos/fortaleza.html",
+   "tr": "https://ticketwhistle.com/tr/bilet/fortaleza.html"
+  },
+  "official_alternatives": [],
+  "sale_patterns": {
+   "sales": 2,
+   "since": "2026-10",
+   "phases": {
+    "on_sale": 2
+   }
+  },
+  "popularity_rank": 226
+ },
+ "windows": [
+  {
+   "id": "23d3719f3934e2dc",
+   "club_id": "fortaleza",
+   "club": "Fortaleza",
+   "title": "Fortaleza x Criciúma: check-in e venda de ingressos para jogo da volta pelos playoffs da Série B - Fortaleza Esporte Clube",
+   "phase": "on_sale",
+   "phase_label_en": "On sale",
+   "opens_at": "2026-11-20T09:00:00-03:00",
+   "announced_at": null,
+   "has_time": true,
+   "timezone": "America/Sao_Paulo",
+   "league": "Brasileirão",
+   "competition": null,
+   "status": "past",
+   "source_url": "https://fortaleza1918.com.br/fortaleza-x-criciuma-check-in-e-venda-de-ingressos-para-jogo-da-volta-pelos-playoffs-da-serie-b/",
+   "source_kind": "article",
+   "two_sources": false,
+   "match_at": "2026-11-28T20:00:00-03:00",
+   "match_verified": false,
+   "first_seen": "2026-12-03T11:50:29.885548+00:00",
+   "last_checked": "2026-12-03T11:50:29.885548+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/fortaleza.html",
+   "official_tickets": "https://fortaleza1918.com.br",
+   "slug": "fortaleza-x-criciuma-check-in-e-venda-ingressos-23d3719f",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/fortaleza-x-criciuma-check-in-e-venda-ingressos-23d3719f.html",
+    "en": "https://ticketwhistle.com/en/sales/fortaleza-x-criciuma-check-in-e-venda-ingressos-23d3719f.html",
+    "ar": "https://ticketwhistle.com/ar/sales/fortaleza-x-criciuma-check-in-e-venda-ingressos-23d3719f.html",
+    "it": "https://ticketwhistle.com/it/vendite/fortaleza-x-criciuma-check-in-e-venda-ingressos-23d3719f.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/fortaleza-x-criciuma-check-in-e-venda-ingressos-23d3719f.html",
+    "de": "https://ticketwhistle.com/de/verkauf/fortaleza-x-criciuma-check-in-e-venda-ingressos-23d3719f.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/fortaleza-x-criciuma-check-in-e-venda-ingressos-23d3719f.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/fortaleza-x-criciuma-check-in-e-venda-ingressos-23d3719f.html"
+   }
+  },
+  {
+   "id": "75cb0a2a7562ebcf",
+   "club_id": "fortaleza",
+   "club": "Fortaleza",
+   "title": "Fortaleza x Atlético-GO: check-in disponível e ingressos a partir de 20 reais - Fortaleza Esporte Clube",
+   "phase": "on_sale",
+   "phase_label_en": "On sale",
+   "opens_at": "2026-10-26T09:00:00-03:00",
+   "announced_at": null,
+   "has_time": true,
+   "timezone": "America/Sao_Paulo",
+   "league": "Brasileirão",
+   "competition": null,
+   "status": "past",
+   "source_url": "https://fortaleza1918.com.br/fortaleza-x-atletico-go-check-in-disponivel-e-ingressos-a-partir-de-20-reais/",
+   "source_kind": "article",
+   "two_sources": false,
+   "match_at": "2026-11-02T16:00:00-03:00",
+   "match_verified": false,
+   "first_seen": "2026-12-03T11:50:29.885548+00:00",
+   "last_checked": "2026-12-03T11:50:29.885548+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/fortaleza.html",
+   "official_tickets": "https://fortaleza1918.com.br",
+   "slug": "fortaleza-x-atletico-go-check-in-disponivel-e-75cb0a2a",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/fortaleza-x-atletico-go-check-in-disponivel-e-75cb0a2a.html",
+    "en": "https://ticketwhistle.com/en/sales/fortaleza-x-atletico-go-check-in-disponivel-e-75cb0a2a.html",
+    "ar": "https://ticketwhistle.com/ar/sales/fortaleza-x-atletico-go-check-in-disponivel-e-75cb0a2a.html",
+    "it": "https://ticketwhistle.com/it/vendite/fortaleza-x-atletico-go-check-in-disponivel-e-75cb0a2a.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/fortaleza-x-atletico-go-check-in-disponivel-e-75cb0a2a.html",
+    "de": "https://ticketwhistle.com/de/verkauf/fortaleza-x-atletico-go-check-in-disponivel-e-75cb0a2a.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/fortaleza-x-atletico-go-check-in-disponivel-e-75cb0a2a.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/fortaleza-x-atletico-go-check-in-disponivel-e-75cb0a2a.html"
+   }
+  }
+ ]
+}

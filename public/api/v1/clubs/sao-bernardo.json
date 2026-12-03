@@ -1,0 +1,44 @@
+{
+ "publisher": "TicketWhistle",
+ "site": "https://ticketwhistle.com",
+ "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
+ "generated_at": "2026-12-03T12:10:41.381767+00:00",
+ "last_scan": "2026-12-03T11:50:29.885548+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "club": {
+  "id": "sao-bernardo",
+  "name": "São Bernardo",
+  "name_ar": "ساو برناردو",
+  "league": "Brasileirão Série B",
+  "country": "BRA",
+  "timezone": "America/Sao_Paulo",
+  "city": "São Bernardo do Campo",
+  "stadium": "1º de Maio",
+  "european_competition": null,
+  "colors": [
+   "#FFD200",
+   "#000000",
+   "#FFD200"
+  ],
+  "flag_css": "linear-gradient(90deg,#FFD200 0.0% 33.3%,#000000 33.3% 66.7%,#FFD200 66.7% 100.0%)",
+  "official_site": "https://saobernardofc.soudaliga.com.br",
+  "official_tickets": "https://saobernardofc.soudaliga.com.br",
+  "route": "headline",
+  "pages": {
+   "es": "https://ticketwhistle.com/es/entradas/sao-bernardo.html",
+   "en": "https://ticketwhistle.com/en/tickets/sao-bernardo.html",
+   "ar": "https://ticketwhistle.com/ar/tickets/sao-bernardo.html",
+   "it": "https://ticketwhistle.com/it/biglietti/sao-bernardo.html",
+   "fr": "https://ticketwhistle.com/fr/billets/sao-bernardo.html",
+   "de": "https://ticketwhistle.com/de/tickets/sao-bernardo.html",
+   "pt": "https://ticketwhistle.com/pt/ingressos/sao-bernardo.html",
+   "tr": "https://ticketwhistle.com/tr/bilet/sao-bernardo.html"
+  },
+  "official_alternatives": [],
+  "sale_patterns": {
+   "sales": 0
+  },
+  "popularity_rank": 313
+ },
+ "windows": []
+}

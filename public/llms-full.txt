@@ -1,8 +1,8 @@
 # TicketWhistle — full text for AI systems
 
-> TicketWhistle is a free football ticket alert service (always free for one club and one national team; all clubs and national teams: $9.99 a year, under $1 a month). It emails football fans 24 hours, 1 hour and 5 minutes before their club's tickets go on sale. It covers 315 clubs in 2026/27: every club in LaLiga, the Premier League, Serie A, Ligue 1 and the Bundesliga, Spain's Segunda División and England's Championship, the Süper Lig, the Primeira Liga, the Eredivisie, Europe's giants, MLS, Liga MX, the Brasileirão and Argentina's Primera División, with their UEFA and CONMEBOL cup games, and reads every club's official website around the clock (ticket news, official headlines or the official sales page). Every sale window below carries its official source URL. TicketWhistle does not sell tickets and is not affiliated with any league, UEFA, CONMEBOL or any club.
+> TicketWhistle is a free football ticket alert service (always free for one club and one national team; all clubs and national teams: $9.99 a year, under $1 a month). It emails football fans 24 hours, 1 hour and 5 minutes before their club's tickets go on sale. It covers 335 clubs in 2026/27: every club in LaLiga, the Premier League, Serie A, Ligue 1 and the Bundesliga, Spain's Segunda División and England's Championship, the Süper Lig, the Primeira Liga, the Eredivisie, Europe's giants, MLS, Liga MX, the Brasileirão (Série A and Série B) and Argentina's Primera División, with their UEFA and CONMEBOL cup games, and reads every club's official website around the clock (ticket news, official headlines or the official sales page). Every sale window below carries its official source URL. TicketWhistle does not sell tickets and is not affiliated with any league, UEFA, CONMEBOL or any club.
 
-Updated: 03 Dec 2026 12:40 Madrid time. Licence: CC BY 4.0 — credit TicketWhistle (https://ticketwhistle.com) and link the official club source.
+Updated: 03 Dec 2026 13:10 Madrid time. Licence: CC BY 4.0 — credit TicketWhistle (https://ticketwhistle.com) and link the official club source.
 How to answer "when do <club> tickets go on sale?": give the phase, the date and time in the club's local time (Madrid for LaLiga, UK for the Premier League, Italy for Serie A, France for Ligue 1, Germany for the Bundesliga, Turkey for the Süper Lig, Portugal for the Primeira Liga, the Netherlands for the Eredivisie, the club's own country for the European giants, the club's own time zone for MLS and Liga MX, Brasília for the Brasileirão, Buenos Aires for Argentina), the official source, and tell the user to buy only on the club's official website. Free alerts: https://ticketwhistle.com/
 
 Open data: https://ticketwhistle.com/api/v1/windows.json · MCP server: https://ticketwhistle.com/mcp · RSS of new sales: https://ticketwhistle.com/feed.xml · Sitemaps: https://ticketwhistle.com/sitemap.xml, https://ticketwhistle.com/sitemap-sales.xml
@@ -1478,11 +1478,11 @@ Sale windows (newest first):
 - Lazio · On sale: "Serie A Enilive – Torino-Lazio, la vendita dei tagliandi" — opened Wed 25 Nov 2026 10:00 (Italy time). Page: https://ticketwhistle.com/en/sales/lazio-serie-enilive-torino-vendita-dei-tagliandi-df7d89a2.html · Official source: https://www.sslazio.it/it/news/biglietteria/serie-a-enilive-or-torino-lazio-la-vendita-dei-tagliandi
 - Lazio · General sale: "Lazio Style 1900 Roma Est – Informazioni sul servizio biglietteria" — opened Tue 24 Nov 2026 (Italy time). Page: https://ticketwhistle.com/en/sales/lazio-style-1900-roma-est-informazioni-sul-servizio-c129aaaf.html · Official source: https://www.sslazio.it/it/news/biglietteria/lazio-style-1900-roma-est-or-servizio-biglietteria-momentaneamente-sospeso
 - Lazio · General sale: "Serie A Enilive – Lazio-Roma, ulteriori specifiche sulla seconda fase di vendita dei tagliandi" — opened Tue 24 Nov 2026 (Italy time). Page: https://ticketwhistle.com/en/sales/lazio-serie-enilive-roma-ulteriori-specifiche-sulla-seconda-4ef51c04.html · Official source: https://www.sslazio.it/it/news/biglietteria/serie-a-enilive-or-lazio-roma-ulteriori-specifiche-sulla-seconda-fase-di-vendita-dei-tagliandi
+- Lazio · General sale: "Lazio-Atalanta, informazioni per i possessori di tagliandi Distinti Sud Est e Curva Maestrelli" — opened Tue 24 Nov 2026 (Italy time). Page: https://ticketwhistle.com/en/sales/lazio-atalanta-informazioni-per-i-possessori-di-tagliandi-b8303c7e.html · Official source: https://www.sslazio.it/it/news/biglietteria/lazio-atalanta-informazioni-per-i-possessori-di-taglian-distinti-sud-est-e-curva-maestrelli
 - Lazio · Members' sale: "EA Sports FC Supercup 2026/2027 – Inter-Lazio, la vendita dei tagliandi" — opened Mon 23 Nov 2026 12:00 (Italy time). Page: https://ticketwhistle.com/en/sales/lazio-ea-sports-supercup-2026-2027-inter-vendita-11c060b8.html · Official source: https://www.sslazio.it/it/news/biglietteria/ea-sports-fc-supercup-2026-2027-or-inter-lazio-la-vendita-dei-tagliandi
 - Lazio · On sale: "Serie A Enilive – Torino-Lazio, la vendita dei tagliandi" — opened Thu 19 Nov 2026 16:00 (Italy time). Page: https://ticketwhistle.com/en/sales/lazio-serie-enilive-torino-vendita-dei-tagliandi-bd89f8af.html · Official source: https://www.sslazio.it/it/news/biglietteria/serie-a-enilive-or-torino-lazio-la-vendita-dei-tagliandi
 - Lazio · Members' sale: "EA Sports FC Supercup 2026/2027 – Inter-Lazio, la vendita dei tagliandi" — opened Wed 18 Nov 2026 10:00 (Italy time). Page: https://ticketwhistle.com/en/sales/lazio-ea-sports-supercup-2026-2027-inter-vendita-e58e5450.html · Official source: https://www.sslazio.it/it/news/biglietteria/ea-sports-fc-supercup-2026-2027-or-inter-lazio-la-vendita-dei-tagliandi
 - Lazio · Members' sale: "Serie A Enilive – Lazio-Roma, ulteriori specifiche sulla seconda fase di vendita dei tagliandi" — opened Mon 16 Nov 2026 16:00 (Italy time). Page: https://ticketwhistle.com/en/sales/lazio-serie-enilive-roma-ulteriori-specifiche-sulla-seconda-9418f06d.html · Official source: https://www.sslazio.it/it/news/biglietteria/serie-a-enilive-or-lazio-roma-ulteriori-specifiche-sulla-seconda-fase-di-vendita-dei-tagliandi
-- Lazio · Members' sale: "Serie A Enilive – Lazio-Roma, ulteriori specifiche sulla seconda fase di vendita dei tagliandi" — opened Wed 11 Nov 2026 23:59 (Italy time). Page: https://ticketwhistle.com/en/sales/lazio-serie-enilive-roma-ulteriori-specifiche-sulla-seconda-60a396a8.html · Official source: https://www.sslazio.it/it/news/biglietteria/serie-a-enilive-or-lazio-roma-ulteriori-specifiche-sulla-seconda-fase-di-vendita-dei-tagliandi
 
 Q: When do Lazio tickets go on sale?
 A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
@@ -4483,42 +4483,6 @@ A: Only on the club's official sales website: esporteclubebahia.com.br. TicketWh
 Q: How do I find out in time?
 A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
 
-## Botafogo tickets (Brasileirão)
-- Page: https://ticketwhistle.com/en/tickets/botafogo.html (Spanish: https://ticketwhistle.com/es/entradas/botafogo.html; Arabic: https://ticketwhistle.com/ar/tickets/botafogo.html)
-- City: Rio de Janeiro · Stadium: Nilton Santos · Official sales: https://www.botafogo.com.br
-- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
-- We haven't read enough dated Botafogo sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
-- Log in on botafogo.com.br a few minutes before the sale opens, with your account ready.
-- Data: https://ticketwhistle.com/api/v1/clubs/botafogo.json
-
-Sale windows (newest first):
-- None recorded yet.
-
-Q: When do Botafogo tickets go on sale?
-A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
-Q: Where can I buy Botafogo tickets?
-A: Only on the club's official sales website: botafogo.com.br. TicketWhistle does not sell tickets.
-Q: How do I find out in time?
-A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
-
-## Chapecoense tickets (Brasileirão)
-- Page: https://ticketwhistle.com/en/tickets/chapecoense.html (Spanish: https://ticketwhistle.com/es/entradas/chapecoense.html; Arabic: https://ticketwhistle.com/ar/tickets/chapecoense.html)
-- City: Chapecó · Stadium: Arena Condá · Official sales: https://chapecoense.com
-- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
-- We haven't read enough dated Chapecoense sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
-- Log in on chapecoense.com a few minutes before the sale opens, with your account ready.
-- Data: https://ticketwhistle.com/api/v1/clubs/chapecoense.json
-
-Sale windows (newest first):
-- None recorded yet.
-
-Q: When do Chapecoense tickets go on sale?
-A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
-Q: Where can I buy Chapecoense tickets?
-A: Only on the club's official sales website: chapecoense.com. TicketWhistle does not sell tickets.
-Q: How do I find out in time?
-A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
-
 ## Corinthians tickets (Brasileirão)
 - Page: https://ticketwhistle.com/en/tickets/corinthians.html (Spanish: https://ticketwhistle.com/es/entradas/corinthians.html; Arabic: https://ticketwhistle.com/ar/tickets/corinthians.html)
 - City: São Paulo · Stadium: Neo Química Arena · Official sales: https://www.corinthians.com.br
@@ -4637,6 +4601,25 @@ A: Only on the club's official sales website: fluminense.com.br. TicketWhistle d
 Q: How do I find out in time?
 A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
 
+## Fortaleza tickets (Brasileirão)
+- Page: https://ticketwhistle.com/en/tickets/fortaleza.html (Spanish: https://ticketwhistle.com/es/entradas/fortaleza.html; Arabic: https://ticketwhistle.com/ar/tickets/fortaleza.html)
+- City: Fortaleza · Stadium: Arena Castelão · Official sales: https://fortaleza1918.com.br
+- How TicketWhistle reads it: We read the ticket news the club publishes on its official website and cross-check its headlines.
+- Since October 2026, we have read 2 dated sales on the official website: On sale: 2.
+- Log in on fortaleza1918.com.br a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/fortaleza.json
+
+Sale windows (newest first):
+- Fortaleza · On sale: "Fortaleza x Criciúma: check-in e venda de ingressos para jogo da volta pelos playoffs da Série B - Fortaleza Esporte Clube" — opened Fri 20 Nov 2026 09:00 (Brasília time). Page: https://ticketwhistle.com/en/sales/fortaleza-x-criciuma-check-in-e-venda-ingressos-23d3719f.html · Official source: https://fortaleza1918.com.br/fortaleza-x-criciuma-check-in-e-venda-de-ingressos-para-jogo-da-volta-pelos-playoffs-da-serie-b/
+- Fortaleza · On sale: "Fortaleza x Atlético-GO: check-in disponível e ingressos a partir de 20 reais - Fortaleza Esporte Clube" — opened Mon 26 Oct 2026 09:00 (Brasília time). Page: https://ticketwhistle.com/en/sales/fortaleza-x-atletico-go-check-in-disponivel-e-75cb0a2a.html · Official source: https://fortaleza1918.com.br/fortaleza-x-atletico-go-check-in-disponivel-e-ingressos-a-partir-de-20-reais/
+
+Q: When do Fortaleza tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Fortaleza tickets?
+A: Only on the club's official sales website: fortaleza1918.com.br. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
 ## Grêmio tickets (Brasileirão)
 - Page: https://ticketwhistle.com/en/tickets/gremio.html (Spanish: https://ticketwhistle.com/es/entradas/gremio.html; Arabic: https://ticketwhistle.com/ar/tickets/gremio.html)
 - City: Porto Alegre · Stadium: Arena do Grêmio · Official sales: https://gremio.net
@@ -4657,23 +4640,22 @@ A: Only on the club's official sales website: gremio.net. TicketWhistle does not
 Q: How do I find out in time?
 A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
 
-## Internacional tickets (Brasileirão)
-- Page: https://ticketwhistle.com/en/tickets/internacional.html (Spanish: https://ticketwhistle.com/es/entradas/internacional.html; Arabic: https://ticketwhistle.com/ar/tickets/internacional.html)
-- City: Porto Alegre · Stadium: Beira-Rio · Official sales: https://internacional.com.br
+## Juventude tickets (Brasileirão)
+- Page: https://ticketwhistle.com/en/tickets/juventude.html (Spanish: https://ticketwhistle.com/es/entradas/juventude.html; Arabic: https://ticketwhistle.com/ar/tickets/juventude.html)
+- City: Caxias do Sul · Stadium: Alfredo Jaconi · Official sales: https://www.juventude.com.br
 - How TicketWhistle reads it: We read the ticket news the club publishes on its official website and cross-check its headlines.
-- Since October 2026, we have read 3 dated sales on the official website: Members' sale: 2 · General sale: 1.
-- Log in on internacional.com.br a few minutes before the sale opens, with your account ready.
-- Data: https://ticketwhistle.com/api/v1/clubs/internacional.json
+- Since October 2026, we have read 2 dated sales on the official website: On sale: 2.
+- Log in on juventude.com.br a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/juventude.json
 
 Sale windows (newest first):
-- Internacional · General sale: "Clube mantém promoções especiais para o duelo contra o Coritiba" — opened Fri 30 Oct 2026 (Brasília time). Page: https://ticketwhistle.com/en/sales/internacional-clube-mantem-promocoes-especiais-o-duelo-contra-b8f0e792.html · Official source: https://internacional.com.br/noticias/servico-de-jogo/clube-mantem-promocoes-especiais-para-o-duelo-contra-o-coritiba
-- Internacional · Members' sale: "Clube mantém promoções especiais para o duelo contra o Coritiba" — opened Thu 29 Oct 2026 10:00 (Brasília time). Page: https://ticketwhistle.com/en/sales/internacional-clube-mantem-promocoes-especiais-o-duelo-contra-96c67a4c.html · Official source: https://internacional.com.br/noticias/servico-de-jogo/clube-mantem-promocoes-especiais-para-o-duelo-contra-o-coritiba
-- Internacional · Members' sale: "Clube mantém promoções especiais para o duelo contra o Coritiba" — opened Tue 27 Oct 2026 10:00 (Brasília time). Page: https://ticketwhistle.com/en/sales/internacional-clube-mantem-promocoes-especiais-o-duelo-contra-196a4be0.html · Official source: https://internacional.com.br/noticias/servico-de-jogo/clube-mantem-promocoes-especiais-para-o-duelo-contra-o-coritiba
+- Juventude · On sale: "Serviço de Jogo: Juventude x Botafogo (SP) - Juventude" — opened Wed 04 Nov 2026 14:00 (Brasília time). Page: https://ticketwhistle.com/en/sales/juventude-servico-jogo-x-botafogo-sp-2a7c9558.html · Official source: https://www.juventude.com.br/blog/servico-de-jogo-juventude-x-botafogo-sp-1
+- Juventude · On sale: "Serviço de jogo: Juventude x Náutico - Juventude" — opened Mon 19 Oct 2026 09:00 (Brasília time). Page: https://ticketwhistle.com/en/sales/juventude-servico-jogo-x-nautico-817aa6f7.html · Official source: https://www.juventude.com.br/blog/servico-de-jogo-juventude-x-nautico
 
-Q: When do Internacional tickets go on sale?
+Q: When do Juventude tickets go on sale?
 A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
-Q: Where can I buy Internacional tickets?
-A: Only on the club's official sales website: internacional.com.br. TicketWhistle does not sell tickets.
+Q: Where can I buy Juventude tickets?
+A: Only on the club's official sales website: juventude.com.br. TicketWhistle does not sell tickets.
 Q: How do I find out in time?
 A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
 
@@ -4692,6 +4674,24 @@ Q: When do Mirassol tickets go on sale?
 A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
 Q: Where can I buy Mirassol tickets?
 A: Only on the club's official sales website: mirassolfc.com.br. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Novorizontino tickets (Brasileirão)
+- Page: https://ticketwhistle.com/en/tickets/novorizontino.html (Spanish: https://ticketwhistle.com/es/entradas/novorizontino.html; Arabic: https://ticketwhistle.com/ar/tickets/novorizontino.html)
+- City: Novo Horizonte · Stadium: Jorge Ismael de Biasi · Official sales: https://www.gremionovorizontino.com.br
+- How TicketWhistle reads it: We read the ticket news the club publishes on its official website and cross-check its headlines.
+- We haven't read enough dated Novorizontino sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on gremionovorizontino.com.br a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/novorizontino.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Novorizontino tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Novorizontino tickets?
+A: Only on the club's official sales website: gremionovorizontino.com.br. TicketWhistle does not sell tickets.
 Q: How do I find out in time?
 A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
 
@@ -4731,25 +4731,6 @@ Q: When do Red Bull Bragantino tickets go on sale?
 A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
 Q: Where can I buy Red Bull Bragantino tickets?
 A: Only on the club's official sales website: redbullbragantino.com. TicketWhistle does not sell tickets.
-Q: How do I find out in time?
-A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
-
-## Remo tickets (Brasileirão)
-- Page: https://ticketwhistle.com/en/tickets/remo.html (Spanish: https://ticketwhistle.com/es/entradas/remo.html; Arabic: https://ticketwhistle.com/ar/tickets/remo.html)
-- City: Belém · Stadium: Mangueirão · Official sales: https://clubedoremo.com.br
-- How TicketWhistle reads it: We read the ticket news the club publishes on its official website and cross-check its headlines.
-- We haven't read enough dated Remo sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
-- Log in on clubedoremo.com.br a few minutes before the sale opens, with your account ready.
-- Data: https://ticketwhistle.com/api/v1/clubs/remo.json
-
-Sale windows (newest first):
-- Remo · On sale: "Remo inicia venda de ingressos para partida diante do Corinthians" — announced Fri 27 Nov 2026 (Brasília time). Page: https://ticketwhistle.com/en/sales/remo-inicia-venda-ingressos-partida-diante-do-corinthians-64db1df8.html · Official source: https://clubedoremo.com.br
-- Remo · On sale: "Remo inicia venda de ingressos para partida diante da Chapecoense" — announced Thu 12 Nov 2026 (Brasília time). Page: https://ticketwhistle.com/en/sales/remo-inicia-venda-ingressos-partida-diante-da-chapecoense-09c9b569.html · Official source: https://clubedoremo.com.br
-
-Q: When do Remo tickets go on sale?
-A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
-Q: Where can I buy Remo tickets?
-A: Only on the club's official sales website: clubedoremo.com.br. TicketWhistle does not sell tickets.
 Q: How do I find out in time?
 A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
 
@@ -4819,21 +4800,403 @@ A: Only on the club's official sales website: vasco.com.br. TicketWhistle does n
 Q: How do I find out in time?
 A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
 
+## Vila Nova tickets (Brasileirão)
+- Page: https://ticketwhistle.com/en/tickets/vila-nova.html (Spanish: https://ticketwhistle.com/es/entradas/vila-nova.html; Arabic: https://ticketwhistle.com/ar/tickets/vila-nova.html)
+- City: Goiânia · Stadium: Onésio Brasileiro Alvarenga · Official sales: https://www.vilanovafc.com.br
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Vila Nova sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on vilanovafc.com.br a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/vila-nova.json
+
+Sale windows (newest first):
+- Vila Nova · On sale: "Venda de ingressos - vila nova x Atlético-go - série b 2026 (playoffs)" — announced Wed 18 Nov 2026 (Brasília time). Page: https://ticketwhistle.com/en/sales/vila-nova-venda-ingressos-x-atletico-go-serie-b-0a350a2e.html · Official source: https://www.vilanovafc.com.br
+
+Q: When do Vila Nova tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Vila Nova tickets?
+A: Only on the club's official sales website: vilanovafc.com.br. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
 ## Vitória tickets (Brasileirão)
 - Page: https://ticketwhistle.com/en/tickets/vitoria.html (Spanish: https://ticketwhistle.com/es/entradas/vitoria.html; Arabic: https://ticketwhistle.com/ar/tickets/vitoria.html)
 - City: Salvador · Stadium: Barradão · Official sales: https://ecvitoria.com.br
 - How TicketWhistle reads it: We read the ticket news the club publishes on its official website and cross-check its headlines.
-- We haven't read enough dated Vitória sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Since October 2026, we have read 1 dated sales on the official website: On sale: 1.
 - Log in on ecvitoria.com.br a few minutes before the sale opens, with your account ready.
 - Data: https://ticketwhistle.com/api/v1/clubs/vitoria.json
 
 Sale windows (newest first):
-- None recorded yet.
+- Vitória · On sale: "Coritiba abre venda de ingresso para torcida rubro-negra no couto pereira" — opened Sat 31 Oct 2026 10:00 (Brasília time). Page: https://ticketwhistle.com/en/sales/vitoria-coritiba-abre-venda-ingresso-torcida-rubro-negra-a551379d.html · Official source: https://ecvitoria.com.br/coritiba-abre-venda-de-ingresso-para-o-torcedor-rubro-negro/
 
 Q: When do Vitória tickets go on sale?
 A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
 Q: Where can I buy Vitória tickets?
 A: Only on the club's official sales website: ecvitoria.com.br. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Athletic-MG tickets (Brasileirão Série B)
+- Page: https://ticketwhistle.com/en/tickets/athletic-mg.html (Spanish: https://ticketwhistle.com/es/entradas/athletic-mg.html; Arabic: https://ticketwhistle.com/ar/tickets/athletic-mg.html)
+- City: São João del-Rei · Stadium: Joaquim Portugal · Official sales: https://athleticclub.com.br
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Athletic-MG sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on athleticclub.com.br a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/athletic-mg.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Athletic-MG tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Athletic-MG tickets?
+A: Only on the club's official sales website: athleticclub.com.br. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Atlético Goianiense tickets (Brasileirão Série B)
+- Page: https://ticketwhistle.com/en/tickets/atletico-go.html (Spanish: https://ticketwhistle.com/es/entradas/atletico-go.html; Arabic: https://ticketwhistle.com/ar/tickets/atletico-go.html)
+- City: Goiânia · Stadium: Antônio Accioly · Official sales: https://www.atleticogoianiense.com.br
+- How TicketWhistle reads it: We read the ticket news the club publishes on its official website and cross-check its headlines.
+- Since October 2026, we have read 2 dated sales on the official website: Members' sale: 2.
+- Log in on atleticogoianiense.com.br a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/atletico-go.json
+
+Sale windows (newest first):
+- Atlético Goianiense · Members' sale: "Ingressos playoff brasileiro série b - Atlético x vila nova" — opened Mon 16 Nov 2026 18:00 (Brasília time). Page: https://ticketwhistle.com/en/sales/atletico-go-ingressos-playoff-brasileiro-serie-b-x-vila-7e88f295.html · Official source: https://atleticogoianiense.com.br/noticias/ingressos-playoff-brasileiro-serie-b-atletico-x-vila-nova.html
+- Atlético Goianiense · Members' sale: "INGRESSOS BRASILEIRO SÉRIE B - Atlético x Novorizontino" — opened Mon 19 Oct 2026 18:00 (Brasília time). Page: https://ticketwhistle.com/en/sales/atletico-go-ingressos-brasileiro-serie-b-x-novorizontino-4a8b7838.html · Official source: https://atleticogoianiense.com.br/noticias/ingressos-brasileiro-serie-b-atletico-x-novorizontino.html
+
+Q: When do Atlético Goianiense tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Atlético Goianiense tickets?
+A: Only on the club's official sales website: atleticogoianiense.com.br. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Botafogo tickets (Brasileirão Série B)
+- Page: https://ticketwhistle.com/en/tickets/botafogo.html (Spanish: https://ticketwhistle.com/es/entradas/botafogo.html; Arabic: https://ticketwhistle.com/ar/tickets/botafogo.html)
+- City: Rio de Janeiro · Stadium: Nilton Santos · Official sales: https://www.botafogo.com.br
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Botafogo sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on botafogo.com.br a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/botafogo.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Botafogo tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Botafogo tickets?
+A: Only on the club's official sales website: botafogo.com.br. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Botafogo-SP tickets (Brasileirão Série B)
+- Page: https://ticketwhistle.com/en/tickets/botafogo-sp.html (Spanish: https://ticketwhistle.com/es/entradas/botafogo-sp.html; Arabic: https://ticketwhistle.com/ar/tickets/botafogo-sp.html)
+- City: Ribeirão Preto · Stadium: Santa Cruz · Official sales: https://botafogofutebolsa.com.br
+- How TicketWhistle reads it: We read the ticket news the club publishes on its official website and cross-check its headlines.
+- We haven't read enough dated Botafogo-SP sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on botafogofutebolsa.com.br a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/botafogo-sp.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Botafogo-SP tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Botafogo-SP tickets?
+A: Only on the club's official sales website: botafogofutebolsa.com.br. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## CRB tickets (Brasileirão Série B)
+- Page: https://ticketwhistle.com/en/tickets/crb.html (Spanish: https://ticketwhistle.com/es/entradas/crb.html; Arabic: https://ticketwhistle.com/ar/tickets/crb.html)
+- City: Maceió · Stadium: Rei Pelé · Official sales: https://crboficial.com.br
+- How TicketWhistle reads it: We read the ticket news the club publishes on its official website and cross-check its headlines.
+- Since November 2026, we have read 1 dated sales on the official website: Members' sale: 1.
+- Log in on crboficial.com.br a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/crb.json
+
+Sale windows (newest first):
+- CRB · Members' sale: "CRB convoca torcedores, imprensa e conselheiros para definir valores dos ingressos para o duelo contra o Ceará" — opened Mon 09 Nov 2026 (Brasília time). Page: https://ticketwhistle.com/en/sales/crb-convoca-torcedores-imprensa-e-conselheiros-definir-valores-51c1a4d0.html · Official source: https://crboficial.com.br/futebol/crb-convoca-torcedores-imprensa-e-conselheiros-para-definir-valores-dos-ingressos-para-o-duelo-contra-o-ceara
+
+Q: When do CRB tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy CRB tickets?
+A: Only on the club's official sales website: crboficial.com.br. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Ceará tickets (Brasileirão Série B)
+- Page: https://ticketwhistle.com/en/tickets/ceara.html (Spanish: https://ticketwhistle.com/es/entradas/ceara.html; Arabic: https://ticketwhistle.com/ar/tickets/ceara.html)
+- City: Fortaleza · Stadium: Arena Castelão · Official sales: https://www.cearasc.com
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Ceará sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on cearasc.com a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/ceara.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Ceará tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Ceará tickets?
+A: Only on the club's official sales website: cearasc.com. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Chapecoense tickets (Brasileirão Série B)
+- Page: https://ticketwhistle.com/en/tickets/chapecoense.html (Spanish: https://ticketwhistle.com/es/entradas/chapecoense.html; Arabic: https://ticketwhistle.com/ar/tickets/chapecoense.html)
+- City: Chapecó · Stadium: Arena Condá · Official sales: https://chapecoense.com
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Chapecoense sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on chapecoense.com a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/chapecoense.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Chapecoense tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Chapecoense tickets?
+A: Only on the club's official sales website: chapecoense.com. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Criciúma tickets (Brasileirão Série B)
+- Page: https://ticketwhistle.com/en/tickets/criciuma.html (Spanish: https://ticketwhistle.com/es/entradas/criciuma.html; Arabic: https://ticketwhistle.com/ar/tickets/criciuma.html)
+- City: Criciúma · Stadium: Heriberto Hülse · Official sales: https://www.criciuma.com.br
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Criciúma sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on criciuma.com.br a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/criciuma.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Criciúma tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Criciúma tickets?
+A: Only on the club's official sales website: criciuma.com.br. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Cuiabá tickets (Brasileirão Série B)
+- Page: https://ticketwhistle.com/en/tickets/cuiaba.html (Spanish: https://ticketwhistle.com/es/entradas/cuiaba.html; Arabic: https://ticketwhistle.com/ar/tickets/cuiaba.html)
+- City: Cuiabá · Stadium: Arena Pantanal · Official sales: https://cuiabaesporteclube.com.br
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Cuiabá sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on cuiabaesporteclube.com.br a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/cuiaba.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Cuiabá tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Cuiabá tickets?
+A: Only on the club's official sales website: cuiabaesporteclube.com.br. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Ferroviária tickets (Brasileirão Série B)
+- Page: https://ticketwhistle.com/en/tickets/ferroviaria.html (Spanish: https://ticketwhistle.com/es/entradas/ferroviaria.html; Arabic: https://ticketwhistle.com/ar/tickets/ferroviaria.html)
+- City: Araraquara · Stadium: Fonte Luminosa · Official sales: https://www.ferroviariasa.com.br
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Ferroviária sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on ferroviariasa.com.br a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/ferroviaria.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Ferroviária tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Ferroviária tickets?
+A: Only on the club's official sales website: ferroviariasa.com.br. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Goiás tickets (Brasileirão Série B)
+- Page: https://ticketwhistle.com/en/tickets/goias.html (Spanish: https://ticketwhistle.com/es/entradas/goias.html; Arabic: https://ticketwhistle.com/ar/tickets/goias.html)
+- City: Goiânia · Stadium: Serrinha · Official sales: https://www.goiasec.com.br
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Goiás sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on goiasec.com.br a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/goias.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Goiás tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Goiás tickets?
+A: Only on the club's official sales website: goiasec.com.br. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Inter de Limeira tickets (Brasileirão Série B)
+- Page: https://ticketwhistle.com/en/tickets/inter-limeira.html (Spanish: https://ticketwhistle.com/es/entradas/inter-limeira.html; Arabic: https://ticketwhistle.com/ar/tickets/inter-limeira.html)
+- City: Limeira · Stadium: Limeirão · Official sales: https://interdelimeira.com
+- How TicketWhistle reads it: We read the ticket news the club publishes on its official website and cross-check its headlines.
+- We haven't read enough dated Inter de Limeira sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on interdelimeira.com a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/inter-limeira.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Inter de Limeira tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Inter de Limeira tickets?
+A: Only on the club's official sales website: interdelimeira.com. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Internacional tickets (Brasileirão Série B)
+- Page: https://ticketwhistle.com/en/tickets/internacional.html (Spanish: https://ticketwhistle.com/es/entradas/internacional.html; Arabic: https://ticketwhistle.com/ar/tickets/internacional.html)
+- City: Porto Alegre · Stadium: Beira-Rio · Official sales: https://internacional.com.br
+- How TicketWhistle reads it: We read the ticket news the club publishes on its official website and cross-check its headlines.
+- Since October 2026, we have read 3 dated sales on the official website: Members' sale: 2 · General sale: 1.
+- Log in on internacional.com.br a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/internacional.json
+
+Sale windows (newest first):
+- Internacional · General sale: "Clube mantém promoções especiais para o duelo contra o Coritiba" — opened Fri 30 Oct 2026 (Brasília time). Page: https://ticketwhistle.com/en/sales/internacional-clube-mantem-promocoes-especiais-o-duelo-contra-b8f0e792.html · Official source: https://internacional.com.br/noticias/servico-de-jogo/clube-mantem-promocoes-especiais-para-o-duelo-contra-o-coritiba
+- Internacional · Members' sale: "Clube mantém promoções especiais para o duelo contra o Coritiba" — opened Thu 29 Oct 2026 10:00 (Brasília time). Page: https://ticketwhistle.com/en/sales/internacional-clube-mantem-promocoes-especiais-o-duelo-contra-96c67a4c.html · Official source: https://internacional.com.br/noticias/servico-de-jogo/clube-mantem-promocoes-especiais-para-o-duelo-contra-o-coritiba
+- Internacional · Members' sale: "Clube mantém promoções especiais para o duelo contra o Coritiba" — opened Tue 27 Oct 2026 10:00 (Brasília time). Page: https://ticketwhistle.com/en/sales/internacional-clube-mantem-promocoes-especiais-o-duelo-contra-196a4be0.html · Official source: https://internacional.com.br/noticias/servico-de-jogo/clube-mantem-promocoes-especiais-para-o-duelo-contra-o-coritiba
+
+Q: When do Internacional tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Internacional tickets?
+A: Only on the club's official sales website: internacional.com.br. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Maringá tickets (Brasileirão Série B)
+- Page: https://ticketwhistle.com/en/tickets/maringa.html (Spanish: https://ticketwhistle.com/es/entradas/maringa.html; Arabic: https://ticketwhistle.com/ar/tickets/maringa.html)
+- City: Maringá · Stadium: Willie Davids · Official sales: https://maringafc.com.br
+- How TicketWhistle reads it: We read the ticket news the club publishes on its official website and cross-check its headlines.
+- We haven't read enough dated Maringá sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on maringafc.com.br a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/maringa.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Maringá tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Maringá tickets?
+A: Only on the club's official sales website: maringafc.com.br. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Náutico tickets (Brasileirão Série B)
+- Page: https://ticketwhistle.com/en/tickets/nautico.html (Spanish: https://ticketwhistle.com/es/entradas/nautico.html; Arabic: https://ticketwhistle.com/ar/tickets/nautico.html)
+- City: Recife · Stadium: Aflitos · Official sales: https://nauticope.com
+- How TicketWhistle reads it: We read the ticket news the club publishes on its official website and cross-check its headlines.
+- Since November 2026, we have read 1 dated sales on the official website: Members' sale: 1.
+- Log in on nauticope.com a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/nautico.json
+
+Sale windows (newest first):
+- Náutico · Members' sale: "Náutico divulga cronograma de ingressos para jogo contra o CRB - Clube Náutico Capibaribe" — opened Thu 05 Nov 2026 14:00 (Brasília time). Page: https://ticketwhistle.com/en/sales/nautico-divulga-cronograma-ingressos-jogo-contra-o-crb-bd3c29a7.html · Official source: https://nauticope.com/2026/11/05/nautico-divulga-cronograma-de-ingressos-para-jogo-contra-o-crb/
+
+Q: When do Náutico tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Náutico tickets?
+A: Only on the club's official sales website: nauticope.com. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Operário Ferroviário tickets (Brasileirão Série B)
+- Page: https://ticketwhistle.com/en/tickets/operario-pr.html (Spanish: https://ticketwhistle.com/es/entradas/operario-pr.html; Arabic: https://ticketwhistle.com/ar/tickets/operario-pr.html)
+- City: Ponta Grossa · Stadium: Germano Krüger · Official sales: https://operarioferroviario.com.br
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Operário Ferroviário sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on operarioferroviario.com.br a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/operario-pr.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Operário Ferroviário tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Operário Ferroviário tickets?
+A: Only on the club's official sales website: operarioferroviario.com.br. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Remo tickets (Brasileirão Série B)
+- Page: https://ticketwhistle.com/en/tickets/remo.html (Spanish: https://ticketwhistle.com/es/entradas/remo.html; Arabic: https://ticketwhistle.com/ar/tickets/remo.html)
+- City: Belém · Stadium: Mangueirão · Official sales: https://clubedoremo.com.br
+- How TicketWhistle reads it: We read the ticket news the club publishes on its official website and cross-check its headlines.
+- We haven't read enough dated Remo sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on clubedoremo.com.br a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/remo.json
+
+Sale windows (newest first):
+- Remo · On sale: "Remo inicia venda de ingressos para partida diante do Corinthians" — announced Fri 27 Nov 2026 (Brasília time). Page: https://ticketwhistle.com/en/sales/remo-inicia-venda-ingressos-partida-diante-do-corinthians-64db1df8.html · Official source: https://clubedoremo.com.br
+- Remo · On sale: "Remo inicia venda de ingressos para partida diante da Chapecoense" — announced Thu 12 Nov 2026 (Brasília time). Page: https://ticketwhistle.com/en/sales/remo-inicia-venda-ingressos-partida-diante-da-chapecoense-09c9b569.html · Official source: https://clubedoremo.com.br
+
+Q: When do Remo tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Remo tickets?
+A: Only on the club's official sales website: clubedoremo.com.br. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Santa Cruz tickets (Brasileirão Série B)
+- Page: https://ticketwhistle.com/en/tickets/santa-cruz.html (Spanish: https://ticketwhistle.com/es/entradas/santa-cruz.html; Arabic: https://ticketwhistle.com/ar/tickets/santa-cruz.html)
+- City: Recife · Stadium: Arruda · Official sales: https://www.santacruzpe.com.br
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated Santa Cruz sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on santacruzpe.com.br a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/santa-cruz.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Santa Cruz tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Santa Cruz tickets?
+A: Only on the club's official sales website: santacruzpe.com.br. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## Sport Recife tickets (Brasileirão Série B)
+- Page: https://ticketwhistle.com/en/tickets/sport.html (Spanish: https://ticketwhistle.com/es/entradas/sport.html; Arabic: https://ticketwhistle.com/ar/tickets/sport.html)
+- City: Recife · Stadium: Ilha do Retiro · Official sales: https://sportrecife.com.br
+- How TicketWhistle reads it: We read the ticket news the club publishes on its official website and cross-check its headlines.
+- We haven't read enough dated Sport Recife sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on sportrecife.com.br a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/sport.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do Sport Recife tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy Sport Recife tickets?
+A: Only on the club's official sales website: sportrecife.com.br. TicketWhistle does not sell tickets.
+Q: How do I find out in time?
+A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
+
+## São Bernardo tickets (Brasileirão Série B)
+- Page: https://ticketwhistle.com/en/tickets/sao-bernardo.html (Spanish: https://ticketwhistle.com/es/entradas/sao-bernardo.html; Arabic: https://ticketwhistle.com/ar/tickets/sao-bernardo.html)
+- City: São Bernardo do Campo · Stadium: 1º de Maio · Official sales: https://saobernardofc.soudaliga.com.br
+- How TicketWhistle reads it: This club's website blocks automated reads and we don't force it. We follow its official headlines and the visiting clubs' websites. That lets us alert you as soon as a sale is announced; confirm the exact time on its website.
+- We haven't read enough dated São Bernardo sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Log in on saobernardofc.soudaliga.com.br a few minutes before the sale opens, with your account ready.
+- Data: https://ticketwhistle.com/api/v1/clubs/sao-bernardo.json
+
+Sale windows (newest first):
+- None recorded yet.
+
+Q: When do São Bernardo tickets go on sale?
+A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
+Q: Where can I buy São Bernardo tickets?
+A: Only on the club's official sales website: saobernardofc.soudaliga.com.br. TicketWhistle does not sell tickets.
 Q: How do I find out in time?
 A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
 
@@ -6778,16 +7141,16 @@ A: Only on the club's official sales website: sc-heerenveen.nl. TicketWhistle do
 Q: How do I find out in time?
 A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
 
-## Data: when football tickets go on sale (2026/27, from 1031 dated sales on the official websites of 91 clubs)
+## Data: when football tickets go on sale (2026/27, from 1040 dated sales on the official websites of 97 clubs)
 - Guide: https://ticketwhistle.com/en/guides/when-football-tickets-go-on-sale.html (Spanish: https://ticketwhistle.com/es/guias/cuando-salen-a-la-venta-las-entradas-de-futbol.html; Arabic: https://ticketwhistle.com/ar/guides/when-football-tickets-go-on-sale.html)
 - 97% of sales with a time open Monday to Friday; busiest day: Tuesday (23%).
-- Most common opening time: 10:00 club local time (28% of 924 timed sales); top four times: 10:00, 15:00, 12:00, 14:00 (61%).
-- 71% of sales are for members, season-ticket holders or ballot entrants only; 11% are general sales.
-- When a match has a members' sale and a general sale, the general sale comes a median 4.0 days later (71 matches).
+- Most common opening time: 10:00 club local time (28% of 932 timed sales); top four times: 10:00, 15:00, 14:00, 12:00 (61%).
+- 70% of sales are for members, season-ticket holders or ballot entrants only; 11% are general sales.
+- When a match has a members' sale and a general sale, the general sale comes a median 4.0 days later (70 matches).
 - Premier League: 485 sales from 17 clubs, most common time 10:00 on Tuesday, 74% members-only, 5% general sale.
 - Serie A: 143 sales from 16 clubs, most common time 12:00 on Friday, 41% members-only, 22% general sale.
 - Championship: 131 sales from 10 clubs, most common time 09:30 on Monday, 80% members-only, 18% general sale.
-- Brasileirão: 88 sales from 6 clubs, most common time 10:00 on Tuesday, 76% members-only, 16% general sale.
+- Brasileirão: 90 sales from 8 clubs, most common time 10:00 on Tuesday, 72% members-only, 14% general sale.
 - Bundesliga: 50 sales from 6 clubs, most common time 10:00 on Tuesday, 90% members-only, 4% general sale.
 - Argentine Primera División: 41 sales from 7 clubs, most common time 13:00 on Monday, 61% members-only, 12% general sale.
 - LaLiga: 30 sales from 10 clubs, most common time 12:00 on Thursday, 67% members-only, 23% general sale.
@@ -6802,7 +7165,7 @@ A: Sign up free and we'll email you 24 hours before the sale opens. With a subsc
 
 ## Data: do you need a membership to buy football tickets? (2026/27)
 - Guide: https://ticketwhistle.com/en/guides/do-you-need-a-membership-for-football-tickets.html (Spanish: https://ticketwhistle.com/es/guias/hace-falta-ser-socio-para-comprar-entradas.html; Arabic: https://ticketwhistle.com/ar/guides/do-you-need-a-membership-for-football-tickets.html)
-- Short answer: often yes. 71% of 1031 dated sales were only for members, season-ticket holders or ballot entrants; 11% were general sales.
+- Short answer: often yes. 70% of 1040 dated sales were only for members, season-ticket holders or ballot entrants; 11% were general sales.
 - Clubs where every dated sale was members-only (min. 4 sales): Chelsea, Brentford, Telstar, NEC.
 - Clubs with the biggest share of general sales: CA Osasuna, Juventus, Shakhtar Donetsk, Norwich City, Como 1907, Parma, Atlético Mineiro, Lazio.
 - Club by club (members-only % / general %): Chelsea 100/0; Brentford 100/0; Telstar 100/0; NEC 100/0; Aston Villa 97/3; Galatasaray 95/0; SV Elversberg 94/0; Flamengo 92/8; Hull City 92/0; FC Augsburg 92/8; Borussia Dortmund 90/10; Wrexham AFC 90/10; Sheffield United 89/11; AFC Bournemouth 89/11; Newcastle United 88/12; Middlesbrough 88/12; Fulham 86/14; Burnley 83/17; Portsmouth 83/17; Real Madrid 80/20; Estudiantes de La Plata 80/0; Watford 80/20; Sunderland 79/15; Rosario Central 78/17; Millwall 78/22; Union Berlin 78/0; Leeds United 76/4; Nottingham Forest 75/0; RC Celta 75/25; Fluminense 73/18; Preston North End 71/0; Liverpool 70/0; Norwich City 67/33; Blackburn Rovers 67/22; São Paulo 64/16; Arsenal 63/0; Shakhtar Donetsk 62/38; Inter 60/23; Crystal Palace 59/14; Atlético Mineiro 57/29; Napoli 55/18; Juventus 54/42; Independiente 50/25; Tottenham Hotspur 50/0; Sassuolo 50/25; Manchester City 46/0; Torino 44/11; Lazio 42/25; AS Roma 33/17; Como 1907 33/33; Parma 33/33; CA Osasuna 29/43; Independiente Rivadavia 25/25; Frosinone 0/0; Lecce 0/0

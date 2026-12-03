@@ -1,0 +1,44 @@
+{
+ "publisher": "TicketWhistle",
+ "site": "https://ticketwhistle.com",
+ "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
+ "generated_at": "2026-12-03T12:10:41.381767+00:00",
+ "last_scan": "2026-12-03T11:50:29.885548+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "club": {
+  "id": "santa-cruz",
+  "name": "Santa Cruz",
+  "name_ar": "سانتا كروز",
+  "league": "Brasileirão Série B",
+  "country": "BRA",
+  "timezone": "America/Sao_Paulo",
+  "city": "Recife",
+  "stadium": "Arruda",
+  "european_competition": null,
+  "colors": [
+   "#E30613",
+   "#000000",
+   "#FFFFFF"
+  ],
+  "flag_css": "linear-gradient(90deg,#E30613 0.0% 33.3%,#000000 33.3% 66.7%,#E30613 66.7% 100.0%)",
+  "official_site": "https://www.santacruzpe.com.br",
+  "official_tickets": "https://www.santacruzpe.com.br",
+  "route": "headline",
+  "pages": {
+   "es": "https://ticketwhistle.com/es/entradas/santa-cruz.html",
+   "en": "https://ticketwhistle.com/en/tickets/santa-cruz.html",
+   "ar": "https://ticketwhistle.com/ar/tickets/santa-cruz.html",
+   "it": "https://ticketwhistle.com/it/biglietti/santa-cruz.html",
+   "fr": "https://ticketwhistle.com/fr/billets/santa-cruz.html",
+   "de": "https://ticketwhistle.com/de/tickets/santa-cruz.html",
+   "pt": "https://ticketwhistle.com/pt/ingressos/santa-cruz.html",
+   "tr": "https://ticketwhistle.com/tr/bilet/santa-cruz.html"
+  },
+  "official_alternatives": [],
+  "sale_patterns": {
+   "sales": 0
+  },
+  "popularity_rank": 108
+ },
+ "windows": []
+}

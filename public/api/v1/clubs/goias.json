@@ -1,0 +1,44 @@
+{
+ "publisher": "TicketWhistle",
+ "site": "https://ticketwhistle.com",
+ "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
+ "generated_at": "2026-12-03T12:10:41.381767+00:00",
+ "last_scan": "2026-12-03T11:50:29.885548+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "club": {
+  "id": "goias",
+  "name": "Goiás",
+  "name_ar": "غوياس",
+  "league": "Brasileirão Série B",
+  "country": "BRA",
+  "timezone": "America/Sao_Paulo",
+  "city": "Goiânia",
+  "stadium": "Serrinha",
+  "european_competition": null,
+  "colors": [
+   "#006633",
+   "#FFFFFF",
+   "#006633"
+  ],
+  "flag_css": "linear-gradient(90deg,#006633 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#006633 66.7% 100.0%)",
+  "official_site": "https://www.goiasec.com.br",
+  "official_tickets": "https://www.goiasec.com.br",
+  "route": "headline",
+  "pages": {
+   "es": "https://ticketwhistle.com/es/entradas/goias.html",
+   "en": "https://ticketwhistle.com/en/tickets/goias.html",
+   "ar": "https://ticketwhistle.com/ar/tickets/goias.html",
+   "it": "https://ticketwhistle.com/it/biglietti/goias.html",
+   "fr": "https://ticketwhistle.com/fr/billets/goias.html",
+   "de": "https://ticketwhistle.com/de/tickets/goias.html",
+   "pt": "https://ticketwhistle.com/pt/ingressos/goias.html",
+   "tr": "https://ticketwhistle.com/tr/bilet/goias.html"
+  },
+  "official_alternatives": [],
+  "sale_patterns": {
+   "sales": 0
+  },
+  "popularity_rank": 72
+ },
+ "windows": []
+}

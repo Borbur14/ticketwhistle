@@ -1,0 +1,119 @@
+{
+ "publisher": "TicketWhistle",
+ "site": "https://ticketwhistle.com",
+ "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
+ "generated_at": "2026-12-03T12:10:41.381767+00:00",
+ "last_scan": "2026-12-03T11:50:29.885548+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "club": {
+  "id": "atletico-go",
+  "name": "Atlético Goianiense",
+  "name_ar": "أتلتيكو غويانيينسي",
+  "league": "Brasileirão Série B",
+  "country": "BRA",
+  "timezone": "America/Sao_Paulo",
+  "city": "Goiânia",
+  "stadium": "Antônio Accioly",
+  "european_competition": null,
+  "colors": [
+   "#E30613",
+   "#000000",
+   "#E30613"
+  ],
+  "flag_css": "linear-gradient(90deg,#E30613 0.0% 33.3%,#000000 33.3% 66.7%,#E30613 66.7% 100.0%)",
+  "official_site": "https://www.atleticogoianiense.com.br",
+  "official_tickets": "https://www.atleticogoianiense.com.br",
+  "route": "direct",
+  "pages": {
+   "es": "https://ticketwhistle.com/es/entradas/atletico-go.html",
+   "en": "https://ticketwhistle.com/en/tickets/atletico-go.html",
+   "ar": "https://ticketwhistle.com/ar/tickets/atletico-go.html",
+   "it": "https://ticketwhistle.com/it/biglietti/atletico-go.html",
+   "fr": "https://ticketwhistle.com/fr/billets/atletico-go.html",
+   "de": "https://ticketwhistle.com/de/tickets/atletico-go.html",
+   "pt": "https://ticketwhistle.com/pt/ingressos/atletico-go.html",
+   "tr": "https://ticketwhistle.com/tr/bilet/atletico-go.html"
+  },
+  "official_alternatives": [],
+  "sale_patterns": {
+   "sales": 2,
+   "since": "2026-10",
+   "phases": {
+    "member_sale": 2
+   }
+  },
+  "popularity_rank": 157
+ },
+ "windows": [
+  {
+   "id": "7e88f2955bc0c9d3",
+   "club_id": "atletico-go",
+   "club": "Atlético Goianiense",
+   "title": "Ingressos playoff brasileiro série b - Atlético x vila nova",
+   "phase": "member_sale",
+   "phase_label_en": "Members' sale",
+   "opens_at": "2026-11-16T18:00:00-03:00",
+   "announced_at": null,
+   "has_time": true,
+   "timezone": "America/Sao_Paulo",
+   "league": "Brasileirão Série B",
+   "competition": null,
+   "status": "past",
+   "source_url": "https://atleticogoianiense.com.br/noticias/ingressos-playoff-brasileiro-serie-b-atletico-x-vila-nova.html",
+   "source_kind": "article",
+   "two_sources": false,
+   "match_at": null,
+   "match_verified": false,
+   "first_seen": "2026-12-03T11:50:29.885548+00:00",
+   "last_checked": "2026-12-03T11:50:29.885548+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/atletico-go.html",
+   "official_tickets": "https://www.atleticogoianiense.com.br",
+   "slug": "atletico-go-ingressos-playoff-brasileiro-serie-b-x-vila-7e88f295",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/atletico-go-ingressos-playoff-brasileiro-serie-b-x-vila-7e88f295.html",
+    "en": "https://ticketwhistle.com/en/sales/atletico-go-ingressos-playoff-brasileiro-serie-b-x-vila-7e88f295.html",
+    "ar": "https://ticketwhistle.com/ar/sales/atletico-go-ingressos-playoff-brasileiro-serie-b-x-vila-7e88f295.html",
+    "it": "https://ticketwhistle.com/it/vendite/atletico-go-ingressos-playoff-brasileiro-serie-b-x-vila-7e88f295.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/atletico-go-ingressos-playoff-brasileiro-serie-b-x-vila-7e88f295.html",
+    "de": "https://ticketwhistle.com/de/verkauf/atletico-go-ingressos-playoff-brasileiro-serie-b-x-vila-7e88f295.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/atletico-go-ingressos-playoff-brasileiro-serie-b-x-vila-7e88f295.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/atletico-go-ingressos-playoff-brasileiro-serie-b-x-vila-7e88f295.html"
+   }
+  },
+  {
+   "id": "4a8b7838f094e7f1",
+   "club_id": "atletico-go",
+   "club": "Atlético Goianiense",
+   "title": "INGRESSOS BRASILEIRO SÉRIE B - Atlético x Novorizontino",
+   "phase": "member_sale",
+   "phase_label_en": "Members' sale",
+   "opens_at": "2026-10-19T18:00:00-03:00",
+   "announced_at": null,
+   "has_time": true,
+   "timezone": "America/Sao_Paulo",
+   "league": "Brasileirão Série B",
+   "competition": null,
+   "status": "past",
+   "source_url": "https://atleticogoianiense.com.br/noticias/ingressos-brasileiro-serie-b-atletico-x-novorizontino.html",
+   "source_kind": "article",
+   "two_sources": false,
+   "match_at": null,
+   "match_verified": false,
+   "first_seen": "2026-12-03T11:50:29.885548+00:00",
+   "last_checked": "2026-12-03T11:50:29.885548+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/atletico-go.html",
+   "official_tickets": "https://www.atleticogoianiense.com.br",
+   "slug": "atletico-go-ingressos-brasileiro-serie-b-x-novorizontino-4a8b7838",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/atletico-go-ingressos-brasileiro-serie-b-x-novorizontino-4a8b7838.html",
+    "en": "https://ticketwhistle.com/en/sales/atletico-go-ingressos-brasileiro-serie-b-x-novorizontino-4a8b7838.html",
+    "ar": "https://ticketwhistle.com/ar/sales/atletico-go-ingressos-brasileiro-serie-b-x-novorizontino-4a8b7838.html",
+    "it": "https://ticketwhistle.com/it/vendite/atletico-go-ingressos-brasileiro-serie-b-x-novorizontino-4a8b7838.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/atletico-go-ingressos-brasileiro-serie-b-x-novorizontino-4a8b7838.html",
+    "de": "https://ticketwhistle.com/de/verkauf/atletico-go-ingressos-brasileiro-serie-b-x-novorizontino-4a8b7838.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/atletico-go-ingressos-brasileiro-serie-b-x-novorizontino-4a8b7838.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/atletico-go-ingressos-brasileiro-serie-b-x-novorizontino-4a8b7838.html"
+   }
+  }
+ ]
+}
