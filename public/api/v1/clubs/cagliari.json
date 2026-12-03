@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-12-03T19:02:54.406085+00:00",
- "last_scan": "2026-12-03T18:42:00.027096+00:00",
+ "generated_at": "2026-12-03T19:25:13.163211+00:00",
+ "last_scan": "2026-12-03T19:04:08.975053+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "club": {
   "id": "cagliari",
@@ -36,11 +36,50 @@
   },
   "official_alternatives": [],
   "sale_patterns": {
-   "sales": 0
+   "sales": 1,
+   "since": "2026-12",
+   "phases": {
+    "member_sale": 1
+   }
   },
   "popularity_rank": 185
  },
  "windows": [
+  {
+   "id": "2f45207b846aab46",
+   "club_id": "cagliari",
+   "club": "Cagliari",
+   "title": "Cagliari: venta para socios",
+   "phase": "member_sale",
+   "phase_label_en": "Members' sale",
+   "opens_at": "2026-12-03T00:00:00+01:00",
+   "announced_at": null,
+   "has_time": false,
+   "timezone": "Europe/Rome",
+   "league": "Serie A",
+   "competition": null,
+   "status": "past",
+   "source_url": "https://cagliaricalcio.com/",
+   "source_kind": "article",
+   "two_sources": false,
+   "match_at": null,
+   "match_verified": false,
+   "first_seen": "2026-12-03T19:04:08.975053+00:00",
+   "last_checked": "2026-12-03T19:04:08.975053+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/cagliari.html",
+   "official_tickets": "https://www.cagliaricalcio.com",
+   "slug": "cagliari-venta-socios-2f45207b",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/cagliari-venta-socios-2f45207b.html",
+    "en": "https://ticketwhistle.com/en/sales/cagliari-venta-socios-2f45207b.html",
+    "ar": "https://ticketwhistle.com/ar/sales/cagliari-venta-socios-2f45207b.html",
+    "it": "https://ticketwhistle.com/it/vendite/cagliari-venta-socios-2f45207b.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/cagliari-venta-socios-2f45207b.html",
+    "de": "https://ticketwhistle.com/de/verkauf/cagliari-venta-socios-2f45207b.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/cagliari-venta-socios-2f45207b.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/cagliari-venta-socios-2f45207b.html"
+   }
+  },
   {
    "id": "97d03eed376c9d11",
    "club_id": "cagliari",
@@ -61,7 +100,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-02T18:16:59.092095+00:00",
-   "last_checked": "2026-12-03T18:42:00.027096+00:00",
+   "last_checked": "2026-12-03T19:04:08.975053+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/cagliari.html",
    "official_tickets": "https://www.cagliaricalcio.com",
    "slug": "cagliari-venezia-i-biglietti-due-fasi-di-vendita-97d03eed",
@@ -96,7 +135,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-27T09:38:58.890979+00:00",
-   "last_checked": "2026-12-03T18:42:00.027096+00:00",
+   "last_checked": "2026-12-03T19:04:08.975053+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/cagliari.html",
    "official_tickets": "https://www.cagliaricalcio.com",
    "slug": "cagliari-milan-i-biglietti-due-fasi-di-vendita-a4128a83",
