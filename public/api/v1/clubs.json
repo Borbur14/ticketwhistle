@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-12-03T02:57:52.707047+00:00",
- "last_scan": "2026-12-03T02:38:03.178554+00:00",
+ "generated_at": "2026-12-03T03:20:15.493404+00:00",
+ "last_scan": "2026-12-03T02:58:30.031348+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "clubs": [
   {
@@ -1687,13 +1687,11 @@
    },
    "official_alternatives": [],
    "sale_patterns": {
-    "sales": 4,
+    "sales": 2,
     "since": "2026-12",
     "phases": {
-     "member_sale": 3,
-     "on_sale": 1
-    },
-    "mostly": "members"
+     "member_sale": 2
+    }
    },
    "popularity_rank": 17
   },
@@ -2965,7 +2963,7 @@
    ],
    "flag_css": "linear-gradient(90deg,#FFFFFF 0% 10%,#005999 10%)",
    "official_site": "https://www.getafecf.com",
-   "official_tickets": "https://entradas.getafecf.com/",
+   "official_tickets": "https://www.getafecf.com/entradas",
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/getafe.html",
@@ -6425,11 +6423,11 @@
    },
    "official_alternatives": [],
    "sale_patterns": {
-    "sales": 27,
+    "sales": 28,
     "since": "2026-11",
     "phases": {
-     "member_sale": 23,
-     "general_sale": 4
+     "member_sale": 25,
+     "general_sale": 3
     },
     "mostly": "members"
    },
@@ -11316,7 +11314,7 @@
    "flag_css": "linear-gradient(90deg,#FFFFFF 0.0% 33.3%,#000000 33.3% 66.7%,#FFFFFF 66.7% 100.0%)",
    "official_site": "https://vitoriasc.pt",
    "official_tickets": "https://smartfan.vitoriasc.pt/bilheteira",
-   "route": "headline",
+   "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/vitoria-guimaraes.html",
     "en": "https://ticketwhistle.com/en/tickets/vitoria-guimaraes.html",
@@ -11329,7 +11327,11 @@
    },
    "official_alternatives": [],
    "sale_patterns": {
-    "sales": 0
+    "sales": 1,
+    "since": "2026-12",
+    "phases": {
+     "member_sale": 1
+    }
    },
    "popularity_rank": 76
   },
