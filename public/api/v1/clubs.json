@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-12-04T14:58:11.666834+00:00",
- "last_scan": "2026-12-04T14:37:23.279209+00:00",
+ "generated_at": "2026-12-04T15:28:26.509010+00:00",
+ "last_scan": "2026-12-04T15:07:22.925757+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "clubs": [
   {
@@ -1121,17 +1121,17 @@
    },
    "official_alternatives": [],
    "sale_patterns": {
-    "sales": 30,
+    "sales": 31,
     "since": "2026-10",
     "phases": {
-     "member_sale": 18,
+     "member_sale": 19,
      "general_sale": 7,
      "on_sale": 4,
      "accessibility": 1
     },
     "usual_time": "12:00",
     "usual_time_count": 14,
-    "timed": 27
+    "timed": 28
    },
    "popularity_rank": 11
   },
@@ -1414,9 +1414,9 @@
     "sales": 16,
     "since": "2026-11",
     "phases": {
-     "member_sale": 8,
-     "general_sale": 4,
+     "member_sale": 9,
      "accessibility": 3,
+     "general_sale": 3,
      "on_sale": 1
     },
     "usual_weekday": 4
@@ -3198,10 +3198,10 @@
     "sales": 3,
     "since": "2026-12",
     "phases": {
-     "registration": 2,
-     "ballot": 1
-    },
-    "mostly": "members"
+     "ballot": 1,
+     "registration": 1,
+     "general_sale": 1
+    }
    },
    "popularity_rank": 104
   },
@@ -3527,16 +3527,16 @@
    },
    "official_alternatives": [],
    "sale_patterns": {
-    "sales": 14,
+    "sales": 16,
     "since": "2026-07",
     "phases": {
      "on_sale": 8,
-     "accessibility": 6
+     "accessibility": 8
     },
     "mostly": "general",
     "usual_time": "11:00",
-    "usual_time_count": 8,
-    "timed": 14,
+    "usual_time_count": 9,
+    "timed": 16,
     "usual_weekday": 1
    },
    "popularity_rank": 228
@@ -4234,10 +4234,10 @@
    },
    "official_alternatives": [],
    "sale_patterns": {
-    "sales": 10,
+    "sales": 9,
     "since": "2026-11",
     "phases": {
-     "ballot": 5,
+     "ballot": 4,
      "member_sale": 3,
      "resale": 2
     },
@@ -6366,15 +6366,15 @@
    },
    "official_alternatives": [],
    "sale_patterns": {
-    "sales": 9,
+    "sales": 8,
     "since": "2026-10",
     "phases": {
-     "member_sale": 6,
+     "member_sale": 5,
      "on_sale": 3
     },
     "usual_time": "09:00",
     "usual_time_count": 5,
-    "timed": 8
+    "timed": 7
    },
    "popularity_rank": 283
   },
