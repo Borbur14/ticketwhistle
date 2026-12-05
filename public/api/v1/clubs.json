@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-12-05T02:39:48.578333+00:00",
- "last_scan": "2026-12-05T02:19:54.497090+00:00",
+ "generated_at": "2026-12-05T03:10:29.105047+00:00",
+ "last_scan": "2026-12-05T02:49:54.755689+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "clubs": [
   {
@@ -6279,15 +6279,15 @@
    },
    "official_alternatives": [],
    "sale_patterns": {
-    "sales": 21,
+    "sales": 24,
     "since": "2026-10",
     "phases": {
-     "member_sale": 14,
-     "general_sale": 7
+     "member_sale": 16,
+     "general_sale": 8
     },
     "usual_time": "09:30",
-    "usual_time_count": 20,
-    "timed": 20
+    "usual_time_count": 23,
+    "timed": 23
    },
    "popularity_rank": 90
   },
