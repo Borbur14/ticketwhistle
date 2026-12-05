@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-12-05T06:00:54.894245+00:00",
- "last_scan": "2026-12-05T05:41:04.747520+00:00",
+ "generated_at": "2026-12-05T06:30:51.561830+00:00",
+ "last_scan": "2026-12-05T06:11:03.783316+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "clubs": [
   {
@@ -13237,6 +13237,170 @@
     "de": "https://ticketwhistle.com/de/wm-2030-tickets.html",
     "pt": "https://ticketwhistle.com/pt/ingressos-copa-do-mundo-2030.html",
     "tr": "https://ticketwhistle.com/tr/dunya-kupasi-2030-biletleri.html"
+   }
+  },
+  {
+   "id": "ucl-final-2027",
+   "name": "Champions League final 2027",
+   "name_ar": "نهائي دوري أبطال أوروبا 2027",
+   "names": {
+    "es": "Final de la Champions 2027",
+    "en": "Champions League final 2027",
+    "ar": "نهائي دوري أبطال أوروبا 2027",
+    "it": "Finale di Champions League 2027",
+    "fr": "Finale de la Ligue des champions 2027",
+    "de": "Champions-League-Finale 2027",
+    "pt": "Final da Champions 2027",
+    "tr": "2027 Şampiyonlar Ligi Finali"
+   },
+   "kind": "final",
+   "organiser": "UEFA",
+   "women": false,
+   "dates": [
+    "2027-06-05",
+    "2027-06-05"
+   ],
+   "league": "UEFA club competitions",
+   "timezone": "UTC",
+   "colors": [
+    "#0B1D51",
+    "#E8ECF4"
+   ],
+   "official_tickets": "https://www.uefa.com/tickets/",
+   "official_source": "https://www.uefa.com/tickets/",
+   "ticket_status": "tba",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas-final-champions-2027.html",
+    "en": "https://ticketwhistle.com/en/champions-league-final-2027-tickets.html",
+    "ar": "https://ticketwhistle.com/ar/champions-league-final-2027-tickets.html",
+    "it": "https://ticketwhistle.com/it/biglietti-finale-champions-league-2027.html",
+    "fr": "https://ticketwhistle.com/fr/billets-finale-ligue-des-champions-2027.html",
+    "de": "https://ticketwhistle.com/de/champions-league-finale-2027-tickets.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos-final-champions-2027.html",
+    "tr": "https://ticketwhistle.com/tr/sampiyonlar-ligi-finali-2027-biletleri.html"
+   }
+  },
+  {
+   "id": "uel-final-2027",
+   "name": "Europa League final 2027",
+   "name_ar": "نهائي الدوري الأوروبي 2027",
+   "names": {
+    "es": "Final de la Europa League 2027",
+    "en": "Europa League final 2027",
+    "ar": "نهائي الدوري الأوروبي 2027",
+    "it": "Finale di Europa League 2027",
+    "fr": "Finale de la Ligue Europa 2027",
+    "de": "Europa-League-Finale 2027",
+    "pt": "Final da Liga Europa 2027",
+    "tr": "2027 Avrupa Ligi Finali"
+   },
+   "kind": "final",
+   "organiser": "UEFA",
+   "women": false,
+   "dates": [
+    "2027-05-26",
+    "2027-05-26"
+   ],
+   "league": "UEFA club competitions",
+   "timezone": "UTC",
+   "colors": [
+    "#0B1D51",
+    "#E8ECF4"
+   ],
+   "official_tickets": "https://www.uefa.com/tickets/",
+   "official_source": "https://www.uefa.com/tickets/",
+   "ticket_status": "tba",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas-final-europa-league-2027.html",
+    "en": "https://ticketwhistle.com/en/europa-league-final-2027-tickets.html",
+    "ar": "https://ticketwhistle.com/ar/europa-league-final-2027-tickets.html",
+    "it": "https://ticketwhistle.com/it/biglietti-finale-europa-league-2027.html",
+    "fr": "https://ticketwhistle.com/fr/billets-finale-ligue-europa-2027.html",
+    "de": "https://ticketwhistle.com/de/europa-league-finale-2027-tickets.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos-final-liga-europa-2027.html",
+    "tr": "https://ticketwhistle.com/tr/avrupa-ligi-finali-2027-biletleri.html"
+   }
+  },
+  {
+   "id": "uecl-final-2027",
+   "name": "Conference League final 2027",
+   "name_ar": "نهائي دوري المؤتمر الأوروبي 2027",
+   "names": {
+    "es": "Final de la Conference League 2027",
+    "en": "Conference League final 2027",
+    "ar": "نهائي دوري المؤتمر الأوروبي 2027",
+    "it": "Finale di Conference League 2027",
+    "fr": "Finale de la Ligue Conférence 2027",
+    "de": "Conference-League-Finale 2027",
+    "pt": "Final da Conference League 2027",
+    "tr": "2027 Konferans Ligi Finali"
+   },
+   "kind": "final",
+   "organiser": "UEFA",
+   "women": false,
+   "dates": [
+    "2027-06-02",
+    "2027-06-02"
+   ],
+   "league": "UEFA club competitions",
+   "timezone": "UTC",
+   "colors": [
+    "#0B1D51",
+    "#E8ECF4"
+   ],
+   "official_tickets": "https://www.uefa.com/tickets/",
+   "official_source": "https://www.uefa.com/tickets/",
+   "ticket_status": "tba",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas-final-conference-league-2027.html",
+    "en": "https://ticketwhistle.com/en/conference-league-final-2027-tickets.html",
+    "ar": "https://ticketwhistle.com/ar/conference-league-final-2027-tickets.html",
+    "it": "https://ticketwhistle.com/it/biglietti-finale-conference-league-2027.html",
+    "fr": "https://ticketwhistle.com/fr/billets-finale-ligue-conference-2027.html",
+    "de": "https://ticketwhistle.com/de/conference-league-finale-2027-tickets.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos-final-conference-league-2027.html",
+    "tr": "https://ticketwhistle.com/tr/konferans-ligi-finali-2027-biletleri.html"
+   }
+  },
+  {
+   "id": "uwcl-final-2027",
+   "name": "Women's Champions League final 2027",
+   "name_ar": "نهائي دوري أبطال أوروبا للسيدات 2027",
+   "names": {
+    "es": "Final de la Champions femenina 2027",
+    "en": "Women's Champions League final 2027",
+    "ar": "نهائي دوري أبطال أوروبا للسيدات 2027",
+    "it": "Finale di Champions League femminile 2027",
+    "fr": "Finale de la Ligue des champions féminine 2027",
+    "de": "Finale der Women's Champions League 2027",
+    "pt": "Final da Champions feminina 2027",
+    "tr": "2027 Kadınlar Şampiyonlar Ligi Finali"
+   },
+   "kind": "final",
+   "organiser": "UEFA",
+   "women": true,
+   "dates": [
+    "2027-05-29",
+    "2027-05-29"
+   ],
+   "league": "UEFA club competitions",
+   "timezone": "UTC",
+   "colors": [
+    "#0B1D51",
+    "#E8ECF4"
+   ],
+   "official_tickets": "https://www.uefa.com/tickets/",
+   "official_source": "https://www.uefa.com/tickets/",
+   "ticket_status": "tba",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/entradas-final-champions-femenina-2027.html",
+    "en": "https://ticketwhistle.com/en/womens-champions-league-final-2027-tickets.html",
+    "ar": "https://ticketwhistle.com/ar/womens-champions-league-final-2027-tickets.html",
+    "it": "https://ticketwhistle.com/it/biglietti-finale-champions-league-femminile-2027.html",
+    "fr": "https://ticketwhistle.com/fr/billets-finale-ligue-des-champions-feminine-2027.html",
+    "de": "https://ticketwhistle.com/de/womens-champions-league-finale-2027-tickets.html",
+    "pt": "https://ticketwhistle.com/pt/ingressos-final-champions-feminina-2027.html",
+    "tr": "https://ticketwhistle.com/tr/kadinlar-sampiyonlar-ligi-finali-2027-biletleri.html"
    }
   },
   {
