@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-12-06T08:38:58.788546+00:00",
- "last_scan": "2026-12-06T08:20:28.180496+00:00",
+ "generated_at": "2026-12-06T09:09:10.193138+00:00",
+ "last_scan": "2026-12-06T08:50:28.264223+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "club": {
   "id": "atalanta",
@@ -36,19 +36,54 @@
   },
   "official_alternatives": [],
   "sale_patterns": {
-   "sales": 3,
+   "sales": 4,
    "since": "2026-11",
    "phases": {
-    "on_sale": 3
+    "on_sale": 4
    },
    "mostly": "general",
    "usual_time": "10:00",
-   "usual_time_count": 3,
-   "timed": 3
+   "usual_time_count": 4,
+   "timed": 4
   },
   "popularity_rank": 97
  },
  "windows": [
+  {
+   "id": "85f47339bc5da962",
+   "club_id": "atalanta",
+   "club": "Atalanta",
+   "title": "Atalanta-Napoli: info biglietti per il Christmas Match – Serie A Enilive 2026/27 MD16",
+   "phase": "on_sale",
+   "phase_label_en": "On sale",
+   "opens_at": "2026-12-07T10:00:00+01:00",
+   "announced_at": null,
+   "has_time": true,
+   "timezone": "Europe/Rome",
+   "league": "Serie A",
+   "competition": null,
+   "status": "upcoming",
+   "source_url": "https://www.atalanta.it/news/atalanta-napoli-info-biglietti-per-il-christmas-match-serie-a-enilive-2026-27-md16",
+   "source_kind": "article",
+   "two_sources": true,
+   "match_at": "2026-12-20T20:45:00+01:00",
+   "match_verified": false,
+   "first_seen": "2026-12-06T08:50:28.264223+00:00",
+   "last_checked": "2026-12-06T08:50:28.264223+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/atalanta.html",
+   "official_tickets": "https://www.atalanta.it/biglietteria",
+   "slug": "atalanta-napoli-info-biglietti-per-il-christmas-match-85f47339",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/atalanta-napoli-info-biglietti-per-il-christmas-match-85f47339.html",
+    "en": "https://ticketwhistle.com/en/sales/atalanta-napoli-info-biglietti-per-il-christmas-match-85f47339.html",
+    "ar": "https://ticketwhistle.com/ar/sales/atalanta-napoli-info-biglietti-per-il-christmas-match-85f47339.html",
+    "it": "https://ticketwhistle.com/it/vendite/atalanta-napoli-info-biglietti-per-il-christmas-match-85f47339.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/atalanta-napoli-info-biglietti-per-il-christmas-match-85f47339.html",
+    "de": "https://ticketwhistle.com/de/verkauf/atalanta-napoli-info-biglietti-per-il-christmas-match-85f47339.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/atalanta-napoli-info-biglietti-per-il-christmas-match-85f47339.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/atalanta-napoli-info-biglietti-per-il-christmas-match-85f47339.html"
+   }
+  },
   {
    "id": "1c1669b8d71f997f",
    "club_id": "atalanta",
@@ -69,7 +104,7 @@
    "match_at": "2026-12-14T18:30:00+01:00",
    "match_verified": false,
    "first_seen": "2026-11-29T17:55:40.870207+00:00",
-   "last_checked": "2026-12-06T08:20:28.180496+00:00",
+   "last_checked": "2026-12-06T08:50:28.264223+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/atalanta.html",
    "official_tickets": "https://www.atalanta.it/biglietteria",
    "slug": "atalanta-genoa-info-biglietti-serie-enilive-2026-27-1c1669b8",
