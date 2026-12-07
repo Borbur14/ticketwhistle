@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-12-07T21:56:52.866436+00:00",
- "last_scan": "2026-12-07T21:37:01.159037+00:00",
+ "generated_at": "2026-12-07T22:26:52.375557+00:00",
+ "last_scan": "2026-12-07T22:07:01.552709+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "club": {
   "id": "alaves",
@@ -41,9 +41,49 @@
    }
   ],
   "sale_patterns": {
-   "sales": 0
+   "sales": 1,
+   "since": "2027-05",
+   "phases": {
+    "member_sale": 1
+   }
   },
   "popularity_rank": 205
  },
- "windows": []
+ "windows": [
+  {
+   "id": "7963bd45bdd8aae4",
+   "club_id": "alaves",
+   "club": "Deportivo Alavés",
+   "title": "Solicitud Entradas Real Oviedo vs Deportivo Alavés",
+   "phase": "member_sale",
+   "phase_label_en": "Members' sale",
+   "opens_at": "2027-05-08T00:00:00+02:00",
+   "announced_at": null,
+   "has_time": false,
+   "timezone": "Europe/Madrid",
+   "league": "LaLiga",
+   "competition": null,
+   "status": "upcoming",
+   "source_url": "https://deportivoalaves.com:443/es/solicitud-entradas-oviedo-alaves",
+   "source_kind": "article",
+   "two_sources": false,
+   "match_at": null,
+   "match_verified": false,
+   "first_seen": "2026-12-07T22:07:01.552709+00:00",
+   "last_checked": "2026-12-07T22:07:01.552709+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/alaves.html",
+   "official_tickets": "https://entradas.deportivoalaves.com/b2c/ticketSale/matches",
+   "slug": "alaves-solicitud-entradas-real-oviedo-deportivo-7963bd45",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/alaves-solicitud-entradas-real-oviedo-deportivo-7963bd45.html",
+    "en": "https://ticketwhistle.com/en/sales/alaves-solicitud-entradas-real-oviedo-deportivo-7963bd45.html",
+    "ar": "https://ticketwhistle.com/ar/sales/alaves-solicitud-entradas-real-oviedo-deportivo-7963bd45.html",
+    "it": "https://ticketwhistle.com/it/vendite/alaves-solicitud-entradas-real-oviedo-deportivo-7963bd45.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/alaves-solicitud-entradas-real-oviedo-deportivo-7963bd45.html",
+    "de": "https://ticketwhistle.com/de/verkauf/alaves-solicitud-entradas-real-oviedo-deportivo-7963bd45.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/alaves-solicitud-entradas-real-oviedo-deportivo-7963bd45.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/alaves-solicitud-entradas-real-oviedo-deportivo-7963bd45.html"
+   }
+  }
+ ]
 }
