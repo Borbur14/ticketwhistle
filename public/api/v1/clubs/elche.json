@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-12-07T00:35:24.515285+00:00",
- "last_scan": "2026-12-07T00:16:57.105163+00:00",
+ "generated_at": "2026-12-07T01:05:17.443426+00:00",
+ "last_scan": "2026-12-07T00:46:57.256988+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "club": {
   "id": "elche",
@@ -47,6 +47,41 @@
   "popularity_rank": 209
  },
  "windows": [
+  {
+   "id": "27c3db7f65562e6f",
+   "club_id": "elche",
+   "club": "Elche CF",
+   "title": "Elche CF–Valencia CF: Información de entradas para el próximo partido en el Martínez Valero",
+   "phase": "on_sale",
+   "phase_label_en": "On sale",
+   "opens_at": null,
+   "announced_at": "2026-12-05T23:23:57+00:00",
+   "has_time": false,
+   "timezone": "Europe/Madrid",
+   "league": "LaLiga",
+   "competition": null,
+   "status": "on_sale_or_announced",
+   "source_url": "https://entradas.elchecf.es/",
+   "source_kind": "headline",
+   "two_sources": false,
+   "match_at": null,
+   "match_verified": false,
+   "first_seen": "2026-12-07T00:46:57.256988+00:00",
+   "last_checked": "2026-12-07T00:46:57.256988+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/elche.html",
+   "official_tickets": "https://entradas.elchecf.es/",
+   "slug": "elche-cfvalencia-informacion-entradas-proximo-partido-martinez-valero-27c3db7f",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/elche-cfvalencia-informacion-entradas-proximo-partido-martinez-valero-27c3db7f.html",
+    "en": "https://ticketwhistle.com/en/sales/elche-cfvalencia-informacion-entradas-proximo-partido-martinez-valero-27c3db7f.html",
+    "ar": "https://ticketwhistle.com/ar/sales/elche-cfvalencia-informacion-entradas-proximo-partido-martinez-valero-27c3db7f.html",
+    "it": "https://ticketwhistle.com/it/vendite/elche-cfvalencia-informacion-entradas-proximo-partido-martinez-valero-27c3db7f.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/elche-cfvalencia-informacion-entradas-proximo-partido-martinez-valero-27c3db7f.html",
+    "de": "https://ticketwhistle.com/de/verkauf/elche-cfvalencia-informacion-entradas-proximo-partido-martinez-valero-27c3db7f.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/elche-cfvalencia-informacion-entradas-proximo-partido-martinez-valero-27c3db7f.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/elche-cfvalencia-informacion-entradas-proximo-partido-martinez-valero-27c3db7f.html"
+   }
+  },
   {
    "id": "0fbd191f5035c582",
    "club_id": "elche",
