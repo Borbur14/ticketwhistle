@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-12-07T14:06:17.345147+00:00",
- "last_scan": "2026-12-07T13:46:26.978115+00:00",
+ "generated_at": "2026-12-07T14:36:14.308500+00:00",
+ "last_scan": "2026-12-07T14:16:21.191818+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "club": {
   "id": "pec-zwolle",
@@ -36,19 +36,55 @@
   },
   "official_alternatives": [],
   "sale_patterns": {
-   "sales": 3,
+   "sales": 4,
    "since": "2026-10",
    "phases": {
-    "member_sale": 3
+    "member_sale": 4
    },
    "mostly": "members",
    "usual_time": "09:00",
-   "usual_time_count": 3,
-   "timed": 3
+   "usual_time_count": 4,
+   "timed": 4,
+   "usual_weekday": 1
   },
   "popularity_rank": 275
  },
  "windows": [
+  {
+   "id": "742588e7bf9b1d0a",
+   "club_id": "pec-zwolle",
+   "club": "PEC Zwolle",
+   "title": "Kaartverkoopinformatie voor PSV-uit",
+   "phase": "member_sale",
+   "phase_label_en": "Members' sale",
+   "opens_at": "2026-12-08T09:00:00+01:00",
+   "announced_at": null,
+   "has_time": true,
+   "timezone": "Europe/Amsterdam",
+   "league": "Eredivisie",
+   "competition": null,
+   "status": "upcoming",
+   "source_url": "https://peczwolle.nl/nieuws/kaartverkoopinformatie-voor-psv-uit",
+   "source_kind": "article",
+   "two_sources": true,
+   "match_at": "2026-12-20T00:00:00+01:00",
+   "match_verified": false,
+   "first_seen": "2026-12-07T14:16:21.191818+00:00",
+   "last_checked": "2026-12-07T14:16:21.191818+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/pec-zwolle.html",
+   "official_tickets": "https://peczwolle.nl/kaartverkoopinformatie",
+   "slug": "pec-zwolle-kaartverkoopinformatie-voor-psv-uit-742588e7",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/pec-zwolle-kaartverkoopinformatie-voor-psv-uit-742588e7.html",
+    "en": "https://ticketwhistle.com/en/sales/pec-zwolle-kaartverkoopinformatie-voor-psv-uit-742588e7.html",
+    "ar": "https://ticketwhistle.com/ar/sales/pec-zwolle-kaartverkoopinformatie-voor-psv-uit-742588e7.html",
+    "it": "https://ticketwhistle.com/it/vendite/pec-zwolle-kaartverkoopinformatie-voor-psv-uit-742588e7.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/pec-zwolle-kaartverkoopinformatie-voor-psv-uit-742588e7.html",
+    "de": "https://ticketwhistle.com/de/verkauf/pec-zwolle-kaartverkoopinformatie-voor-psv-uit-742588e7.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/pec-zwolle-kaartverkoopinformatie-voor-psv-uit-742588e7.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/pec-zwolle-kaartverkoopinformatie-voor-psv-uit-742588e7.html"
+   }
+  },
   {
    "id": "38fb8500e5789e3d",
    "club_id": "pec-zwolle",
@@ -69,7 +105,7 @@
    "match_at": "2026-12-05T21:00:00+01:00",
    "match_verified": false,
    "first_seen": "2026-11-28T15:20:56.098505+00:00",
-   "last_checked": "2026-12-07T13:46:26.978115+00:00",
+   "last_checked": "2026-12-07T14:16:21.191818+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/pec-zwolle.html",
    "official_tickets": "https://peczwolle.nl/kaartverkoopinformatie",
    "slug": "pec-zwolle-kaartverkoopinformatie-voor-fortuna-uit-38fb8500",
@@ -104,7 +140,7 @@
    "match_at": "2026-11-21T21:00:00+01:00",
    "match_verified": false,
    "first_seen": "2026-11-28T15:20:56.098505+00:00",
-   "last_checked": "2026-12-07T13:46:26.978115+00:00",
+   "last_checked": "2026-12-07T14:16:21.191818+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/pec-zwolle.html",
    "official_tickets": "https://peczwolle.nl/kaartverkoopinformatie",
    "slug": "pec-zwolle-kaartverkoopinfo-voor-telstar-uit-e68b71bb",
