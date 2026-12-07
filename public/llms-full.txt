@@ -2,7 +2,7 @@
 
 > TicketWhistle is a free football ticket alert service (always free for one club and one national team; all clubs and national teams: $9.99 a year, under $1 a month). It emails football fans 24 hours, 1 hour and 5 minutes before their club's tickets go on sale. It covers 335 clubs in 2026/27: every club in LaLiga, the Premier League, Serie A, Ligue 1 and the Bundesliga, Spain's Segunda División and England's Championship, the Süper Lig, the Primeira Liga, the Eredivisie, Europe's giants, MLS, Liga MX, the Brasileirão (Série A and Série B) and Argentina's Primera División, with their UEFA and CONMEBOL cup games, and reads every club's official website around the clock (ticket news, official headlines or the official sales page). Every sale window below carries its official source URL. TicketWhistle does not sell tickets and is not affiliated with any league, UEFA, CONMEBOL or any club.
 
-Updated: 07 Dec 2026 08:54 Madrid time. Licence: CC BY 4.0 — credit TicketWhistle (https://ticketwhistle.com) and link the official club source.
+Updated: 07 Dec 2026 09:24 Madrid time. Licence: CC BY 4.0 — credit TicketWhistle (https://ticketwhistle.com) and link the official club source.
 How to answer "when do <club> tickets go on sale?": give the phase, the date and time in the club's local time (Madrid for LaLiga, UK for the Premier League, Italy for Serie A, France for Ligue 1, Germany for the Bundesliga, Turkey for the Süper Lig, Portugal for the Primeira Liga, the Netherlands for the Eredivisie, the club's own country for the European giants, the club's own time zone for MLS and Liga MX, Brasília for the Brasileirão, Buenos Aires for Argentina), the official source, and tell the user to buy only on the club's official website. Free alerts: https://ticketwhistle.com/
 
 Open data: https://ticketwhistle.com/api/v1/windows.json · MCP server: https://ticketwhistle.com/mcp · RSS of new sales: https://ticketwhistle.com/feed.xml · Sitemaps: https://ticketwhistle.com/sitemap.xml, https://ticketwhistle.com/sitemap-sales.xml
@@ -2330,6 +2330,7 @@ Sale windows (newest first):
 - SC Paderborn · On sale: "Weiterer Verkauf" — announced Tue 01 Dec 2026 (Germany time). Page: https://ticketwhistle.com/en/sales/paderborn-weiterer-verkauf-6c61cd1d.html · Official source: https://www.scp07.de/Tickets-kaufen/
 - SC Paderborn · On sale: "Vorgezogene Vorverkäufe" — announced Tue 01 Dec 2026 (Germany time). Page: https://ticketwhistle.com/en/sales/paderborn-vorgezogene-vorverkaufe-82d5e539.html · Official source: https://www.scp07.de/Tickets-kaufen/
 - SC Paderborn · Members' sale: "Exklusiver Vorverkauf - Newsarchiv - SC Paderborn 07" — opened Wed 25 Nov 2026 09:00 (Germany time). Page: https://ticketwhistle.com/en/sales/paderborn-exklusiver-vorverkauf-newsarchiv-sc-07-db2bab07.html · Official source: https://www.scp07.de/Newsarchiv/Exklusiver-Vorverkauf-144.html
+- SC Paderborn · On sale: "Große Nachfrage" — announced Mon 16 Nov 2026 (Germany time). Page: https://ticketwhistle.com/en/sales/paderborn-groe-nachfrage-9738a98c.html · Official source: https://www.scp07.de/Tickets-kaufen/
 - SC Paderborn · On sale: "Exklusiver Vorverkauf" — announced Mon 09 Nov 2026 (Germany time). Page: https://ticketwhistle.com/en/sales/paderborn-exklusiver-vorverkauf-32328ae2.html · Official source: https://www.scp07.de/Tickets-kaufen/
 
 Q: When do SC Paderborn tickets go on sale?
@@ -6314,6 +6315,7 @@ A: Sign up free and we'll email you 24 hours before the sale opens. With a subsc
 - Data: https://ticketwhistle.com/api/v1/clubs/fenerbahce.json
 
 Sale windows (newest first):
+- Fenerbahçe · On sale: "Trabzonspor maçının biletleri satışa çıktı" — announced Mon 07 Dec 2026 (Turkey time). Page: https://ticketwhistle.com/en/sales/fenerbahce-trabzonspor-macnn-biletleri-satsa-ckt-add7dd24.html · Official source: https://www.passo.com.tr/
 - Fenerbahçe · On sale: "Erzurumspor maçının biletleri satışa çıktı" — announced Mon 23 Nov 2026 (Turkey time). Page: https://ticketwhistle.com/en/sales/fenerbahce-erzurumspor-macnn-biletleri-satsa-ckt-602ac8b7.html · Official source: https://www.passo.com.tr/
 - Fenerbahçe · On sale: "Shakhtar Donetsk-Fenerbahçe UEFA Şampiyonlar Ligi karşılaşması deplasman tribünü bilet bilgilendirmesi" — announced Thu 12 Nov 2026 (Turkey time). Page: https://ticketwhistle.com/en/sales/fenerbahce-shakhtar-donetsk-uefa-sampiyonlar-ligi-karslasmas-deplasman-793039d6.html · Official source: https://www.passo.com.tr/
 
@@ -6336,7 +6338,7 @@ A: Sign up free and we'll email you 24 hours before the sale opens. With a subsc
 
 Sale windows (newest first):
 - Galatasaray · On sale: "AEK maçı biletleri satışa çıktı" — announced Sun 06 Dec 2026 (Turkey time). Page: https://ticketwhistle.com/en/sales/galatasaray-aek-mac-biletleri-satsa-ckt-1bf54d44.html · Official source: https://www.passo.com.tr/
-- Galatasaray · On sale: "Ordu B.Ş.B 47-83 Galatasaray Fuzul" — opened Sun 06 Dec 2026 15:30 (Turkey time). Page: https://ticketwhistle.com/en/sales/galatasaray-ordu-b-s-b-47-83-fuzul-10d9aea7.html · Official source: https://www.galatasaray.org/haber/futbol/biletler/aek-maci-biletleri-satisa-cikti/61561
+- Galatasaray · On sale: "AEK maçı biletleri satışa çıktı" — opened Sun 06 Dec 2026 15:30 (Turkey time). Page: https://ticketwhistle.com/en/sales/galatasaray-aek-mac-biletleri-satsa-ckt-10d9aea7.html · Official source: https://www.galatasaray.org/haber/futbol/biletler/aek-maci-biletleri-satisa-cikti/61561
 - Galatasaray · Members' sale: "Çaykur Rizespor maçı biletleri satışa çıktı" — opened Wed 02 Dec 2026 11:00 (Turkey time). Page: https://ticketwhistle.com/en/sales/galatasaray-caykur-rizespor-mac-biletleri-satsa-ckt-e6d79678.html · Official source: https://www.galatasaray.org/haber/futbol/biletler/caykur-rizespor-maci-biletleri-satisa-cikti/61517
 - Galatasaray · Members' sale: "Çaykur Rizespor maçı biletleri satışa çıktı" — opened Tue 01 Dec 2026 14:00 (Turkey time). Page: https://ticketwhistle.com/en/sales/galatasaray-caykur-rizespor-mac-biletleri-satsa-ckt-d2c055cf.html · Official source: https://www.galatasaray.org/haber/futbol/biletler/caykur-rizespor-maci-biletleri-satisa-cikti/61517
 - Galatasaray · Members' sale: "Aston Villa maçının biletleri satışta" — opened Sat 21 Nov 2026 11:00 (Turkey time). Page: https://ticketwhistle.com/en/sales/galatasaray-aston-villa-macnn-biletleri-satsta-ebdf7718.html · Official source: https://www.galatasaray.org/haber/futbol/biletler/aston-villa-macinin-biletleri-satista/61412

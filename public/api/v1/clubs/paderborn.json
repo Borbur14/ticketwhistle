@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-12-07T07:54:28.243290+00:00",
- "last_scan": "2026-12-07T07:36:05.548967+00:00",
+ "generated_at": "2026-12-07T08:24:43.691000+00:00",
+ "last_scan": "2026-12-07T08:06:05.403082+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "club": {
   "id": "paderborn",
@@ -148,6 +148,41 @@
     "de": "https://ticketwhistle.com/de/verkauf/paderborn-exklusiver-vorverkauf-newsarchiv-sc-07-db2bab07.html",
     "pt": "https://ticketwhistle.com/pt/vendas/paderborn-exklusiver-vorverkauf-newsarchiv-sc-07-db2bab07.html",
     "tr": "https://ticketwhistle.com/tr/satislar/paderborn-exklusiver-vorverkauf-newsarchiv-sc-07-db2bab07.html"
+   }
+  },
+  {
+   "id": "9738a98c46a38c64",
+   "club_id": "paderborn",
+   "club": "SC Paderborn",
+   "title": "Große Nachfrage",
+   "phase": "on_sale",
+   "phase_label_en": "On sale",
+   "opens_at": null,
+   "announced_at": "2026-11-16T13:29:16+00:00",
+   "has_time": false,
+   "timezone": "Europe/Berlin",
+   "league": "Bundesliga",
+   "competition": null,
+   "status": "on_sale_or_announced",
+   "source_url": "https://www.scp07.de/Tickets-kaufen/",
+   "source_kind": "headline",
+   "two_sources": false,
+   "match_at": null,
+   "match_verified": false,
+   "first_seen": "2026-12-07T08:06:05.403082+00:00",
+   "last_checked": "2026-12-07T08:06:05.403082+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/paderborn.html",
+   "official_tickets": "https://www.scp07.de/Tickets-kaufen/",
+   "slug": "paderborn-groe-nachfrage-9738a98c",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/paderborn-groe-nachfrage-9738a98c.html",
+    "en": "https://ticketwhistle.com/en/sales/paderborn-groe-nachfrage-9738a98c.html",
+    "ar": "https://ticketwhistle.com/ar/sales/paderborn-groe-nachfrage-9738a98c.html",
+    "it": "https://ticketwhistle.com/it/vendite/paderborn-groe-nachfrage-9738a98c.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/paderborn-groe-nachfrage-9738a98c.html",
+    "de": "https://ticketwhistle.com/de/verkauf/paderborn-groe-nachfrage-9738a98c.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/paderborn-groe-nachfrage-9738a98c.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/paderborn-groe-nachfrage-9738a98c.html"
    }
   },
   {
