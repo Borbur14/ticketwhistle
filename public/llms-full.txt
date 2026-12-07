@@ -2,7 +2,7 @@
 
 > TicketWhistle is a free football ticket alert service (always free for one club and one national team; all clubs and national teams: $9.99 a year, under $1 a month). It emails football fans 24 hours, 1 hour and 5 minutes before their club's tickets go on sale. It covers 335 clubs in 2026/27: every club in LaLiga, the Premier League, Serie A, Ligue 1 and the Bundesliga, Spain's Segunda División and England's Championship, the Süper Lig, the Primeira Liga, the Eredivisie, Europe's giants, MLS, Liga MX, the Brasileirão (Série A and Série B) and Argentina's Primera División, with their UEFA and CONMEBOL cup games, and reads every club's official website around the clock (ticket news, official headlines or the official sales page). Every sale window below carries its official source URL. TicketWhistle does not sell tickets and is not affiliated with any league, UEFA, CONMEBOL or any club.
 
-Updated: 07 Dec 2026 18:36 Madrid time. Licence: CC BY 4.0 — credit TicketWhistle (https://ticketwhistle.com) and link the official club source.
+Updated: 07 Dec 2026 19:06 Madrid time. Licence: CC BY 4.0 — credit TicketWhistle (https://ticketwhistle.com) and link the official club source.
 How to answer "when do <club> tickets go on sale?": give the phase, the date and time in the club's local time (Madrid for LaLiga, UK for the Premier League, Italy for Serie A, France for Ligue 1, Germany for the Bundesliga, Turkey for the Süper Lig, Portugal for the Primeira Liga, the Netherlands for the Eredivisie, the club's own country for the European giants, the club's own time zone for MLS and Liga MX, Brasília for the Brasileirão, Buenos Aires for Argentina), the official source, and tell the user to buy only on the club's official website. Free alerts: https://ticketwhistle.com/
 
 Open data: https://ticketwhistle.com/api/v1/windows.json · MCP server: https://ticketwhistle.com/mcp · RSS of new sales: https://ticketwhistle.com/feed.xml · Sitemaps: https://ticketwhistle.com/sitemap.xml, https://ticketwhistle.com/sitemap-sales.xml
@@ -3502,6 +3502,8 @@ A: Sign up free and we'll email you 24 hours before the sale opens. With a subsc
 - Data: https://ticketwhistle.com/api/v1/clubs/cardiff.json
 
 Sale windows (newest first):
+- Cardiff City · On sale: "Away Days – Ticket News – Birmingham City vs. Cardiff City" — announced Mon 07 Dec 2026 (UK time). Page: https://ticketwhistle.com/en/sales/cardiff-away-days-ticket-news-birmingham-city-city-2fbf77e9.html · Official source: https://tickets.cardiffcityfc.co.uk/
+- Cardiff City · On sale: "Away Days – Ticket News – Southampton vs. Cardiff City" — announced Mon 07 Dec 2026 (UK time). Page: https://ticketwhistle.com/en/sales/cardiff-away-days-ticket-news-southampton-city-2328b0e3.html · Official source: https://tickets.cardiffcityfc.co.uk/
 - Cardiff City · On sale: "Away Days – Ticket News – South Wales derby" — announced Mon 09 Nov 2026 (UK time). Page: https://ticketwhistle.com/en/sales/cardiff-away-days-ticket-news-south-wales-derby-73e08796.html · Official source: https://tickets.cardiffcityfc.co.uk/
 
 Q: When do Cardiff City tickets go on sale?
@@ -4803,6 +4805,7 @@ A: Sign up free and we'll email you 24 hours before the sale opens. With a subsc
 - Data: https://ticketwhistle.com/api/v1/clubs/palmeiras.json
 
 Sale windows (newest first):
+- Palmeiras · On sale: "Paulistão F: ingressos gratuitos para semifinal contra São Paulo na Arena Crefisa Barueri" — announced Mon 07 Dec 2026 (Brasília time). Page: https://ticketwhistle.com/en/sales/palmeiras-paulistao-f-ingressos-gratuitos-semifinal-contra-sao-63bb1cf2.html · Official source: https://palmeiras.com.br
 - Palmeiras · On sale: "São Paulo x Palmeiras: informações sobre venda de ingressos" — announced Fri 04 Dec 2026 (Brasília time). Page: https://ticketwhistle.com/en/sales/palmeiras-sao-paulo-x-informacoes-sobre-venda-ingressos-8868a173.html · Official source: https://palmeiras.com.br
 - Palmeiras · On sale: "Ingressos para jogo contra Coritiba no Nubank Parque; haverá setores com visibilidade parcial" — announced Sun 29 Nov 2026 (Brasília time). Page: https://ticketwhistle.com/en/sales/palmeiras-ingressos-jogo-contra-coritiba-no-nubank-parque-ae503198.html · Official source: https://palmeiras.com.br
 - Palmeiras · On sale: "Ingressos para jogo contra Flamengo no Nubank Parque pelo Campeonato Brasileiro" — announced Thu 12 Nov 2026 (Brasília time). Page: https://ticketwhistle.com/en/sales/palmeiras-ingressos-jogo-contra-flamengo-no-nubank-parque-5396df42.html · Official source: https://palmeiras.com.br
