@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-12-07T10:44:56.656280+00:00",
- "last_scan": "2026-12-07T10:25:15.916318+00:00",
+ "generated_at": "2026-12-07T11:15:06.210994+00:00",
+ "last_scan": "2026-12-07T10:55:16.109177+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "club": {
   "id": "leverkusen",
@@ -36,15 +36,51 @@
   },
   "official_alternatives": [],
   "sale_patterns": {
-   "sales": 1,
+   "sales": 2,
    "since": "2026-08",
    "phases": {
-    "registration": 1
+    "registration": 1,
+    "member_sale": 1
    }
   },
   "popularity_rank": 40
  },
  "windows": [
+  {
+   "id": "8295a660b46dafaf",
+   "club_id": "leverkusen",
+   "club": "Bayer Leverkusen",
+   "title": "Ticket-Überblick für die Spiele von Bayer 04",
+   "phase": "member_sale",
+   "phase_label_en": "Members' sale",
+   "opens_at": "2026-12-07T00:00:00+01:00",
+   "announced_at": null,
+   "has_time": false,
+   "timezone": "Europe/Berlin",
+   "league": "Bundesliga",
+   "competition": null,
+   "status": "past",
+   "source_url": "https://www.bayer04.de/de-de/news/bayer04/ticket-ueberblick-fuer-die-spiele-von-bayer-04",
+   "source_kind": "article",
+   "two_sources": false,
+   "match_at": null,
+   "match_verified": false,
+   "first_seen": "2026-12-07T10:55:16.109177+00:00",
+   "last_checked": "2026-12-07T10:55:16.109177+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/leverkusen.html",
+   "official_tickets": "https://ticketshop.bayer04.de",
+   "slug": "leverkusen-ticket-uberblick-fur-die-spiele-von-bayer-8295a660",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/leverkusen-ticket-uberblick-fur-die-spiele-von-bayer-8295a660.html",
+    "en": "https://ticketwhistle.com/en/sales/leverkusen-ticket-uberblick-fur-die-spiele-von-bayer-8295a660.html",
+    "ar": "https://ticketwhistle.com/ar/sales/leverkusen-ticket-uberblick-fur-die-spiele-von-bayer-8295a660.html",
+    "it": "https://ticketwhistle.com/it/vendite/leverkusen-ticket-uberblick-fur-die-spiele-von-bayer-8295a660.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/leverkusen-ticket-uberblick-fur-die-spiele-von-bayer-8295a660.html",
+    "de": "https://ticketwhistle.com/de/verkauf/leverkusen-ticket-uberblick-fur-die-spiele-von-bayer-8295a660.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/leverkusen-ticket-uberblick-fur-die-spiele-von-bayer-8295a660.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/leverkusen-ticket-uberblick-fur-die-spiele-von-bayer-8295a660.html"
+   }
+  },
   {
    "id": "ff69514d61368039",
    "club_id": "leverkusen",
@@ -65,7 +101,7 @@
    "match_at": "2026-09-14T18:30:00+02:00",
    "match_verified": false,
    "first_seen": "2026-11-27T11:38:58.640933+00:00",
-   "last_checked": "2026-12-07T10:25:15.916318+00:00",
+   "last_checked": "2026-12-07T10:55:16.109177+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/leverkusen.html",
    "official_tickets": "https://ticketshop.bayer04.de",
    "slug": "leverkusen-auf-pokal-folgen-bundesliga-und-europa-league-ff69514d",
