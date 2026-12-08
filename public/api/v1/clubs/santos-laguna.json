@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-12-08T03:52:58.930818+00:00",
- "last_scan": "2026-12-08T00:07:01.499213+00:00",
+ "generated_at": "2026-12-08T04:17:44.815075+00:00",
+ "last_scan": "2026-12-08T03:57:59.297202+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "club": {
   "id": "santos-laguna",
@@ -40,41 +40,5 @@
   },
   "popularity_rank": 303
  },
- "windows": [
-  {
-   "id": "9164e617a2b93fe8",
-   "club_id": "santos-laguna",
-   "club": "Santos Laguna",
-   "title": "Adquirir o renovar el abono guerrero cl27 es más fácil",
-   "phase": "on_sale",
-   "phase_label_en": "On sale",
-   "opens_at": null,
-   "announced_at": "2026-12-07T22:05:23+00:00",
-   "has_time": false,
-   "timezone": "America/Mexico_City",
-   "league": "Liga MX",
-   "competition": null,
-   "status": "on_sale_or_announced",
-   "source_url": "https://www.clubsantos.mx",
-   "source_kind": "headline",
-   "two_sources": false,
-   "match_at": null,
-   "match_verified": false,
-   "first_seen": "2026-12-07T22:07:01.552709+00:00",
-   "last_checked": "2026-12-08T00:07:01.499213+00:00",
-   "club_page": "https://ticketwhistle.com/en/tickets/santos-laguna.html",
-   "official_tickets": "https://www.clubsantos.mx",
-   "slug": "santos-laguna-adquirir-o-renovar-abono-guerrero-cl27-es-9164e617",
-   "pages": {
-    "es": "https://ticketwhistle.com/es/ventas/santos-laguna-adquirir-o-renovar-abono-guerrero-cl27-es-9164e617.html",
-    "en": "https://ticketwhistle.com/en/sales/santos-laguna-adquirir-o-renovar-abono-guerrero-cl27-es-9164e617.html",
-    "ar": "https://ticketwhistle.com/ar/sales/santos-laguna-adquirir-o-renovar-abono-guerrero-cl27-es-9164e617.html",
-    "it": "https://ticketwhistle.com/it/vendite/santos-laguna-adquirir-o-renovar-abono-guerrero-cl27-es-9164e617.html",
-    "fr": "https://ticketwhistle.com/fr/ventes/santos-laguna-adquirir-o-renovar-abono-guerrero-cl27-es-9164e617.html",
-    "de": "https://ticketwhistle.com/de/verkauf/santos-laguna-adquirir-o-renovar-abono-guerrero-cl27-es-9164e617.html",
-    "pt": "https://ticketwhistle.com/pt/vendas/santos-laguna-adquirir-o-renovar-abono-guerrero-cl27-es-9164e617.html",
-    "tr": "https://ticketwhistle.com/tr/satislar/santos-laguna-adquirir-o-renovar-abono-guerrero-cl27-es-9164e617.html"
-   }
-  }
- ]
+ "windows": []
 }
