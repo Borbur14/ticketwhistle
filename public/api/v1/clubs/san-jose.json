@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-12-08T23:35:00.362353+00:00",
- "last_scan": "2026-12-08T23:16:01.626723+00:00",
+ "generated_at": "2026-12-09T00:04:18.433329+00:00",
+ "last_scan": "2026-12-08T23:46:01.859921+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "club": {
   "id": "san-jose",
@@ -36,16 +36,56 @@
   },
   "official_alternatives": [],
   "sale_patterns": {
-   "sales": 2,
+   "sales": 3,
    "since": "2026-11",
    "phases": {
     "member_sale": 1,
-    "general_sale": 1
-   }
+    "general_sale": 1,
+    "on_sale": 1
+   },
+   "mostly": "general",
+   "usual_time": "10:00",
+   "usual_time_count": 3,
+   "timed": 3
   },
   "popularity_rank": 301
  },
  "windows": [
+  {
+   "id": "9ac0a5bb5afa67d2",
+   "club_id": "san-jose",
+   "club": "San Jose Earthquakes",
+   "title": "San Jose Earthquakes Announce Tickets on Sale TOMORROW for 2027 Major League Soccer Sprint Season",
+   "phase": "on_sale",
+   "phase_label_en": "On sale",
+   "opens_at": "2026-12-09T10:00:00-08:00",
+   "announced_at": null,
+   "has_time": true,
+   "timezone": "America/Los_Angeles",
+   "league": "MLS",
+   "competition": null,
+   "status": "upcoming",
+   "source_url": "https://www.sjearthquakes.com/news/san-jose-earthquakes-announce-tickets-on-sale-tomorrow-for-2027-major-league-soccer-sprint-season",
+   "source_kind": "article",
+   "two_sources": false,
+   "match_at": null,
+   "match_verified": false,
+   "first_seen": "2026-12-08T23:46:01.859921+00:00",
+   "last_checked": "2026-12-08T23:46:01.859921+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/san-jose.html",
+   "official_tickets": "https://www.sjearthquakes.com/tickets/",
+   "slug": "san-jose-earthquakes-announce-tickets-on-sale-tomorrow-2027-9ac0a5bb",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/san-jose-earthquakes-announce-tickets-on-sale-tomorrow-2027-9ac0a5bb.html",
+    "en": "https://ticketwhistle.com/en/sales/san-jose-earthquakes-announce-tickets-on-sale-tomorrow-2027-9ac0a5bb.html",
+    "ar": "https://ticketwhistle.com/ar/sales/san-jose-earthquakes-announce-tickets-on-sale-tomorrow-2027-9ac0a5bb.html",
+    "it": "https://ticketwhistle.com/it/vendite/san-jose-earthquakes-announce-tickets-on-sale-tomorrow-2027-9ac0a5bb.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/san-jose-earthquakes-announce-tickets-on-sale-tomorrow-2027-9ac0a5bb.html",
+    "de": "https://ticketwhistle.com/de/verkauf/san-jose-earthquakes-announce-tickets-on-sale-tomorrow-2027-9ac0a5bb.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/san-jose-earthquakes-announce-tickets-on-sale-tomorrow-2027-9ac0a5bb.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/san-jose-earthquakes-announce-tickets-on-sale-tomorrow-2027-9ac0a5bb.html"
+   }
+  },
   {
    "id": "af7642ba818508ae",
    "club_id": "san-jose",
