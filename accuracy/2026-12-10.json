@@ -1,23 +1,48 @@
 {
- "run_at": "2026-12-10T06:30:41.114488+00:00",
+ "run_at": "2026-12-10T06:37:37.550945+00:00",
  "model": "claude-haiku-5-5",
  "window_days": 14,
  "pages": 54,
  "sales_checked": 164,
  "counts": {
-  "VERIFIED": 62,
-  "MISMATCH": 3,
-  "NOT_ON_PAGE": 10,
-  "UNVERIFIABLE": 89
+  "UNVERIFIABLE": 3,
+  "NOT_ON_PAGE": 37,
+  "MISMATCH": 10,
+  "VERIFIED": 108,
+  "CHANGED": 6
  },
- "accuracy_pct": 82.7,
+ "accuracy_pct": 67.1,
  "usage": {
-  "input_tokens": 191466,
-  "output_tokens": 51648,
-  "cache_read_input_tokens": 0,
-  "cache_creation_input_tokens": 0
+  "input_tokens": 183129,
+  "output_tokens": 23028,
+  "cache_read_input_tokens": 36720,
+  "cache_creation_input_tokens": 720
  },
  "problems": [
+  {
+   "id": "5ccdcc197e8fa039",
+   "club": "Hull City",
+   "title": "Ticket Details: Manchester City (A)",
+   "opens_at": "2026-12-09T09:30:00+00:00",
+   "source_url": "https://www.wearehullcity.co.uk/news/2026/december/01/ticket-details-Manchester-City-a-26-27/",
+   "verdict": "NOT_ON_PAGE",
+   "detail": null,
+   "quote": null,
+   "page_phase": "Members' sale",
+   "severity": "CRITICAL"
+  },
+  {
+   "id": "e44461df9d7e6ecb",
+   "club": "Hull City",
+   "title": "Ticket Details: Sunderland (A)",
+   "opens_at": "2026-12-09T09:30:00+00:00",
+   "source_url": "https://www.wearehullcity.co.uk/news/2026/december/07/ticket-details-Sunderland-a-26-27/",
+   "verdict": "NOT_ON_PAGE",
+   "detail": null,
+   "quote": null,
+   "page_phase": "Members' sale",
+   "severity": "CRITICAL"
+  },
   {
    "id": "a5a78a8e4dcb24f1",
    "club": "Millwall",
@@ -27,7 +52,7 @@
    "verdict": "NOT_ON_PAGE",
    "detail": null,
    "quote": null,
-   "page_phase": "on general sale",
+   "page_phase": null,
    "severity": "CRITICAL"
   },
   {
@@ -38,19 +63,7 @@
    "source_url": "https://www.millwallfc.co.uk/news/2026/december/03/tickets---millwall-v-wolverhampton-wanderers/",
    "verdict": "NOT_ON_PAGE",
    "detail": null,
-   "quote": null,
-   "page_phase": "general sale",
-   "severity": "CRITICAL"
-  },
-  {
-   "id": "42c0ea1284db3108",
-   "club": "Aston Villa",
-   "title": "AFC Bournemouth ticket details",
-   "opens_at": "2026-12-09T09:30:00+00:00",
-   "source_url": "https://www.avfc.co.uk/news/2026/december/04/ticketing-bournemouth-away-ticket-details-26-27/",
-   "verdict": "NOT_ON_PAGE",
-   "detail": null,
-   "quote": null,
+   "quote": "Millwall's first fixture at The Den in 2027 sees them face Wolverhampton Wanderers on New Year's Day (Friday 1st January, kick-off 12.30pm) - and tickets are now on general sale.",
    "page_phase": null,
    "severity": "CRITICAL"
   },
@@ -62,8 +75,92 @@
    "source_url": "https://www.millwallfc.co.uk/news/2026/december/07/tickets---cardiff-city-v-millwall/",
    "verdict": "NOT_ON_PAGE",
    "detail": null,
+   "quote": "tickets are now on sale to season ticket holders and members.",
+   "page_phase": "Members' sale",
+   "severity": "CRITICAL"
+  },
+  {
+   "id": "a994d00e3a312009",
+   "club": "Nottingham Forest",
+   "title": "Ticket Details – Hull City (H)",
+   "opens_at": "2026-12-09T10:00:00+00:00",
+   "source_url": "https://www.nottinghamforest.co.uk/news/2026/december/05/ticket-details---hull-city--h-/",
+   "verdict": "MISMATCH",
+   "detail": "date: ours 2026-12-09, page 2026-12-07",
+   "quote": "Monday 7 December | 10am | Online only* | MyForest Pro members | One ticket per customer number",
+   "page_phase": "MyForest Pro members",
+   "severity": "CRITICAL"
+  },
+  {
+   "id": "6069c9e3586980ac",
+   "club": "Manchester City",
+   "title": "Newcastle United v Man City – Ticket Information 26/27",
+   "opens_at": "2026-12-09T10:00:00+00:00",
+   "source_url": "https://www.mancity.com/tickets/mens/newcastle-united-v-man-city-ticket-information-2627",
+   "verdict": "NOT_ON_PAGE",
+   "detail": null,
    "quote": null,
-   "page_phase": "on sale to season ticket holders and members",
+   "page_phase": "Accessible seats",
+   "severity": "CRITICAL"
+  },
+  {
+   "id": "78c6699a6a3945e5",
+   "club": "Arsenal",
+   "title": "Ticket information: Real Betis v Arsenal",
+   "opens_at": "2026-12-09T12:00:00+00:00",
+   "source_url": "https://www.arsenal.com/ticket-information/ticket-information-real-betis-v-arsenal-aeAJu1Y3MEKC",
+   "verdict": "CHANGED",
+   "detail": null,
+   "quote": "Our allocation of tickets for this match has sold out. ... No. 5 | Platinum, Gold and Travel Club Members | 0+ Sold Out | 09/12/2026 | 12pm",
+   "page_phase": "No. 5",
+   "severity": "CRITICAL"
+  },
+  {
+   "id": "d53e9e1a014836d7",
+   "club": "Hull City",
+   "title": "Ticket Details: Manchester City (A)",
+   "opens_at": "2026-12-09T13:00:00+00:00",
+   "source_url": "https://www.wearehullcity.co.uk/news/2026/december/01/ticket-details-Manchester-City-a-26-27/",
+   "verdict": "NOT_ON_PAGE",
+   "detail": null,
+   "quote": null,
+   "page_phase": "Members' sale",
+   "severity": "CRITICAL"
+  },
+  {
+   "id": "83c5afd80ef0b9be",
+   "club": "Hull City",
+   "title": "Ticket Details: Sunderland (A)",
+   "opens_at": "2026-12-09T13:00:00+00:00",
+   "source_url": "https://www.wearehullcity.co.uk/news/2026/december/07/ticket-details-Sunderland-a-26-27/",
+   "verdict": "NOT_ON_PAGE",
+   "detail": null,
+   "quote": null,
+   "page_phase": "Members' sale",
+   "severity": "CRITICAL"
+  },
+  {
+   "id": "96f235d13cb82ee4",
+   "club": "Leeds United",
+   "title": "Ticket information for New Year's Day fixture against Everton",
+   "opens_at": "2026-12-09T13:00:00+00:00",
+   "source_url": "https://www.leedsunited.com/en/news/ticket-information-for-new-years-day-fixture-against-everton",
+   "verdict": "MISMATCH",
+   "detail": "date: ours 2026-12-09, page 2026-12-07",
+   "quote": "PHASE 1: MY LEEDS PRIORITY MEMBERS Monday 7 December 1pm Reserved allocation - sold on a first come first served basis.",
+   "page_phase": "Members' sale (Phase 1, My Leeds Priority Members)",
+   "severity": "CRITICAL"
+  },
+  {
+   "id": "b795d9be6c3bb86b",
+   "club": "Manchester City",
+   "title": "Newcastle United v Man City – Ticket Information 26/27",
+   "opens_at": "2026-12-09T13:00:00+00:00",
+   "source_url": "https://www.mancity.com/tickets/mens/newcastle-united-v-man-city-ticket-information-2627",
+   "verdict": "NOT_ON_PAGE",
+   "detail": null,
+   "quote": null,
+   "page_phase": "Members' sale",
    "severity": "CRITICAL"
   },
   {
@@ -79,6 +176,30 @@
    "severity": "CRITICAL"
   },
   {
+   "id": "95d2af68bb677474",
+   "club": "Manchester City",
+   "title": "Newcastle United v Man City – Ticket Information 26/27",
+   "opens_at": "2026-12-09T16:00:00+00:00",
+   "source_url": "https://www.mancity.com/tickets/mens/newcastle-united-v-man-city-ticket-information-2627",
+   "verdict": "NOT_ON_PAGE",
+   "detail": null,
+   "quote": "All Season Ticket Members\nTuesday 8th December\n4pm\nAll Matchday and Premium Members\nWednesday 9th December\n10am",
+   "page_phase": "Members' sale",
+   "severity": "CRITICAL"
+  },
+  {
+   "id": "064822ad5b032ea8",
+   "club": "Hull City",
+   "title": "Ticket Details: Manchester City (A)",
+   "opens_at": "2026-12-10T09:30:00+00:00",
+   "source_url": "https://www.wearehullcity.co.uk/news/2026/december/01/ticket-details-Manchester-City-a-26-27/",
+   "verdict": "NOT_ON_PAGE",
+   "detail": null,
+   "quote": null,
+   "page_phase": "Members' sale",
+   "severity": "CRITICAL"
+  },
+  {
    "id": "f895805b3b6a3e92",
    "club": "Fulham",
    "title": "Spurs (H) tickets",
@@ -87,19 +208,199 @@
    "verdict": "MISMATCH",
    "detail": "date: ours 2026-12-10, page 2026-12-08",
    "quote": "Tickets for this fixture will go on sale to 2026/27 Members* from 9:30am on Tuesday 8th December.",
-   "page_phase": "2026/27 Members",
+   "page_phase": "Members' sale",
    "severity": "CRITICAL"
   },
   {
-   "id": "c25603383d154cfe",
-   "club": "Inter",
-   "title": "Inter-Juventus: date e fasi di vendita",
-   "opens_at": "2026-12-10T12:00:00+01:00",
-   "source_url": "https://www.inter.it/it/notizie/biglietti-inter-juventus-serie-a-2026-27",
+   "id": "6da96c1dbffe1812",
+   "club": "Hull City",
+   "title": "Ticket Details: Sunderland (A)",
+   "opens_at": "2026-12-10T09:30:00+00:00",
+   "source_url": "https://www.wearehullcity.co.uk/news/2026/december/07/ticket-details-Sunderland-a-26-27/",
+   "verdict": "MISMATCH",
+   "detail": "date: ours 2026-12-10, page 2026-12-08",
+   "quote": "Tickets will be sold in stages based on Members' points totals... 500+ | 689 | 9.30am 08/12/26 - 12.30pm - 08/12/26",
+   "page_phase": "Members' sale",
+   "severity": "CRITICAL"
+  },
+  {
+   "id": "667ba2ad3b0b8f57",
+   "club": "Chelsea",
+   "title": "Premier League ticket news: Ipswich Town and Crystal Palace away",
+   "opens_at": "2026-12-10T10:00:00+00:00",
+   "source_url": "https://www.chelseafc.com/en/news/article/premier-league-ticket-news-ipswich-town-and-crystal-palace-away",
    "verdict": "NOT_ON_PAGE",
    "detail": null,
    "quote": null,
    "page_phase": null,
+   "severity": "CRITICAL"
+  },
+  {
+   "id": "f2b961b9b8548b08",
+   "club": "AFC Bournemouth",
+   "title": "Information & points drop: Ipswich Town (H)",
+   "opens_at": "2026-12-10T10:00:00+00:00",
+   "source_url": "https://www.afcb.co.uk/news/2026/december/07/information---points-drop--ipswich-town--h-/",
+   "verdict": "MISMATCH",
+   "detail": "date: ours 2026-12-10, page 2026-12-08",
+   "quote": "Tuesday 8th December \t29+ Home Points",
+   "page_phase": null,
+   "severity": "CRITICAL"
+  },
+  {
+   "id": "6fab5fbb81701aa7",
+   "club": "Manchester City",
+   "title": "Everton v Man City – Ticket Information 26/27",
+   "opens_at": "2026-12-10T10:00:00+00:00",
+   "source_url": "https://www.mancity.com/tickets/mens/everton-v-man-city-ticket-information-2627",
+   "verdict": "NOT_ON_PAGE",
+   "detail": null,
+   "quote": null,
+   "page_phase": "Members' sale",
+   "severity": "CRITICAL"
+  },
+  {
+   "id": "52784dd72a7fd81f",
+   "club": "Chelsea",
+   "title": "Premier League ticket news: Ipswich Town and Crystal Palace away",
+   "opens_at": "2026-12-10T12:00:00+00:00",
+   "source_url": "https://www.chelseafc.com/en/news/article/premier-league-ticket-news-ipswich-town-and-crystal-palace-away",
+   "verdict": "NOT_ON_PAGE",
+   "detail": null,
+   "quote": null,
+   "page_phase": null,
+   "severity": "CRITICAL"
+  },
+  {
+   "id": "456a5c9d030f7f39",
+   "club": "Hull City",
+   "title": "Ticket Details: Sunderland (A)",
+   "opens_at": "2026-12-10T13:00:00+00:00",
+   "source_url": "https://www.wearehullcity.co.uk/news/2026/december/07/ticket-details-Sunderland-a-26-27/",
+   "verdict": "MISMATCH",
+   "detail": "date: ours 2026-12-10, page 2026-12-08",
+   "quote": "400+ | 1044 | 13.00pm – 08/12/26 - 8.30am – 09/12/26",
+   "page_phase": "Members' sale",
+   "severity": "CRITICAL"
+  },
+  {
+   "id": "3e089b01e58018a7",
+   "club": "Manchester City",
+   "title": "Everton v Man City – Ticket Information 26/27",
+   "opens_at": "2026-12-10T13:00:00+00:00",
+   "source_url": "https://www.mancity.com/tickets/mens/everton-v-man-city-ticket-information-2627",
+   "verdict": "NOT_ON_PAGE",
+   "detail": null,
+   "quote": null,
+   "page_phase": "Members' sale",
+   "severity": "CRITICAL"
+  },
+  {
+   "id": "5c056457aedec9e1",
+   "club": "Chelsea",
+   "title": "Premier League ticket news: Ipswich Town and Crystal Palace away",
+   "opens_at": "2026-12-10T14:00:00+00:00",
+   "source_url": "https://www.chelseafc.com/en/news/article/premier-league-ticket-news-ipswich-town-and-crystal-palace-away",
+   "verdict": "NOT_ON_PAGE",
+   "detail": null,
+   "quote": null,
+   "page_phase": null,
+   "severity": "CRITICAL"
+  },
+  {
+   "id": "7e4bdac796038e04",
+   "club": "Brentford",
+   "title": "Arsenal (A) – Ticket Information",
+   "opens_at": "2026-12-10T15:00:00+00:00",
+   "source_url": "https://www.brentfordfc.com/en/arsenal-v-brentford-ticket-information-26-27",
+   "verdict": "NOT_ON_PAGE",
+   "detail": null,
+   "quote": null,
+   "page_phase": null,
+   "severity": "CRITICAL"
+  },
+  {
+   "id": "78ed17333e548c60",
+   "club": "Chelsea",
+   "title": "Premier League ticket news: Ipswich Town and Crystal Palace away",
+   "opens_at": "2026-12-10T16:00:00+00:00",
+   "source_url": "https://www.chelseafc.com/en/news/article/premier-league-ticket-news-ipswich-town-and-crystal-palace-away",
+   "verdict": "NOT_ON_PAGE",
+   "detail": null,
+   "quote": null,
+   "page_phase": null,
+   "severity": "CRITICAL"
+  },
+  {
+   "id": "c706f5ac941b5119",
+   "club": "Manchester City",
+   "title": "Everton v Man City – Ticket Information 26/27",
+   "opens_at": "2026-12-10T16:00:00+00:00",
+   "source_url": "https://www.mancity.com/tickets/mens/everton-v-man-city-ticket-information-2627",
+   "verdict": "NOT_ON_PAGE",
+   "detail": null,
+   "quote": null,
+   "page_phase": "Members' sale",
+   "severity": "CRITICAL"
+  },
+  {
+   "id": "c2a8c78b5800c725",
+   "club": "Hull City",
+   "title": "Ticket Details: Sunderland (A)",
+   "opens_at": "2026-12-11T09:30:00+00:00",
+   "source_url": "https://www.wearehullcity.co.uk/news/2026/december/07/ticket-details-Sunderland-a-26-27/",
+   "verdict": "MISMATCH",
+   "detail": "date: ours 2026-12-11, page 2026-12-09",
+   "quote": "350+ | 938 | 9.30am – 09/12/26 - 12.30pm – 09/12/26 (Subject to availability)",
+   "page_phase": "Members' sale",
+   "severity": "CRITICAL"
+  },
+  {
+   "id": "24e78fe560c15c85",
+   "club": "Chelsea",
+   "title": "Premier League ticket news: Ipswich Town and Crystal Palace away",
+   "opens_at": "2026-12-11T10:00:00+00:00",
+   "source_url": "https://www.chelseafc.com/en/news/article/premier-league-ticket-news-ipswich-town-and-crystal-palace-away",
+   "verdict": "NOT_ON_PAGE",
+   "detail": null,
+   "quote": null,
+   "page_phase": null,
+   "severity": "CRITICAL"
+  },
+  {
+   "id": "b44ab20a716436d7",
+   "club": "Manchester City",
+   "title": "Everton v Man City – Ticket Information 26/27",
+   "opens_at": "2026-12-11T10:00:00+00:00",
+   "source_url": "https://www.mancity.com/tickets/mens/everton-v-man-city-ticket-information-2627",
+   "verdict": "NOT_ON_PAGE",
+   "detail": null,
+   "quote": null,
+   "page_phase": "Members' sale",
+   "severity": "CRITICAL"
+  },
+  {
+   "id": "b1cc09bd19492dc0",
+   "club": "Chelsea",
+   "title": "Premier League ticket news: Ipswich Town and Crystal Palace away",
+   "opens_at": "2026-12-11T12:00:00+00:00",
+   "source_url": "https://www.chelseafc.com/en/news/article/premier-league-ticket-news-ipswich-town-and-crystal-palace-away",
+   "verdict": "NOT_ON_PAGE",
+   "detail": null,
+   "quote": null,
+   "page_phase": null,
+   "severity": "CRITICAL"
+  },
+  {
+   "id": "nt-sale-eng-nor-2027-eplus-2",
+   "club": "England",
+   "title": "England v Norway (Nations League quarter-final, Wembley, 30 Mar 2027): England+ priority window, Fri 11 Dec 12:00 to Wed 16 Dec 23:59 (on Ticketmaster)",
+   "opens_at": "2026-12-11T12:00:00+00:00",
+   "source_url": "https://www.wembleystadium.com/events/2027/England-v-Norway",
+   "verdict": "CHANGED",
+   "detail": null,
+   "quote": "England+ Priority window: Friday 11 December, midday - Wednesday 16 December, 11:59pm. ... we've moved the ticket sale for this fixture to Ticketmaster on the following days:",
+   "page_phase": "England+ priority window",
    "severity": "CRITICAL"
   },
   {
@@ -109,9 +410,45 @@
    "opens_at": "2026-12-11T12:00:00+01:00",
    "source_url": "https://www.bvb.de/de/en/tickets/ticket-information/presale-schedule.html",
    "verdict": "MISMATCH",
-   "detail": "time: ours 12:00, page 00:00 (Europe/Berlin)",
-   "quote": "01/19/27 9 pm Aston Villa (A) Champions League 12/11/26, 12 am (2 tickets per member) – ",
+   "detail": "date: ours 2026-12-11, page 12/11/26",
+   "quote": "01/19/27 9 pm Aston Villa (A) Champions League 12/11/26, 12 am (2 tickets per member)",
    "page_phase": "Member Pre-Sale",
+   "severity": "CRITICAL"
+  },
+  {
+   "id": "749073cd5c244e44",
+   "club": "Hull City",
+   "title": "Ticket Details: Sunderland (A)",
+   "opens_at": "2026-12-11T13:00:00+00:00",
+   "source_url": "https://www.wearehullcity.co.uk/news/2026/december/07/ticket-details-Sunderland-a-26-27/",
+   "verdict": "MISMATCH",
+   "detail": "date: ours 2026-12-11, page 2026-12-09",
+   "quote": "320+ | 834 | 13.00pm – 09/12/26 - 8.30am – 10/12/26 (Subject to availability)",
+   "page_phase": "Members' sale",
+   "severity": "CRITICAL"
+  },
+  {
+   "id": "51028517f576aaba",
+   "club": "Manchester City",
+   "title": "Everton v Man City – Ticket Information 26/27",
+   "opens_at": "2026-12-11T13:00:00+00:00",
+   "source_url": "https://www.mancity.com/tickets/mens/everton-v-man-city-ticket-information-2627",
+   "verdict": "NOT_ON_PAGE",
+   "detail": null,
+   "quote": null,
+   "page_phase": "Members' sale",
+   "severity": "CRITICAL"
+  },
+  {
+   "id": "6238708aff975554",
+   "club": "Chelsea",
+   "title": "Premier League ticket news: Ipswich Town and Crystal Palace away",
+   "opens_at": "2026-12-11T14:00:00+00:00",
+   "source_url": "https://www.chelseafc.com/en/news/article/premier-league-ticket-news-ipswich-town-and-crystal-palace-away",
+   "verdict": "NOT_ON_PAGE",
+   "detail": null,
+   "quote": null,
+   "page_phase": null,
    "severity": "CRITICAL"
   },
   {
@@ -127,11 +464,11 @@
    "severity": "CRITICAL"
   },
   {
-   "id": "d2e9352cd5641c7b",
-   "club": "Vitória SC",
-   "title": "Vitória SC x FC Alverca: Bilhetes - Vitória Sport Clube",
-   "opens_at": "2026-12-13T00:00:00+00:00",
-   "source_url": "https://vitoriasc.pt/2026/12/09/vitoria-sc-x-fc-alverca-bilhetes-2/",
+   "id": "1e012335ebeadc6b",
+   "club": "Brentford",
+   "title": "Arsenal (A) – Ticket Information",
+   "opens_at": "2026-12-11T15:00:00+00:00",
+   "source_url": "https://www.brentfordfc.com/en/arsenal-v-brentford-ticket-information-26-27",
    "verdict": "NOT_ON_PAGE",
    "detail": null,
    "quote": null,
@@ -139,15 +476,135 @@
    "severity": "CRITICAL"
   },
   {
-   "id": "0e3ab8e68a151c79",
-   "club": "Fulham",
-   "title": "Spurs (H) tickets",
-   "opens_at": "2026-12-14T09:30:00+00:00",
-   "source_url": "https://www.fulhamfc.com/news/2026/december/04/spurs-home-tickets/",
+   "id": "c9c338d29603b4b9",
+   "club": "Chelsea",
+   "title": "Premier League ticket news: Ipswich Town and Crystal Palace away",
+   "opens_at": "2026-12-11T16:00:00+00:00",
+   "source_url": "https://www.chelseafc.com/en/news/article/premier-league-ticket-news-ipswich-town-and-crystal-palace-away",
    "verdict": "NOT_ON_PAGE",
    "detail": null,
    "quote": null,
    "page_phase": null,
+   "severity": "CRITICAL"
+  },
+  {
+   "id": "2118800a9f2f446e",
+   "club": "Manchester City",
+   "title": "Everton v Man City – Ticket Information 26/27",
+   "opens_at": "2026-12-11T16:00:00+00:00",
+   "source_url": "https://www.mancity.com/tickets/mens/everton-v-man-city-ticket-information-2627",
+   "verdict": "NOT_ON_PAGE",
+   "detail": null,
+   "quote": null,
+   "page_phase": "Members' sale",
+   "severity": "CRITICAL"
+  },
+  {
+   "id": "d2e9352cd5641c7b",
+   "club": "Vitória SC",
+   "title": "Vitória SC x FC Alverca: Bilhetes - Vitória Sport Clube",
+   "opens_at": "2026-12-13T00:00:00+00:00",
+   "source_url": "https://vitoriasc.pt/2026/12/09/vitoria-sc-x-fc-alverca-bilhetes-2/?doing_wp_cron=1796883451.8036150932312011718750",
+   "verdict": "NOT_ON_PAGE",
+   "detail": null,
+   "quote": null,
+   "page_phase": null,
+   "severity": "CRITICAL"
+  },
+  {
+   "id": "ed2a9537a588dd0f",
+   "club": "Manchester City",
+   "title": "Everton v Man City – Ticket Information 26/27",
+   "opens_at": "2026-12-14T10:00:00+00:00",
+   "source_url": "https://www.mancity.com/tickets/mens/everton-v-man-city-ticket-information-2627",
+   "verdict": "NOT_ON_PAGE",
+   "detail": null,
+   "quote": null,
+   "page_phase": "Members' sale",
+   "severity": "HIGH"
+  },
+  {
+   "id": "cf6aca312ed24b32",
+   "club": "Manchester City",
+   "title": "Everton v Man City – Ticket Information 26/27",
+   "opens_at": "2026-12-14T13:00:00+00:00",
+   "source_url": "https://www.mancity.com/tickets/mens/everton-v-man-city-ticket-information-2627",
+   "verdict": "NOT_ON_PAGE",
+   "detail": null,
+   "quote": null,
+   "page_phase": "Members' sale",
+   "severity": "HIGH"
+  },
+  {
+   "id": "62cc19903d99f146",
+   "club": "Manchester City",
+   "title": "Everton v Man City – Ticket Information 26/27",
+   "opens_at": "2026-12-14T16:00:00+00:00",
+   "source_url": "https://www.mancity.com/tickets/mens/everton-v-man-city-ticket-information-2627",
+   "verdict": "NOT_ON_PAGE",
+   "detail": null,
+   "quote": null,
+   "page_phase": "Members' sale",
+   "severity": "HIGH"
+  },
+  {
+   "id": "38f894e095e4ac59",
+   "club": "AFC Bournemouth",
+   "title": "Information & points drop: Ipswich Town (H)",
+   "opens_at": "2026-12-15T10:00:00+00:00",
+   "source_url": "https://www.afcb.co.uk/news/2026/december/07/information---points-drop--ipswich-town--h-/",
+   "verdict": "NOT_ON_PAGE",
+   "detail": null,
+   "quote": null,
+   "page_phase": null,
+   "severity": "HIGH"
+  },
+  {
+   "id": "23a5bfe7e4850b6d",
+   "club": "Liverpool",
+   "title": "Sunderland v Liverpool · Premier League · Tue 5 Jan, 20:15",
+   "opens_at": "2026-12-15T13:00:00+00:00",
+   "source_url": "https://www.liverpoolfc.com/tickets/match/sunderland-v-liverpool-english-premier-league-20270105",
+   "verdict": "CHANGED",
+   "detail": null,
+   "quote": "Tue 15 Dec 2026, 13:00pm Season Ticket Holders and All Red Members who require a Wheelchair Bay with a Premier League Away Match Credit Balance of 9 or more ONLY IN THE EVENT TICKETS REMAIN",
+   "page_phase": "Season Ticket Holders and All Red Members who require a Wheelchair Bay",
+   "severity": "HIGH"
+  },
+  {
+   "id": "3e2f8ed05d9b6c88",
+   "club": "Liverpool",
+   "title": "Sunderland v Liverpool · Premier League · Tue 5 Jan, 20:15",
+   "opens_at": "2026-12-15T15:00:00+00:00",
+   "source_url": "https://www.liverpoolfc.com/tickets/match/sunderland-v-liverpool-english-premier-league-20270105",
+   "verdict": "CHANGED",
+   "detail": null,
+   "quote": "Tue 15 Dec 2026, 15:00pm Season Ticket Holders and All Red Members with a Premier League Away Match Credit Balance of 10 or more ONLY IN THE EVENT TICKETS REMAIN",
+   "page_phase": "Season Ticket Holders and All Red Members",
+   "severity": "HIGH"
+  },
+  {
+   "id": "503e74bb75f61cde",
+   "club": "Liverpool",
+   "title": "Sunderland v Liverpool · Premier League · Tue 5 Jan, 20:15",
+   "opens_at": "2026-12-15T15:00:00+00:00",
+   "source_url": "https://www.liverpoolfc.com/tickets/match/sunderland-v-liverpool-english-premier-league-20270105",
+   "verdict": "CHANGED",
+   "detail": null,
+   "quote": "Tue 15 Dec 2026, 15:00pm Season Ticket Holders and All Red Members who require a Wheelchair Bay with a Premier League Away Match Credit Balance of 8 or more ONLY IN THE EVENT TICKETS REMAIN",
+   "page_phase": "Season Ticket Holders and All Red Members who require a Wheelchair Bay",
+   "severity": "HIGH"
+  },
+  {
+   "id": "nt-sale-eng-nor-2027-general",
+   "club": "England",
+   "title": "England v Norway (Nations League quarter-final, Wembley, 30 Mar 2027): general sale (on Ticketmaster, subject to availability)",
+   "opens_at": "2026-12-17T12:00:00+00:00",
+   "source_url": "https://www.wembleystadium.com/events/2027/England-v-Norway",
+   "verdict": "CHANGED",
+   "detail": null,
+   "quote": "General Sale: Thursday 17 December, midday (subject to availability).",
+   "page_phase": "General Sale",
    "severity": "HIGH"
   },
   {
@@ -157,21 +614,45 @@
    "opens_at": "2026-12-17T12:00:00+01:00",
    "source_url": "https://www.bvb.de/de/en/tickets/ticket-information/presale-schedule.html",
    "verdict": "MISMATCH",
-   "detail": "time: ours 12:00, page 00:00 (Europe/Berlin)",
-   "quote": "01/12/27 8:30 pm 1. FC Köln (A) Bundesliga 12/17/26, 12 am (2 tickets per member) – ",
+   "detail": "date: ours 2026-12-17, page 12/17/26",
+   "quote": "01/12/27 8:30 pm 1. FC Köln (A) Bundesliga 12/17/26, 12 am (2 tickets per member)",
    "page_phase": "Member Pre-Sale",
    "severity": "HIGH"
   },
   {
-   "id": "fea0de44fb4405cc",
-   "club": "Fiorentina",
-   "title": "Fiorentina vs Bologna",
-   "opens_at": "2026-12-18T10:00:00+01:00",
-   "source_url": "https://www.acffiorentina.com/it/ticketing/a0c165bc-ecbd-47f5-be52-0ddc8869eb9a",
+   "id": "509a2e36e0ddd0f3",
+   "club": "Sunderland",
+   "title": "Ticketing In December: The Key Dates",
+   "opens_at": "2026-12-22T15:00:00+00:00",
+   "source_url": "https://www.safc.com/news/2026/november/30/ticketing-in-december-the-key-dates/",
    "verdict": "NOT_ON_PAGE",
    "detail": null,
-   "quote": "* Tariffa Disponibile dalle ore 10:00 del 18/12/2026 solo presso FIORENTINAPOINT",
-   "page_phase": null,
+   "quote": null,
+   "page_phase": "Members' sale",
+   "severity": "HIGH"
+  },
+  {
+   "id": "476122429ffe7b91",
+   "club": "Sunderland",
+   "title": "Ticketing In December: The Key Dates",
+   "opens_at": "2026-12-22T15:00:00+00:00",
+   "source_url": "https://www.safc.com/news/2026/november/30/ticketing-in-december-the-key-dates/",
+   "verdict": "NOT_ON_PAGE",
+   "detail": null,
+   "quote": null,
+   "page_phase": "Ballot / application",
+   "severity": "HIGH"
+  },
+  {
+   "id": "527e8d45e905fcca",
+   "club": "Sunderland",
+   "title": "Ticketing In December: The Key Dates",
+   "opens_at": "2026-12-23T15:00:00+00:00",
+   "source_url": "https://www.safc.com/news/2026/november/30/ticketing-in-december-the-key-dates/",
+   "verdict": "NOT_ON_PAGE",
+   "detail": null,
+   "quote": null,
+   "page_phase": "Members' sale",
    "severity": "HIGH"
   }
  ],
@@ -182,10 +663,8 @@
    "title": "Liverpool v Bournemouth · Carabao Cup · Wed 16 Dec, 20:00",
    "opens_at": "2026-12-10T08:15:00+00:00",
    "source_url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-bournemouth-english-league-cup-20261216",
-   "verdict": "VERIFIED",
-   "detail": null,
-   "quote": "TICKET SALE From 8.15am Thursday 10 December",
-   "page_phase": "Season Ticket Holders & All Red Members"
+   "verdict": "UNVERIFIABLE",
+   "detail": "error:ReadTimeout"
   },
   {
    "id": "064822ad5b032ea8",
@@ -193,10 +672,11 @@
    "title": "Ticket Details: Manchester City (A)",
    "opens_at": "2026-12-10T09:30:00+00:00",
    "source_url": "https://www.wearehullcity.co.uk/news/2026/december/01/ticket-details-Manchester-City-a-26-27/",
-   "verdict": "VERIFIED",
+   "verdict": "NOT_ON_PAGE",
    "detail": null,
-   "quote": "230+ 8460 9.30am – 10/12/26 12.30pm – 10/12/26 (Subject to availability)",
-   "page_phase": "Members points tier 230+"
+   "quote": null,
+   "page_phase": "Members' sale",
+   "severity": "CRITICAL"
   },
   {
    "id": "d53e9e1a014836d7",
@@ -204,10 +684,11 @@
    "title": "Ticket Details: Manchester City (A)",
    "opens_at": "2026-12-09T13:00:00+00:00",
    "source_url": "https://www.wearehullcity.co.uk/news/2026/december/01/ticket-details-Manchester-City-a-26-27/",
-   "verdict": "VERIFIED",
+   "verdict": "NOT_ON_PAGE",
    "detail": null,
-   "quote": "240+ 2423 13.00pm – 09/12/26 8.30am – 10/12/26 (Subject to availability)",
-   "page_phase": "Members points tier 240+"
+   "quote": null,
+   "page_phase": "Members' sale",
+   "severity": "CRITICAL"
   },
   {
    "id": "5ccdcc197e8fa039",
@@ -215,10 +696,11 @@
    "title": "Ticket Details: Manchester City (A)",
    "opens_at": "2026-12-09T09:30:00+00:00",
    "source_url": "https://www.wearehullcity.co.uk/news/2026/december/01/ticket-details-Manchester-City-a-26-27/",
-   "verdict": "VERIFIED",
+   "verdict": "NOT_ON_PAGE",
    "detail": null,
-   "quote": "250+ 1360 9.30am – 09/12/26 12.30pm – 09/12/26 (Subject to availability)",
-   "page_phase": "Members points tier 250+"
+   "quote": null,
+   "page_phase": "Members' sale",
+   "severity": "CRITICAL"
   },
   {
    "id": "f895805b3b6a3e92",
@@ -229,7 +711,7 @@
    "verdict": "MISMATCH",
    "detail": "date: ours 2026-12-10, page 2026-12-08",
    "quote": "Tickets for this fixture will go on sale to 2026/27 Members* from 9:30am on Tuesday 8th December.",
-   "page_phase": "2026/27 Members",
+   "page_phase": "Members' sale",
    "severity": "CRITICAL"
   },
   {
@@ -238,11 +720,10 @@
    "title": "Spurs (H) tickets",
    "opens_at": "2026-12-14T09:30:00+00:00",
    "source_url": "https://www.fulhamfc.com/news/2026/december/04/spurs-home-tickets/",
-   "verdict": "NOT_ON_PAGE",
+   "verdict": "VERIFIED",
    "detail": null,
-   "quote": null,
-   "page_phase": null,
-   "severity": "HIGH"
+   "quote": "Supporters with a Previous Booking History** can secure their seats from 9:30am on Monday 14th December.",
+   "page_phase": "Previous Booking History supporters"
   },
   {
    "id": "98e7be0052067e0d",
@@ -253,7 +734,7 @@
    "verdict": "VERIFIED",
    "detail": null,
    "quote": "Any remaining tickets will then go on General Sale from 9:30am on Tuesday 15th December.",
-   "page_phase": "General Sale"
+   "page_phase": "General sale"
   },
   {
    "id": "a61ce9d8dd0deab0",
@@ -262,7 +743,7 @@
    "opens_at": "2026-12-10T09:30:00+00:00",
    "source_url": "https://www.canaries.co.uk/news/ticket-news-portsmouth",
    "verdict": "UNVERIFIABLE",
-   "detail": "error:202"
+   "detail": "blocked"
   },
   {
    "id": "1c54481f13436ca2",
@@ -271,7 +752,7 @@
    "opens_at": "2026-12-09T09:30:00+00:00",
    "source_url": "https://www.canaries.co.uk/news/ticket-news-portsmouth",
    "verdict": "UNVERIFIABLE",
-   "detail": "error:202"
+   "detail": "blocked"
   },
   {
    "id": "6da96c1dbffe1812",
@@ -279,10 +760,11 @@
    "title": "Ticket Details: Sunderland (A)",
    "opens_at": "2026-12-10T09:30:00+00:00",
    "source_url": "https://www.wearehullcity.co.uk/news/2026/december/07/ticket-details-Sunderland-a-26-27/",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "MISMATCH",
+   "detail": "date: ours 2026-12-10, page 2026-12-08",
+   "quote": "Tickets will be sold in stages based on Members' points totals... 500+ | 689 | 9.30am 08/12/26 - 12.30pm - 08/12/26",
+   "page_phase": "Members' sale",
+   "severity": "CRITICAL"
   },
   {
    "id": "456a5c9d030f7f39",
@@ -290,10 +772,11 @@
    "title": "Ticket Details: Sunderland (A)",
    "opens_at": "2026-12-10T13:00:00+00:00",
    "source_url": "https://www.wearehullcity.co.uk/news/2026/december/07/ticket-details-Sunderland-a-26-27/",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "MISMATCH",
+   "detail": "date: ours 2026-12-10, page 2026-12-08",
+   "quote": "400+ | 1044 | 13.00pm – 08/12/26 - 8.30am – 09/12/26",
+   "page_phase": "Members' sale",
+   "severity": "CRITICAL"
   },
   {
    "id": "c2a8c78b5800c725",
@@ -301,10 +784,11 @@
    "title": "Ticket Details: Sunderland (A)",
    "opens_at": "2026-12-11T09:30:00+00:00",
    "source_url": "https://www.wearehullcity.co.uk/news/2026/december/07/ticket-details-Sunderland-a-26-27/",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "MISMATCH",
+   "detail": "date: ours 2026-12-11, page 2026-12-09",
+   "quote": "350+ | 938 | 9.30am – 09/12/26 - 12.30pm – 09/12/26 (Subject to availability)",
+   "page_phase": "Members' sale",
+   "severity": "CRITICAL"
   },
   {
    "id": "749073cd5c244e44",
@@ -312,10 +796,11 @@
    "title": "Ticket Details: Sunderland (A)",
    "opens_at": "2026-12-11T13:00:00+00:00",
    "source_url": "https://www.wearehullcity.co.uk/news/2026/december/07/ticket-details-Sunderland-a-26-27/",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "MISMATCH",
+   "detail": "date: ours 2026-12-11, page 2026-12-09",
+   "quote": "320+ | 834 | 13.00pm – 09/12/26 - 8.30am – 10/12/26 (Subject to availability)",
+   "page_phase": "Members' sale",
+   "severity": "CRITICAL"
   },
   {
    "id": "2d755e0a364f9d4f",
@@ -323,10 +808,10 @@
    "title": "Ticket Details: Sunderland (A)",
    "opens_at": "2026-12-14T09:30:00+00:00",
    "source_url": "https://www.wearehullcity.co.uk/news/2026/december/07/ticket-details-Sunderland-a-26-27/",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "250+ | 1360 | 9.30am – 14/12/26 - 12.30pm – 14/12/26 (Subject to availability)",
+   "page_phase": "Members' sale"
   },
   {
    "id": "3bbef5d66580df1d",
@@ -334,10 +819,10 @@
    "title": "Ticket Details: Sunderland (A)",
    "opens_at": "2026-12-14T13:00:00+00:00",
    "source_url": "https://www.wearehullcity.co.uk/news/2026/december/07/ticket-details-Sunderland-a-26-27/",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "240+ | 2423 | 13.00pm – 14/12/26 - 8.30am – 15/12/26 (Subject to availability)",
+   "page_phase": "Members' sale"
   },
   {
    "id": "3481e6f8819e5c0b",
@@ -345,10 +830,10 @@
    "title": "Ticket Details: Sunderland (A)",
    "opens_at": "2026-12-15T09:30:00+00:00",
    "source_url": "https://www.wearehullcity.co.uk/news/2026/december/07/ticket-details-Sunderland-a-26-27/",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "230+ | 8460 | 9.30am – 15/12/26 - 12.30pm – 15/12/26 (Subject to availability)",
+   "page_phase": "Members' sale"
   },
   {
    "id": "83c5afd80ef0b9be",
@@ -356,10 +841,11 @@
    "title": "Ticket Details: Sunderland (A)",
    "opens_at": "2026-12-09T13:00:00+00:00",
    "source_url": "https://www.wearehullcity.co.uk/news/2026/december/07/ticket-details-Sunderland-a-26-27/",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
+   "verdict": "NOT_ON_PAGE",
+   "detail": null,
    "quote": null,
-   "page_phase": null
+   "page_phase": "Members' sale",
+   "severity": "CRITICAL"
   },
   {
    "id": "e44461df9d7e6ecb",
@@ -367,10 +853,11 @@
    "title": "Ticket Details: Sunderland (A)",
    "opens_at": "2026-12-09T09:30:00+00:00",
    "source_url": "https://www.wearehullcity.co.uk/news/2026/december/07/ticket-details-Sunderland-a-26-27/",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
+   "verdict": "NOT_ON_PAGE",
+   "detail": null,
    "quote": null,
-   "page_phase": null
+   "page_phase": "Members' sale",
+   "severity": "CRITICAL"
   },
   {
    "id": "8f4d8e15885ede5e",
@@ -380,7 +867,7 @@
    "source_url": "https://www.afcb.co.uk/news/2026/november/30/ticket---points-drop-information-brighton--a-/",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "General Sale\tThursday 10th December 10am* (*Point drop subject to remaining seat availability.)",
+   "quote": "General Sale\tThursday 10th December 10am*",
    "page_phase": "General Sale"
   },
   {
@@ -389,10 +876,10 @@
    "title": "Ticket information for New Year's Day fixture against Everton",
    "opens_at": "2026-12-10T10:00:00+00:00",
    "source_url": "https://www.leedsunited.com/en/news/ticket-information-for-new-years-day-fixture-against-everton",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "PHASE 3: GENERAL MEMBERS BALLOT Thursday 10 December - Ballot opens at 10am and closes at midnight",
+   "page_phase": "General Members Ballot"
   },
   {
    "id": "b862f4aa71f84e1e",
@@ -400,10 +887,10 @@
    "title": "Ticket information for New Year's Day fixture against Everton",
    "opens_at": "2026-12-22T10:30:00+00:00",
    "source_url": "https://www.leedsunited.com/en/news/ticket-information-for-new-years-day-fixture-against-everton",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "10.30am Tuesday 22 December* - My Leeds Priority & My Leeds+ Members",
+   "page_phase": "Ticket Exchange sales (My Leeds Priority & My Leeds+ Members)"
   },
   {
    "id": "53afe34b632ff6e5",
@@ -411,10 +898,10 @@
    "title": "Ticket information for New Year's Day fixture against Everton",
    "opens_at": "2026-12-23T10:30:00+00:00",
    "source_url": "https://www.leedsunited.com/en/news/ticket-information-for-new-years-day-fixture-against-everton",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "10.30am Wednesday 23 December* - All My Leeds Members",
+   "page_phase": "Ticket Exchange sales (All My Leeds Members)"
   },
   {
    "id": "96f235d13cb82ee4",
@@ -422,10 +909,11 @@
    "title": "Ticket information for New Year's Day fixture against Everton",
    "opens_at": "2026-12-09T13:00:00+00:00",
    "source_url": "https://www.leedsunited.com/en/news/ticket-information-for-new-years-day-fixture-against-everton",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "MISMATCH",
+   "detail": "date: ours 2026-12-09, page 2026-12-07",
+   "quote": "PHASE 1: MY LEEDS PRIORITY MEMBERS Monday 7 December 1pm Reserved allocation - sold on a first come first served basis.",
+   "page_phase": "Members' sale (Phase 1, My Leeds Priority Members)",
+   "severity": "CRITICAL"
   },
   {
    "id": "b0a9acb81651f793",
@@ -433,10 +921,10 @@
    "title": "Ticket Info: Sheffield United (A)",
    "opens_at": "2026-12-10T10:00:00+00:00",
    "source_url": "https://www.mfc.co.uk/news/2026/december/04/ticket-info--sheffield-united--a-/",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "170+ points: 10am, Thursday 10 December (3,400 supporters)",
+   "page_phase": "170+ points"
   },
   {
    "id": "34a89b0a9c484bff",
@@ -444,10 +932,10 @@
    "title": "Ticket Info: Sheffield United (A)",
    "opens_at": "2026-12-10T12:00:00+00:00",
    "source_url": "https://www.mfc.co.uk/news/2026/december/04/ticket-info--sheffield-united--a-/",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "160+ points: 12noon, Thursday 10 December (6,650 supporters)",
+   "page_phase": "160+ points"
   },
   {
    "id": "bcf5d3b53d348823",
@@ -455,10 +943,10 @@
    "title": "Ticket Info: Sheffield United (A)",
    "opens_at": "2026-12-10T15:00:00+00:00",
    "source_url": "https://www.mfc.co.uk/news/2026/december/04/ticket-info--sheffield-united--a-/",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "150+ points: 3pm, Thursday 10 December (11,800 supporters)",
+   "page_phase": "150+ points"
   },
   {
    "id": "e6a1840f0d81836e",
@@ -466,10 +954,10 @@
    "title": "Ticket Info: Sheffield United (A)",
    "opens_at": "2026-12-11T10:00:00+00:00",
    "source_url": "https://www.mfc.co.uk/news/2026/december/04/ticket-info--sheffield-united--a-/",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "140+ points: 10am, Friday 11 December (16,500 supporters)",
+   "page_phase": "140+ points"
   },
   {
    "id": "82a4d6c24aca80d3",
@@ -477,10 +965,10 @@
    "title": "Ticket Info: Sheffield United (A)",
    "opens_at": "2026-12-11T12:00:00+00:00",
    "source_url": "https://www.mfc.co.uk/news/2026/december/04/ticket-info--sheffield-united--a-/",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "70+ points: 12noon, Friday 11 December",
+   "page_phase": "70+ points"
   },
   {
    "id": "255b50f43d496037",
@@ -488,10 +976,10 @@
    "title": "Ticket Info: Sheffield United (A)",
    "opens_at": "2026-12-11T15:00:00+00:00",
    "source_url": "https://www.mfc.co.uk/news/2026/december/04/ticket-info--sheffield-united--a-/",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "10+ points: 3pm, Friday 11 December",
+   "page_phase": "10+ points"
   },
   {
    "id": "f4c794be3bf90f5a",
@@ -499,10 +987,10 @@
    "title": "Ticket Info: Sheffield United (A)",
    "opens_at": "2026-12-14T10:00:00+00:00",
    "source_url": "https://www.mfc.co.uk/news/2026/december/04/ticket-info--sheffield-united--a-/",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "General Sale: 10am, Monday 14 December",
+   "page_phase": "General sale"
   },
   {
    "id": "b2915ed3a5d1662d",
@@ -510,10 +998,10 @@
    "title": "Ticket Info: Sheffield United (A)",
    "opens_at": "2026-12-09T15:00:00+00:00",
    "source_url": "https://www.mfc.co.uk/news/2026/december/04/ticket-info--sheffield-united--a-/",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "180+ points: 3pm, Wednesday 9 December (2,100 supporters)",
+   "page_phase": "180+ points"
   },
   {
    "id": "667ba2ad3b0b8f57",
@@ -521,10 +1009,11 @@
    "title": "Premier League ticket news: Ipswich Town and Crystal Palace away",
    "opens_at": "2026-12-10T10:00:00+00:00",
    "source_url": "https://www.chelseafc.com/en/news/article/premier-league-ticket-news-ipswich-town-and-crystal-palace-away",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
+   "verdict": "NOT_ON_PAGE",
+   "detail": null,
    "quote": null,
-   "page_phase": null
+   "page_phase": null,
+   "severity": "CRITICAL"
   },
   {
    "id": "52784dd72a7fd81f",
@@ -532,10 +1021,11 @@
    "title": "Premier League ticket news: Ipswich Town and Crystal Palace away",
    "opens_at": "2026-12-10T12:00:00+00:00",
    "source_url": "https://www.chelseafc.com/en/news/article/premier-league-ticket-news-ipswich-town-and-crystal-palace-away",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
+   "verdict": "NOT_ON_PAGE",
+   "detail": null,
    "quote": null,
-   "page_phase": null
+   "page_phase": null,
+   "severity": "CRITICAL"
   },
   {
    "id": "5c056457aedec9e1",
@@ -543,10 +1033,11 @@
    "title": "Premier League ticket news: Ipswich Town and Crystal Palace away",
    "opens_at": "2026-12-10T14:00:00+00:00",
    "source_url": "https://www.chelseafc.com/en/news/article/premier-league-ticket-news-ipswich-town-and-crystal-palace-away",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
+   "verdict": "NOT_ON_PAGE",
+   "detail": null,
    "quote": null,
-   "page_phase": null
+   "page_phase": null,
+   "severity": "CRITICAL"
   },
   {
    "id": "78ed17333e548c60",
@@ -554,10 +1045,11 @@
    "title": "Premier League ticket news: Ipswich Town and Crystal Palace away",
    "opens_at": "2026-12-10T16:00:00+00:00",
    "source_url": "https://www.chelseafc.com/en/news/article/premier-league-ticket-news-ipswich-town-and-crystal-palace-away",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
+   "verdict": "NOT_ON_PAGE",
+   "detail": null,
    "quote": null,
-   "page_phase": null
+   "page_phase": null,
+   "severity": "CRITICAL"
   },
   {
    "id": "24e78fe560c15c85",
@@ -565,10 +1057,11 @@
    "title": "Premier League ticket news: Ipswich Town and Crystal Palace away",
    "opens_at": "2026-12-11T10:00:00+00:00",
    "source_url": "https://www.chelseafc.com/en/news/article/premier-league-ticket-news-ipswich-town-and-crystal-palace-away",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
+   "verdict": "NOT_ON_PAGE",
+   "detail": null,
    "quote": null,
-   "page_phase": null
+   "page_phase": null,
+   "severity": "CRITICAL"
   },
   {
    "id": "b1cc09bd19492dc0",
@@ -576,10 +1069,11 @@
    "title": "Premier League ticket news: Ipswich Town and Crystal Palace away",
    "opens_at": "2026-12-11T12:00:00+00:00",
    "source_url": "https://www.chelseafc.com/en/news/article/premier-league-ticket-news-ipswich-town-and-crystal-palace-away",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
+   "verdict": "NOT_ON_PAGE",
+   "detail": null,
    "quote": null,
-   "page_phase": null
+   "page_phase": null,
+   "severity": "CRITICAL"
   },
   {
    "id": "6238708aff975554",
@@ -587,10 +1081,11 @@
    "title": "Premier League ticket news: Ipswich Town and Crystal Palace away",
    "opens_at": "2026-12-11T14:00:00+00:00",
    "source_url": "https://www.chelseafc.com/en/news/article/premier-league-ticket-news-ipswich-town-and-crystal-palace-away",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
+   "verdict": "NOT_ON_PAGE",
+   "detail": null,
    "quote": null,
-   "page_phase": null
+   "page_phase": null,
+   "severity": "CRITICAL"
   },
   {
    "id": "c9c338d29603b4b9",
@@ -598,10 +1093,11 @@
    "title": "Premier League ticket news: Ipswich Town and Crystal Palace away",
    "opens_at": "2026-12-11T16:00:00+00:00",
    "source_url": "https://www.chelseafc.com/en/news/article/premier-league-ticket-news-ipswich-town-and-crystal-palace-away",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
+   "verdict": "NOT_ON_PAGE",
+   "detail": null,
    "quote": null,
-   "page_phase": null
+   "page_phase": null,
+   "severity": "CRITICAL"
   },
   {
    "id": "e52cfd45b1826f13",
@@ -623,7 +1119,7 @@
    "verdict": "VERIFIED",
    "detail": null,
    "quote": "*26/27 STM with 6+ credits from the 26/27 season from Thursday 10 December at 2pm",
-   "page_phase": "*26/27 STM with 6+ credits from the 26/27 season"
+   "page_phase": "26/27 STM with 6+ credits from the 26/27 season"
   },
   {
    "id": "2b109c6305666c81",
@@ -656,7 +1152,7 @@
    "verdict": "VERIFIED",
    "detail": null,
    "quote": "PO4 Members*\tThursday, December 10 (10am)",
-   "page_phase": "PO4 Members"
+   "page_phase": "PO4 Members*"
   },
   {
    "id": "613f7bcfe243daa4",
@@ -675,10 +1171,11 @@
    "title": "Information & points drop: Ipswich Town (H)",
    "opens_at": "2026-12-10T10:00:00+00:00",
    "source_url": "https://www.afcb.co.uk/news/2026/december/07/information---points-drop--ipswich-town--h-/",
-   "verdict": "VERIFIED",
-   "detail": null,
-   "quote": "Point drops for the fixture will take place in the below order at 10am: Thursday 10th December 23+ Home Points*",
-   "page_phase": "23+ Home Points*"
+   "verdict": "MISMATCH",
+   "detail": "date: ours 2026-12-10, page 2026-12-08",
+   "quote": "Tuesday 8th December \t29+ Home Points",
+   "page_phase": null,
+   "severity": "CRITICAL"
   },
   {
    "id": "d0b4dac180998783",
@@ -688,8 +1185,8 @@
    "source_url": "https://www.afcb.co.uk/news/2026/december/07/information---points-drop--ipswich-town--h-/",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "Point drops for the fixture will take place in the below order at 10am: Sunday 13th December 17+ Home Points*",
-   "page_phase": "17+ Home Points*"
+   "quote": "Sunday 13th December\t17+ Home Points*",
+   "page_phase": null
   },
   {
    "id": "38f894e095e4ac59",
@@ -697,10 +1194,11 @@
    "title": "Information & points drop: Ipswich Town (H)",
    "opens_at": "2026-12-15T10:00:00+00:00",
    "source_url": "https://www.afcb.co.uk/news/2026/december/07/information---points-drop--ipswich-town--h-/",
-   "verdict": "VERIFIED",
+   "verdict": "NOT_ON_PAGE",
    "detail": null,
-   "quote": "Point drops for the fixture will take place in the below order at 10am: Tuesday 15th December Cherry Tuesday (1+ Home Points)",
-   "page_phase": "Cherry Tuesday (1+ Home Points)"
+   "quote": null,
+   "page_phase": null,
+   "severity": "HIGH"
   },
   {
    "id": "e2efa2d1b0553692",
@@ -708,10 +1206,10 @@
    "title": "Sunderland (A) tickets now on sale",
    "opens_at": "2026-12-10T10:00:00+00:00",
    "source_url": "https://www.cpfc.co.uk/news/tickets/sunderland-a-tickets-on-sale-from-wednesday/",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Phase 6: Thursday 10th December 10:00 via all methods – Season Ticket holders and Members no points required.",
+   "page_phase": "Phase 6"
   },
   {
    "id": "40b2b78fdc2fca8b",
@@ -719,10 +1217,10 @@
    "title": "Sunderland (A) tickets now on sale",
    "opens_at": "2026-12-09T17:30:00+00:00",
    "source_url": "https://www.cpfc.co.uk/news/tickets/sunderland-a-tickets-on-sale-from-wednesday/",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Phase 5: Wednesday 9th December 17:30 online only and 09:00 Thursday 10th December via all methods – Season Ticket+ holders no points required.",
+   "page_phase": "Phase 5"
   },
   {
    "id": "ea27d0612168dea5",
@@ -730,10 +1228,10 @@
    "title": "Sunderland (A) tickets now on sale",
    "opens_at": "2026-12-09T16:00:00+00:00",
    "source_url": "https://www.cpfc.co.uk/news/tickets/sunderland-a-tickets-on-sale-from-wednesday/",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Phase 4: Wednesday 9th December 16:00 via all methods – Season Ticket holders and Members 3000+ points required",
+   "page_phase": "Phase 4"
   },
   {
    "id": "6af65f0a8f4bcdb1",
@@ -741,10 +1239,10 @@
    "title": "Sunderland (A) tickets now on sale",
    "opens_at": "2026-12-09T14:00:00+00:00",
    "source_url": "https://www.cpfc.co.uk/news/tickets/sunderland-a-tickets-on-sale-from-wednesday/",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Phase 3: Wednesday 9th December 14:00 via all methods – Season Ticket holders and Members 5000+ points required",
+   "page_phase": "Phase 3"
   },
   {
    "id": "872d2360093d7349",
@@ -752,10 +1250,10 @@
    "title": "Sunderland (A) tickets now on sale",
    "opens_at": "2026-12-09T12:00:00+00:00",
    "source_url": "https://www.cpfc.co.uk/news/tickets/sunderland-a-tickets-on-sale-from-wednesday/",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Phase 2: Wednesday 9th December 12:00 via all methods – Season Ticket holders and Members with 8000+ points or more.",
+   "page_phase": "Phase 2"
   },
   {
    "id": "83e5c206ddd283ca",
@@ -763,10 +1261,10 @@
    "title": "Sunderland (A) tickets now on sale",
    "opens_at": "2026-12-09T10:00:00+00:00",
    "source_url": "https://www.cpfc.co.uk/news/tickets/sunderland-a-tickets-on-sale-from-wednesday/",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Phase 1: Wednesday 9th December 10:00 GMT via all methods – Season Ticket holders and Members with 11500+ points or more.",
+   "page_phase": "Phase 1"
   },
   {
    "id": "6fab5fbb81701aa7",
@@ -774,10 +1272,11 @@
    "title": "Everton v Man City – Ticket Information 26/27",
    "opens_at": "2026-12-10T10:00:00+00:00",
    "source_url": "https://www.mancity.com/tickets/mens/everton-v-man-city-ticket-information-2627",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
+   "verdict": "NOT_ON_PAGE",
+   "detail": null,
    "quote": null,
-   "page_phase": null
+   "page_phase": "Members' sale",
+   "severity": "CRITICAL"
   },
   {
    "id": "52bbafbf3c197d59",
@@ -785,10 +1284,10 @@
    "title": "Everton v Man City – Ticket Information 26/27",
    "opens_at": "2026-12-10T10:00:00+00:00",
    "source_url": "https://www.mancity.com/tickets/mens/everton-v-man-city-ticket-information-2627",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Sales Criteria (WHEELCHAIR) ... 31500 Thursday 10th December 10am",
+   "page_phase": "Accessible seats"
   },
   {
    "id": "3e089b01e58018a7",
@@ -796,10 +1295,11 @@
    "title": "Everton v Man City – Ticket Information 26/27",
    "opens_at": "2026-12-10T13:00:00+00:00",
    "source_url": "https://www.mancity.com/tickets/mens/everton-v-man-city-ticket-information-2627",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
+   "verdict": "NOT_ON_PAGE",
+   "detail": null,
    "quote": null,
-   "page_phase": null
+   "page_phase": "Members' sale",
+   "severity": "CRITICAL"
   },
   {
    "id": "5bbc8b9d9bf692cc",
@@ -807,10 +1307,10 @@
    "title": "Everton v Man City – Ticket Information 26/27",
    "opens_at": "2026-12-10T13:00:00+00:00",
    "source_url": "https://www.mancity.com/tickets/mens/everton-v-man-city-ticket-information-2627",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "SALES CRITERIA (WHEELCHAIR) ... 26500 Thursday 10th December 1pm",
+   "page_phase": "Accessible seats"
   },
   {
    "id": "c706f5ac941b5119",
@@ -818,10 +1318,11 @@
    "title": "Everton v Man City – Ticket Information 26/27",
    "opens_at": "2026-12-10T16:00:00+00:00",
    "source_url": "https://www.mancity.com/tickets/mens/everton-v-man-city-ticket-information-2627",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
+   "verdict": "NOT_ON_PAGE",
+   "detail": null,
    "quote": null,
-   "page_phase": null
+   "page_phase": "Members' sale",
+   "severity": "CRITICAL"
   },
   {
    "id": "d4c9446f530d904a",
@@ -829,10 +1330,10 @@
    "title": "Everton v Man City – Ticket Information 26/27",
    "opens_at": "2026-12-10T16:00:00+00:00",
    "source_url": "https://www.mancity.com/tickets/mens/everton-v-man-city-ticket-information-2627",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "SALES CRITERIA (WHEELCHAIR) ... 23500 Thursday 10th December 4pm",
+   "page_phase": "Accessible seats"
   },
   {
    "id": "b44ab20a716436d7",
@@ -840,10 +1341,11 @@
    "title": "Everton v Man City – Ticket Information 26/27",
    "opens_at": "2026-12-11T10:00:00+00:00",
    "source_url": "https://www.mancity.com/tickets/mens/everton-v-man-city-ticket-information-2627",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
+   "verdict": "NOT_ON_PAGE",
+   "detail": null,
    "quote": null,
-   "page_phase": null
+   "page_phase": "Members' sale",
+   "severity": "CRITICAL"
   },
   {
    "id": "b1f1f851808f0df7",
@@ -851,10 +1353,10 @@
    "title": "Everton v Man City – Ticket Information 26/27",
    "opens_at": "2026-12-11T10:00:00+00:00",
    "source_url": "https://www.mancity.com/tickets/mens/everton-v-man-city-ticket-information-2627",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "SALES CRITERIA (WHEELCHAIR) ... 21500 Friday 11th December 10am",
+   "page_phase": "Accessible seats"
   },
   {
    "id": "51028517f576aaba",
@@ -862,10 +1364,11 @@
    "title": "Everton v Man City – Ticket Information 26/27",
    "opens_at": "2026-12-11T13:00:00+00:00",
    "source_url": "https://www.mancity.com/tickets/mens/everton-v-man-city-ticket-information-2627",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
+   "verdict": "NOT_ON_PAGE",
+   "detail": null,
    "quote": null,
-   "page_phase": null
+   "page_phase": "Members' sale",
+   "severity": "CRITICAL"
   },
   {
    "id": "cdb975f122dd6428",
@@ -873,10 +1376,10 @@
    "title": "Everton v Man City – Ticket Information 26/27",
    "opens_at": "2026-12-11T13:00:00+00:00",
    "source_url": "https://www.mancity.com/tickets/mens/everton-v-man-city-ticket-information-2627",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "SALES CRITERIA (WHEELCHAIR) ... 20500 Friday 11th December 1pm",
+   "page_phase": "Accessible seats"
   },
   {
    "id": "2118800a9f2f446e",
@@ -884,10 +1387,11 @@
    "title": "Everton v Man City – Ticket Information 26/27",
    "opens_at": "2026-12-11T16:00:00+00:00",
    "source_url": "https://www.mancity.com/tickets/mens/everton-v-man-city-ticket-information-2627",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
+   "verdict": "NOT_ON_PAGE",
+   "detail": null,
    "quote": null,
-   "page_phase": null
+   "page_phase": "Members' sale",
+   "severity": "CRITICAL"
   },
   {
    "id": "5a101d2102e14b7b",
@@ -895,10 +1399,10 @@
    "title": "Everton v Man City – Ticket Information 26/27",
    "opens_at": "2026-12-11T16:00:00+00:00",
    "source_url": "https://www.mancity.com/tickets/mens/everton-v-man-city-ticket-information-2627",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "SALES CRITERIA (WHEELCHAIR) ... 19500 Friday 11th December 4pm",
+   "page_phase": "Accessible seats"
   },
   {
    "id": "ed2a9537a588dd0f",
@@ -906,10 +1410,11 @@
    "title": "Everton v Man City – Ticket Information 26/27",
    "opens_at": "2026-12-14T10:00:00+00:00",
    "source_url": "https://www.mancity.com/tickets/mens/everton-v-man-city-ticket-information-2627",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
+   "verdict": "NOT_ON_PAGE",
+   "detail": null,
    "quote": null,
-   "page_phase": null
+   "page_phase": "Members' sale",
+   "severity": "HIGH"
   },
   {
    "id": "7941d49fd75b4b85",
@@ -917,10 +1422,10 @@
    "title": "Everton v Man City – Ticket Information 26/27",
    "opens_at": "2026-12-14T10:00:00+00:00",
    "source_url": "https://www.mancity.com/tickets/mens/everton-v-man-city-ticket-information-2627",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "SALES CRITERIA (WHEELCHAIR) ... 18500 Monday 14th December 10am",
+   "page_phase": "Accessible seats"
   },
   {
    "id": "cf6aca312ed24b32",
@@ -928,10 +1433,11 @@
    "title": "Everton v Man City – Ticket Information 26/27",
    "opens_at": "2026-12-14T13:00:00+00:00",
    "source_url": "https://www.mancity.com/tickets/mens/everton-v-man-city-ticket-information-2627",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
+   "verdict": "NOT_ON_PAGE",
+   "detail": null,
    "quote": null,
-   "page_phase": null
+   "page_phase": "Members' sale",
+   "severity": "HIGH"
   },
   {
    "id": "9626c4e096425ff7",
@@ -939,10 +1445,10 @@
    "title": "Everton v Man City – Ticket Information 26/27",
    "opens_at": "2026-12-14T13:00:00+00:00",
    "source_url": "https://www.mancity.com/tickets/mens/everton-v-man-city-ticket-information-2627",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "SALES CRITERIA (WHEELCHAIR) ... 17500 Monday 14th December 1pm",
+   "page_phase": "Accessible seats"
   },
   {
    "id": "62cc19903d99f146",
@@ -950,10 +1456,11 @@
    "title": "Everton v Man City – Ticket Information 26/27",
    "opens_at": "2026-12-14T16:00:00+00:00",
    "source_url": "https://www.mancity.com/tickets/mens/everton-v-man-city-ticket-information-2627",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
+   "verdict": "NOT_ON_PAGE",
+   "detail": null,
    "quote": null,
-   "page_phase": null
+   "page_phase": "Members' sale",
+   "severity": "HIGH"
   },
   {
    "id": "fe308655abb0bed3",
@@ -961,10 +1468,10 @@
    "title": "Everton v Man City – Ticket Information 26/27",
    "opens_at": "2026-12-14T16:00:00+00:00",
    "source_url": "https://www.mancity.com/tickets/mens/everton-v-man-city-ticket-information-2627",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "SALES CRITERIA (WHEELCHAIR) ... 16500 Monday 14th December 4pm",
+   "page_phase": "Accessible seats"
   },
   {
    "id": "6e7ed2f1dd7079d4",
@@ -975,7 +1482,7 @@
    "verdict": "VERIFIED",
    "detail": null,
    "quote": "10.30am Thursday 10 December* - My Leeds Priority & My Leeds+ Members",
-   "page_phase": "TICKET EXCHANGE SALES"
+   "page_phase": "PHASE 5: TICKET EXCHANGE SALES - My Leeds Priority & My Leeds+ Members"
   },
   {
    "id": "229d916af4a0e61c",
@@ -986,7 +1493,7 @@
    "verdict": "VERIFIED",
    "detail": null,
    "quote": "10.30am Friday 11 December* - All My Leeds Members",
-   "page_phase": "TICKET EXCHANGE SALES"
+   "page_phase": "PHASE 5: TICKET EXCHANGE SALES - All My Leeds Members"
   },
   {
    "id": "f95ccaa71cfe5b0a",
@@ -994,10 +1501,10 @@
    "title": "Aston Villa v Liverpool · Premier League · Wed 30 Dec, 20:15",
    "opens_at": "2026-12-10T11:00:00+00:00",
    "source_url": "https://www.liverpoolfc.com/tickets/match/aston-villa-v-liverpool-english-premier-league-20261230",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "ON SALE SOON Thu 10 Dec 2026, 11:00am Season Ticket Holders and All Red Members with a Premier League Away Match Credit Balance of 14 or more. Buy online from 11am until 12.45pm Thursday 10 December.",
+   "page_phase": "Members' sale"
   },
   {
    "id": "da9d375191595ee6",
@@ -1005,10 +1512,10 @@
    "title": "Aston Villa v Liverpool · Premier League · Wed 30 Dec, 20:15",
    "opens_at": "2026-12-10T11:00:00+00:00",
    "source_url": "https://www.liverpoolfc.com/tickets/match/aston-villa-v-liverpool-english-premier-league-20261230",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "ON SALE SOON Thu 10 Dec 2026, 11:00am Season Ticket Holders and All Red Members who require a Wheelchair Bay with a Premier League Away Match Credit Balance of 13 or more. Buy online from 11am until 12.45pm Thursday 10 December.",
+   "page_phase": "Accessible seats"
   },
   {
    "id": "889487fa05c613ee",
@@ -1016,10 +1523,10 @@
    "title": "Aston Villa v Liverpool · Premier League · Wed 30 Dec, 20:15",
    "opens_at": "2026-12-10T13:00:00+00:00",
    "source_url": "https://www.liverpoolfc.com/tickets/match/aston-villa-v-liverpool-english-premier-league-20261230",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "ON SALE SOON Thu 10 Dec 2026, 13:00pm Season Ticket Holders and All Red Members with a Premier League Away Match Credit Balance of 13 or more. ONLY IN THE EVENT TICKETS REMAIN. Buy online from 1pm until 2.45pm Thursday 10 December.",
+   "page_phase": "Members' sale"
   },
   {
    "id": "89cdf39f4b099cf4",
@@ -1027,10 +1534,10 @@
    "title": "Aston Villa v Liverpool · Premier League · Wed 30 Dec, 20:15",
    "opens_at": "2026-12-10T13:00:00+00:00",
    "source_url": "https://www.liverpoolfc.com/tickets/match/aston-villa-v-liverpool-english-premier-league-20261230",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "ON SALE SOON Thu 10 Dec 2026, 13:00pm Season Ticket Holders and All Red Members who require a Wheelchair Bay with a Premier League Away Match Credit Balance of 12 or more. ONLY IN THE EVENT TICKETS REMAIN. Buy online from 1pm until 2.45pm Thursday 10 December.",
+   "page_phase": "Accessible seats"
   },
   {
    "id": "e3afd957cb91d904",
@@ -1038,10 +1545,10 @@
    "title": "Aston Villa v Liverpool · Premier League · Wed 30 Dec, 20:15",
    "opens_at": "2026-12-10T15:00:00+00:00",
    "source_url": "https://www.liverpoolfc.com/tickets/match/aston-villa-v-liverpool-english-premier-league-20261230",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "ON SALE SOON Thu 10 Dec 2026, 15:00pm Season Ticket Holders and All Red Members with a Premier League Away Match Credit Balance of 12 or more. ONLY IN THE EVENT TICKETS REMAIN. Buy online from 3pm Thursday 10 December until 8am Friday 11 December.",
+   "page_phase": "Members' sale"
   },
   {
    "id": "ea219e91b8a45742",
@@ -1049,10 +1556,10 @@
    "title": "Aston Villa v Liverpool · Premier League · Wed 30 Dec, 20:15",
    "opens_at": "2026-12-10T15:00:00+00:00",
    "source_url": "https://www.liverpoolfc.com/tickets/match/aston-villa-v-liverpool-english-premier-league-20261230",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "ON SALE SOON Thu 10 Dec 2026, 15:00pm Season Ticket Holders and All Red Members who require a Wheelchair Bay with a Premier League Away Match Credit Balance of 11 or more. ONLY IN THE EVENT TICKETS REMAIN. Buy online from 3pm Thursday 10 December until 8am Friday 11 December.",
+   "page_phase": "Accessible seats"
   },
   {
    "id": "4d64aad58d72a287",
@@ -1060,10 +1567,10 @@
    "title": "Aston Villa v Liverpool · Premier League · Wed 30 Dec, 20:15",
    "opens_at": "2026-12-09T08:15:00+00:00",
    "source_url": "https://www.liverpoolfc.com/tickets/match/aston-villa-v-liverpool-english-premier-league-20261230",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "BUY NOW Wed 9 Dec 2026, 08:15am Season Ticket Holders and All Red Members with a Premier League Away Match Credit Balance of 15 or more. Buy online from 8.15am Wednesday 9 December until 10.45am Thursday 10 December.",
+   "page_phase": "Members' sale"
   },
   {
    "id": "3d4e83a5d01c4979",
@@ -1071,10 +1578,10 @@
    "title": "Aston Villa v Liverpool · Premier League · Wed 30 Dec, 20:15",
    "opens_at": "2026-12-09T08:15:00+00:00",
    "source_url": "https://www.liverpoolfc.com/tickets/match/aston-villa-v-liverpool-english-premier-league-20261230",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "BUY NOW Wed 9 Dec 2026, 08:15am Season Ticket Holders and All Red Members who require a Wheelchair Bay with a Premier League Away Match Credit Balance of 14 or more. Buy online from 8.15am Wednesday 9 December until 10.45am Thursday 10 December..",
+   "page_phase": "Accessible seats"
   },
   {
    "id": "e2e1cb6805862a85",
@@ -1084,8 +1591,8 @@
    "source_url": "https://www.goztepe.org.tr/Haberler/futbol/2026/12/9/t-konyaspor-macinin-biletleri-satisa-cikiyor",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "10 Aralık Perşembe günü saat 11.00’de satışa sunulacak. Karşılaşma, 13 Aralık Pazar günü saat 16.00’da oynanacak.",
-   "page_phase": "satışa sunulacak"
+   "quote": "10 Aralık Perşembe günü saat 11.00’de satışa sunulacak.",
+   "page_phase": "On sale"
   },
   {
    "id": "c25603383d154cfe",
@@ -1093,11 +1600,10 @@
    "title": "Inter-Juventus: date e fasi di vendita",
    "opens_at": "2026-12-10T12:00:00+01:00",
    "source_url": "https://www.inter.it/it/notizie/biglietti-inter-juventus-serie-a-2026-27",
-   "verdict": "NOT_ON_PAGE",
+   "verdict": "VERIFIED",
    "detail": null,
-   "quote": null,
-   "page_phase": null,
-   "severity": "CRITICAL"
+   "quote": "Dalle ore 12:00 di giovedì 10 dicembre e fino alla mezzanotte si aprirà la presale riservata ai titolari di carte BBVA, che potranno acquistare fino a 4 biglietti.",
+   "page_phase": "FASE 6 – TITOLARI DI CARTE DI PAGAMENTO BBVA"
   },
   {
    "id": "7681fe45278562e8",
@@ -1118,8 +1624,8 @@
    "source_url": "https://www.losc.fr/actualites/2026-12-08/valenciennes-losc-la-billetterie-ouvre-ce-jeudi-12h-en-acces-dedie-aux-abonnes-losc",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "Valenciennes-LOSC : la billetterie ouvre ce jeudi (12h) pour les abonnés LOSC",
-   "page_phase": "pour les abonnés LOSC"
+   "quote": "La billetterie pour cette rencontre ouvrira ce jeudi (12h), pour les supporters lillois.",
+   "page_phase": "Members' sale"
   },
   {
    "id": "7e4bdac796038e04",
@@ -1127,10 +1633,11 @@
    "title": "Arsenal (A) – Ticket Information",
    "opens_at": "2026-12-10T15:00:00+00:00",
    "source_url": "https://www.brentfordfc.com/en/arsenal-v-brentford-ticket-information-26-27",
-   "verdict": "VERIFIED",
+   "verdict": "NOT_ON_PAGE",
    "detail": null,
-   "quote": "Season ticket & Premium seat holders with 1200+ TAPs: Thursday 10 December, 3pm",
-   "page_phase": "Season ticket & Premium seat holders with 1200+ TAPs"
+   "quote": null,
+   "page_phase": null,
+   "severity": "CRITICAL"
   },
   {
    "id": "1e012335ebeadc6b",
@@ -1138,10 +1645,11 @@
    "title": "Arsenal (A) – Ticket Information",
    "opens_at": "2026-12-11T15:00:00+00:00",
    "source_url": "https://www.brentfordfc.com/en/arsenal-v-brentford-ticket-information-26-27",
-   "verdict": "VERIFIED",
+   "verdict": "NOT_ON_PAGE",
    "detail": null,
-   "quote": "All Season ticket & Premium seat holders: Friday 11 December, 3pm",
-   "page_phase": "All Season ticket & Premium seat holders"
+   "quote": null,
+   "page_phase": null,
+   "severity": "CRITICAL"
   },
   {
    "id": "a57080c0102827a3",
@@ -1149,10 +1657,10 @@
    "title": "Ticket Details – Hull City (H)",
    "opens_at": "2026-12-10T16:00:00+00:00",
    "source_url": "https://www.nottinghamforest.co.uk/news/2026/december/05/ticket-details---hull-city--h-/",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Thursday 10 December | 4pm | Online only* | Ballot results communicated and window to purchase opens | One ticket per MyForest member",
+   "page_phase": "Ballot results communicated and window to purchase opens"
   },
   {
    "id": "64bb8ff6c74bd4b9",
@@ -1160,10 +1668,10 @@
    "title": "Ticket Details – Hull City (H)",
    "opens_at": "2026-12-11T10:00:00+00:00",
    "source_url": "https://www.nottinghamforest.co.uk/news/2026/december/05/ticket-details---hull-city--h-/",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Friday 11 December | 10am | Deadline for successful ballot applicants to purchase & Second Sale",
+   "page_phase": "Deadline for successful ballot applicants to purchase & Second Sale"
   },
   {
    "id": "53c5f4143f2f6972",
@@ -1171,10 +1679,10 @@
    "title": "Ticket Details – Hull City (H)",
    "opens_at": "2026-12-11T12:00:00+00:00",
    "source_url": "https://www.nottinghamforest.co.uk/news/2026/december/05/ticket-details---hull-city--h-/",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Friday 11 December | 12pm | Ticket Exchange/Ticket Forwarding & Upgrades live",
+   "page_phase": "Ticket Exchange/Ticket Forwarding & Upgrades"
   },
   {
    "id": "3f49513c7c55f5b5",
@@ -1182,10 +1690,10 @@
    "title": "Ticket Details – Hull City (H)",
    "opens_at": "2026-12-09T14:00:00+00:00",
    "source_url": "https://www.nottinghamforest.co.uk/news/2026/december/05/ticket-details---hull-city--h-/",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Wednesday 9 December | 2pm | Online only* | Applications open | Max six tickets per application, each individual supporter within the application must be a MyForest Member",
+   "page_phase": "Applications open (ballot)"
   },
   {
    "id": "a994d00e3a312009",
@@ -1193,10 +1701,11 @@
    "title": "Ticket Details – Hull City (H)",
    "opens_at": "2026-12-09T10:00:00+00:00",
    "source_url": "https://www.nottinghamforest.co.uk/news/2026/december/05/ticket-details---hull-city--h-/",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "MISMATCH",
+   "detail": "date: ours 2026-12-09, page 2026-12-07",
+   "quote": "Monday 7 December | 10am | Online only* | MyForest Pro members | One ticket per customer number",
+   "page_phase": "MyForest Pro members",
+   "severity": "CRITICAL"
   },
   {
    "id": "7171cde575a8ebbe",
@@ -1207,7 +1716,7 @@
    "verdict": "VERIFIED",
    "detail": null,
    "quote": "Ticketzweitmarkt FCUTSG Do | 10.12.2026 | 17:30 Uhr",
-   "page_phase": "Ticketzweitmarkt"
+   "page_phase": "Official resale"
   },
   {
    "id": "dd8763c76da52241",
@@ -1217,8 +1726,8 @@
    "source_url": "https://www.fc-union-berlin.de/de-e/alle-neuigkeiten/die-termine-sind-fuer-hamburg-und-hoffenheim-eH6M8d",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "Platzkarte Losgewinner Mi | 09.12.2026 | 10 Uhr bis Do | 10.12.2026 | 17 Uhr Berechtigt: Mitglieder, die gewonnen haben",
-   "page_phase": "Platzkarte Losgewinner (Berechtigt: Mitglieder, die gewonnen haben)"
+   "quote": "Mi | 09.12.2026 | 10 Uhr bis Do | 10.12.2026 | 17 Uhr Berechtigt: Mitglieder, die gewonnen haben",
+   "page_phase": "Members' sale"
   },
   {
    "id": "929ce3721eeb0a7f",
@@ -1240,7 +1749,7 @@
    "verdict": "VERIFIED",
    "detail": null,
    "quote": "Thursday 10th December: Season Ticket Holders and BFC Extra & Junior Members",
-   "page_phase": "Season Ticket Holders and BFC Extra & Junior Members"
+   "page_phase": "Members' sale"
   },
   {
    "id": "e5c153f4ed2c3f6f",
@@ -1250,8 +1759,8 @@
    "source_url": "https://www.osasuna.es/entradas-osasunavillarreal-2026",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "La venta al público general se abrirá el viernes 11 de diciembre a las 9.30 horas",
-   "page_phase": "venta al público general"
+   "quote": "A partir del viernes 11 de diciembre a las 9:30 horas y hasta la hora de inicio del encuentro la venta se encuentra habilitada al público general.",
+   "page_phase": "General sale"
   },
   {
    "id": "8a6e320572eecf28",
@@ -1262,7 +1771,7 @@
    "verdict": "VERIFIED",
    "detail": null,
    "quote": "Should any tickets remain, a second sales window will open at 10am on Friday 11 December for Forever Blue Members.",
-   "page_phase": "second sales window for Forever Blue Members"
+   "page_phase": "Forever Blue Members second sales window"
   },
   {
    "id": "a4339033587acd51",
@@ -1272,7 +1781,7 @@
    "source_url": "https://sscnapoli.it/news/napoli-vs-fiorentina-tutte-le-info-per-i-biglietti-della-sfida-al-maradona",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "Dalle ore 10:00 alle ore 15:00 di venerdì 11 dicembre 2026, salvo esaurimento posti, i titolari di Membership Premium SSC Napoli potranno acquistare esclusivamente online",
+   "quote": "Dalle ore 10:00 alle ore 15:00 di venerdì 11 dicembre 2026, salvo esaurimento posti, i titolari di Membership Premium SSC Napoli potranno acquistare esclusivamente online un biglietto",
    "page_phase": "FASE 3 – MEMBERSHIP PREMIUM SSC NAPOLI"
   },
   {
@@ -1284,7 +1793,7 @@
    "verdict": "VERIFIED",
    "detail": null,
    "quote": "I posti riservati ai tifosi con disabilità saranno prenotabili (fino ad esaurimento dei posti disponibili) a partire dalle ore 16:00 di venerdì 11 dicembre 2026",
-   "page_phase": "Posti riservati ai tifosi con disabilità"
+   "page_phase": "Accessible seats (tifosi con disabilità)"
   },
   {
    "id": "669ef3b8c4472a90",
@@ -1306,7 +1815,7 @@
    "verdict": "VERIFIED",
    "detail": null,
    "quote": "Ballots open: Friday, December 11, 12pm",
-   "page_phase": "Ballots open"
+   "page_phase": "Ballot / application"
   },
   {
    "id": "b79d5956fbb5d285",
@@ -1316,8 +1825,8 @@
    "source_url": "https://www.arsenal.com/ticket-information/ticket-information-arsenal-v-liverpool-aSnDE9v9RHfM",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "Ballot Group Purchase window opens Successful applicants charged Ballot status Disability Access December 16, 10 am",
-   "page_phase": "Disability Access"
+   "quote": "Disability Access\nDecember 16, 10 am",
+   "page_phase": "Accessible seats"
   },
   {
    "id": "2041b35e81b297ca",
@@ -1327,7 +1836,7 @@
    "source_url": "https://www.watfordfc.com/news/2026/december/06/away-tickets--charlton-athletic-information/",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "Away Group D 12noon, Friday December 11",
+   "quote": "Away Group D\n\n12noon, Friday December 11",
    "page_phase": "Away Group D"
   },
   {
@@ -1338,7 +1847,7 @@
    "source_url": "https://www.watfordfc.com/news/2026/december/06/away-tickets--charlton-athletic-information/",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "Away Group E 10:00am, Monday December 14",
+   "quote": "Away Group E\n\n10:00am, Monday December 14",
    "page_phase": "Away Group E"
   },
   {
@@ -1349,7 +1858,7 @@
    "source_url": "https://www.watfordfc.com/news/2026/december/06/away-tickets--charlton-athletic-information/",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "General Sale 3:00pm, Monday December 14",
+   "quote": "General Sale\n\n3:00pm, Monday December 14",
    "page_phase": "General Sale"
   },
   {
@@ -1360,7 +1869,7 @@
    "source_url": "https://www.watfordfc.com/news/2026/december/06/away-tickets--charlton-athletic-information/",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "Away Group C 12noon, Wednesday December 9",
+   "quote": "Away Group C\n\n12noon, Wednesday December 9",
    "page_phase": "Away Group C"
   },
   {
@@ -1369,10 +1878,11 @@
    "title": "England v Norway (Nations League quarter-final, Wembley, 30 Mar 2027): England+ priority window, Fri 11 Dec 12:00 to Wed 16 Dec 23:59 (on Ticketmaster)",
    "opens_at": "2026-12-11T12:00:00+00:00",
    "source_url": "https://www.wembleystadium.com/events/2027/England-v-Norway",
-   "verdict": "VERIFIED",
+   "verdict": "CHANGED",
    "detail": null,
-   "quote": "England+ Priority window: Friday 11 December, midday - Wednesday 16 December, 11:59pm.",
-   "page_phase": "England+ Priority window"
+   "quote": "England+ Priority window: Friday 11 December, midday - Wednesday 16 December, 11:59pm. ... we've moved the ticket sale for this fixture to Ticketmaster on the following days:",
+   "page_phase": "England+ priority window",
+   "severity": "CRITICAL"
   },
   {
    "id": "nt-sale-eng-nor-2027-general",
@@ -1380,10 +1890,11 @@
    "title": "England v Norway (Nations League quarter-final, Wembley, 30 Mar 2027): general sale (on Ticketmaster, subject to availability)",
    "opens_at": "2026-12-17T12:00:00+00:00",
    "source_url": "https://www.wembleystadium.com/events/2027/England-v-Norway",
-   "verdict": "VERIFIED",
+   "verdict": "CHANGED",
    "detail": null,
    "quote": "General Sale: Thursday 17 December, midday (subject to availability).",
-   "page_phase": "General Sale"
+   "page_phase": "General Sale",
+   "severity": "HIGH"
   },
   {
    "id": "090b87da77ccb11d",
@@ -1392,8 +1903,8 @@
    "opens_at": "2026-12-11T12:00:00+01:00",
    "source_url": "https://www.bvb.de/de/en/tickets/ticket-information/presale-schedule.html",
    "verdict": "MISMATCH",
-   "detail": "time: ours 12:00, page 00:00 (Europe/Berlin)",
-   "quote": "01/19/27 9 pm Aston Villa (A) Champions League 12/11/26, 12 am (2 tickets per member) – ",
+   "detail": "date: ours 2026-12-11, page 12/11/26",
+   "quote": "01/19/27 9 pm Aston Villa (A) Champions League 12/11/26, 12 am (2 tickets per member)",
    "page_phase": "Member Pre-Sale",
    "severity": "CRITICAL"
   },
@@ -1404,8 +1915,8 @@
    "opens_at": "2026-12-17T12:00:00+01:00",
    "source_url": "https://www.bvb.de/de/en/tickets/ticket-information/presale-schedule.html",
    "verdict": "MISMATCH",
-   "detail": "time: ours 12:00, page 00:00 (Europe/Berlin)",
-   "quote": "01/12/27 8:30 pm 1. FC Köln (A) Bundesliga 12/17/26, 12 am (2 tickets per member) – ",
+   "detail": "date: ours 2026-12-17, page 12/17/26",
+   "quote": "01/12/27 8:30 pm 1. FC Köln (A) Bundesliga 12/17/26, 12 am (2 tickets per member)",
    "page_phase": "Member Pre-Sale",
    "severity": "HIGH"
   },
@@ -1438,7 +1949,7 @@
    "club": "Vitória SC",
    "title": "Vitória SC x FC Alverca: Bilhetes - Vitória Sport Clube",
    "opens_at": "2026-12-13T00:00:00+00:00",
-   "source_url": "https://vitoriasc.pt/2026/12/09/vitoria-sc-x-fc-alverca-bilhetes-2/",
+   "source_url": "https://vitoriasc.pt/2026/12/09/vitoria-sc-x-fc-alverca-bilhetes-2/?doing_wp_cron=1796883451.8036150932312011718750",
    "verdict": "NOT_ON_PAGE",
    "detail": null,
    "quote": null,
@@ -1451,10 +1962,10 @@
    "title": "Sunderland v Liverpool · Premier League · Tue 5 Jan, 20:15",
    "opens_at": "2026-12-14T08:15:00+00:00",
    "source_url": "https://www.liverpoolfc.com/tickets/match/sunderland-v-liverpool-english-premier-league-20270105",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Mon 14 Dec 2026, 08:15am Season Ticket Holders and All Red Members with a Premier League Away Match Credit Balance of 13 or more",
+   "page_phase": "Season Ticket Holders and All Red Members"
   },
   {
    "id": "d69adf9457e83e82",
@@ -1462,10 +1973,10 @@
    "title": "Sunderland v Liverpool · Premier League · Tue 5 Jan, 20:15",
    "opens_at": "2026-12-14T08:15:00+00:00",
    "source_url": "https://www.liverpoolfc.com/tickets/match/sunderland-v-liverpool-english-premier-league-20270105",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Mon 14 Dec 2026, 08:15am Season Ticket Holders and All Red Members who require a Wheelchair Bay with a Premier League Away Match Credit Balance of 11 or more",
+   "page_phase": "Season Ticket Holders and All Red Members who require a Wheelchair Bay"
   },
   {
    "id": "e288250f0f3e2c97",
@@ -1473,10 +1984,10 @@
    "title": "Sunderland v Liverpool · Premier League · Tue 5 Jan, 20:15",
    "opens_at": "2026-12-15T11:00:00+00:00",
    "source_url": "https://www.liverpoolfc.com/tickets/match/sunderland-v-liverpool-english-premier-league-20270105",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Tue 15 Dec 2026, 11:00am Season Ticket Holders and All Red Members with a Premier League Away Match Credit Balance of 12 or more",
+   "page_phase": "Season Ticket Holders and All Red Members"
   },
   {
    "id": "48474d3a1ef4d2c4",
@@ -1484,10 +1995,10 @@
    "title": "Sunderland v Liverpool · Premier League · Tue 5 Jan, 20:15",
    "opens_at": "2026-12-15T11:00:00+00:00",
    "source_url": "https://www.liverpoolfc.com/tickets/match/sunderland-v-liverpool-english-premier-league-20270105",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Tue 15 Dec 2026, 11:00am Season Ticket Holders and All Red Members who require a Wheelchair Bay with a Premier League Away Match Credit Balance of 10 or more",
+   "page_phase": "Season Ticket Holders and All Red Members who require a Wheelchair Bay"
   },
   {
    "id": "49216268bcd26333",
@@ -1495,10 +2006,10 @@
    "title": "Sunderland v Liverpool · Premier League · Tue 5 Jan, 20:15",
    "opens_at": "2026-12-15T13:00:00+00:00",
    "source_url": "https://www.liverpoolfc.com/tickets/match/sunderland-v-liverpool-english-premier-league-20270105",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Tue 15 Dec 2026, 13:00pm Season Ticket Holders and All Red Members with a Premier League Away Match Credit Balance of 11 or more ONLY IN THE EVENT TICKETS REMAIN",
+   "page_phase": "Season Ticket Holders and All Red Members"
   },
   {
    "id": "23a5bfe7e4850b6d",
@@ -1506,10 +2017,11 @@
    "title": "Sunderland v Liverpool · Premier League · Tue 5 Jan, 20:15",
    "opens_at": "2026-12-15T13:00:00+00:00",
    "source_url": "https://www.liverpoolfc.com/tickets/match/sunderland-v-liverpool-english-premier-league-20270105",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "CHANGED",
+   "detail": null,
+   "quote": "Tue 15 Dec 2026, 13:00pm Season Ticket Holders and All Red Members who require a Wheelchair Bay with a Premier League Away Match Credit Balance of 9 or more ONLY IN THE EVENT TICKETS REMAIN",
+   "page_phase": "Season Ticket Holders and All Red Members who require a Wheelchair Bay",
+   "severity": "HIGH"
   },
   {
    "id": "3e2f8ed05d9b6c88",
@@ -1517,10 +2029,11 @@
    "title": "Sunderland v Liverpool · Premier League · Tue 5 Jan, 20:15",
    "opens_at": "2026-12-15T15:00:00+00:00",
    "source_url": "https://www.liverpoolfc.com/tickets/match/sunderland-v-liverpool-english-premier-league-20270105",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "CHANGED",
+   "detail": null,
+   "quote": "Tue 15 Dec 2026, 15:00pm Season Ticket Holders and All Red Members with a Premier League Away Match Credit Balance of 10 or more ONLY IN THE EVENT TICKETS REMAIN",
+   "page_phase": "Season Ticket Holders and All Red Members",
+   "severity": "HIGH"
   },
   {
    "id": "503e74bb75f61cde",
@@ -1528,10 +2041,11 @@
    "title": "Sunderland v Liverpool · Premier League · Tue 5 Jan, 20:15",
    "opens_at": "2026-12-15T15:00:00+00:00",
    "source_url": "https://www.liverpoolfc.com/tickets/match/sunderland-v-liverpool-english-premier-league-20270105",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "CHANGED",
+   "detail": null,
+   "quote": "Tue 15 Dec 2026, 15:00pm Season Ticket Holders and All Red Members who require a Wheelchair Bay with a Premier League Away Match Credit Balance of 8 or more ONLY IN THE EVENT TICKETS REMAIN",
+   "page_phase": "Season Ticket Holders and All Red Members who require a Wheelchair Bay",
+   "severity": "HIGH"
   },
   {
    "id": "b4fd5f09cea7d344",
@@ -1541,7 +2055,7 @@
    "source_url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-tottenham-hotspur-english-premier-league-20261219",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "ON SALE SOON Mon 14 Dec 2026, 11:00am Additional Members Sale ... TICKET SALE From 11am Monday 14 December.",
+   "quote": "ON SALE SOON Mon 14 Dec 2026, 11:00am Additional Members Sale All Red Members with a Premier League Home Credit Balance of 4 or more who registered",
    "page_phase": "Additional Members Sale"
   },
   {
@@ -1561,11 +2075,10 @@
    "title": "Fiorentina vs Bologna",
    "opens_at": "2026-12-18T10:00:00+01:00",
    "source_url": "https://www.acffiorentina.com/it/ticketing/a0c165bc-ecbd-47f5-be52-0ddc8869eb9a",
-   "verdict": "NOT_ON_PAGE",
+   "verdict": "VERIFIED",
    "detail": null,
-   "quote": "* Tariffa Disponibile dalle ore 10:00 del 18/12/2026 solo presso FIORENTINAPOINT",
-   "page_phase": null,
-   "severity": "HIGH"
+   "quote": "INTERO in Curva Ferrovia attivo, previa disponibilità di posti, dalle ore 10:00 del 18/12/2026 solo presso FIORENTINAPOINT",
+   "page_phase": "Curva Ferrovia (INTERO) on sale from 10:00"
   },
   {
    "id": "ce012cee2f342a2d",
@@ -1598,7 +2111,7 @@
    "verdict": "VERIFIED",
    "detail": null,
    "quote": "PHASE 2: TRACKER BALLOT Tuesday 15 December - Ballot opens at 10am and closes at midnight.",
-   "page_phase": "PHASE 2: TRACKER BALLOT (ballot opens)"
+   "page_phase": "PHASE 2: TRACKER BALLOT"
   },
   {
    "id": "67f4ad05ce59d714",
@@ -1608,8 +2121,8 @@
    "source_url": "https://www.leedsunited.com/en/news/ticket-information-for-manchester-city-fixture",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "Winners are guaranteed a ticket and have a priority window to purchase their seats online on Wednesday 16 December, from 1pm until midnight.",
-   "page_phase": "Tracker ballot winners' priority window"
+   "quote": "The Tracker ballot will be run, and winners will be notified by midday. Winners are guaranteed a ticket and have a priority window to purchase their seats online on Wednesday 16 December, from 1pm until midnight.",
+   "page_phase": "TRACKER BALLOT RUN winners priority window"
   },
   {
    "id": "019d34e617418926",
@@ -1620,7 +2133,7 @@
    "verdict": "VERIFIED",
    "detail": null,
    "quote": "PHASE 3: GENERAL MEMBERS BALLOT Thursday 17 December - Ballot opens at 10am and closes at midnight",
-   "page_phase": "PHASE 3: GENERAL MEMBERS BALLOT (ballot opens)"
+   "page_phase": "PHASE 3: GENERAL MEMBERS BALLOT"
   },
   {
    "id": "2dd8f1ba6e05a89c",
@@ -1628,10 +2141,10 @@
    "title": "Ticketing In December: The Key Dates",
    "opens_at": "2026-12-15T15:00:00+00:00",
    "source_url": "https://www.safc.com/news/2026/november/30/ticketing-in-december-the-key-dates/",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Tuesday 15 December, 3pm | Members' ballot opens | Black Cats Adult and Academy Members",
+   "page_phase": "Members' ballot opens"
   },
   {
    "id": "3382187ccf1390ea",
@@ -1639,10 +2152,10 @@
    "title": "Ticketing In December: The Key Dates",
    "opens_at": "2026-12-18T12:00:00+00:00",
    "source_url": "https://www.safc.com/news/2026/november/30/ticketing-in-december-the-key-dates/",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Friday 18 December, 12pm | Members notified and seat selection opens | Successful Ballot Winners",
+   "page_phase": "Members notified and seat selection opens"
   },
   {
    "id": "509a2e36e0ddd0f3",
@@ -1650,10 +2163,11 @@
    "title": "Ticketing In December: The Key Dates",
    "opens_at": "2026-12-22T15:00:00+00:00",
    "source_url": "https://www.safc.com/news/2026/november/30/ticketing-in-december-the-key-dates/",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
+   "verdict": "NOT_ON_PAGE",
+   "detail": null,
    "quote": null,
-   "page_phase": null
+   "page_phase": "Members' sale",
+   "severity": "HIGH"
   },
   {
    "id": "be9225395d68aa00",
@@ -1661,10 +2175,10 @@
    "title": "Ticketing In December: The Key Dates",
    "opens_at": "2026-12-22T15:00:00+00:00",
    "source_url": "https://www.safc.com/news/2026/november/30/ticketing-in-december-the-key-dates/",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Tuesday 22 December, 3pm | General Sale | Everyone",
+   "page_phase": "General sale"
   },
   {
    "id": "476122429ffe7b91",
@@ -1672,10 +2186,11 @@
    "title": "Ticketing In December: The Key Dates",
    "opens_at": "2026-12-22T15:00:00+00:00",
    "source_url": "https://www.safc.com/news/2026/november/30/ticketing-in-december-the-key-dates/",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
+   "verdict": "NOT_ON_PAGE",
+   "detail": null,
    "quote": null,
-   "page_phase": null
+   "page_phase": "Ballot / application",
+   "severity": "HIGH"
   },
   {
    "id": "527e8d45e905fcca",
@@ -1683,10 +2198,11 @@
    "title": "Ticketing In December: The Key Dates",
    "opens_at": "2026-12-23T15:00:00+00:00",
    "source_url": "https://www.safc.com/news/2026/november/30/ticketing-in-december-the-key-dates/",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
+   "verdict": "NOT_ON_PAGE",
+   "detail": null,
    "quote": null,
-   "page_phase": null
+   "page_phase": "Members' sale",
+   "severity": "HIGH"
   },
   {
    "id": "3ffe0a66754a6f8a",
@@ -1696,8 +2212,8 @@
    "source_url": "https://www.realsociedad.eus/es/noticias/detalle/reserva-tu-entrada-para-turin",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "se reabrirá el plazo de inscripción a partir del 16 de diciembre, mediante orden de inscripción para socios y RS Fans, hasta agotar las localidades o el 18 de enero de 2027 a las 23:59 horas.",
-   "page_phase": "plazo de inscripción (reopening, for socios and RS Fans, while tickets remain)"
+   "quote": "En caso de que no se agoten las entradas, se reabrirá el plazo de inscripción a partir del 16 de diciembre, mediante orden de inscripción para socios y RS Fans, hasta agotar las localidades o el 18 de enero de 2027 a las 23:59 horas.",
+   "page_phase": "Registration"
   },
   {
    "id": "5fce47a19819ac92",
@@ -1707,7 +2223,7 @@
    "source_url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-coventry-english-premier-league-20270201",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "Registration: Opens 10am Wednesday 16 December until 9am Thursday 17 December.",
+   "quote": "Young Adult Area Ballot ... Registration: Opens 10am Wednesday 16 December until 9am Thursday 17 December.",
    "page_phase": "Registration"
   },
   {
@@ -1718,7 +2234,7 @@
    "source_url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-coventry-english-premier-league-20270201",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "Registration will open online from 11am Wednesday 16 December until 10am Thursday 17 December.",
+   "quote": "Additional Members Sale Registration ... Registration will open online from 11am Wednesday 16 December until 10am Thursday 17 December.",
    "page_phase": "Registration"
   },
   {
@@ -1729,8 +2245,8 @@
    "source_url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-coventry-english-premier-league-20270201",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "TICKET SALE From 11am Wednesday 23 December.",
-   "page_phase": "Additional Members Sale"
+   "quote": "TICKET SALE From 11am Wednesday 23 December. Eligible supporters will be sent a unique link on Monday 21 December, which will allow them to access the ticketing site when the ticket sale opens.",
+   "page_phase": "Members' sale"
   },
   {
    "id": "747fba04f9de7a0e",
@@ -1740,8 +2256,8 @@
    "source_url": "https://www.cpfc.co.uk/news/tickets/bournemouth-arsenal-palace-tickets-information-sale/",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "Unless stated otherwise, supporters can purchase online from 10:00 GMT on the below dates, and via all other methods from 14:00.",
-   "page_phase": "Ticket Resale for Arsenal (H) open to all Gold Members and Junior Gold Members"
+   "quote": "Ticket Resale for Arsenal (H) open to all Gold Members and Junior Gold Members.",
+   "page_phase": "Official resale"
   },
   {
    "id": "9ab1eab745a9728a",
@@ -1751,8 +2267,8 @@
    "source_url": "https://www.cpfc.co.uk/news/tickets/bournemouth-arsenal-palace-tickets-information-sale/",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "Unless stated otherwise, supporters can purchase online from 10:00 GMT on the below dates, and via all other methods from 14:00.",
-   "page_phase": "Ticket Resale for Arsenal (H) open to all Adult Members, Junior Members and International Members"
+   "quote": "Ticket Resale for Arsenal (H) open to all Adult Members, Junior Members and International Members.",
+   "page_phase": "Official resale"
   },
   {
    "id": "bc65362a18cd0219",
@@ -1762,8 +2278,8 @@
    "source_url": "https://www.cpfc.co.uk/news/tickets/bournemouth-arsenal-palace-tickets-information-sale/",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "Unless stated otherwise, supporters can purchase online from 10:00 GMT on the below dates, and via all other methods from 14:00.",
-   "page_phase": "Ticket Resale for Bournemouth (H) open to all Gold Members and Junior Gold Members"
+   "quote": "Ticket Resale for Bournemouth (H) open to all Gold Members and Junior Gold Members.",
+   "page_phase": "Official resale"
   },
   {
    "id": "5bab21c4b8f893ac",
@@ -1773,8 +2289,8 @@
    "source_url": "https://www.cpfc.co.uk/news/tickets/bournemouth-arsenal-palace-tickets-information-sale/",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "Unless stated otherwise, supporters can purchase online from 10:00 GMT on the below dates, and via all other methods from 14:00.",
-   "page_phase": "Ticket Resale for Bournemouth (H) open to all Adult Members, Junior Members and International Members"
+   "quote": "Ticket Resale for Bournemouth (H) open to all Adult Members, Junior Members and International Members.",
+   "page_phase": "Official resale"
   },
   {
    "id": "9ac0a5bb5afa67d2",
@@ -1785,7 +2301,7 @@
    "verdict": "VERIFIED",
    "detail": null,
    "quote": "tickets for the 2027 Major League Soccer Sprint Season go on sale tomorrow (Wednesday, Dec. 9) at 10 a.m. PT",
-   "page_phase": "go on sale"
+   "page_phase": "On sale"
   },
   {
    "id": "c4b9ba4ab7b103db",
@@ -1793,10 +2309,10 @@
    "title": "Ticket Details – Newcastle United (A)",
    "opens_at": "2026-12-09T16:00:00+00:00",
    "source_url": "https://www.nottinghamforest.co.uk/news/2026/december/06/ticket-details---newcastle-united--a-/",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Wednesday 9 December\t12pm\tOnline only*\tSecond Sale – Away Ticket Scheme... Wednesday 9 December\t4pm\tOnline only*\tSecond Sale – MyForest members\tOne ticket per customer number",
+   "page_phase": "Second Sale – MyForest members"
   },
   {
    "id": "2386dc907f729258",
@@ -1804,10 +2320,10 @@
    "title": "Ticket Details – Newcastle United (A)",
    "opens_at": "2026-12-09T14:00:00+00:00",
    "source_url": "https://www.nottinghamforest.co.uk/news/2026/december/06/ticket-details---newcastle-united--a-/",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Wednesday 9 December\t2pm\tOnline only*\tSecond Sale – Season Card molders\tOne ticket per customer number",
+   "page_phase": "Second Sale – Season Card holders"
   },
   {
    "id": "72ab5e5ee68461bf",
@@ -1815,10 +2331,10 @@
    "title": "Ticket Details – Newcastle United (A)",
    "opens_at": "2026-12-09T12:00:00+00:00",
    "source_url": "https://www.nottinghamforest.co.uk/news/2026/december/06/ticket-details---newcastle-united--a-/",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Wednesday 9 December\t12pm\tOnline only*\tSecond Sale – Away Ticket Scheme\tOne ticket per customer number",
+   "page_phase": "Second Sale – Away Ticket Scheme"
   },
   {
    "id": "95d2af68bb677474",
@@ -1826,10 +2342,11 @@
    "title": "Newcastle United v Man City – Ticket Information 26/27",
    "opens_at": "2026-12-09T16:00:00+00:00",
    "source_url": "https://www.mancity.com/tickets/mens/newcastle-united-v-man-city-ticket-information-2627",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "NOT_ON_PAGE",
+   "detail": null,
+   "quote": "All Season Ticket Members\nTuesday 8th December\n4pm\nAll Matchday and Premium Members\nWednesday 9th December\n10am",
+   "page_phase": "Members' sale",
+   "severity": "CRITICAL"
   },
   {
    "id": "b795d9be6c3bb86b",
@@ -1837,10 +2354,11 @@
    "title": "Newcastle United v Man City – Ticket Information 26/27",
    "opens_at": "2026-12-09T13:00:00+00:00",
    "source_url": "https://www.mancity.com/tickets/mens/newcastle-united-v-man-city-ticket-information-2627",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
+   "verdict": "NOT_ON_PAGE",
+   "detail": null,
    "quote": null,
-   "page_phase": null
+   "page_phase": "Members' sale",
+   "severity": "CRITICAL"
   },
   {
    "id": "ea18ecf9709937fb",
@@ -1848,10 +2366,10 @@
    "title": "Newcastle United v Man City – Ticket Information 26/27",
    "opens_at": "2026-12-09T10:00:00+00:00",
    "source_url": "https://www.mancity.com/tickets/mens/newcastle-united-v-man-city-ticket-information-2627",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
-   "quote": null,
-   "page_phase": null
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "All Matchday and Premium Members\nWednesday 9th December\n10am",
+   "page_phase": "Members' sale"
   },
   {
    "id": "6069c9e3586980ac",
@@ -1859,10 +2377,11 @@
    "title": "Newcastle United v Man City – Ticket Information 26/27",
    "opens_at": "2026-12-09T10:00:00+00:00",
    "source_url": "https://www.mancity.com/tickets/mens/newcastle-united-v-man-city-ticket-information-2627",
-   "verdict": "UNVERIFIABLE",
-   "detail": "model error",
+   "verdict": "NOT_ON_PAGE",
+   "detail": null,
    "quote": null,
-   "page_phase": null
+   "page_phase": "Accessible seats",
+   "severity": "CRITICAL"
   },
   {
    "id": "8c085b91b37a54c6",
@@ -1872,7 +2391,7 @@
    "source_url": "https://www.brentfordfc.com/en/ticket-information",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "All members Wed 9 Dec, 14:00 Find out more Buy Now Ipswich Town Away Sat 26 Dec '26",
+   "quote": "All members\nWed 9 Dec, 14:00",
    "page_phase": "All members"
   },
   {
@@ -1881,10 +2400,11 @@
    "title": "Ticket information: Real Betis v Arsenal",
    "opens_at": "2026-12-09T12:00:00+00:00",
    "source_url": "https://www.arsenal.com/ticket-information/ticket-information-real-betis-v-arsenal-aeAJu1Y3MEKC",
-   "verdict": "VERIFIED",
+   "verdict": "CHANGED",
    "detail": null,
-   "quote": "No. 5 Platinum, Gold and Travel Club Members 0+ Sold Out 09/12/2026 12pm",
-   "page_phase": "No. 5 (Platinum, Gold and Travel Club Members; Silver and Red Members)"
+   "quote": "Our allocation of tickets for this match has sold out. ... No. 5 | Platinum, Gold and Travel Club Members | 0+ Sold Out | 09/12/2026 | 12pm",
+   "page_phase": "No. 5",
+   "severity": "CRITICAL"
   },
   {
    "id": "b264728f8b20dfd0",
@@ -1894,8 +2414,8 @@
    "source_url": "https://www.sslazio.it/it/news/biglietteria/ea-sports-fc-supercup-2026-2027-or-inter-lazio-la-vendita-dei-tagliandi",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "Dalle ore 12.00 del 9 dicembre 2026 fino ad esaurimento posti i tifosi diversamente abili con certificato di invalidità al 100%",
-   "page_phase": "Titoli di accesso tifosi diversamente abili"
+   "quote": "Dalle ore 12.00 del 9 dicembre 2026 fino ad esaurimento posti i tifosi diversamente abili con certificato di invalidità al 100% e che necessitano di assistenza continua",
+   "page_phase": "TITOLI DI ACCESSO TIFOSI DIVERSAMENTE ABILI"
   },
   {
    "id": "400df0d5141a7705",
@@ -1905,7 +2425,7 @@
    "source_url": "https://www.inter.it/it/notizie/biglietti-supercoppa-inter-lazio-san-siro-2026-27",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "Da mercoledì 9 dicembre alle ore 12:00 e fino a esaurimento posti, i tifosi con certificato di invalidità al 100%",
+   "quote": "Da mercoledì 9 dicembre alle ore 12:00 e fino a esaurimento posti, i tifosi con certificato di invalidità al 100% che necessitano di assistenza continua",
    "page_phase": "PERSONE CON DISABILITÀ"
   },
   {
@@ -1917,7 +2437,7 @@
    "verdict": "VERIFIED",
    "detail": null,
    "quote": "La vendita libera avrà inizio alle ore 12:00 del 9 dicembre 2026.",
-   "page_phase": "Vendita libera"
+   "page_phase": "General sale"
   },
   {
    "id": "74c5aadbd951af1a",
@@ -1928,7 +2448,7 @@
    "verdict": "VERIFIED",
    "detail": null,
    "quote": "VENDITA LIBERA: Dalle ore 12:00 di mercoledì 9 dicembre assicurati il tuo posto per il derby!",
-   "page_phase": "VENDITA LIBERA"
+   "page_phase": "VENDITA LIBERA (general sale)"
   },
   {
    "id": "a12868ad6add31fa",
@@ -1938,7 +2458,7 @@
    "source_url": "https://www.arsenal.com/ticket-information/ticket-information-arsenal-v-sabah-fk-ab7a21A928mj",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "Ballot Group Purchase window opens Successful applicants charged Ballot status Disability Access December 9, 10 am ✘ Closed",
+   "quote": "Disability Access\nDecember 9, 10 am\n✘\nClosed",
    "page_phase": "Disability Access"
   },
   {
@@ -1950,7 +2470,7 @@
    "verdict": "NOT_ON_PAGE",
    "detail": null,
    "quote": null,
-   "page_phase": "on general sale",
+   "page_phase": null,
    "severity": "CRITICAL"
   },
   {
@@ -1961,8 +2481,8 @@
    "source_url": "https://www.millwallfc.co.uk/news/2026/december/03/tickets---millwall-v-wolverhampton-wanderers/",
    "verdict": "NOT_ON_PAGE",
    "detail": null,
-   "quote": null,
-   "page_phase": "general sale",
+   "quote": "Millwall's first fixture at The Den in 2027 sees them face Wolverhampton Wanderers on New Year's Day (Friday 1st January, kick-off 12.30pm) - and tickets are now on general sale.",
+   "page_phase": null,
    "severity": "CRITICAL"
   },
   {
@@ -1971,11 +2491,10 @@
    "title": "AFC Bournemouth ticket details",
    "opens_at": "2026-12-09T09:30:00+00:00",
    "source_url": "https://www.avfc.co.uk/news/2026/december/04/ticketing-bournemouth-away-ticket-details-26-27/",
-   "verdict": "NOT_ON_PAGE",
+   "verdict": "VERIFIED",
    "detail": null,
-   "quote": null,
-   "page_phase": null,
-   "severity": "CRITICAL"
+   "quote": "Wednesday, December 9 2026/27 Season Ticket Holders with 1,060+ Away Points (subject to availability) *Please note, online and phone sales both commence at 9.30am on the specified dates",
+   "page_phase": "2026/27 Season Ticket Holders with 1,060+ Away Points (subject to availability)"
   },
   {
    "id": "402799dcb30e9932",
@@ -1985,8 +2504,8 @@
    "source_url": "https://www.millwallfc.co.uk/news/2026/december/07/tickets---cardiff-city-v-millwall/",
    "verdict": "NOT_ON_PAGE",
    "detail": null,
-   "quote": null,
-   "page_phase": "on sale to season ticket holders and members",
+   "quote": "tickets are now on sale to season ticket holders and members.",
+   "page_phase": "Members' sale",
    "severity": "CRITICAL"
   }
  ]
