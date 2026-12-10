@@ -31,25 +31,25 @@ WINDOWS = os.path.join(ROOT, "public/api/v1/windows.json")
 OUT = os.path.join(ROOT, "accuracy")
 
 SYSTEM = (
-    "You read official football club ticket pages. You are given the visible text of ONE page and a list of "
-    "ticket sale windows that a website claims this page announces. For each claim, find what the page itself "
-    "says. Never guess: if the page does not state it, say so. Report every claim with the report tool. "
-    "Convert 12-hour times exactly (12 am = 00:00, 12 pm = 12:00).\n"
-    "Use the page's own local time. If the page gives several phases, pick the one that matches the claim's phase "
-    "(e.g. members, season ticket holders, general sale). If the page says the sale is postponed, sold out before "
-    "opening, cancelled or moved, set cancelled_or_changed true and quote it."
+    "You read ONE official football club ticket page. List EVERY ticket sale window the page announces: each "
+    "phase (members, season ticket holders, ballot, general sale, away allocation...) for each match, with the "
+    "opening date and time exactly as the page states. Never guess and never copy dates from the claims you are "
+    "shown; they are only there to tell you which match the page is about. Dates as YYYY-MM-DD (the page may use "
+    "US or UK order: use the page's language and context to read it right). Times as HH:MM 24-hour in the page's "
+    "local time (12 am = 00:00, 12 pm = 12:00); null if the page gives no time. If the page says a sale is "
+    "postponed, cancelled, closed or sold out, add it with status set. Report with the report tool."
 )
 
 
 _N = {"type": ["string", "null"]}
-TOOL = {"name": "report", "description": "What the page says about each claim.",
-        "input_schema": {"type": "object", "required": ["claims"], "properties": {"claims": {"type": "array", "items": {
-            "type": "object", "required": ["id", "found"], "properties": {
-                "id": {"type": "string"}, "found": {"type": "boolean"},
-                "date": dict(_N, description="YYYY-MM-DD as stated on the page"),
+TOOL = {"name": "report", "description": "Every sale window on the page.",
+        "input_schema": {"type": "object", "required": ["windows"], "properties": {"windows": {"type": "array", "items": {
+            "type": "object", "required": ["date"], "properties": {
+                "match": _N, "phase": _N,
+                "date": dict(_N, description="YYYY-MM-DD"),
                 "time": dict(_N, description="HH:MM 24-hour, page local time"),
-                "phase": _N, "match": _N, "cancelled_or_changed": {"type": "boolean"},
-                "quote": dict(_N, description="up to 200 characters copied from the page")}}}}}}
+                "status": dict(_N, description="null, or postponed / cancelled / closed / sold_out"),
+                "quote": dict(_N, description="up to 160 characters copied from the page")}}}}}}
 
 
 def load_sales():
@@ -134,7 +134,7 @@ def ask(text, claims, usage):
         "max_tokens": 4000,
         "system": [{"type": "text", "text": SYSTEM, "cache_control": {"type": "ephemeral"}}],
         "tools": [TOOL], "tool_choice": {"type": "tool", "name": "report"},
-        "messages": [{"role": "user", "content": "PAGE TEXT:\n" + text + "\n\nCLAIMS:\n" + json.dumps(claims, ensure_ascii=False)}],
+        "messages": [{"role": "user", "content": "PAGE TEXT:\n" + text + "\n\nMATCHES THIS PAGE SHOULD COVER:\n" + json.dumps(claims, ensure_ascii=False)}],
     }
     for attempt in range(3):
         r = requests.post("https://api.anthropic.com/v1/messages", json=body, timeout=120,
@@ -146,29 +146,33 @@ def ask(text, claims, usage):
                 usage[k] = usage.get(k, 0) + (u.get(k) or 0)
             for c in j.get("content", []):
                 if c.get("type") == "tool_use":
-                    return c.get("input") or {"claims": []}
-            return {"claims": []}
+                    return c.get("input") or {"windows": []}
+            return {"windows": []}
         if r.status_code in (429, 500, 529):
             time.sleep(10 * (attempt + 1)); continue
         raise RuntimeError("API %d: %s" % (r.status_code, r.text[:300]))
     raise RuntimeError("API busy after 3 tries")
 
 
-def judge(sale, ans):
-    """Verdict computed in code from what the model read."""
+ISO = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+
+
+def judge(sale, windows):
+    """Verdict computed in code: does any window on the page carry our date (and time)?"""
     tz = ZoneInfo(sale.get("timezone") or "UTC")
     ours = dt.datetime.fromisoformat(sale["opens_at"]).astimezone(tz)
-    if not ans or not ans.get("found"):
-        return "NOT_ON_PAGE", None
-    if ans.get("cancelled_or_changed"):
-        return "CHANGED", None
-    if not ans.get("date"):
-        return "NOT_ON_PAGE", None
-    if ans["date"] != ours.strftime("%Y-%m-%d"):
-        return "MISMATCH", "date: ours %s, page %s" % (ours.strftime("%Y-%m-%d"), ans["date"])
-    if sale.get("has_time") and ans.get("time") and ans["time"] != ours.strftime("%H:%M"):
-        return "MISMATCH", "time: ours %s, page %s (%s)" % (ours.strftime("%H:%M"), ans["time"], sale.get("timezone"))
-    return "VERIFIED", None
+    day, hm = ours.strftime("%Y-%m-%d"), ours.strftime("%H:%M")
+    ws = [w for w in windows if w.get("date") and ISO.match(w["date"])]
+    same_day = [w for w in ws if w["date"] == day]
+    if same_day:
+        if any(w.get("status") in ("postponed", "cancelled") for w in same_day):
+            return "CHANGED", "page says %s" % same_day[0]["status"], same_day[0]
+        if not sale.get("has_time") or any(not w.get("time") or w["time"] == hm for w in same_day):
+            return "VERIFIED", None, same_day[0]
+        return "MISMATCH", "time: ours %s, page %s (%s)" % (hm, "/".join(sorted({w["time"] for w in same_day})), sale.get("timezone")), same_day[0]
+    if ws:
+        return "CHECK", "our date %s not on page; page dates: %s" % (day, ", ".join(sorted({w["date"] for w in ws})[:6])), None
+    return "NOT_ON_PAGE", "page shows no dated sale", None
 
 
 def main():
@@ -190,23 +194,17 @@ def main():
                 rows.append({"id": s["id"], "club": s["club"], "title": s["title"], "opens_at": s["opens_at"],
                              "source_url": url, "verdict": v, "detail": status})
             continue
-        claims = []
-        for s in group:
-            local = dt.datetime.fromisoformat(s["opens_at"]).astimezone(ZoneInfo(s.get("timezone") or "UTC"))
-            claims.append({"id": s["id"], "match": s["title"], "phase": s.get("phase_label_en") or s.get("phase"),
-                           "opens_local": local.strftime("%Y-%m-%d %H:%M") if s.get("has_time") else local.strftime("%Y-%m-%d"),
-                           "timezone": s.get("timezone")})
+        claims = sorted({s["title"] for s in group})  # match names only: never show our dates to the model
         try:
-            got = {c.get("id"): c for c in ask(text, claims, usage).get("claims", [])}
+            windows, ok = ask(text, claims, usage).get("windows", []), True
         except Exception as e:
-            got = {}
+            windows, ok = [], False
             print("model error on", url, e)
         for s in group:
-            a = got.get(s["id"])
-            verdict, detail = judge(s, a) if got else ("UNVERIFIABLE", "model error")
-            rows.append({"id": s["id"], "club": s["club"], "title": s["title"], "opens_at": s["opens_at"],
-                         "source_url": url, "verdict": verdict, "detail": detail,
-                         "quote": (a or {}).get("quote"), "page_phase": (a or {}).get("phase")})
+            verdict, detail, w = judge(s, windows) if ok else ("UNVERIFIABLE", "model error", None)
+            rows.append({"id": s["id"], "club": s["club"], "title": s["title"], "phase": s.get("phase"),
+                         "opens_at": s["opens_at"], "source_url": url, "verdict": verdict, "detail": detail,
+                         "quote": (w or {}).get("quote"), "page_windows": windows if verdict != "VERIFIED" else None})
 
     now = dt.datetime.now(dt.timezone.utc)
     counts = defaultdict(int)
@@ -215,7 +213,7 @@ def main():
     checked = len(rows) - counts["UNVERIFIABLE"]
     acc = round(100.0 * counts["VERIFIED"] / checked, 1) if checked else None
     soon = lambda r: dt.datetime.fromisoformat(r["opens_at"]) <= now + dt.timedelta(hours=72)
-    problems = [r for r in rows if r["verdict"] in ("MISMATCH", "CHANGED", "GONE", "NOT_ON_PAGE")]
+    problems = [r for r in rows if r["verdict"] in ("MISMATCH", "CHANGED", "GONE", "NOT_ON_PAGE", "CHECK")]
     for r in problems:
         r["severity"] = "CRITICAL" if soon(r) else "HIGH"
     report = {"run_at": now.isoformat(), "model": MODEL, "window_days": DAYS, "pages": len(urls),
@@ -227,7 +225,7 @@ def main():
     md = ["# Accuracy check %s UTC" % now.strftime("%Y-%m-%d %H:%M"),
           "Sales checked: %d on %d pages · accuracy %s%% · %s" % (len(rows), len(urls), acc, dict(counts)),
           "Tokens: %s" % usage, "", "## Problems (fix these)"]
-    md += ["- **%s** %s · %s · %s · %s · %s" % (r["severity"], r["verdict"], r["club"], r["title"], r.get("detail") or "", r["source_url"]) for r in report["problems"]] or ["- none"]
+    md += ["- **%s** %s · %s · %s · %s · %s · %s" % (r["severity"], r["verdict"], r["club"], r["title"], r.get("phase"), r.get("detail") or "", r["source_url"]) for r in report["problems"]] or ["- none"]
     open(os.path.join(OUT, "latest.md"), "w").write("\n".join(md) + "\n")
     print("\n".join(md))
     return 0
