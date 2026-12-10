@@ -163,7 +163,8 @@ def judge(sale, windows):
     ours = dt.datetime.fromisoformat(sale["opens_at"]).astimezone(tz)
     day, hm = ours.strftime("%Y-%m-%d"), ours.strftime("%H:%M")
     ws = [w for w in windows if isinstance(w, dict) and isinstance(w.get("date"), str) and ISO.match(w["date"])]
-    same_day = [w for w in ws if w["date"] == day]
+    # pages often give "Wednesday 10 December" with no year and the model then guesses the year: match on month-day
+    same_day = [w for w in ws if w["date"][5:] == day[5:] and abs(int(w["date"][:4]) - ours.year) <= 1]
     if same_day:
         if any(w.get("status") in ("postponed", "cancelled") for w in same_day):
             return "CHANGED", "page says %s" % same_day[0]["status"], same_day[0]
@@ -171,7 +172,7 @@ def judge(sale, windows):
             return "VERIFIED", None, same_day[0]
         return "MISMATCH", "time: ours %s, page %s (%s)" % (hm, "/".join(sorted({w["time"] for w in same_day})), sale.get("timezone")), same_day[0]
     if ws:
-        return "CHECK", "our date %s not on page; page dates: %s" % (day, ", ".join(sorted({w["date"] for w in ws})[:6])), None
+        return "CHECK", "our date %s not on page; page dates (MM-DD): %s" % (day, ", ".join(sorted({w["date"][5:] for w in ws})[:6])), None
     return "NOT_ON_PAGE", "page shows no dated sale", None
 
 
