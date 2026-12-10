@@ -162,7 +162,7 @@ def judge(sale, windows):
     tz = ZoneInfo(sale.get("timezone") or "UTC")
     ours = dt.datetime.fromisoformat(sale["opens_at"]).astimezone(tz)
     day, hm = ours.strftime("%Y-%m-%d"), ours.strftime("%H:%M")
-    ws = [w for w in windows if w.get("date") and ISO.match(w["date"])]
+    ws = [w for w in windows if isinstance(w, dict) and isinstance(w.get("date"), str) and ISO.match(w["date"])]
     same_day = [w for w in ws if w["date"] == day]
     if same_day:
         if any(w.get("status") in ("postponed", "cancelled") for w in same_day):
@@ -197,6 +197,13 @@ def main():
         claims = sorted({s["title"] for s in group})  # match names only: never show our dates to the model
         try:
             windows, ok = ask(text, claims, usage).get("windows", []), True
+            if isinstance(windows, str):  # the model sometimes returns the list as a JSON string
+                try:
+                    windows = json.loads(windows)
+                except Exception:
+                    windows = []
+            if not isinstance(windows, list):
+                windows = []
         except Exception as e:
             windows, ok = [], False
             print("model error on", url, e)
