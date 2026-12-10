@@ -33,14 +33,23 @@ OUT = os.path.join(ROOT, "accuracy")
 SYSTEM = (
     "You read official football club ticket pages. You are given the visible text of ONE page and a list of "
     "ticket sale windows that a website claims this page announces. For each claim, find what the page itself "
-    "says. Never guess: if the page does not state it, say so. Answer ONLY with JSON, no prose:\n"
-    '{"claims":[{"id":"<claim id>","found":true|false,"date":"YYYY-MM-DD or null","time":"HH:MM 24h local or null",'
-    '"phase":"short words from the page or null","match":"opponent/match as written or null",'
-    '"cancelled_or_changed":true|false,"quote":"<=200 characters copied from the page that states the date/time, or null"}]}\n'
+    "says. Never guess: if the page does not state it, say so. Report every claim with the report tool. "
+    "Convert 12-hour times exactly (12 am = 00:00, 12 pm = 12:00).\n"
     "Use the page's own local time. If the page gives several phases, pick the one that matches the claim's phase "
     "(e.g. members, season ticket holders, general sale). If the page says the sale is postponed, sold out before "
     "opening, cancelled or moved, set cancelled_or_changed true and quote it."
 )
+
+
+_N = {"type": ["string", "null"]}
+TOOL = {"name": "report", "description": "What the page says about each claim.",
+        "input_schema": {"type": "object", "required": ["claims"], "properties": {"claims": {"type": "array", "items": {
+            "type": "object", "required": ["id", "found"], "properties": {
+                "id": {"type": "string"}, "found": {"type": "boolean"},
+                "date": dict(_N, description="YYYY-MM-DD as stated on the page"),
+                "time": dict(_N, description="HH:MM 24-hour, page local time"),
+                "phase": _N, "match": _N, "cancelled_or_changed": {"type": "boolean"},
+                "quote": dict(_N, description="up to 200 characters copied from the page")}}}}}}
 
 
 def load_sales():
@@ -91,7 +100,7 @@ def page_text(url):
         return "error:" + type(e).__name__, ""
     if r.status_code in (404, 410):
         return "gone", ""
-    if r.status_code in (401, 403, 429):
+    if r.status_code in (202, 401, 403, 429):
         return "blocked", ""
     if r.status_code != 200:
         return "error:%d" % r.status_code, ""
@@ -122,8 +131,9 @@ def ask(text, claims, usage):
     key = os.environ["ANTHROPIC_API_KEY"]
     body = {
         "model": MODEL,
-        "max_tokens": 1500,
+        "max_tokens": 4000,
         "system": [{"type": "text", "text": SYSTEM, "cache_control": {"type": "ephemeral"}}],
+        "tools": [TOOL], "tool_choice": {"type": "tool", "name": "report"},
         "messages": [{"role": "user", "content": "PAGE TEXT:\n" + text + "\n\nCLAIMS:\n" + json.dumps(claims, ensure_ascii=False)}],
     }
     for attempt in range(3):
@@ -134,9 +144,10 @@ def ask(text, claims, usage):
             u = j.get("usage", {})
             for k in ("input_tokens", "output_tokens", "cache_read_input_tokens", "cache_creation_input_tokens"):
                 usage[k] = usage.get(k, 0) + (u.get(k) or 0)
-            raw = "".join(c.get("text", "") for c in j.get("content", []) if c.get("type") == "text")
-            m = re.search(r"\{.*\}", raw, re.S)
-            return json.loads(m.group(0)) if m else {"claims": []}
+            for c in j.get("content", []):
+                if c.get("type") == "tool_use":
+                    return c.get("input") or {"claims": []}
+            return {"claims": []}
         if r.status_code in (429, 500, 529):
             time.sleep(10 * (attempt + 1)); continue
         raise RuntimeError("API %d: %s" % (r.status_code, r.text[:300]))
