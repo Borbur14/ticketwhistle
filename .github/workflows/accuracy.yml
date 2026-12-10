@@ -1,0 +1,33 @@
+# TicketWhistle daily accuracy check, cheap version (Borja, 10 Dec 2026: move the 2-hour daily Claude check to the API).
+# Re-reads the official page of every sale opening in the next 14 days, a small Claude model (API credits) reads the
+# page, and the script compares dates/times in code. Results: accuracy/latest.json + latest.md.
+# The Claude accuracy task (05:47 Dubai) then only fixes what this run flags.
+name: accuracy
+on:
+  schedule: [{ cron: "15 1 * * *" }]   # 05:15 Dubai, before the Claude task at 05:47
+  workflow_dispatch: {}
+permissions: { contents: write }
+concurrency: { group: accuracy, cancel-in-progress: false }
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Set up
+        run: |
+          pip install -q requests beautifulsoup4 playwright
+          python -m playwright install --with-deps chromium > /dev/null
+      - name: Check every sale in the next 14 days
+        env: { ANTHROPIC_API_KEY: "${{ secrets.ANTHROPIC_API_KEY }}" }
+        run: python tools/accuracy.py
+      - name: Save the result
+        run: |
+          git config user.name "ticketwhistle-accuracy"
+          git config user.email "engine@ticketwhistle.com"
+          git add accuracy || true
+          if git commit -qm "accuracy: check $(date -u +%Y-%m-%dT%H:%MZ)"; then
+            for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep 15; done
+          fi
