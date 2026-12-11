@@ -1,21 +1,27 @@
 {
- "generated_at": "2026-12-11T02:00:00.000Z",
+ "generated_at": "2026-12-11T06:50:00.000Z",
  "clips": [
   {
-   "id": "090b87da77ccb11d",
-   "file": "/assets/v/aston-villa-v-borussia-dortmund-090b87da77ccb11d.mp4",
-   "text": "⏰ Opens Friday: Aston Villa v Borussia Dortmund\n🏟️ Match day: Tue 19 Jan\nMembers' sale opens Fri 11 Dec, 12:00 (Germany time)\n\nFree email alerts before it opens: link in bio\n#AstonVilla #BorussiaDortmund",
-   "text_social": "⏰ Opens Friday: Aston Villa v Borussia Dortmund\n🏟️ Match day: Tue 19 Jan\nMembers' sale opens Fri 11 Dec, 12:00 (Germany time)\n\nFree email alerts before it opens: link in bio\n#AstonVilla #BorussiaDortmund #ChampionsLeague",
-   "opens_at": "2026-12-11T12:00:00+01:00",
-   "post_after": "2026-12-11T02:00:00.000Z",
-   "source": "https://www.bvb.de/de/en/tickets/ticket-information/presale-schedule.html",
-   "match_at": "2027-01-19T21:00:00+01:00",
-   "match_line": "Aston Villa v Borussia Dortmund",
-   "tier": 1,
+   "id": "b4fd5f09cea7d344",
+   "file": "/assets/v/liverpool-v-tottenham-hotspur-b4fd5f09cea7d344.mp4",
+   "text": "⏰ Opens Monday: Liverpool v Tottenham Hotspur\n🏟️ Match day: Sat 19 Dec\nMembers' sale opens Mon 14 Dec, 11:00 (UK time)\n\nFree email alerts before it opens: link in bio\n#Liverpool #TottenhamHotspur",
+   "text_social": "⏰ Opens Monday: Liverpool v Tottenham Hotspur\n🏟️ Match day: Sat 19 Dec\nMembers' sale opens Mon 14 Dec, 11:00 (UK time)\n\nFree email alerts before it opens: link in bio\n#Liverpool #TottenhamHotspur",
+   "opens_at": "2026-12-14T11:00:00+00:00",
+   "post_after": "2026-12-11T06:50:00.000Z",
+   "source": "https://www.liverpoolfc.com/tickets/match/liverpool-v-tottenham-hotspur-english-premier-league-20261219",
+   "match_at": "2026-12-19T17:30:00+00:00",
+   "match_line": "Liverpool v Tottenham Hotspur",
+   "tier": 2,
    "phase": "member_sale"
   }
  ],
  "history": [
+  {
+   "match_line": "Liverpool v Tottenham Hotspur",
+   "phase": "member_sale",
+   "id": "b4fd5f09cea7d344",
+   "at": "2026-12-11T06:50:00.000Z"
+  },
   {
    "match_line": "Aston Villa v Borussia Dortmund",
    "phase": "member_sale",
