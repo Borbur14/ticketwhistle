@@ -229,7 +229,9 @@ def main():
     checked = len(rows) - counts["UNVERIFIABLE"]
     acc = round(100.0 * counts["VERIFIED"] / checked, 1) if checked else None
     soon = lambda r: dt.datetime.fromisoformat(r["opens_at"]) <= now + dt.timedelta(hours=72)
-    problems = [r for r in rows if r["verdict"] in ("MISMATCH", "CHANGED", "GONE", "NOT_ON_PAGE", "CHECK")]
+    # a sale that already opened can no longer mislead a fan (clubs often rewrite the page after opening): not a problem
+    upcoming = lambda r: dt.datetime.fromisoformat(r["opens_at"]) > now
+    problems = [r for r in rows if r["verdict"] in ("MISMATCH", "CHANGED", "GONE", "NOT_ON_PAGE", "CHECK") and upcoming(r)]
     for r in problems:
         r["severity"] = "CRITICAL" if soon(r) else "HIGH"
     report = {"run_at": now.isoformat(), "model": MODEL, "window_days": DAYS, "pages": len(urls),
