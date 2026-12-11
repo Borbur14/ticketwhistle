@@ -164,7 +164,7 @@ def judge(sale, windows):
     day, hm = ours.strftime("%Y-%m-%d"), ours.strftime("%H:%M")
     ws = [w for w in windows if isinstance(w, dict) and isinstance(w.get("date"), str) and ISO.match(w["date"])]
     # pages often give "Wednesday 10 December" with no year and the model then guesses the year: match on month-day
-    same_day = [w for w in ws if w["date"][5:] == day[5:] and abs(int(w["date"][:4]) - ours.year) <= 1]
+    same_day = [w for w in ws if w["date"][5:] == day[5:]]  # year ignored: models guess it wrongly when the page omits it
     if same_day:
         if any(w.get("status") in ("postponed", "cancelled") for w in same_day):
             return "CHANGED", "page says %s" % same_day[0]["status"], same_day[0]
