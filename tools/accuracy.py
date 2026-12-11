@@ -180,6 +180,14 @@ def main():
     if not os.environ.get("ANTHROPIC_API_KEY"):
         print("ANTHROPIC_API_KEY is not set: nothing to do.")
         return 0
+    fresh = float(os.environ.get("ACC_SKIP_IF_FRESH_HOURS", "0"))
+    try:
+        last = dt.datetime.fromisoformat(json.load(open(os.path.join(OUT, "latest.json")))["run_at"])
+        if fresh and dt.datetime.now(dt.timezone.utc) - last < dt.timedelta(hours=fresh):
+            print("Already checked at %s: skipping this slot." % last.isoformat())
+            return 0
+    except Exception:
+        pass
     sales = load_sales()
     by_url = defaultdict(list)
     for s in sales:
