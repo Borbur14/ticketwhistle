@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-12-12T10:45:55.733339+00:00",
- "last_scan": "2026-12-12T10:28:24.249573+00:00",
+ "generated_at": "2026-12-12T11:04:29.989611+00:00",
+ "last_scan": "2026-12-12T10:47:04.926558+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "club": {
   "id": "santos-laguna",
@@ -40,5 +40,42 @@
   },
   "popularity_rank": 303
  },
- "windows": []
+ "windows": [
+  {
+   "id": "0d7905d8560f5e24",
+   "club_id": "santos-laguna",
+   "club": "Santos Laguna",
+   "title": "Cupo agotado y todo listo para la cuarta edición de la carrera atlética soriana santosk",
+   "match_name": null,
+   "phase": "sold_out",
+   "phase_label_en": "Sold out",
+   "opens_at": null,
+   "announced_at": "2026-11-28T08:00:00+00:00",
+   "has_time": false,
+   "timezone": "America/Mexico_City",
+   "league": "Liga MX",
+   "competition": null,
+   "status": "sold_out",
+   "source_url": "https://www.clubsantos.mx",
+   "source_kind": "headline",
+   "two_sources": false,
+   "match_at": null,
+   "match_verified": false,
+   "first_seen": "2026-12-12T10:47:04.926558+00:00",
+   "last_checked": "2026-12-12T10:47:04.926558+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/santos-laguna.html",
+   "official_tickets": "https://www.clubsantos.mx",
+   "slug": "santos-laguna-cupo-agotado-todo-listo-cuarta-edicion-carrera-0d7905d8",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/santos-laguna-cupo-agotado-todo-listo-cuarta-edicion-carrera-0d7905d8.html",
+    "en": "https://ticketwhistle.com/en/sales/santos-laguna-cupo-agotado-todo-listo-cuarta-edicion-carrera-0d7905d8.html",
+    "ar": "https://ticketwhistle.com/ar/sales/santos-laguna-cupo-agotado-todo-listo-cuarta-edicion-carrera-0d7905d8.html",
+    "it": "https://ticketwhistle.com/it/vendite/santos-laguna-cupo-agotado-todo-listo-cuarta-edicion-carrera-0d7905d8.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/santos-laguna-cupo-agotado-todo-listo-cuarta-edicion-carrera-0d7905d8.html",
+    "de": "https://ticketwhistle.com/de/verkauf/santos-laguna-cupo-agotado-todo-listo-cuarta-edicion-carrera-0d7905d8.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/santos-laguna-cupo-agotado-todo-listo-cuarta-edicion-carrera-0d7905d8.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/santos-laguna-cupo-agotado-todo-listo-cuarta-edicion-carrera-0d7905d8.html"
+   }
+  }
+ ]
 }
