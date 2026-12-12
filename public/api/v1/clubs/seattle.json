@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-12-11T23:39:27.008646+00:00",
- "last_scan": "2026-12-11T23:21:44.760158+00:00",
+ "generated_at": "2026-12-12T00:09:19.127334+00:00",
+ "last_scan": "2026-12-11T23:51:43.964361+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "club": {
   "id": "seattle",
@@ -36,9 +36,86 @@
   },
   "official_alternatives": [],
   "sale_patterns": {
-   "sales": 0
+   "sales": 2,
+   "since": "2026-12",
+   "phases": {
+    "member_sale": 2
+   }
   },
   "popularity_rank": 63
  },
- "windows": []
+ "windows": [
+  {
+   "id": "ead5b34e2af64fd9",
+   "club_id": "seattle",
+   "club": "Seattle Sounders FC",
+   "title": "New Sounders FC app launches soon: enjoy exclusive features, matchday resources, and buy tickets directly from the club",
+   "match_name": null,
+   "phase": "member_sale",
+   "phase_label_en": "Members' sale",
+   "opens_at": "2027-02-21T00:00:00-08:00",
+   "announced_at": null,
+   "has_time": false,
+   "timezone": "America/Los_Angeles",
+   "league": "MLS",
+   "competition": null,
+   "status": "upcoming",
+   "source_url": "https://www.soundersfc.com/news/new-sounders-fc-app-launches-soon-enjoy-exclusive-features-matchday-resources-and-buy-tickets-directly-from-the-club",
+   "source_kind": "article",
+   "two_sources": false,
+   "match_at": null,
+   "match_verified": false,
+   "first_seen": "2026-12-11T23:51:43.964361+00:00",
+   "last_checked": "2026-12-11T23:51:43.964361+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/seattle.html",
+   "official_tickets": "https://www.soundersfc.com/tickets/",
+   "slug": "seattle-new-sounders-app-launches-soon-enjoy-exclusive-ead5b34e",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/seattle-new-sounders-app-launches-soon-enjoy-exclusive-ead5b34e.html",
+    "en": "https://ticketwhistle.com/en/sales/seattle-new-sounders-app-launches-soon-enjoy-exclusive-ead5b34e.html",
+    "ar": "https://ticketwhistle.com/ar/sales/seattle-new-sounders-app-launches-soon-enjoy-exclusive-ead5b34e.html",
+    "it": "https://ticketwhistle.com/it/vendite/seattle-new-sounders-app-launches-soon-enjoy-exclusive-ead5b34e.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/seattle-new-sounders-app-launches-soon-enjoy-exclusive-ead5b34e.html",
+    "de": "https://ticketwhistle.com/de/verkauf/seattle-new-sounders-app-launches-soon-enjoy-exclusive-ead5b34e.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/seattle-new-sounders-app-launches-soon-enjoy-exclusive-ead5b34e.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/seattle-new-sounders-app-launches-soon-enjoy-exclusive-ead5b34e.html"
+   }
+  },
+  {
+   "id": "52bc1cb607faa130",
+   "club_id": "seattle",
+   "club": "Seattle Sounders FC",
+   "title": "New Sounders FC app launches soon: enjoy exclusive features, matchday resources, and buy tickets directly from the club",
+   "match_name": null,
+   "phase": "member_sale",
+   "phase_label_en": "Members' sale",
+   "opens_at": "2026-12-14T00:00:00-08:00",
+   "announced_at": null,
+   "has_time": false,
+   "timezone": "America/Los_Angeles",
+   "league": "MLS",
+   "competition": null,
+   "status": "upcoming",
+   "source_url": "https://www.soundersfc.com/news/new-sounders-fc-app-launches-soon-enjoy-exclusive-features-matchday-resources-and-buy-tickets-directly-from-the-club",
+   "source_kind": "article",
+   "two_sources": false,
+   "match_at": null,
+   "match_verified": false,
+   "first_seen": "2026-12-11T23:51:43.964361+00:00",
+   "last_checked": "2026-12-11T23:51:43.964361+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/seattle.html",
+   "official_tickets": "https://www.soundersfc.com/tickets/",
+   "slug": "seattle-new-sounders-app-launches-soon-enjoy-exclusive-52bc1cb6",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/seattle-new-sounders-app-launches-soon-enjoy-exclusive-52bc1cb6.html",
+    "en": "https://ticketwhistle.com/en/sales/seattle-new-sounders-app-launches-soon-enjoy-exclusive-52bc1cb6.html",
+    "ar": "https://ticketwhistle.com/ar/sales/seattle-new-sounders-app-launches-soon-enjoy-exclusive-52bc1cb6.html",
+    "it": "https://ticketwhistle.com/it/vendite/seattle-new-sounders-app-launches-soon-enjoy-exclusive-52bc1cb6.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/seattle-new-sounders-app-launches-soon-enjoy-exclusive-52bc1cb6.html",
+    "de": "https://ticketwhistle.com/de/verkauf/seattle-new-sounders-app-launches-soon-enjoy-exclusive-52bc1cb6.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/seattle-new-sounders-app-launches-soon-enjoy-exclusive-52bc1cb6.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/seattle-new-sounders-app-launches-soon-enjoy-exclusive-52bc1cb6.html"
+   }
+  }
+ ]
 }
