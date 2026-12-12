@@ -1,0 +1,5 @@
+{
+  "about": "Live block list for ticketwhistle.com's bouncer (netlify/lib/shield.mjs). Read every ~10 min by the site, no deploy needed. Only browser-looking user agents are ever blocked; declared bots (Googlebot, GPTBot, ClaudeBot...) never. Rules: {cidr} or {ua} (exact substring) or both (both must match) = block; {allow: cidr} = never block. Every block rule must have why, added and expires (max 30 days). Built-in (no rule needed): Alibaba, Tencent and Huawei Cloud networks. Kept by the daily TicketWhistle bot watchdog task.",
+  "updated": "2026-12-12T11:50:00Z",
+  "rules": []
+}
