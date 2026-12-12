@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-12-12T11:04:29.989611+00:00",
- "last_scan": "2026-12-12T10:47:04.926558+00:00",
+ "generated_at": "2026-12-12T11:33:59.840251+00:00",
+ "last_scan": "2026-12-12T11:16:40.842826+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "club": {
   "id": "liverpool",
@@ -45,13 +45,14 @@
    }
   ],
   "sale_patterns": {
-   "sales": 53,
+   "sales": 54,
    "since": "2026-11",
    "phases": {
-    "member_sale": 28,
+    "member_sale": 29,
     "accessibility": 16,
     "registration": 9
-   }
+   },
+   "mostly": "members"
   },
   "popularity_rank": 4
  },
@@ -489,6 +490,42 @@
    }
   },
   {
+   "id": "cc5607a79dddf52d",
+   "club_id": "liverpool",
+   "club": "Liverpool",
+   "title": "Liverpool v Leeds United · Premier League · Sat 12 Dec, 15:00",
+   "match_name": "Liverpool – Leeds United",
+   "phase": "member_sale",
+   "phase_label_en": "Members' sale",
+   "opens_at": "2026-12-12T11:00:00+00:00",
+   "announced_at": null,
+   "has_time": true,
+   "timezone": "Europe/London",
+   "league": "Premier League",
+   "competition": null,
+   "status": "past",
+   "source_url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-leeds-united-english-premier-league-20261212",
+   "source_kind": "article",
+   "two_sources": false,
+   "match_at": "2026-12-12T15:00:00+00:00",
+   "match_verified": false,
+   "first_seen": "2026-12-12T11:16:40.842826+00:00",
+   "last_checked": "2026-12-12T11:16:40.842826+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/liverpool.html",
+   "official_tickets": "https://www.liverpoolfc.com/tickets",
+   "slug": "liverpool-leeds-united-premier-league-sat-12-dec-cc5607a7",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/liverpool-leeds-united-premier-league-sat-12-dec-cc5607a7.html",
+    "en": "https://ticketwhistle.com/en/sales/liverpool-leeds-united-premier-league-sat-12-dec-cc5607a7.html",
+    "ar": "https://ticketwhistle.com/ar/sales/liverpool-leeds-united-premier-league-sat-12-dec-cc5607a7.html",
+    "it": "https://ticketwhistle.com/it/vendite/liverpool-leeds-united-premier-league-sat-12-dec-cc5607a7.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/liverpool-leeds-united-premier-league-sat-12-dec-cc5607a7.html",
+    "de": "https://ticketwhistle.com/de/verkauf/liverpool-leeds-united-premier-league-sat-12-dec-cc5607a7.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/liverpool-leeds-united-premier-league-sat-12-dec-cc5607a7.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/liverpool-leeds-united-premier-league-sat-12-dec-cc5607a7.html"
+   }
+  },
+  {
    "id": "c80393ed854cc69f",
    "club_id": "liverpool",
    "club": "Liverpool",
@@ -509,7 +546,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-11T11:14:08.860249+00:00",
-   "last_checked": "2026-12-12T09:58:24.431270+00:00",
+   "last_checked": "2026-12-12T11:16:40.842826+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/liverpool.html",
    "official_tickets": "https://www.liverpoolfc.com/tickets",
    "slug": "liverpool-aston-villa-premier-league-wed-30-dec-c80393ed",
@@ -1049,7 +1086,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-04T13:07:23.223728+00:00",
-   "last_checked": "2026-12-12T09:58:24.431270+00:00",
+   "last_checked": "2026-12-12T11:16:40.842826+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/liverpool.html",
    "official_tickets": "https://www.liverpoolfc.com/tickets",
    "slug": "liverpool-hull-city-premier-league-sat-26-dec-be76ddd7",
