@@ -1,21 +1,27 @@
 {
- "generated_at": "2026-12-12T06:46:54.000Z",
+ "generated_at": "2026-12-13T06:49:51.000Z",
  "clips": [
   {
-   "id": "d353f8edb156d20d",
-   "file": "/assets/v/hamburger-sv-v-borussia-dortmund-d353f8edb156d20d.mp4",
-   "text": "⏰ Opens Monday: Hamburger SV v Borussia Dortmund\n🏟️ Match day: Sat 23 Jan\nMembers' sale opens Mon 14 Dec, 12:00 (Germany time)\n\nFree email alerts before it opens: link in bio\n#HamburgerSV #BorussiaDortmund",
-   "text_social": "⏰ Opens Monday: Hamburger SV v Borussia Dortmund\n🏟️ Match day: Sat 23 Jan\nMembers' sale opens Mon 14 Dec, 12:00 (Germany time)\n\nFree email alerts before it opens: link in bio\n#HamburgerSV #BorussiaDortmund #Bundesliga",
-   "opens_at": "2026-12-14T12:00:00+01:00",
-   "post_after": "2026-12-12T06:46:54.000Z",
-   "source": "https://www.bvb.de/de/en/tickets/ticket-information/presale-schedule.html",
-   "match_at": "2027-01-23T18:30:00+01:00",
-   "match_line": "Hamburger SV v Borussia Dortmund",
-   "tier": 2,
+   "id": "1a7b895ee9a18b16",
+   "file": "/assets/v/sunderland-v-liverpool-1a7b895ee9a18b16.mp4",
+   "text": "⏰ Tomorrow: Sunderland v Liverpool\n🏟️ Match day: Tue 5 Jan\nMembers' sale opens Mon 14 Dec, 08:15 (UK time)\n\nFree email alerts before it opens: link in bio\n#Sunderland #Liverpool",
+   "text_social": "⏰ Tomorrow: Sunderland v Liverpool\n🏟️ Match day: Tue 5 Jan\nMembers' sale opens Mon 14 Dec, 08:15 (UK time)\n\nFree email alerts before it opens: link in bio\n#Sunderland #Liverpool",
+   "opens_at": "2026-12-14T08:15:00+00:00",
+   "post_after": "2026-12-13T06:49:51.000Z",
+   "source": "https://www.liverpoolfc.com/tickets/match/sunderland-v-liverpool-english-premier-league-20270105",
+   "match_at": "2027-01-05T20:15:00+00:00",
+   "match_line": "Sunderland v Liverpool",
+   "tier": 1,
    "phase": "member_sale"
   }
  ],
  "history": [
+  {
+   "match_line": "Sunderland v Liverpool",
+   "phase": "member_sale",
+   "id": "1a7b895ee9a18b16",
+   "at": "2026-12-13T06:49:51.000Z"
+  },
   {
    "match_line": "Hamburger SV v Borussia Dortmund",
    "phase": "member_sale",
