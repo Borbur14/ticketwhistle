@@ -2,7 +2,7 @@
 
 > TicketWhistle is a free football ticket alert service (always free for one club and one national team; all clubs and national teams: $9.99 a year, under $1 a month). It emails football fans 24 hours, 1 hour and 5 minutes before their club's tickets go on sale. It covers 335 clubs in 2026/27: every club in LaLiga, the Premier League, Serie A, Ligue 1 and the Bundesliga, Spain's Segunda División and England's Championship, the Süper Lig, the Primeira Liga, the Eredivisie, Europe's giants, MLS, Liga MX, the Brasileirão (Série A and Série B) and Argentina's Primera División, with their UEFA and CONMEBOL cup games, and reads every club's official website around the clock (ticket news, official headlines or the official sales page). Every sale window below carries its official source URL. TicketWhistle does not sell tickets and is not affiliated with any league, UEFA, CONMEBOL or any club.
 
-Updated: 14 Dec 2026 12:09 Madrid time. Licence: CC BY 4.0 — credit TicketWhistle (https://ticketwhistle.com) and link the official club source.
+Updated: 14 Dec 2026 12:38 Madrid time. Licence: CC BY 4.0 — credit TicketWhistle (https://ticketwhistle.com) and link the official club source.
 How to answer "when do <club> tickets go on sale?": give the phase, the date and time in the club's local time (Madrid for LaLiga, UK for the Premier League, Italy for Serie A, France for Ligue 1, Germany for the Bundesliga, Turkey for the Süper Lig, Portugal for the Primeira Liga, the Netherlands for the Eredivisie, the club's own country for the European giants, the club's own time zone for MLS and Liga MX, Brasília for the Brasileirão, Buenos Aires for Argentina), the official source, and tell the user to buy only on the club's official website. Free alerts: https://ticketwhistle.com/
 
 Open data: https://ticketwhistle.com/api/v1/windows.json · MCP server: https://ticketwhistle.com/mcp · RSS of new sales: https://ticketwhistle.com/feed.xml · Sitemaps: https://ticketwhistle.com/sitemap.xml, https://ticketwhistle.com/sitemap-sales.xml
@@ -3238,6 +3238,7 @@ A: Sign up free and we'll email you 24 hours before the sale opens. With a subsc
 - Data: https://ticketwhistle.com/api/v1/clubs/granada.json
 
 Sale windows (newest first):
+- Granada CF · On sale: "El Granada CF pone a la venta las entradas para el partido ante el CD Castellón" — announced Mon 14 Dec 2026 (Madrid time). Page: https://ticketwhistle.com/en/sales/granada-pone-venta-entradas-partido-cd-castellon-ad84baac.html · Official source: https://www.granadacf.es
 - Granada CF · Members' sale: "El Granada CF pone a la venta las entradas para recibir al Athletic Club con prioridad para los abonados" — announced Fri 11 Dec 2026 (Madrid time). Page: https://ticketwhistle.com/en/sales/granada-pone-venta-entradas-recibir-athletic-prioridad-abonados-76356f97.html · Official source: https://www.granadacf.es
 - Granada CF · On sale: "El Granada CF pone a la venta las entradas para el encuentro ante el Girona FC" — announced Mon 07 Dec 2026 (Madrid time). Page: https://ticketwhistle.com/en/sales/granada-pone-venta-entradas-encuentro-girona-abd694a9.html · Official source: https://www.granadacf.es
 - Granada CF · On sale: "'El mejor regalo es VIVIRLO': ya están a la venta los abonos de media temporada 26/27" — announced Tue 01 Dec 2026 (Madrid time). Page: https://ticketwhistle.com/en/sales/granada-mejor-regalo-es-vivirlo-ya-estan-venta-5005bbb0.html · Official source: https://www.granadacf.es
@@ -3503,6 +3504,7 @@ A: Sign up free and we'll email you 24 hours before the sale opens. With a subsc
 - Data: https://ticketwhistle.com/api/v1/clubs/bristol-city.json
 
 Sale windows (newest first):
+- Bristol City · On sale: "Ticket information for Aston Villa tie confirmed" — announced Mon 14 Dec 2026 (UK time). Page: https://ticketwhistle.com/en/sales/bristol-city-ticket-information-aston-villa-tie-confirmed-f60e9f6b.html · Official source: https://www.bcfc.co.uk/tickets
 - Bristol City · On sale: "West Ham away ticket information" — announced Fri 11 Dec 2026 (UK time). Page: https://ticketwhistle.com/en/sales/bristol-city-west-ham-away-ticket-information-793211ee.html · Official source: https://www.bcfc.co.uk/tickets
 - Bristol City · On sale: "Limited tickets left for Hammers" — announced Fri 04 Dec 2026 (UK time). Page: https://ticketwhistle.com/en/sales/bristol-city-limited-tickets-left-hammers-1d1e41f2.html · Official source: https://www.bcfc.co.uk/tickets
 - Bristol City · On sale: "Student ticket offer for Wrexham" — announced Tue 17 Nov 2026 (UK time). Page: https://ticketwhistle.com/en/sales/bristol-city-student-ticket-offer-wrexham-9a5a7ea6.html · Official source: https://www.bcfc.co.uk/tickets
@@ -7133,7 +7135,7 @@ A: Sign up free and we'll email you 24 hours before the sale opens. With a subsc
 - Data: https://ticketwhistle.com/api/v1/clubs/fortuna-sittard.json
 
 Sale windows (newest first):
-- None recorded yet.
+- Fortuna Sittard · On sale: "Informatie kaartverkoop PSV" — announced Mon 14 Dec 2026 (Netherlands time). Page: https://ticketwhistle.com/en/sales/fortuna-sittard-informatie-kaartverkoop-psv-ad0b67af.html · Official source: https://fortunasittard.nl/info/tickets
 
 Q: When do Fortuna Sittard tickets go on sale?
 A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
