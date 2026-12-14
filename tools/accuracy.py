@@ -69,6 +69,43 @@ def load_sales():
     return uniq
 
 
+def _norm_title(t):
+    t = (t or "").lower()
+    t = t.split(" | ")[0]
+    t = re.sub(r"\s+-\s+[^-]+$", "", t) if t.count(" - ") >= 2 else t
+    t = re.sub(r"[^a-z0-9áéíóúüñçàèìòùâêîôûäöß]+", " ", t)
+    return " ".join(t.split())
+
+
+def find_duplicates():
+    """Sales listed more than once (added 14 Dec 2026). Same club, same phase and same opening
+    time, and either the same match (match_at) or the same title once site-name suffixes are
+    removed (e.g. "Real Betis v Arsenal" vs "Real Betis Balompié v Arsenal", or "... | Athletic
+    Club Website Oficial"). Fans see each copy in the club's list, and an upcoming copy can mean
+    two alert emails. Reported only: the fix (merging in the engine) is for the accuracy task."""
+    d = json.load(open(WINDOWS))
+    items = list({x["id"]: x for x in d.get("upcoming", []) + d.get("recent", []) if x.get("id")}.values())
+    groups = defaultdict(list)
+    for x in items:
+        if not x.get("opens_at"):
+            continue
+        base = (x.get("club_id"), x.get("phase"), x.get("opens_at"))
+        if x.get("match_at"):
+            groups[base + ("m", x["match_at"])].append(x)
+        else:
+            groups[base + ("t", _norm_title(x.get("match_name") or x.get("title")))].append(x)
+    now = dt.datetime.now(dt.timezone.utc)
+    out = []
+    for g in groups.values():
+        if len({x["id"] for x in g}) < 2:
+            continue
+        up = dt.datetime.fromisoformat(g[0]["opens_at"]) > now
+        out.append({"club": g[0].get("club"), "phase": g[0].get("phase"), "opens_at": g[0]["opens_at"],
+                    "upcoming": up, "ids": [x["id"] for x in g], "titles": [x.get("title") for x in g],
+                    "source_urls": sorted({x.get("source_url") for x in g if x.get("source_url")})})
+    return sorted(out, key=lambda r: (not r["upcoming"], r["opens_at"]))
+
+
 _robots, _last_hit = {}, defaultdict(float)
 
 
@@ -237,6 +274,11 @@ def main():
     report = {"run_at": now.isoformat(), "model": MODEL, "window_days": DAYS, "pages": len(urls),
               "sales_checked": len(rows), "counts": dict(counts), "accuracy_pct": acc, "usage": usage,
               "problems": sorted(problems, key=lambda r: (r["severity"] != "CRITICAL", r["opens_at"])), "all": rows}
+    try:
+        report["duplicates"] = find_duplicates()
+    except Exception as e:
+        report["duplicates"] = []
+        print("duplicate check failed:", e)
     os.makedirs(OUT, exist_ok=True)
     for name in ("latest.json", now.strftime("%Y-%m-%d") + ".json"):
         json.dump(report, open(os.path.join(OUT, name), "w"), ensure_ascii=False, indent=1)
@@ -244,6 +286,9 @@ def main():
           "Sales checked: %d on %d pages · accuracy %s%% · %s" % (len(rows), len(urls), acc, dict(counts)),
           "Tokens: %s" % usage, "", "## Problems (fix these)"]
     md += ["- **%s** %s · %s · %s · %s · %s · %s" % (r["severity"], r["verdict"], r["club"], r["title"], r.get("phase"), r.get("detail") or "", r["source_url"]) for r in report["problems"]] or ["- none"]
+    dups = report["duplicates"]
+    md += ["", "## Duplicates (merge these in the engine; upcoming ones first, they can send two alert emails)"]
+    md += ["- %s%s · %s · %s · %d copies: %s · %s" % ("**UPCOMING** " if r["upcoming"] else "", r["club"], r["phase"], r["opens_at"], len(r["ids"]), " / ".join(t or "" for t in r["titles"]), " ".join(r["source_urls"])) for r in dups] or ["- none"]
     open(os.path.join(OUT, "latest.md"), "w").write("\n".join(md) + "\n")
     print("\n".join(md))
     return 0
