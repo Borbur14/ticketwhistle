@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-12-14T22:21:33.996947+00:00",
- "last_scan": "2026-12-14T22:03:32.731594+00:00",
+ "generated_at": "2026-12-14T22:51:43.100262+00:00",
+ "last_scan": "2026-12-14T22:33:32.473123+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "club": {
   "id": "swansea",
@@ -41,6 +41,42 @@
   "popularity_rank": 312
  },
  "windows": [
+  {
+   "id": "eff5440b16548b3c",
+   "club_id": "swansea",
+   "club": "Swansea City",
+   "title": "Tickets still available for Bolton Wanderers",
+   "match_name": null,
+   "phase": "on_sale",
+   "phase_label_en": "On sale",
+   "opens_at": null,
+   "announced_at": "2026-12-07T08:00:00+00:00",
+   "has_time": false,
+   "timezone": "Europe/London",
+   "league": "Championship",
+   "competition": null,
+   "status": "on_sale_or_announced",
+   "source_url": "https://www.swanseacity.com/ticketing-information",
+   "source_kind": "headline",
+   "two_sources": false,
+   "match_at": null,
+   "match_verified": false,
+   "first_seen": "2026-12-14T22:33:32.473123+00:00",
+   "last_checked": "2026-12-14T22:33:32.473123+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/swansea.html",
+   "official_tickets": "https://www.swanseacity.com/ticketing-information",
+   "slug": "swansea-tickets-still-available-bolton-wanderers-eff5440b",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/swansea-tickets-still-available-bolton-wanderers-eff5440b.html",
+    "en": "https://ticketwhistle.com/en/sales/swansea-tickets-still-available-bolton-wanderers-eff5440b.html",
+    "ar": "https://ticketwhistle.com/ar/sales/swansea-tickets-still-available-bolton-wanderers-eff5440b.html",
+    "it": "https://ticketwhistle.com/it/vendite/swansea-tickets-still-available-bolton-wanderers-eff5440b.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/swansea-tickets-still-available-bolton-wanderers-eff5440b.html",
+    "de": "https://ticketwhistle.com/de/verkauf/swansea-tickets-still-available-bolton-wanderers-eff5440b.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/swansea-tickets-still-available-bolton-wanderers-eff5440b.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/swansea-tickets-still-available-bolton-wanderers-eff5440b.html"
+   }
+  },
   {
    "id": "9519bcd2a7a34a3f",
    "club_id": "swansea",
