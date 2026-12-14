@@ -1,5 +1,174 @@
 {
   "about": "Live block list for ticketwhistle.com's bouncer (netlify/lib/shield.mjs). Read every ~10 min by the site, no deploy needed. Only browser-looking user agents are ever blocked; declared bots (Googlebot, GPTBot, ClaudeBot...) never. Rules: {cidr} or {ua} (exact substring) or both (both must match) = block; {allow: cidr} = never block. Every block rule must have why, added and expires (max 30 days). Built-in (no rule needed): Alibaba, Tencent and Huawei Cloud networks. Kept by the daily TicketWhistle bot watchdog task.",
-  "updated": "2026-12-12T11:50:00Z",
-  "rules": []
+  "updated": "2026-12-14T03:30:00Z",
+  "rules": [
+    {
+      "cidr": "206.135.176.0/20",
+      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "why": "RCN-GTT proxy-pool scraper: 500+ rotating US addresses, only these 3 Mac UAs, ~16k reads/24h from 13 Dec, 0 sign-ups. Approved by Borja 14 Dec.",
+      "added": "2026-12-14",
+      "expires": "2026-12-28"
+    },
+    {
+      "cidr": "206.135.176.0/20",
+      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:151.0) Gecko/20100101 Firefox/151.0",
+      "why": "RCN-GTT proxy-pool scraper: 500+ rotating US addresses, only these 3 Mac UAs, ~16k reads/24h from 13 Dec, 0 sign-ups. Approved by Borja 14 Dec.",
+      "added": "2026-12-14",
+      "expires": "2026-12-28"
+    },
+    {
+      "cidr": "206.135.176.0/20",
+      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+      "why": "RCN-GTT proxy-pool scraper: 500+ rotating US addresses, only these 3 Mac UAs, ~16k reads/24h from 13 Dec, 0 sign-ups. Approved by Borja 14 Dec.",
+      "added": "2026-12-14",
+      "expires": "2026-12-28"
+    },
+    {
+      "cidr": "87.87.144.0/20",
+      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "why": "RCN-GTT proxy-pool scraper: 500+ rotating US addresses, only these 3 Mac UAs, ~16k reads/24h from 13 Dec, 0 sign-ups. Approved by Borja 14 Dec.",
+      "added": "2026-12-14",
+      "expires": "2026-12-28"
+    },
+    {
+      "cidr": "87.87.144.0/20",
+      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:151.0) Gecko/20100101 Firefox/151.0",
+      "why": "RCN-GTT proxy-pool scraper: 500+ rotating US addresses, only these 3 Mac UAs, ~16k reads/24h from 13 Dec, 0 sign-ups. Approved by Borja 14 Dec.",
+      "added": "2026-12-14",
+      "expires": "2026-12-28"
+    },
+    {
+      "cidr": "87.87.144.0/20",
+      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+      "why": "RCN-GTT proxy-pool scraper: 500+ rotating US addresses, only these 3 Mac UAs, ~16k reads/24h from 13 Dec, 0 sign-ups. Approved by Borja 14 Dec.",
+      "added": "2026-12-14",
+      "expires": "2026-12-28"
+    },
+    {
+      "cidr": "87.87.160.0/20",
+      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "why": "RCN-GTT proxy-pool scraper: 500+ rotating US addresses, only these 3 Mac UAs, ~16k reads/24h from 13 Dec, 0 sign-ups. Approved by Borja 14 Dec.",
+      "added": "2026-12-14",
+      "expires": "2026-12-28"
+    },
+    {
+      "cidr": "87.87.160.0/20",
+      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:151.0) Gecko/20100101 Firefox/151.0",
+      "why": "RCN-GTT proxy-pool scraper: 500+ rotating US addresses, only these 3 Mac UAs, ~16k reads/24h from 13 Dec, 0 sign-ups. Approved by Borja 14 Dec.",
+      "added": "2026-12-14",
+      "expires": "2026-12-28"
+    },
+    {
+      "cidr": "87.87.160.0/20",
+      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+      "why": "RCN-GTT proxy-pool scraper: 500+ rotating US addresses, only these 3 Mac UAs, ~16k reads/24h from 13 Dec, 0 sign-ups. Approved by Borja 14 Dec.",
+      "added": "2026-12-14",
+      "expires": "2026-12-28"
+    },
+    {
+      "cidr": "87.87.176.0/20",
+      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "why": "RCN-GTT proxy-pool scraper: 500+ rotating US addresses, only these 3 Mac UAs, ~16k reads/24h from 13 Dec, 0 sign-ups. Approved by Borja 14 Dec.",
+      "added": "2026-12-14",
+      "expires": "2026-12-28"
+    },
+    {
+      "cidr": "87.87.176.0/20",
+      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:151.0) Gecko/20100101 Firefox/151.0",
+      "why": "RCN-GTT proxy-pool scraper: 500+ rotating US addresses, only these 3 Mac UAs, ~16k reads/24h from 13 Dec, 0 sign-ups. Approved by Borja 14 Dec.",
+      "added": "2026-12-14",
+      "expires": "2026-12-28"
+    },
+    {
+      "cidr": "87.87.176.0/20",
+      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+      "why": "RCN-GTT proxy-pool scraper: 500+ rotating US addresses, only these 3 Mac UAs, ~16k reads/24h from 13 Dec, 0 sign-ups. Approved by Borja 14 Dec.",
+      "added": "2026-12-14",
+      "expires": "2026-12-28"
+    },
+    {
+      "cidr": "216.36.64.0/20",
+      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "why": "RCN-GTT proxy-pool scraper: 500+ rotating US addresses, only these 3 Mac UAs, ~16k reads/24h from 13 Dec, 0 sign-ups. Approved by Borja 14 Dec.",
+      "added": "2026-12-14",
+      "expires": "2026-12-28"
+    },
+    {
+      "cidr": "216.36.64.0/20",
+      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:151.0) Gecko/20100101 Firefox/151.0",
+      "why": "RCN-GTT proxy-pool scraper: 500+ rotating US addresses, only these 3 Mac UAs, ~16k reads/24h from 13 Dec, 0 sign-ups. Approved by Borja 14 Dec.",
+      "added": "2026-12-14",
+      "expires": "2026-12-28"
+    },
+    {
+      "cidr": "216.36.64.0/20",
+      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+      "why": "RCN-GTT proxy-pool scraper: 500+ rotating US addresses, only these 3 Mac UAs, ~16k reads/24h from 13 Dec, 0 sign-ups. Approved by Borja 14 Dec.",
+      "added": "2026-12-14",
+      "expires": "2026-12-28"
+    },
+    {
+      "cidr": "74.0.152.0/21",
+      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "why": "RCN-GTT proxy-pool scraper: 500+ rotating US addresses, only these 3 Mac UAs, ~16k reads/24h from 13 Dec, 0 sign-ups. Approved by Borja 14 Dec.",
+      "added": "2026-12-14",
+      "expires": "2026-12-28"
+    },
+    {
+      "cidr": "74.0.152.0/21",
+      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:151.0) Gecko/20100101 Firefox/151.0",
+      "why": "RCN-GTT proxy-pool scraper: 500+ rotating US addresses, only these 3 Mac UAs, ~16k reads/24h from 13 Dec, 0 sign-ups. Approved by Borja 14 Dec.",
+      "added": "2026-12-14",
+      "expires": "2026-12-28"
+    },
+    {
+      "cidr": "74.0.152.0/21",
+      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+      "why": "RCN-GTT proxy-pool scraper: 500+ rotating US addresses, only these 3 Mac UAs, ~16k reads/24h from 13 Dec, 0 sign-ups. Approved by Borja 14 Dec.",
+      "added": "2026-12-14",
+      "expires": "2026-12-28"
+    },
+    {
+      "cidr": "74.0.176.0/20",
+      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "why": "RCN-GTT proxy-pool scraper: 500+ rotating US addresses, only these 3 Mac UAs, ~16k reads/24h from 13 Dec, 0 sign-ups. Approved by Borja 14 Dec.",
+      "added": "2026-12-14",
+      "expires": "2026-12-28"
+    },
+    {
+      "cidr": "74.0.176.0/20",
+      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:151.0) Gecko/20100101 Firefox/151.0",
+      "why": "RCN-GTT proxy-pool scraper: 500+ rotating US addresses, only these 3 Mac UAs, ~16k reads/24h from 13 Dec, 0 sign-ups. Approved by Borja 14 Dec.",
+      "added": "2026-12-14",
+      "expires": "2026-12-28"
+    },
+    {
+      "cidr": "74.0.176.0/20",
+      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+      "why": "RCN-GTT proxy-pool scraper: 500+ rotating US addresses, only these 3 Mac UAs, ~16k reads/24h from 13 Dec, 0 sign-ups. Approved by Borja 14 Dec.",
+      "added": "2026-12-14",
+      "expires": "2026-12-28"
+    },
+    {
+      "cidr": "64.81.128.0/20",
+      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "why": "RCN-GTT proxy-pool scraper: 500+ rotating US addresses, only these 3 Mac UAs, ~16k reads/24h from 13 Dec, 0 sign-ups. Approved by Borja 14 Dec.",
+      "added": "2026-12-14",
+      "expires": "2026-12-28"
+    },
+    {
+      "cidr": "64.81.128.0/20",
+      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:151.0) Gecko/20100101 Firefox/151.0",
+      "why": "RCN-GTT proxy-pool scraper: 500+ rotating US addresses, only these 3 Mac UAs, ~16k reads/24h from 13 Dec, 0 sign-ups. Approved by Borja 14 Dec.",
+      "added": "2026-12-14",
+      "expires": "2026-12-28"
+    },
+    {
+      "cidr": "64.81.128.0/20",
+      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+      "why": "RCN-GTT proxy-pool scraper: 500+ rotating US addresses, only these 3 Mac UAs, ~16k reads/24h from 13 Dec, 0 sign-ups. Approved by Borja 14 Dec.",
+      "added": "2026-12-14",
+      "expires": "2026-12-28"
+    }
+  ]
 }
