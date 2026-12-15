@@ -1,6 +1,6 @@
 {
   "about": "Live block list for ticketwhistle.com's bouncer (netlify/lib/shield.mjs). Read every ~10 min by the site, no deploy needed. Only browser-looking user agents are ever blocked; declared bots (Googlebot, GPTBot, ClaudeBot...) never. Rules: {cidr} or {ua} (exact substring) or both (both must match) = block; {allow: cidr} = never block. Every block rule must have why, added and expires (max 30 days). Built-in (no rule needed): Alibaba, Tencent and Huawei Cloud networks. Kept by the daily TicketWhistle bot watchdog task.",
-  "updated": "2026-12-15T03:05:00Z",
+  "updated": "2026-12-15T03:40:00Z",
   "rules": [
     {
       "cidr": "206.135.176.0/20",
@@ -211,6 +211,25 @@
       "why": "Backstop for the 15 Dec Google Cloud scraper (35.208.227.176): same exact old Chrome 131 UA from any machine in this Google Cloud block, in case it moves to a new address. Borja confirmed 15 Dec it is not ours and asked for all necessary measures.",
       "added": "2026-12-15",
       "expires": "2026-12-29"
+    },
+    {
+      "ua": [
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:151.0) Gecko/20100101 Firefox/151.0",
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0"
+      ],
+      "action": "challenge",
+      "why": "RCN Mac copier pool, any address (it keeps moving). Check page only for visitors without the wristband cookie; real browsers pass it by themselves. Needs deploy 12-15b; ignored by older code.",
+      "added": "2026-12-15",
+      "expires": "2027-01-14"
     }
-  ]
+  ],
+  "auto": {
+    "mode": "log",
+    "reads": 40,
+    "addrs": 10,
+    "window": 3600,
+    "hold": 86400,
+    "about": "Automatic doorman (from deploy 12-15b). mode: off | log (only writes 'shield-would-challenge' / 'shield-auto-flag' log lines) | challenge (wristband-less visitors of a flagged browser string get a 1-second check page that real browsers pass by themselves). Kept by the bot watchdog; switch to challenge only after 24-48 h of clean log data."
+  }
 }
