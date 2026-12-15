@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-12-15T08:58:17.423180+00:00",
- "last_scan": "2026-12-15T08:40:23.361187+00:00",
+ "generated_at": "2026-12-15T09:28:17.156659+00:00",
+ "last_scan": "2026-12-15T09:10:23.414906+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "club": {
   "id": "groningen",
@@ -41,6 +41,42 @@
   "popularity_rank": 99
  },
  "windows": [
+  {
+   "id": "33faae47494d7e4e",
+   "club_id": "groningen",
+   "club": "FC Groningen",
+   "title": "Kaartverkoop Ajax-uit gestart",
+   "match_name": null,
+   "phase": "on_sale",
+   "phase_label_en": "On sale",
+   "opens_at": null,
+   "announced_at": "2026-12-15T09:03:20+00:00",
+   "has_time": false,
+   "timezone": "Europe/Amsterdam",
+   "league": "Eredivisie",
+   "competition": null,
+   "status": "on_sale_or_announced",
+   "source_url": "https://tickets.fcgroningen.nl/",
+   "source_kind": "headline",
+   "two_sources": false,
+   "match_at": null,
+   "match_verified": false,
+   "first_seen": "2026-12-15T09:10:23.414906+00:00",
+   "last_checked": "2026-12-15T09:10:23.414906+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/groningen.html",
+   "official_tickets": "https://tickets.fcgroningen.nl/",
+   "slug": "groningen-kaartverkoop-ajax-uit-gestart-33faae47",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/groningen-kaartverkoop-ajax-uit-gestart-33faae47.html",
+    "en": "https://ticketwhistle.com/en/sales/groningen-kaartverkoop-ajax-uit-gestart-33faae47.html",
+    "ar": "https://ticketwhistle.com/ar/sales/groningen-kaartverkoop-ajax-uit-gestart-33faae47.html",
+    "it": "https://ticketwhistle.com/it/vendite/groningen-kaartverkoop-ajax-uit-gestart-33faae47.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/groningen-kaartverkoop-ajax-uit-gestart-33faae47.html",
+    "de": "https://ticketwhistle.com/de/verkauf/groningen-kaartverkoop-ajax-uit-gestart-33faae47.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/groningen-kaartverkoop-ajax-uit-gestart-33faae47.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/groningen-kaartverkoop-ajax-uit-gestart-33faae47.html"
+   }
+  },
   {
    "id": "4954e790c738fd65",
    "club_id": "groningen",
