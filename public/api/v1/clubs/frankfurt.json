@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-12-15T06:10:30.839544+00:00",
- "last_scan": "2026-12-15T05:52:06.560876+00:00",
+ "generated_at": "2026-12-15T06:40:35.795771+00:00",
+ "last_scan": "2026-12-15T06:22:06.275153+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "club": {
   "id": "frankfurt",
@@ -41,6 +41,42 @@
   "popularity_rank": 70
  },
  "windows": [
+  {
+   "id": "470188fd37ec4d27",
+   "club_id": "frankfurt",
+   "club": "Eintracht Frankfurt",
+   "title": "Auswärtstickets gegen Augsburg",
+   "match_name": null,
+   "phase": "on_sale",
+   "phase_label_en": "On sale",
+   "opens_at": null,
+   "announced_at": "2026-12-11T12:38:19+00:00",
+   "has_time": false,
+   "timezone": "Europe/Berlin",
+   "league": "Bundesliga",
+   "competition": null,
+   "status": "on_sale_or_announced",
+   "source_url": "https://tickets.eintracht.de/",
+   "source_kind": "headline",
+   "two_sources": false,
+   "match_at": null,
+   "match_verified": false,
+   "first_seen": "2026-12-15T06:22:06.275153+00:00",
+   "last_checked": "2026-12-15T06:22:06.275153+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/frankfurt.html",
+   "official_tickets": "https://tickets.eintracht.de/",
+   "slug": "frankfurt-auswartstickets-gegen-augsburg-470188fd",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/frankfurt-auswartstickets-gegen-augsburg-470188fd.html",
+    "en": "https://ticketwhistle.com/en/sales/frankfurt-auswartstickets-gegen-augsburg-470188fd.html",
+    "ar": "https://ticketwhistle.com/ar/sales/frankfurt-auswartstickets-gegen-augsburg-470188fd.html",
+    "it": "https://ticketwhistle.com/it/vendite/frankfurt-auswartstickets-gegen-augsburg-470188fd.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/frankfurt-auswartstickets-gegen-augsburg-470188fd.html",
+    "de": "https://ticketwhistle.com/de/verkauf/frankfurt-auswartstickets-gegen-augsburg-470188fd.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/frankfurt-auswartstickets-gegen-augsburg-470188fd.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/frankfurt-auswartstickets-gegen-augsburg-470188fd.html"
+   }
+  },
   {
    "id": "7e7c795584e4ec2b",
    "club_id": "frankfurt",
