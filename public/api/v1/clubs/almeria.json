@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-12-16T11:37:50.430740+00:00",
- "last_scan": "2026-12-16T11:18:12.426832+00:00",
+ "generated_at": "2026-12-16T12:07:52.654948+00:00",
+ "last_scan": "2026-12-16T11:48:12.520458+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "club": {
   "id": "almeria",
@@ -23,6 +23,7 @@
   "flag_css": "linear-gradient(90deg,#E2001A 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#E2001A 66.7% 100.0%)",
   "official_site": "https://www.udalmeriasad.com",
   "official_tickets": "https://www.udalmeriasad.com",
+  "sells_via": null,
   "route": "headline",
   "pages": {
    "es": "https://ticketwhistle.com/es/entradas/almeria.html",
@@ -62,7 +63,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-14T11:52:18.728456+00:00",
-   "last_checked": "2026-12-16T11:18:12.426832+00:00",
+   "last_checked": "2026-12-16T11:48:12.520458+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/almeria.html",
    "official_tickets": "https://www.udalmeriasad.com",
    "slug": "almeria-venta-entradas-ultimo-partido-2026-a485c70f",

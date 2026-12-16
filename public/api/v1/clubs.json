@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-12-16T11:37:50.430740+00:00",
- "last_scan": "2026-12-16T11:18:12.426832+00:00",
+ "generated_at": "2026-12-16T12:07:52.654948+00:00",
+ "last_scan": "2026-12-16T11:48:12.520458+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "clubs": [
   {
@@ -24,6 +24,7 @@
    "flag_css": "linear-gradient(90deg,#FFFFFF 0% 22%,#EF0107 22%)",
    "official_site": "https://www.arsenal.com",
    "official_tickets": "https://www.arsenal.com/tickets",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/arsenal.html",
@@ -79,6 +80,7 @@
    "flag_css": "linear-gradient(90deg,#95BFE5 0% 22%,#670E36 22%)",
    "official_site": "https://www.avfc.co.uk",
    "official_tickets": "https://tickets.avfc.co.uk/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/aston-villa.html",
@@ -129,6 +131,7 @@
    "flag_css": "linear-gradient(90deg,#DA291C 0.0% 14.3%,#111111 14.3% 28.6%,#DA291C 28.6% 42.9%,#111111 42.9% 57.1%,#DA291C 57.1% 71.4%,#111111 71.4% 85.7%,#DA291C 85.7% 100.0%)",
    "official_site": "https://www.afcb.co.uk",
    "official_tickets": "https://tickets.afcb.co.uk/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/bournemouth.html",
@@ -178,6 +181,7 @@
    "flag_css": "linear-gradient(90deg,#111111 0 12%,transparent 12%),linear-gradient(90deg,#E30613 0.0% 14.3%,#FFFFFF 14.3% 28.6%,#E30613 28.6% 42.9%,#FFFFFF 42.9% 57.1%,#E30613 57.1% 71.4%,#FFFFFF 71.4% 85.7%,#E30613 85.7% 100.0%)",
    "official_site": "https://www.brentfordfc.com",
    "official_tickets": "https://www.eticketing.co.uk/brentfordfc",
+   "sells_via": "eticketing.co.uk",
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/brentford.html",
@@ -222,6 +226,7 @@
    "flag_css": "linear-gradient(90deg,#0057B8 0.0% 14.3%,#FFFFFF 14.3% 28.6%,#0057B8 28.6% 42.9%,#FFFFFF 42.9% 57.1%,#0057B8 57.1% 71.4%,#FFFFFF 71.4% 85.7%,#0057B8 85.7% 100.0%)",
    "official_site": "https://www.brightonandhovealbion.com",
    "official_tickets": "https://tickets.brightonandhovealbion.com/",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/brighton.html",
@@ -262,6 +267,7 @@
    "flag_css": "linear-gradient(90deg,#FFFFFF 0% 9%,#034694 9%)",
    "official_site": "https://www.chelseafc.com",
    "official_tickets": "https://www.chelseafc.com/en/tickets/mens-tickets",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/chelsea.html",
@@ -312,6 +318,7 @@
    "flag_css": "linear-gradient(90deg,#FFFFFF 0% 9%,#59CBE8 9%)",
    "official_site": "https://www.ccfc.co.uk",
    "official_tickets": "https://www.eticketing.co.uk/ccfc",
+   "sells_via": "eticketing.co.uk",
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/coventry.html",
@@ -361,6 +368,7 @@
    "flag_css": "linear-gradient(90deg,#C4122E 0.0% 20.0%,#1B458F 20.0% 40.0%,#C4122E 40.0% 60.0%,#1B458F 60.0% 80.0%,#C4122E 80.0% 100.0%)",
    "official_site": "https://www.cpfc.co.uk",
    "official_tickets": "https://www.cpfc.co.uk/tickets/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/crystal-palace.html",
@@ -414,6 +422,7 @@
    "flag_css": "linear-gradient(90deg,#FFFFFF 0% 12%,#003399 12%)",
    "official_site": "https://www.evertonfc.com",
    "official_tickets": "https://www.evertonfc.com/tickets",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/everton.html",
@@ -464,6 +473,7 @@
    "flag_css": "linear-gradient(90deg,#111111 0% 14%,#FFFFFF 14%)",
    "official_site": "https://www.fulhamfc.com",
    "official_tickets": "https://www.fulhamfc.com/tickets-and-hospitality",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/fulham.html",
@@ -513,6 +523,7 @@
    "flag_css": "linear-gradient(90deg,#F5A12D 0.0% 14.3%,#111111 14.3% 28.6%,#F5A12D 28.6% 42.9%,#111111 42.9% 57.1%,#F5A12D 57.1% 71.4%,#111111 71.4% 85.7%,#F5A12D 85.7% 100.0%)",
    "official_site": "https://www.wearehullcity.co.uk",
    "official_tickets": "https://www.eticketing.co.uk/wearehullcity",
+   "sells_via": "eticketing.co.uk",
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/hull.html",
@@ -562,6 +573,7 @@
    "flag_css": "linear-gradient(90deg,#FFFFFF 0% 12%,#0044A9 12%)",
    "official_site": "https://www.itfc.co.uk",
    "official_tickets": "https://tickets.itfc.co.uk/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/ipswich.html",
@@ -602,6 +614,7 @@
    "flag_css": "linear-gradient(90deg,#1D428A 0% 9%,#FFCD00 9% 15%,#FFFFFF 15%)",
    "official_site": "https://www.leedsunited.com",
    "official_tickets": "https://tickets.leedsunited.com/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/leeds.html",
@@ -648,6 +661,7 @@
    "flag_css": "linear-gradient(90deg,#F6EB61 0% 5%,#C8102E 5%)",
    "official_site": "https://www.liverpoolfc.com",
    "official_tickets": "https://www.liverpoolfc.com/tickets",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/liverpool.html",
@@ -699,6 +713,7 @@
    "flag_css": "linear-gradient(90deg,#1C2C5B 0% 12%,#6CABDD 12%)",
    "official_site": "https://www.mancity.com",
    "official_tickets": "https://www.mancity.com/tickets/mens",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/man-city.html",
@@ -744,6 +759,7 @@
    "flag_css": "linear-gradient(90deg,#111111 0% 9%,#FFFFFF 9% 14%,#DA291C 14%)",
    "official_site": "https://www.manutd.com",
    "official_tickets": "https://tickets.manutd.com/",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/man-utd.html",
@@ -779,6 +795,7 @@
    "flag_css": "linear-gradient(90deg,#241F20 0.0% 14.3%,#FFFFFF 14.3% 28.6%,#241F20 28.6% 42.9%,#FFFFFF 42.9% 57.1%,#241F20 57.1% 71.4%,#FFFFFF 71.4% 85.7%,#241F20 85.7% 100.0%)",
    "official_site": "https://www.newcastleunited.com",
    "official_tickets": "https://www.newcastleunited.com/en/tickets",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/newcastle.html",
@@ -829,6 +846,7 @@
    "flag_css": "linear-gradient(90deg,#FFFFFF 0% 12%,#DD0000 12%)",
    "official_site": "https://www.nottinghamforest.co.uk",
    "official_tickets": "https://www.eticketing.co.uk/nottinghamforest/",
+   "sells_via": "eticketing.co.uk",
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/forest.html",
@@ -886,6 +904,7 @@
    "flag_css": "linear-gradient(90deg,#111111 0 12%,transparent 12%),linear-gradient(90deg,#EB172B 0.0% 14.3%,#FFFFFF 14.3% 28.6%,#EB172B 28.6% 42.9%,#FFFFFF 42.9% 57.1%,#EB172B 57.1% 71.4%,#FFFFFF 71.4% 85.7%,#EB172B 85.7% 100.0%)",
    "official_site": "https://www.safc.com",
    "official_tickets": "https://www.safc.com/tickets",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/sunderland.html",
@@ -938,6 +957,7 @@
    "flag_css": "linear-gradient(90deg,#132257 0% 14%,#FFFFFF 14%)",
    "official_site": "https://www.tottenhamhotspur.com",
    "official_tickets": "https://www.tottenhamhotspur.com/tickets/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/spurs.html",
@@ -991,6 +1011,7 @@
    "flag_css": "linear-gradient(90deg,#DA291C 0% 7%,#FFFFFF 7% 11%,#004170 11%)",
    "official_site": "https://www.psg.fr",
    "official_tickets": "https://billetterie.psg.fr/fr/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/psg.html",
@@ -1026,6 +1047,7 @@
    "flag_css": "linear-gradient(90deg,#FFFFFF 0% 9%,#0066B2 9% 14%,#DC052D 14%)",
    "official_site": "https://fcbayern.com",
    "official_tickets": "https://fcbayern.com/de/tickets",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/bayern.html",
@@ -1061,6 +1083,7 @@
    "flag_css": "linear-gradient(90deg,#00529F 0% 9%,#FEBE10 9% 15%,#FFFFFF 15%)",
    "official_site": "https://www.realmadrid.com",
    "official_tickets": "https://www.realmadrid.com/es-ES/entradas",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/real-madrid.html",
@@ -1111,6 +1134,7 @@
    "flag_css": "linear-gradient(90deg,#0068A8 0.0% 14.3%,#111111 14.3% 28.6%,#0068A8 28.6% 42.9%,#111111 42.9% 57.1%,#0068A8 57.1% 71.4%,#111111 71.4% 85.7%,#0068A8 85.7% 100.0%)",
    "official_site": "https://www.inter.it",
    "official_tickets": "https://www.inter.it/it/biglietti",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/inter.html",
@@ -1156,6 +1180,7 @@
    "flag_css": "linear-gradient(90deg,#A50044 0.0% 20.0%,#004D98 20.0% 40.0%,#A50044 40.0% 60.0%,#004D98 60.0% 80.0%,#A50044 80.0% 100.0%)",
    "official_site": "https://www.fcbarcelona.com",
    "official_tickets": "https://www.fcbarcelona.es/es/entradas",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/barcelona.html",
@@ -1196,6 +1221,7 @@
    "flag_css": "linear-gradient(90deg,#272E61 0 12%,transparent 12%),linear-gradient(90deg,#CB3524 0.0% 14.3%,#FFFFFF 14.3% 28.6%,#CB3524 28.6% 42.9%,#FFFFFF 42.9% 57.1%,#CB3524 57.1% 71.4%,#FFFFFF 71.4% 85.7%,#CB3524 85.7% 100.0%)",
    "official_site": "https://www.atleticodemadrid.com",
    "official_tickets": "https://www.atleticodemadrid.com/entradas",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/atletico.html",
@@ -1231,6 +1257,7 @@
    "flag_css": "linear-gradient(90deg,#111111 0% 12%,#FDE100 12%)",
    "official_site": "https://www.bvb.de",
    "official_tickets": "https://www.bvb.de/de/de/tickets.html",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/dortmund.html",
@@ -1275,6 +1302,7 @@
    "flag_css": "linear-gradient(90deg,#F0BC42 0% 9%,#8E1F2F 9%)",
    "official_site": "https://www.asroma.com",
    "official_tickets": "https://www.asroma.com/it/biglietti",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/roma.html",
@@ -1322,6 +1350,7 @@
    "flag_css": "linear-gradient(90deg,#00954C 0.0% 14.3%,#FFFFFF 14.3% 28.6%,#00954C 28.6% 42.9%,#FFFFFF 42.9% 57.1%,#00954C 57.1% 71.4%,#FFFFFF 71.4% 85.7%,#00954C 85.7% 100.0%)",
    "official_site": "https://www.realbetisbalompie.es",
    "official_tickets": "https://www.realbetisbalompie.es/entradas",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/betis.html",
@@ -1367,6 +1396,7 @@
    "flag_css": "linear-gradient(90deg,#1C2C5B 0% 9%,#FFFFFF 9% 14%,#E01E13 14%)",
    "official_site": "https://www.losc.fr",
    "official_tickets": "https://billetterie.losc.fr/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/lille.html",
@@ -1406,6 +1436,7 @@
    "flag_css": "linear-gradient(90deg,#FFFFFF 0% 9%,#12A0D7 9%)",
    "official_site": "https://sscnapoli.it",
    "official_tickets": "https://sscnapoli.ticketone.it/",
+   "sells_via": "TicketOne",
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/napoli.html",
@@ -1449,6 +1480,7 @@
    "flag_css": "linear-gradient(90deg,#DD0741 0% 7%,#0C2043 7% 14%,#FFFFFF 14%)",
    "official_site": "https://www.rbleipzig.com",
    "official_tickets": "https://rbleipzig.com/de/matches-tickets",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/leipzig.html",
@@ -1484,6 +1516,7 @@
    "flag_css": "linear-gradient(90deg,#005187 0% 12%,#FFE114 12%)",
    "official_site": "https://villarrealcf.es",
    "official_tickets": "https://villarrealcf.es/es/venta-de-entradas/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/villarreal.html",
@@ -1524,6 +1557,7 @@
    "flag_css": "linear-gradient(90deg,#F37021 0.0% 20.0%,#111111 20.0% 40.0%,#F37021 40.0% 60.0%,#111111 60.0% 80.0%,#F37021 80.0% 100.0%)",
    "official_site": "https://shakhtar.com",
    "official_tickets": "https://tickets.shakhtar.com/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/shakhtar.html",
@@ -1568,6 +1602,7 @@
    "flag_css": "linear-gradient(90deg,#E32219 0% 12%,#FFFFFF 12%)",
    "official_site": "https://www.vfb.de",
    "official_tickets": "https://tickets.vfb.de/shop/103",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/stuttgart.html",
@@ -1603,6 +1638,7 @@
    "flag_css": "linear-gradient(90deg,#FFFFFF 0% 9%,#003DA5 9%)",
    "official_site": "https://www.comofootball.com",
    "official_tickets": "https://comofootball.com/biglietti/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/como.html",
@@ -1648,6 +1684,7 @@
    "flag_css": "linear-gradient(90deg,#FFD100 0.0% 50.0%,#E2001A 50.0% 100.0%)",
    "official_site": "https://www.rclens.fr",
    "official_tickets": "https://billetterie.rclens.fr/fr/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/lens.html",
@@ -1690,6 +1727,7 @@
    "flag_css": "linear-gradient(90deg,#E2001A 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#E2001A 66.7% 100.0%)",
    "official_site": "https://www.slbenfica.pt",
    "official_tickets": "https://www.slbenfica.pt/pt-pt/bilhetes",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/benfica.html",
@@ -1733,6 +1771,7 @@
    "flag_css": "linear-gradient(90deg,#00428C 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#00428C 66.7% 100.0%)",
    "official_site": "https://www.fcporto.pt",
    "official_tickets": "https://bilhetes.fcporto.pt/",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/porto.html",
@@ -1768,6 +1807,7 @@
    "flag_css": "linear-gradient(90deg,#008057 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#008057 66.7% 100.0%)",
    "official_site": "https://www.sporting.pt",
    "official_tickets": "https://tickets.sporting.pt/pt",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/sporting.html",
@@ -1803,6 +1843,7 @@
    "flag_css": "linear-gradient(90deg,#FFFFFF 0.0% 33.3%,#D2122E 33.3% 66.7%,#FFFFFF 66.7% 100.0%)",
    "official_site": "https://www.ajax.nl",
    "official_tickets": "https://www.ajax.nl/fans/kaartverkoop/",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/ajax.html",
@@ -1838,6 +1879,7 @@
    "flag_css": "linear-gradient(90deg,#ED1C24 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#ED1C24 66.7% 100.0%)",
    "official_site": "https://www.psv.nl",
    "official_tickets": "https://www.psv.nl/tickets",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/psv.html",
@@ -1873,6 +1915,7 @@
    "flag_css": "linear-gradient(90deg,#E30613 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#E30613 66.7% 100.0%)",
    "official_site": "https://www.feyenoord.com",
    "official_tickets": "https://www.feyenoord.com/en/tickets",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/feyenoord.html",
@@ -1908,6 +1951,7 @@
    "flag_css": "linear-gradient(90deg,#A90432 0.0% 33.3%,#FDB912 33.3% 66.7%,#A90432 66.7% 100.0%)",
    "official_site": "https://www.galatasaray.org",
    "official_tickets": "https://www.passo.com.tr/",
+   "sells_via": "Passo",
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/galatasaray.html",
@@ -1952,6 +1996,7 @@
    "flag_css": "linear-gradient(90deg,#002D72 0.0% 33.3%,#FFED00 33.3% 66.7%,#002D72 66.7% 100.0%)",
    "official_site": "https://www.fenerbahce.org",
    "official_tickets": "https://www.passo.com.tr/",
+   "sells_via": "Passo",
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/fenerbahce.html",
@@ -1987,6 +2032,7 @@
    "flag_css": "linear-gradient(90deg,#111111 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#111111 66.7% 100.0%)",
    "official_site": "https://www.bjk.com.tr",
    "official_tickets": "https://www.passo.com.tr/",
+   "sells_via": "Passo",
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/besiktas.html",
@@ -2022,6 +2068,7 @@
    "flag_css": "linear-gradient(90deg,#018749 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#018749 66.7% 100.0%)",
    "official_site": "https://www.celticfc.com",
    "official_tickets": "https://www.celticfc.com/tickets",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/celtic.html",
@@ -2064,6 +2111,7 @@
    "flag_css": "linear-gradient(90deg,#FFFFFF 0% 9%,#D2122E 9% 15%,#1B458F 15%)",
    "official_site": "https://www.rangers.co.uk",
    "official_tickets": "https://tickets.rangers.co.uk/",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/rangers.html",
@@ -2099,6 +2147,7 @@
    "flag_css": "linear-gradient(90deg,#D2122E 0.0% 20.0%,#FFFFFF 20.0% 40.0%,#D2122E 40.0% 60.0%,#FFFFFF 60.0% 80.0%,#D2122E 80.0% 100.0%)",
    "official_site": "https://www.crvenazvezdafk.com",
    "official_tickets": "https://crvenazvezda.iticket.rs/",
+   "sells_via": "iTicket",
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/red-star.html",
@@ -2134,6 +2183,7 @@
    "flag_css": "linear-gradient(90deg,#111111 0.0% 20.0%,#FFFFFF 20.0% 40.0%,#111111 40.0% 60.0%,#FFFFFF 60.0% 80.0%,#111111 80.0% 100.0%)",
    "official_site": "https://www.partizan.rs",
    "official_tickets": "https://www.ticketline.rs/",
+   "sells_via": "Ticketline",
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/partizan.html",
@@ -2169,6 +2219,7 @@
    "flag_css": "linear-gradient(90deg,#FFFFFF 0% 9%,#4B2E83 9%)",
    "official_site": "https://www.rsca.be",
    "official_tickets": "https://www.rsca.be/nl/ticketing/match-tickets",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/anderlecht.html",
@@ -2204,6 +2255,7 @@
    "flag_css": "linear-gradient(90deg,#D2122E 0.0% 20.0%,#FFFFFF 20.0% 40.0%,#D2122E 40.0% 60.0%,#FFFFFF 60.0% 80.0%,#D2122E 80.0% 100.0%)",
    "official_site": "https://www.olympiacos.org",
    "official_tickets": "https://olympiacos.more.com/gr-en/tickets/",
+   "sells_via": "more.com",
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/olympiacos.html",
@@ -2239,6 +2291,7 @@
    "flag_css": "linear-gradient(90deg,#0047AB 0% 9%,#FFFFFF 9%)",
    "official_site": "https://fcdynamo.com",
    "official_tickets": "https://kyiv.ticketsbox.com/",
+   "sells_via": "TicketsBox",
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/dynamo-kyiv.html",
@@ -2274,6 +2327,7 @@
    "flag_css": "linear-gradient(90deg,#FFFFFF 0% 9%,#0046AD 9%)",
    "official_site": "https://gnkdinamo.hr",
    "official_tickets": "https://gnkdinamo.hr/",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/dinamo-zagreb.html",
@@ -2309,6 +2363,7 @@
    "flag_css": "linear-gradient(90deg,#003DA5 0% 9%,#FFFFFF 9%)",
    "official_site": "https://fck.dk",
    "official_tickets": "https://billet.fck.dk/",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/copenhagen.html",
@@ -2344,6 +2399,7 @@
    "flag_css": "linear-gradient(90deg,#002F6C 0% 9%,#FFD100 9%)",
    "official_site": "https://brondby.com",
    "official_tickets": "https://billet.brondby.com/",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/brondby.html",
@@ -2379,6 +2435,7 @@
    "flag_css": "linear-gradient(90deg,#FFFFFF 0% 9%,#7CC1E7 9%)",
    "official_site": "https://www.mff.se",
    "official_tickets": "https://www.mff.se/biljett/",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/malmo.html",
@@ -2414,6 +2471,7 @@
    "flag_css": "linear-gradient(90deg,#111111 0% 9%,#FFE500 9%)",
    "official_site": "https://www.glimt.no",
    "official_tickets": "https://www.glimt.no/billetter",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/bodo-glimt.html",
@@ -2449,6 +2507,7 @@
    "flag_css": "linear-gradient(90deg,#111111 0% 9%,#FFFFFF 9%)",
    "official_site": "https://www.rbk.no",
    "official_tickets": "https://billett.rbk.no/",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/rosenborg.html",
@@ -2484,6 +2543,7 @@
    "flag_css": "linear-gradient(90deg,#0067CE 0.0% 33.3%,#111111 33.3% 66.7%,#0067CE 66.7% 100.0%)",
    "official_site": "https://www.clubbrugge.be",
    "official_tickets": "https://tickets.clubbrugge.be/",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/club-brugge.html",
@@ -2519,6 +2579,7 @@
    "flag_css": "linear-gradient(90deg,#D2122E 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#D2122E 66.7% 100.0%)",
    "official_site": "https://www.slavia.cz",
    "official_tickets": "https://vstupenky.slavia.cz/",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/slavia.html",
@@ -2554,6 +2615,7 @@
    "flag_css": "linear-gradient(90deg,#6CACE4 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#6CACE4 66.7% 100.0%)",
    "official_site": "https://www.skslovan.com",
    "official_tickets": "https://www.skslovan.com/vstupenky/",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/slovan.html",
@@ -2589,6 +2651,7 @@
    "flag_css": "linear-gradient(90deg,#FFD200 0.0% 33.3%,#111111 33.3% 66.7%,#FFD200 66.7% 100.0%)",
    "official_site": "https://www.aekfc.gr",
    "official_tickets": "https://www.aekfc.gr/",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/aek.html",
@@ -2624,6 +2687,7 @@
    "flag_css": "linear-gradient(90deg,#111111 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#111111 66.7% 100.0%)",
    "official_site": "https://www.lask.at",
    "official_tickets": "https://shop.lask.at/lask/tickets.htm",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/lask.html",
@@ -2659,6 +2723,7 @@
    "flag_css": "linear-gradient(90deg,#00338D 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#00338D 66.7% 100.0%)",
    "official_site": "https://www.vikingfotball.no",
    "official_tickets": "https://www.vikingfotball.no/billetter-og-kampdagsinfo",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/viking.html",
@@ -2694,6 +2759,7 @@
    "flag_css": "linear-gradient(90deg,#0E4C92 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#0E4C92 66.7% 100.0%)",
    "official_site": "https://sabahfc.az",
    "official_tickets": "https://sabahfc.az/",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/sabah.html",
@@ -2729,6 +2795,7 @@
    "flag_css": "linear-gradient(90deg,#0761AF 0.0% 14.3%,#FFFFFF 14.3% 28.6%,#0761AF 28.6% 42.9%,#FFFFFF 42.9% 57.1%,#0761AF 57.1% 71.4%,#FFFFFF 71.4% 85.7%,#0761AF 85.7% 100.0%)",
    "official_site": "https://www.deportivoalaves.com",
    "official_tickets": "https://entradas.deportivoalaves.com/b2c/ticketSale/matches",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/alaves.html",
@@ -2769,6 +2836,7 @@
    "flag_css": "linear-gradient(90deg,#111111 0 12%,transparent 12%),linear-gradient(90deg,#EE2523 0.0% 14.3%,#FFFFFF 14.3% 28.6%,#EE2523 28.6% 42.9%,#FFFFFF 42.9% 57.1%,#EE2523 57.1% 71.4%,#FFFFFF 71.4% 85.7%,#EE2523 85.7% 100.0%)",
    "official_site": "https://www.athletic-club.eus",
    "official_tickets": "https://www.athletic-club.eus/es/entradas/",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/athletic.html",
@@ -2809,6 +2877,7 @@
    "flag_css": "linear-gradient(90deg,#FFFFFF 0% 9%,#E30613 9% 13%,#8AC3EE 13%)",
    "official_site": "https://rccelta.es",
    "official_tickets": "https://rccelta.es/entradas/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/celta.html",
@@ -2858,6 +2927,7 @@
    "flag_css": "linear-gradient(90deg,#1B4E9B 0.0% 14.3%,#FFFFFF 14.3% 28.6%,#1B4E9B 28.6% 42.9%,#FFFFFF 42.9% 57.1%,#1B4E9B 57.1% 71.4%,#FFFFFF 71.4% 85.7%,#1B4E9B 85.7% 100.0%)",
    "official_site": "https://www.rcdeportivo.es",
    "official_tickets": "https://ticketing.rcdeportivo.es/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/deportivo.html",
@@ -2904,6 +2974,7 @@
    "flag_css": "linear-gradient(180deg,#FFFFFF 0 36%,#05642C 36% 64%,#FFFFFF 64%)",
    "official_site": "https://www.elchecf.es",
    "official_tickets": "https://entradas.elchecf.es/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/elche.html",
@@ -2945,6 +3016,7 @@
    "flag_css": "linear-gradient(90deg,#007FC8 0.0% 14.3%,#FFFFFF 14.3% 28.6%,#007FC8 28.6% 42.9%,#FFFFFF 42.9% 57.1%,#007FC8 57.1% 71.4%,#FFFFFF 71.4% 85.7%,#007FC8 85.7% 100.0%)",
    "official_site": "https://www.rcdespanyol.com",
    "official_tickets": "https://tickets.rcdespanyol.com/index.php/es/entradas-es",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/espanyol.html",
@@ -2989,6 +3061,7 @@
    "flag_css": "linear-gradient(90deg,#FFFFFF 0% 10%,#005999 10%)",
    "official_site": "https://www.getafecf.com",
    "official_tickets": "https://www.getafecf.com/entradas",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/getafe.html",
@@ -3028,6 +3101,7 @@
    "flag_css": "linear-gradient(90deg,#B4053F 0.0% 20.0%,#004F98 20.0% 40.0%,#B4053F 40.0% 60.0%,#004F98 60.0% 80.0%,#B4053F 80.0% 100.0%)",
    "official_site": "https://www.levanteud.com",
    "official_tickets": "https://ticketing.levanteud.com/es",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/levante.html",
@@ -3071,6 +3145,7 @@
    "flag_css": "linear-gradient(90deg,#0A346F 0% 14%,#D91A21 14%)",
    "official_site": "https://www.osasuna.es",
    "official_tickets": "https://entradas.osasuna.es/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/osasuna.html",
@@ -3121,6 +3196,7 @@
    "flag_css": "linear-gradient(90deg,#111111 0% 9%,#00A04B 9% 18%,#FFFFFF 18%)",
    "official_site": "https://www.realracingclub.es",
    "official_tickets": "https://taquilla.realracingclub.es/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/racing.html",
@@ -3160,6 +3236,7 @@
    "flag_css": "linear-gradient(150deg,#FFFFFF 0 38%,#E53027 38% 58%,#FFFFFF 58%)",
    "official_site": "https://www.rayovallecano.es",
    "official_tickets": "https://entradas.rayovallecano.es/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/rayo.html",
@@ -3195,6 +3272,7 @@
    "flag_css": "linear-gradient(90deg,#0067B1 0.0% 14.3%,#FFFFFF 14.3% 28.6%,#0067B1 28.6% 42.9%,#FFFFFF 42.9% 57.1%,#0067B1 57.1% 71.4%,#FFFFFF 71.4% 85.7%,#0067B1 85.7% 100.0%)",
    "official_site": "https://www.realsociedad.eus",
    "official_tickets": "https://ticketing.realsociedad.eus/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/real-sociedad.html",
@@ -3242,6 +3320,7 @@
    "flag_css": "linear-gradient(90deg,#D81E05 0% 14%,#FFFFFF 14%)",
    "official_site": "https://sevillafc.es",
    "official_tickets": "https://entradas.sevillafc.es/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/sevilla.html",
@@ -3282,6 +3361,7 @@
    "flag_css": "linear-gradient(90deg,#111111 0% 12%,#EE3524 12% 16%,#FFFFFF 16%)",
    "official_site": "https://www.valenciacf.com",
    "official_tickets": "https://www.valenciacf.com/entradas",
+   "sells_via": null,
    "route": "platform",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/valencia.html",
@@ -3322,6 +3402,7 @@
    "flag_css": "linear-gradient(90deg,#5AAAE7 0.0% 14.3%,#FFFFFF 14.3% 28.6%,#5AAAE7 28.6% 42.9%,#FFFFFF 42.9% 57.1%,#5AAAE7 57.1% 71.4%,#FFFFFF 71.4% 85.7%,#5AAAE7 85.7% 100.0%)",
    "official_site": "https://www.malagacf.com",
    "official_tickets": "https://entradas.malagacf.com/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/malaga.html",
@@ -3367,6 +3448,7 @@
    "flag_css": "linear-gradient(90deg,#1E71B8 0.0% 14.3%,#111111 14.3% 28.6%,#1E71B8 28.6% 42.9%,#111111 42.9% 57.1%,#1E71B8 57.1% 71.4%,#111111 71.4% 85.7%,#1E71B8 85.7% 100.0%)",
    "official_site": "https://www.atalanta.it",
    "official_tickets": "https://www.atalanta.it/biglietteria",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/atalanta.html",
@@ -3411,6 +3493,7 @@
    "flag_css": "linear-gradient(90deg,#A21C26 0.0% 20.0%,#1A2F48 20.0% 40.0%,#A21C26 40.0% 60.0%,#1A2F48 60.0% 80.0%,#A21C26 80.0% 100.0%)",
    "official_site": "https://www.bolognafc.it",
    "official_tickets": "https://www.bolognafc.it/biglietti/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/bologna.html",
@@ -3453,6 +3536,7 @@
    "flag_css": "linear-gradient(90deg,#A6192E 0.0% 50.0%,#002350 50.0% 100.0%)",
    "official_site": "https://www.cagliaricalcio.com",
    "official_tickets": "https://www.cagliaricalcio.com",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/cagliari.html",
@@ -3492,6 +3576,7 @@
    "flag_css": "linear-gradient(90deg,#FFFFFF 0% 9%,#482E92 9%)",
    "official_site": "https://www.acffiorentina.com",
    "official_tickets": "https://www.acffiorentina.com/ticketing",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/fiorentina.html",
@@ -3534,6 +3619,7 @@
    "flag_css": "linear-gradient(90deg,#0047AB 0% 12%,#FFD700 12%)",
    "official_site": "https://www.frosinonecalcio.com",
    "official_tickets": "https://www.frosinonecalcio.com/biglietti/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/frosinone.html",
@@ -3579,6 +3665,7 @@
    "flag_css": "linear-gradient(90deg,#A50F2D 0.0% 50.0%,#002147 50.0% 100.0%)",
    "official_site": "https://genoacfc.it",
    "official_tickets": "https://genoacfc.it/biglietteria/",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/genoa.html",
@@ -3614,6 +3701,7 @@
    "flag_css": "linear-gradient(90deg,#111111 0.0% 14.3%,#FFFFFF 14.3% 28.6%,#111111 28.6% 42.9%,#FFFFFF 42.9% 57.1%,#111111 57.1% 71.4%,#FFFFFF 71.4% 85.7%,#111111 85.7% 100.0%)",
    "official_site": "https://www.juventus.com",
    "official_tickets": "https://www.juventus.com/it/biglietti/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/juventus.html",
@@ -3659,6 +3747,7 @@
    "flag_css": "linear-gradient(90deg,#111111 0.0% 14.3%,#FFFFFF 14.3% 28.6%,#111111 28.6% 42.9%,#FFFFFF 42.9% 57.1%,#111111 57.1% 71.4%,#FFFFFF 71.4% 85.7%,#111111 85.7% 100.0%)",
    "official_site": "https://angers-sco.fr",
    "official_tickets": "https://billetterie.angers-sco.fr/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/angers.html",
@@ -3694,6 +3783,7 @@
    "flag_css": "linear-gradient(90deg,#0057A8 0% 12%,#FFFFFF 12%)",
    "official_site": "https://www.aja.fr",
    "official_tickets": "https://billetterie.aja.fr/",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/auxerre.html",
@@ -3729,6 +3819,7 @@
    "flag_css": "linear-gradient(90deg,#FFFFFF 0% 9%,#E2001A 9%)",
    "official_site": "https://www.sb29.bzh",
    "official_tickets": "https://www.sb29.bzh/billetterie.php",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/brest.html",
@@ -3764,6 +3855,7 @@
    "flag_css": "linear-gradient(90deg,#7BB2E0 0.0% 50.0%,#0D2C54 50.0% 100.0%)",
    "official_site": "https://hac.football",
    "official_tickets": "https://billetterie.hac.football/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/le-havre.html",
@@ -3799,6 +3891,7 @@
    "flag_css": "linear-gradient(90deg,#E30613 0.0% 20.0%,#FFD200 20.0% 40.0%,#E30613 40.0% 60.0%,#FFD200 60.0% 80.0%,#E30613 80.0% 100.0%)",
    "official_site": "https://www.lemansfc.fr",
    "official_tickets": "https://billetterie.lemansfc.fr/fr",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/le-mans.html",
@@ -3834,6 +3927,7 @@
    "flag_css": "linear-gradient(90deg,#111111 0% 12%,#F47920 12%)",
    "official_site": "https://www.fclorient.bzh",
    "official_tickets": "https://billetterie.fclorient.bzh/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/lorient.html",
@@ -3873,6 +3967,7 @@
    "flag_css": "linear-gradient(90deg,#0033A0 0% 7%,#DA291C 7% 14%,#FFFFFF 14%)",
    "official_site": "https://www.ol.fr",
    "official_tickets": "https://billetterie.ol.fr/",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/lyon.html",
@@ -3908,6 +4003,7 @@
    "flag_css": "linear-gradient(90deg,#2FAEE0 0% 12%,#FFFFFF 12%)",
    "official_site": "https://www.om.fr",
    "official_tickets": "https://billetterie.om.fr/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/marseille.html",
@@ -3943,6 +4039,7 @@
    "flag_css": "linear-gradient(90deg,#E2001A 0.0% 50.0%,#FFFFFF 50.0% 100.0%)",
    "official_site": "https://www.asmonaco.com",
    "official_tickets": "https://billetterie.asmonaco.com/fr/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/monaco.html",
@@ -3978,6 +4075,7 @@
    "flag_css": "linear-gradient(90deg,#E2001A 0.0% 14.3%,#111111 14.3% 28.6%,#E2001A 28.6% 42.9%,#111111 42.9% 57.1%,#E2001A 57.1% 71.4%,#111111 71.4% 85.7%,#E2001A 85.7% 100.0%)",
    "official_site": "https://www.ogcnice.com",
    "official_tickets": "https://billetterie.ogcnice.com/",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/nice.html",
@@ -4013,6 +4111,7 @@
    "flag_css": "linear-gradient(90deg,#FFFFFF 0% 9%,#0F1E44 9%)",
    "official_site": "https://parisfc.fr",
    "official_tickets": "https://billetterie.parisfc.fr/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/paris-fc.html",
@@ -4052,6 +4151,7 @@
    "flag_css": "linear-gradient(90deg,#E2001A 0.0% 50.0%,#111111 50.0% 100.0%)",
    "official_site": "https://www.staderennais.com",
    "official_tickets": "https://billetterie.staderennais.com/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/rennes.html",
@@ -4091,6 +4191,7 @@
    "flag_css": "linear-gradient(90deg,#FFFFFF 0% 12%,#009FE3 12%)",
    "official_site": "https://www.rcstrasbourgalsace.fr",
    "official_tickets": "https://billetterie.rcstrasbourgalsace.fr/",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/strasbourg.html",
@@ -4126,6 +4227,7 @@
    "flag_css": "linear-gradient(90deg,#FFFFFF 0% 9%,#5B2C83 9%)",
    "official_site": "https://www.toulousefc.com",
    "official_tickets": "https://billetterie.toulousefc.com/",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/toulouse.html",
@@ -4161,6 +4263,7 @@
    "flag_css": "linear-gradient(90deg,#FFFFFF 0% 9%,#0055A4 9%)",
    "official_site": "https://www.estac.fr",
    "official_tickets": "https://ticket.estac.fr/fr",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/troyes.html",
@@ -4200,6 +4303,7 @@
    "flag_css": "linear-gradient(90deg,#BA3733 0% 7%,#46714D 7% 14%,#FFFFFF 14%)",
    "official_site": "https://www.fcaugsburg.de",
    "official_tickets": "https://www.fcaugsburg.de/page/ticket-heimspiele-15",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/augsburg.html",
@@ -4245,6 +4349,7 @@
    "flag_css": "linear-gradient(90deg,#FFFFFF 0% 9%,#EB1923 9%)",
    "official_site": "https://www.fc-union-berlin.de",
    "official_tickets": "https://tickets.union-zeughaus.de/",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/union-berlin.html",
@@ -4291,6 +4396,7 @@
    "flag_css": "linear-gradient(90deg,#FFFFFF 0% 9%,#1D9053 9%)",
    "official_site": "https://www.werder.de",
    "official_tickets": "https://www.werder.de/tickets/",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/bremen.html",
@@ -4326,6 +4432,7 @@
    "flag_css": "linear-gradient(90deg,#111111 0.0% 20.0%,#FFFFFF 20.0% 40.0%,#111111 40.0% 60.0%,#FFFFFF 60.0% 80.0%,#111111 80.0% 100.0%)",
    "official_site": "https://sv07elversberg.de",
    "official_tickets": "https://sv07elversberg.de/ursapharm-arena/tickets/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/elversberg.html",
@@ -4371,6 +4478,7 @@
    "flag_css": "linear-gradient(90deg,#E1000F 0% 9%,#FFFFFF 9% 14%,#111111 14%)",
    "official_site": "https://www.eintracht.de",
    "official_tickets": "https://tickets.eintracht.de/",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/frankfurt.html",
@@ -4406,6 +4514,7 @@
    "flag_css": "linear-gradient(90deg,#111111 0% 9%,#E2001A 9%)",
    "official_site": "https://www.scfreiburg.com",
    "official_tickets": "https://www.scfreiburg.com/heimtickets/",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/freiburg.html",
@@ -4441,6 +4550,7 @@
    "flag_css": "linear-gradient(90deg,#0A3F86 0% 7%,#111111 7% 14%,#FFFFFF 14%)",
    "official_site": "https://www.hsv.de",
    "official_tickets": "https://www.ticket-onlineshop.com/ols/hsv/de",
+   "sells_via": "Ticket Online",
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/hamburg.html",
@@ -4476,6 +4586,7 @@
    "flag_css": "linear-gradient(90deg,#FFFFFF 0% 9%,#1C63B7 9%)",
    "official_site": "https://www.tsg-hoffenheim.de",
    "official_tickets": "https://www.tsg-hoffenheim.de/tickets/ticketcenter",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/hoffenheim.html",
@@ -4511,6 +4622,7 @@
    "flag_css": "linear-gradient(90deg,#ED1C24 0% 12%,#FFFFFF 12%)",
    "official_site": "https://fc.de",
    "official_tickets": "https://fc.de/service/stadionerlebnis/ticketing",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/koeln.html",
@@ -4546,6 +4658,7 @@
    "flag_css": "linear-gradient(90deg,#E32221 0.0% 50.0%,#111111 50.0% 100.0%)",
    "official_site": "https://www.bayer04.de",
    "official_tickets": "https://ticketshop.bayer04.de",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/leverkusen.html",
@@ -4587,6 +4700,7 @@
    "flag_css": "linear-gradient(90deg,#FFFFFF 0% 9%,#C3141E 9%)",
    "official_site": "https://www.mainz05.de",
    "official_tickets": "https://www.mainz05.de/tickets",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/mainz.html",
@@ -4622,6 +4736,7 @@
    "flag_css": "linear-gradient(90deg,#111111 0% 7%,#00A651 7% 14%,#FFFFFF 14%)",
    "official_site": "https://www.borussia.de",
    "official_tickets": "https://www.borussia.de/tickets",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/gladbach.html",
@@ -4657,6 +4772,7 @@
    "flag_css": "linear-gradient(90deg,#005CA9 0.0% 14.3%,#111111 14.3% 28.6%,#005CA9 28.6% 42.9%,#111111 42.9% 57.1%,#005CA9 57.1% 71.4%,#111111 71.4% 85.7%,#005CA9 85.7% 100.0%)",
    "official_site": "https://www.scp07.de",
    "official_tickets": "https://www.scp07.de/Tickets-kaufen/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/paderborn.html",
@@ -4696,6 +4812,7 @@
    "flag_css": "linear-gradient(90deg,#FFFFFF 0% 9%,#004D9D 9%)",
    "official_site": "https://schalke04.de",
    "official_tickets": "https://tickets.schalke04.de/",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/schalke.html",
@@ -4731,6 +4848,7 @@
    "flag_css": "linear-gradient(90deg,#FFFFFF 0% 9%,#87D8F7 9%)",
    "official_site": "https://www.sslazio.it",
    "official_tickets": "https://www.sslazio.it/it/biglietteria/matches",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/lazio.html",
@@ -4778,6 +4896,7 @@
    "flag_css": "linear-gradient(90deg,#FFDD00 0.0% 14.3%,#D2001F 14.3% 28.6%,#FFDD00 28.6% 42.9%,#D2001F 42.9% 57.1%,#FFDD00 57.1% 71.4%,#D2001F 71.4% 85.7%,#FFDD00 85.7% 100.0%)",
    "official_site": "https://uslecce.it",
    "official_tickets": "https://uslecce.it/biglietteria/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/lecce.html",
@@ -4821,6 +4940,7 @@
    "flag_css": "linear-gradient(90deg,#FB090B 0.0% 14.3%,#111111 14.3% 28.6%,#FB090B 28.6% 42.9%,#111111 42.9% 57.1%,#FB090B 57.1% 71.4%,#111111 71.4% 85.7%,#FB090B 85.7% 100.0%)",
    "official_site": "https://www.acmilan.com",
    "official_tickets": "https://www.acmilan.com/it/biglietteria",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/milan.html",
@@ -4860,6 +4980,7 @@
    "flag_css": "linear-gradient(90deg,#FFFFFF 0% 12%,#E30613 12%)",
    "official_site": "https://www.acmonza.com",
    "official_tickets": "https://www.acmonza.com/it/ticketing/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/monza.html",
@@ -4895,6 +5016,7 @@
    "flag_css": "linear-gradient(90deg,#111111 0% 9%,#FFD200 9% 15%,#FFFFFF 15%)",
    "official_site": "https://www.parmacalcio1913.com",
    "official_tickets": "https://www.parmacalcio1913.com/tickets/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/parma.html",
@@ -4941,6 +5063,7 @@
    "flag_css": "linear-gradient(90deg,#00A752 0.0% 14.3%,#111111 14.3% 28.6%,#00A752 28.6% 42.9%,#111111 42.9% 57.1%,#00A752 57.1% 71.4%,#111111 71.4% 85.7%,#00A752 85.7% 100.0%)",
    "official_site": "https://www.sassuolocalcio.it",
    "official_tickets": "https://www.sassuolocalcio.it/biglietteria/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/sassuolo.html",
@@ -4986,6 +5109,7 @@
    "flag_css": "linear-gradient(90deg,#FFFFFF 0% 9%,#881F19 9%)",
    "official_site": "https://www.torinofc.it",
    "official_tickets": "https://www.torinofc.it/biglietteria",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/torino.html",
@@ -5029,6 +5153,7 @@
    "flag_css": "linear-gradient(90deg,#111111 0.0% 14.3%,#FFFFFF 14.3% 28.6%,#111111 28.6% 42.9%,#FFFFFF 42.9% 57.1%,#111111 57.1% 71.4%,#FFFFFF 71.4% 85.7%,#111111 85.7% 100.0%)",
    "official_site": "https://www.udinese.it",
    "official_tickets": "https://www.udinese.it/biglietti",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/udinese.html",
@@ -5070,6 +5195,7 @@
    "flag_css": "linear-gradient(90deg,#FF6600 0% 9%,#00703C 9% 15%,#111111 15%)",
    "official_site": "https://www.veneziafc.it",
    "official_tickets": "https://www.veneziafc.it/tickets/biglietteria",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/venezia.html",
@@ -5109,6 +5235,7 @@
    "flag_css": "linear-gradient(90deg,#FFFFFF 0.0% 33.3%,#111111 33.3% 66.7%,#FFFFFF 66.7% 100.0%)",
    "official_site": "https://www.albacetebalompie.es",
    "official_tickets": "https://albacetebalompie.compralaentrada.com/",
+   "sells_via": "Compralaentrada",
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/albacete.html",
@@ -5144,6 +5271,7 @@
    "flag_css": "linear-gradient(90deg,#E2001A 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#E2001A 66.7% 100.0%)",
    "official_site": "https://www.udalmeriasad.com",
    "official_tickets": "https://www.udalmeriasad.com",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/almeria.html",
@@ -5179,6 +5307,7 @@
    "flag_css": "linear-gradient(90deg,#13216A 0.0% 33.3%,#A6192E 33.3% 66.7%,#13216A 66.7% 100.0%)",
    "official_site": "https://www.fcandorra.com",
    "official_tickets": "https://www.fcandorra.com",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/andorra.html",
@@ -5214,6 +5343,7 @@
    "flag_css": "linear-gradient(90deg,#FFFFFF 0.0% 33.3%,#111111 33.3% 66.7%,#FFFFFF 66.7% 100.0%)",
    "official_site": "https://www.burgoscf.es",
    "official_tickets": "https://entradas.burgoscf.es/",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/burgos.html",
@@ -5249,6 +5379,7 @@
    "flag_css": "linear-gradient(90deg,#FFD500 0.0% 33.3%,#0047AB 33.3% 66.7%,#FFD500 66.7% 100.0%)",
    "official_site": "https://www.cadizcf.com",
    "official_tickets": "https://entradas.cadizcf.com",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/cadiz.html",
@@ -5284,6 +5415,7 @@
    "flag_css": "linear-gradient(90deg,#FFFFFF 0.0% 33.3%,#111111 33.3% 66.7%,#FFFFFF 66.7% 100.0%)",
    "official_site": "https://www.cdcastellon.com",
    "official_tickets": "https://www.cdcastellon.com",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/castellon.html",
@@ -5319,6 +5451,7 @@
    "flag_css": "linear-gradient(90deg,#8AC3EE 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#8AC3EE 66.7% 100.0%)",
    "official_site": "https://rccelta.es",
    "official_tickets": "https://rccelta.es/entradas/",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/celta-b.html",
@@ -5354,6 +5487,7 @@
    "flag_css": "linear-gradient(90deg,#FFFFFF 0.0% 33.3%,#111111 33.3% 66.7%,#FFFFFF 66.7% 100.0%)",
    "official_site": "https://www.adceutafc.com",
    "official_tickets": "https://adceutafc.compralaentrada.com/",
+   "sells_via": "Compralaentrada",
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/ceuta.html",
@@ -5389,6 +5523,7 @@
    "flag_css": "linear-gradient(90deg,#00843D 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#00843D 66.7% 100.0%)",
    "official_site": "https://www.cordobacf.com",
    "official_tickets": "https://entradas.cordobacf.com/",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/cordoba.html",
@@ -5424,6 +5559,7 @@
    "flag_css": "linear-gradient(90deg,#9E1B32 0.0% 33.3%,#0033A0 33.3% 66.7%,#9E1B32 66.7% 100.0%)",
    "official_site": "https://www.sdeibar.com",
    "official_tickets": "https://sdeibar.entradas.com/ticketing/es",
+   "sells_via": "Entradas.com",
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/eibar.html",
@@ -5459,6 +5595,7 @@
    "flag_css": "linear-gradient(90deg,#E2231A 0.0% 33.3%,#0033A0 33.3% 66.7%,#E2231A 66.7% 100.0%)",
    "official_site": "https://www.cdeldense.es",
    "official_tickets": "https://www.cdeldense.es",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/eldense.html",
@@ -5494,6 +5631,7 @@
    "flag_css": "linear-gradient(90deg,#CD2534 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#CD2534 66.7% 100.0%)",
    "official_site": "https://www.gironafc.cat",
    "official_tickets": "https://www.gironafc.cat/ca/entrades",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/girona.html",
@@ -5529,6 +5667,7 @@
    "flag_css": "linear-gradient(90deg,#C8102E 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#C8102E 66.7% 100.0%)",
    "official_site": "https://www.granadacf.es",
    "official_tickets": "https://www.granadacf.es",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/granada.html",
@@ -5564,6 +5703,7 @@
    "flag_css": "linear-gradient(90deg,#FFE400 0.0% 33.3%,#0055A4 33.3% 66.7%,#FFE400 66.7% 100.0%)",
    "official_site": "https://www.udlaspalmas.es",
    "official_tickets": "https://www.udlaspalmas.es/entradas",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/las-palmas.html",
@@ -5599,6 +5739,7 @@
    "flag_css": "linear-gradient(90deg,#0055A4 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#0055A4 66.7% 100.0%)",
    "official_site": "https://www.cdleganes.com",
    "official_tickets": "https://cdleganes.entradas.com/ticketing/es",
+   "sells_via": "Entradas.com",
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/leganes.html",
@@ -5634,6 +5775,7 @@
    "flag_css": "linear-gradient(90deg,#E20613 0.0% 33.3%,#111111 33.3% 66.7%,#E20613 66.7% 100.0%)",
    "official_site": "https://www.rcdmallorca.es",
    "official_tickets": "https://www.rcdmallorca.es/entradas",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/mallorca.html",
@@ -5669,6 +5811,7 @@
    "flag_css": "linear-gradient(90deg,#0047AB 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#0047AB 66.7% 100.0%)",
    "official_site": "https://www.realoviedo.es",
    "official_tickets": "https://www.realoviedo.es/entradas",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/oviedo.html",
@@ -5704,6 +5847,7 @@
    "flag_css": "linear-gradient(90deg,#0067B1 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#0067B1 66.7% 100.0%)",
    "official_site": "https://www.realsociedad.eus",
    "official_tickets": "https://ticketing.realsociedad.eus/",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/real-sociedad-b.html",
@@ -5739,6 +5883,7 @@
    "flag_css": "linear-gradient(90deg,#FFFFFF 0.0% 33.3%,#0033A0 33.3% 66.7%,#FFFFFF 66.7% 100.0%)",
    "official_site": "https://www.cesabadellfc.com",
    "official_tickets": "https://www.cesabadellfc.com",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/sabadell.html",
@@ -5779,6 +5924,7 @@
    "flag_css": "linear-gradient(90deg,#D4002B 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#D4002B 66.7% 100.0%)",
    "official_site": "https://www.realsporting.com",
    "official_tickets": "https://www.realsporting.com",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/sporting-gijon.html",
@@ -5814,6 +5960,7 @@
    "flag_css": "linear-gradient(90deg,#FFFFFF 0.0% 33.3%,#0055A4 33.3% 66.7%,#FFFFFF 66.7% 100.0%)",
    "official_site": "https://www.clubdeportivotenerife.es",
    "official_tickets": "https://entradas.clubdeportivotenerife.es/",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/tenerife.html",
@@ -5849,6 +5996,7 @@
    "flag_css": "linear-gradient(90deg,#6A2C91 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#6A2C91 66.7% 100.0%)",
    "official_site": "https://www.realvalladolid.es",
    "official_tickets": "https://entradas.realvalladolid.es/",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/valladolid.html",
@@ -5884,6 +6032,7 @@
    "flag_css": "linear-gradient(90deg,#0000FF 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#0000FF 66.7% 100.0%)",
    "official_site": "https://www.bcfc.com",
    "official_tickets": "https://www.bcfc.com/tickets",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/birmingham.html",
@@ -5919,6 +6068,7 @@
    "flag_css": "linear-gradient(90deg,#009EE0 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#009EE0 66.7% 100.0%)",
    "official_site": "https://www.rovers.co.uk",
    "official_tickets": "https://www.rovers.co.uk/tickets",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/blackburn.html",
@@ -5965,6 +6115,7 @@
    "flag_css": "linear-gradient(90deg,#FFFFFF 0.0% 33.3%,#1C1C5C 33.3% 66.7%,#FFFFFF 66.7% 100.0%)",
    "official_site": "https://www.bwfc.co.uk",
    "official_tickets": "https://www.eticketing.co.uk/bwfc",
+   "sells_via": "eticketing.co.uk",
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/bolton.html",
@@ -6000,6 +6151,7 @@
    "flag_css": "linear-gradient(90deg,#E21B23 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#E21B23 66.7% 100.0%)",
    "official_site": "https://www.bcfc.co.uk",
    "official_tickets": "https://www.bcfc.co.uk/tickets",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/bristol-city.html",
@@ -6035,6 +6187,7 @@
    "flag_css": "linear-gradient(90deg,#6C1D45 0.0% 33.3%,#99D6EA 33.3% 66.7%,#6C1D45 66.7% 100.0%)",
    "official_site": "https://www.burnleyfootballclub.com",
    "official_tickets": "https://www.burnleyfootballclub.com/tickets",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/burnley.html",
@@ -6076,6 +6229,7 @@
    "flag_css": "linear-gradient(90deg,#0070B5 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#0070B5 66.7% 100.0%)",
    "official_site": "https://www.cardiffcityfc.co.uk",
    "official_tickets": "https://tickets.cardiffcityfc.co.uk/",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/cardiff.html",
@@ -6111,6 +6265,7 @@
    "flag_css": "linear-gradient(90deg,#D4021D 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#D4021D 66.7% 100.0%)",
    "official_site": "https://www.cafc.co.uk",
    "official_tickets": "https://www.cafc.co.uk",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/charlton.html",
@@ -6146,6 +6301,7 @@
    "flag_css": "linear-gradient(90deg,#FFFFFF 0.0% 33.3%,#111111 33.3% 66.7%,#FFFFFF 66.7% 100.0%)",
    "official_site": "https://www.dcfc.co.uk",
    "official_tickets": "https://tickets.dcfc.co.uk/",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/derby.html",
@@ -6181,6 +6337,7 @@
    "flag_css": "linear-gradient(90deg,#E2231A 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#E2231A 66.7% 100.0%)",
    "official_site": "https://www.weareimps.com",
    "official_tickets": "https://www.weareimps.com/tickets",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/lincoln.html",
@@ -6216,6 +6373,7 @@
    "flag_css": "linear-gradient(90deg,#E11B22 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#E11B22 66.7% 100.0%)",
    "official_site": "https://www.mfc.co.uk",
    "official_tickets": "https://www.mfc.co.uk/tickets",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/middlesbrough.html",
@@ -6261,6 +6419,7 @@
    "flag_css": "linear-gradient(90deg,#001D5E 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#001D5E 66.7% 100.0%)",
    "official_site": "https://www.millwallfc.co.uk",
    "official_tickets": "https://www.millwallfc.co.uk/tickets",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/millwall.html",
@@ -6305,6 +6464,7 @@
    "flag_css": "linear-gradient(90deg,#FFF200 0.0% 33.3%,#00A650 33.3% 66.7%,#FFF200 66.7% 100.0%)",
    "official_site": "https://www.canaries.co.uk",
    "official_tickets": "https://www.canaries.co.uk/tickets",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/norwich.html",
@@ -6348,6 +6508,7 @@
    "flag_css": "linear-gradient(90deg,#001489 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#001489 66.7% 100.0%)",
    "official_site": "https://www.portsmouthfc.co.uk",
    "official_tickets": "https://www.portsmouthfc.co.uk/tickets",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/portsmouth.html",
@@ -6393,6 +6554,7 @@
    "flag_css": "linear-gradient(90deg,#FFFFFF 0.0% 33.3%,#1C2A5B 33.3% 66.7%,#FFFFFF 66.7% 100.0%)",
    "official_site": "https://www.pnefc.net",
    "official_tickets": "https://www.pnefc.net/tickets",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/preston.html",
@@ -6438,6 +6600,7 @@
    "flag_css": "linear-gradient(90deg,#1D5BA4 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#1D5BA4 66.7% 100.0%)",
    "official_site": "https://www.qpr.co.uk",
    "official_tickets": "https://www.qpr.co.uk/tickets",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/qpr.html",
@@ -6473,6 +6636,7 @@
    "flag_css": "linear-gradient(90deg,#EE2737 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#EE2737 66.7% 100.0%)",
    "official_site": "https://www.sufc.co.uk",
    "official_tickets": "https://www.sufc.co.uk/category/tickets",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/sheffield-utd.html",
@@ -6517,6 +6681,7 @@
    "flag_css": "linear-gradient(90deg,#D71920 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#D71920 66.7% 100.0%)",
    "official_site": "https://www.southamptonfc.com",
    "official_tickets": "https://www.southamptonfc.com",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/southampton.html",
@@ -6552,6 +6717,7 @@
    "flag_css": "linear-gradient(90deg,#E03A3E 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#E03A3E 66.7% 100.0%)",
    "official_site": "https://www.stokecityfc.com",
    "official_tickets": "https://www.stokecityfc.com/tickets",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/stoke.html",
@@ -6587,6 +6753,7 @@
    "flag_css": "linear-gradient(90deg,#FFFFFF 0.0% 33.3%,#111111 33.3% 66.7%,#FFFFFF 66.7% 100.0%)",
    "official_site": "https://www.swanseacity.com",
    "official_tickets": "https://www.swanseacity.com/ticketing-information",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/swansea.html",
@@ -6622,6 +6789,7 @@
    "flag_css": "linear-gradient(90deg,#FBEE23 0.0% 33.3%,#111111 33.3% 66.7%,#FBEE23 66.7% 100.0%)",
    "official_site": "https://www.watfordfc.com",
    "official_tickets": "https://www.watfordfc.com",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/watford.html",
@@ -6667,6 +6835,7 @@
    "flag_css": "linear-gradient(90deg,#122F67 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#122F67 66.7% 100.0%)",
    "official_site": "https://www.wba.co.uk",
    "official_tickets": "https://www.wba.co.uk/tickets",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/west-brom.html",
@@ -6702,6 +6871,7 @@
    "flag_css": "linear-gradient(90deg,#7A263A 0.0% 33.3%,#1BB1E7 33.3% 66.7%,#7A263A 66.7% 100.0%)",
    "official_site": "https://www.whufc.com",
    "official_tickets": "https://www.whufc.com/en/tickets",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/west-ham.html",
@@ -6737,6 +6907,7 @@
    "flag_css": "linear-gradient(90deg,#FDB913 0.0% 33.3%,#231F20 33.3% 66.7%,#FDB913 66.7% 100.0%)",
    "official_site": "https://www.wolves.co.uk",
    "official_tickets": "https://www.wolves.co.uk/tickets-hospitality/",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/wolves.html",
@@ -6772,6 +6943,7 @@
    "flag_css": "linear-gradient(90deg,#D71920 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#D71920 66.7% 100.0%)",
    "official_site": "https://www.wrexhamafc.co.uk",
    "official_tickets": "https://www.wrexhamafc.co.uk/tickets",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/wrexham.html",
@@ -6817,6 +6989,7 @@
    "flag_css": "linear-gradient(90deg,#F7B5CD 0.0% 33.3%,#231F20 33.3% 66.7%,#F7B5CD 66.7% 100.0%)",
    "official_site": "https://www.intermiamicf.com",
    "official_tickets": "https://www.intermiamicf.com/tickets/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/inter-miami.html",
@@ -6852,6 +7025,7 @@
    "flag_css": "linear-gradient(90deg,#00245D 0.0% 33.3%,#FFD200 33.3% 66.7%,#00245D 66.7% 100.0%)",
    "official_site": "https://www.lagalaxy.com",
    "official_tickets": "https://www.lagalaxy.com/tickets/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/la-galaxy.html",
@@ -6887,6 +7061,7 @@
    "flag_css": "linear-gradient(90deg,#000000 0.0% 33.3%,#C39E6D 33.3% 66.7%,#000000 66.7% 100.0%)",
    "official_site": "https://www.lafc.com",
    "official_tickets": "https://www.lafc.com/tickets/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/lafc.html",
@@ -6922,6 +7097,7 @@
    "flag_css": "linear-gradient(90deg,#6CACE4 0.0% 33.3%,#041E42 33.3% 66.7%,#6CACE4 66.7% 100.0%)",
    "official_site": "https://www.newyorkcityfc.com",
    "official_tickets": "https://www.newyorkcityfc.com/tickets/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/nycfc.html",
@@ -6957,6 +7133,7 @@
    "flag_css": "linear-gradient(90deg,#ED1E36 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#ED1E36 66.7% 100.0%)",
    "official_site": "https://www.newyorkredbulls.com",
    "official_tickets": "https://www.newyorkredbulls.com/tickets/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/ny-red-bulls.html",
@@ -6992,6 +7169,7 @@
    "flag_css": "linear-gradient(90deg,#5D9741 0.0% 33.3%,#005595 33.3% 66.7%,#5D9741 66.7% 100.0%)",
    "official_site": "https://www.soundersfc.com",
    "official_tickets": "https://www.soundersfc.com/tickets/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/seattle.html",
@@ -7031,6 +7209,7 @@
    "flag_css": "linear-gradient(90deg,#80000A 0.0% 33.3%,#221F1F 33.3% 66.7%,#80000A 66.7% 100.0%)",
    "official_site": "https://www.atlutd.com",
    "official_tickets": "https://www.atlutd.com/tickets/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/atlanta-utd.html",
@@ -7066,6 +7245,7 @@
    "flag_css": "linear-gradient(90deg,#B81137 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#B81137 66.7% 100.0%)",
    "official_site": "https://www.torontofc.ca",
    "official_tickets": "https://www.torontofc.ca/tickets/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/toronto-fc.html",
@@ -7101,6 +7281,7 @@
    "flag_css": "linear-gradient(90deg,#000000 0.0% 33.3%,#0033A1 33.3% 66.7%,#000000 66.7% 100.0%)",
    "official_site": "https://en.cfmontreal.com",
    "official_tickets": "https://en.cfmontreal.com/tickets/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/cf-montreal.html",
@@ -7136,6 +7317,7 @@
    "flag_css": "linear-gradient(90deg,#004812 0.0% 33.3%,#EBE72B 33.3% 66.7%,#004812 66.7% 100.0%)",
    "official_site": "https://www.timbers.com",
    "official_tickets": "https://www.timbers.com/tickets/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/portland.html",
@@ -7171,6 +7353,7 @@
    "flag_css": "linear-gradient(90deg,#00B140 0.0% 33.3%,#000000 33.3% 66.7%,#00B140 66.7% 100.0%)",
    "official_site": "https://www.austinfc.com",
    "official_tickets": "https://www.austinfc.com/tickets/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/austin.html",
@@ -7206,6 +7389,7 @@
    "flag_css": "linear-gradient(90deg,#F05323 0.0% 33.3%,#263B80 33.3% 66.7%,#F05323 66.7% 100.0%)",
    "official_site": "https://www.fccincinnati.com",
    "official_tickets": "https://www.fccincinnati.com/tickets/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/cincinnati.html",
@@ -7241,6 +7425,7 @@
    "flag_css": "linear-gradient(90deg,#FEDD00 0.0% 33.3%,#000000 33.3% 66.7%,#FEDD00 66.7% 100.0%)",
    "official_site": "https://www.columbuscrew.com",
    "official_tickets": "https://www.columbuscrew.com/tickets/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/columbus.html",
@@ -7276,6 +7461,7 @@
    "flag_css": "linear-gradient(90deg,#ECE83A 0.0% 33.3%,#1F1646 33.3% 66.7%,#ECE83A 66.7% 100.0%)",
    "official_site": "https://www.nashvillesc.com",
    "official_tickets": "https://www.nashvillesc.com/tickets/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/nashville.html",
@@ -7311,6 +7497,7 @@
    "flag_css": "linear-gradient(90deg,#633492 0.0% 33.3%,#FDE192 33.3% 66.7%,#633492 66.7% 100.0%)",
    "official_site": "https://www.orlandocitysc.com",
    "official_tickets": "https://www.orlandocitysc.com/tickets/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/orlando.html",
@@ -7351,6 +7538,7 @@
    "flag_css": "linear-gradient(90deg,#071B2C 0.0% 33.3%,#B19B69 33.3% 66.7%,#071B2C 66.7% 100.0%)",
    "official_site": "https://www.philadelphiaunion.com",
    "official_tickets": "https://www.philadelphiaunion.com/tickets/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/philadelphia.html",
@@ -7386,6 +7574,7 @@
    "flag_css": "linear-gradient(90deg,#AF2626 0.0% 33.3%,#141F3A 33.3% 66.7%,#AF2626 66.7% 100.0%)",
    "official_site": "https://www.chicagofirefc.com",
    "official_tickets": "https://www.chicagofirefc.com/tickets/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/chicago-fire.html",
@@ -7421,6 +7610,7 @@
    "flag_css": "linear-gradient(90deg,#231F20 0.0% 33.3%,#EF3E42 33.3% 66.7%,#231F20 66.7% 100.0%)",
    "official_site": "https://www.dcunited.com",
    "official_tickets": "https://www.dcunited.com/tickets/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/dc-united.html",
@@ -7456,6 +7646,7 @@
    "flag_css": "linear-gradient(90deg,#0A2240 0.0% 33.3%,#CE0E2D 33.3% 66.7%,#0A2240 66.7% 100.0%)",
    "official_site": "https://www.revolutionsoccer.net",
    "official_tickets": "https://www.revolutionsoccer.net/tickets/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/new-england.html",
@@ -7491,6 +7682,7 @@
    "flag_css": "linear-gradient(90deg,#1A85C8 0.0% 33.3%,#000000 33.3% 66.7%,#1A85C8 66.7% 100.0%)",
    "official_site": "https://www.charlottefootballclub.com",
    "official_tickets": "https://www.charlottefootballclub.com/tickets/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/charlotte.html",
@@ -7526,6 +7718,7 @@
    "flag_css": "linear-gradient(90deg,#DD004A 0.0% 33.3%,#0A1E2C 33.3% 66.7%,#DD004A 66.7% 100.0%)",
    "official_site": "https://www.stlcitysc.com",
    "official_tickets": "https://www.stlcitysc.com/tickets/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/st-louis.html",
@@ -7561,6 +7754,7 @@
    "flag_css": "linear-gradient(90deg,#91B0D5 0.0% 33.3%,#002F65 33.3% 66.7%,#91B0D5 66.7% 100.0%)",
    "official_site": "https://www.sportingkc.com",
    "official_tickets": "https://www.sportingkc.com/tickets/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/sporting-kc.html",
@@ -7596,6 +7790,7 @@
    "flag_css": "linear-gradient(90deg,#8CD2F4 0.0% 33.3%,#231F20 33.3% 66.7%,#8CD2F4 66.7% 100.0%)",
    "official_site": "https://www.mnufc.com",
    "official_tickets": "https://www.mnufc.com/tickets/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/minnesota.html",
@@ -7631,6 +7826,7 @@
    "flag_css": "linear-gradient(90deg,#960A2C 0.0% 33.3%,#9CC2EA 33.3% 66.7%,#960A2C 66.7% 100.0%)",
    "official_site": "https://www.coloradorapids.com",
    "official_tickets": "https://www.coloradorapids.com/tickets/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/colorado.html",
@@ -7666,6 +7862,7 @@
    "flag_css": "linear-gradient(90deg,#B30838 0.0% 33.3%,#013A81 33.3% 66.7%,#B30838 66.7% 100.0%)",
    "official_site": "https://www.rsl.com",
    "official_tickets": "https://www.rsl.com/tickets/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/real-salt-lake.html",
@@ -7701,6 +7898,7 @@
    "flag_css": "linear-gradient(90deg,#FF6B00 0.0% 33.3%,#101820 33.3% 66.7%,#FF6B00 66.7% 100.0%)",
    "official_site": "https://www.houstondynamofc.com",
    "official_tickets": "https://www.houstondynamofc.com/tickets/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/houston.html",
@@ -7736,6 +7934,7 @@
    "flag_css": "linear-gradient(90deg,#BF0D3E 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#BF0D3E 66.7% 100.0%)",
    "official_site": "https://www.fcdallas.com",
    "official_tickets": "https://www.fcdallas.com/tickets/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/fc-dallas.html",
@@ -7771,6 +7970,7 @@
    "flag_css": "linear-gradient(90deg,#0067B1 0.0% 33.3%,#000000 33.3% 66.7%,#0067B1 66.7% 100.0%)",
    "official_site": "https://www.sjearthquakes.com",
    "official_tickets": "https://www.sjearthquakes.com/tickets/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/san-jose.html",
@@ -7816,6 +8016,7 @@
    "flag_css": "linear-gradient(90deg,#FFFFFF 0.0% 33.3%,#12284C 33.3% 66.7%,#FFFFFF 66.7% 100.0%)",
    "official_site": "https://www.whitecapsfc.com",
    "official_tickets": "https://www.whitecapsfc.com/tickets/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/vancouver.html",
@@ -7856,6 +8057,7 @@
    "flag_css": "linear-gradient(90deg,#041E42 0.0% 33.3%,#A7D0EB 33.3% 66.7%,#041E42 66.7% 100.0%)",
    "official_site": "https://www.sandiegofc.com",
    "official_tickets": "https://www.sandiegofc.com/tickets/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/san-diego.html",
@@ -7891,6 +8093,7 @@
    "flag_css": "linear-gradient(90deg,#C3281E 0.0% 33.3%,#000000 33.3% 66.7%,#C3281E 66.7% 100.0%)",
    "official_site": "https://www.flamengo.com.br",
    "official_tickets": "https://www.flamengo.com.br",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/flamengo.html",
@@ -7933,6 +8136,7 @@
    "flag_css": "linear-gradient(90deg,#006437 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#006437 66.7% 100.0%)",
    "official_site": "https://palmeiras.com.br",
    "official_tickets": "https://palmeiras.com.br",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/palmeiras.html",
@@ -7968,6 +8172,7 @@
    "flag_css": "linear-gradient(90deg,#FFFFFF 0.0% 33.3%,#000000 33.3% 66.7%,#FFFFFF 66.7% 100.0%)",
    "official_site": "https://www.corinthians.com.br",
    "official_tickets": "https://www.corinthians.com.br",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/corinthians.html",
@@ -8003,6 +8208,7 @@
    "flag_css": "linear-gradient(90deg,#FFFFFF 0.0% 33.3%,#E30613 33.3% 66.7%,#FFFFFF 66.7% 100.0%)",
    "official_site": "https://www.saopaulofc.net",
    "official_tickets": "https://www.saopaulofc.net",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/sao-paulo.html",
@@ -8045,8 +8251,9 @@
     "#FFFFFF"
    ],
    "flag_css": "linear-gradient(90deg,#FFFFFF 0.0% 33.3%,#000000 33.3% 66.7%,#FFFFFF 66.7% 100.0%)",
-   "official_site": "https://www.santosfc.com.br",
-   "official_tickets": "https://www.santosfc.com.br",
+   "official_site": "https://ingressos.santosfc.com.br",
+   "official_tickets": "https://ingressos.santosfc.com.br",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/santos.html",
@@ -8082,6 +8289,7 @@
    "flag_css": "linear-gradient(90deg,#000000 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#000000 66.7% 100.0%)",
    "official_site": "https://vasco.com.br",
    "official_tickets": "https://vasco.com.br",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/vasco.html",
@@ -8117,6 +8325,7 @@
    "flag_css": "linear-gradient(90deg,#7A0026 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#7A0026 66.7% 100.0%)",
    "official_site": "https://www.fluminense.com.br",
    "official_tickets": "https://www.fluminense.com.br",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/fluminense.html",
@@ -8162,6 +8371,7 @@
    "flag_css": "linear-gradient(90deg,#0D80BF 0.0% 33.3%,#000000 33.3% 66.7%,#0D80BF 66.7% 100.0%)",
    "official_site": "https://gremio.net",
    "official_tickets": "https://gremio.net",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/gremio.html",
@@ -8197,6 +8407,7 @@
    "flag_css": "linear-gradient(90deg,#000000 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#000000 66.7% 100.0%)",
    "official_site": "https://atletico.com.br",
    "official_tickets": "https://atletico.com.br",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/atletico-mg.html",
@@ -8242,6 +8453,7 @@
    "flag_css": "linear-gradient(90deg,#0A3A85 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#0A3A85 66.7% 100.0%)",
    "official_site": "https://www.cruzeiro.com.br",
    "official_tickets": "https://www.cruzeiro.com.br",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/cruzeiro.html",
@@ -8277,6 +8489,7 @@
    "flag_css": "linear-gradient(90deg,#006CB5 0.0% 33.3%,#E30613 33.3% 66.7%,#006CB5 66.7% 100.0%)",
    "official_site": "https://www.esporteclubebahia.com.br",
    "official_tickets": "https://www.esporteclubebahia.com.br",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/bahia.html",
@@ -8312,6 +8525,7 @@
    "flag_css": "linear-gradient(90deg,#CE181E 0.0% 33.3%,#000000 33.3% 66.7%,#CE181E 66.7% 100.0%)",
    "official_site": "https://www.athletico.com.br",
    "official_tickets": "https://www.athletico.com.br",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/athletico.html",
@@ -8347,6 +8561,7 @@
    "flag_css": "linear-gradient(90deg,#00544D 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#00544D 66.7% 100.0%)",
    "official_site": "https://coritiba.com.br",
    "official_tickets": "https://coritiba.com.br",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/coritiba.html",
@@ -8382,6 +8597,7 @@
    "flag_css": "linear-gradient(90deg,#E30613 0.0% 33.3%,#000000 33.3% 66.7%,#E30613 66.7% 100.0%)",
    "official_site": "https://ecvitoria.com.br",
    "official_tickets": "https://ecvitoria.com.br",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/vitoria.html",
@@ -8421,6 +8637,7 @@
    "flag_css": "linear-gradient(90deg,#FFFFFF 0.0% 33.3%,#D2002E 33.3% 66.7%,#FFFFFF 66.7% 100.0%)",
    "official_site": "https://www.redbullbragantino.com/br-pt",
    "official_tickets": "https://www.redbullbragantino.com/br-pt",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/bragantino.html",
@@ -8465,6 +8682,7 @@
    "flag_css": "linear-gradient(90deg,#FFD100 0.0% 33.3%,#00843D 33.3% 66.7%,#FFD100 66.7% 100.0%)",
    "official_site": "https://mirassolfc.com.br",
    "official_tickets": "https://mirassolfc.com.br",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/mirassol.html",
@@ -8500,6 +8718,7 @@
    "flag_css": "linear-gradient(90deg,#FFD200 0.0% 33.3%,#000000 33.3% 66.7%,#FFD200 66.7% 100.0%)",
    "official_site": "https://www.gremionovorizontino.com.br",
    "official_tickets": "https://www.gremionovorizontino.com.br",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/novorizontino.html",
@@ -8535,6 +8754,7 @@
    "flag_css": "linear-gradient(90deg,#009739 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#009739 66.7% 100.0%)",
    "official_site": "https://www.juventude.com.br",
    "official_tickets": "https://www.juventude.com.br",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/juventude.html",
@@ -8574,6 +8794,7 @@
    "flag_css": "linear-gradient(90deg,#D7141A 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#D7141A 66.7% 100.0%)",
    "official_site": "https://www.vilanovafc.com.br",
    "official_tickets": "https://www.vilanovafc.com.br",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/vila-nova.html",
@@ -8609,6 +8830,7 @@
    "flag_css": "linear-gradient(90deg,#E30613 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#E30613 66.7% 100.0%)",
    "official_site": "https://fortaleza1918.com.br",
    "official_tickets": "https://fortaleza1918.com.br",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/fortaleza.html",
@@ -8648,6 +8870,7 @@
    "flag_css": "linear-gradient(90deg,#000000 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#000000 66.7% 100.0%)",
    "official_site": "https://www.botafogo.com.br",
    "official_tickets": "https://www.botafogo.com.br",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/botafogo.html",
@@ -8683,6 +8906,7 @@
    "flag_css": "linear-gradient(90deg,#E5050F 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#E5050F 66.7% 100.0%)",
    "official_site": "https://internacional.com.br",
    "official_tickets": "https://internacional.com.br",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/internacional.html",
@@ -8723,6 +8947,7 @@
    "flag_css": "linear-gradient(90deg,#00205B 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#00205B 66.7% 100.0%)",
    "official_site": "https://clubedoremo.com.br",
    "official_tickets": "https://clubedoremo.com.br",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/remo.html",
@@ -8758,6 +8983,7 @@
    "flag_css": "linear-gradient(90deg,#00843D 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#00843D 66.7% 100.0%)",
    "official_site": "https://chapecoense.com",
    "official_tickets": "https://chapecoense.com",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/chapecoense.html",
@@ -8793,6 +9019,7 @@
    "flag_css": "linear-gradient(90deg,#E30613 0.0% 33.3%,#000000 33.3% 66.7%,#E30613 66.7% 100.0%)",
    "official_site": "https://sportrecife.com.br",
    "official_tickets": "https://sportrecife.com.br",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/sport.html",
@@ -8828,6 +9055,7 @@
    "flag_css": "linear-gradient(90deg,#000000 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#000000 66.7% 100.0%)",
    "official_site": "https://www.cearasc.com",
    "official_tickets": "https://www.cearasc.com",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/ceara.html",
@@ -8863,6 +9091,7 @@
    "flag_css": "linear-gradient(90deg,#006633 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#006633 66.7% 100.0%)",
    "official_site": "https://www.goiasec.com.br",
    "official_tickets": "https://www.goiasec.com.br",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/goias.html",
@@ -8898,6 +9127,7 @@
    "flag_css": "linear-gradient(90deg,#E30613 0.0% 33.3%,#000000 33.3% 66.7%,#E30613 66.7% 100.0%)",
    "official_site": "https://www.atleticogoianiense.com.br",
    "official_tickets": "https://www.atleticogoianiense.com.br",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/atletico-go.html",
@@ -8937,6 +9167,7 @@
    "flag_css": "linear-gradient(90deg,#FFD400 0.0% 33.3%,#000000 33.3% 66.7%,#FFD400 66.7% 100.0%)",
    "official_site": "https://www.criciuma.com.br",
    "official_tickets": "https://www.criciuma.com.br",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/criciuma.html",
@@ -8972,6 +9203,7 @@
    "flag_css": "linear-gradient(90deg,#E30613 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#E30613 66.7% 100.0%)",
    "official_site": "https://crboficial.com.br",
    "official_tickets": "https://crboficial.com.br",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/crb.html",
@@ -9011,6 +9243,7 @@
    "flag_css": "linear-gradient(90deg,#006B3F 0.0% 33.3%,#FFD100 33.3% 66.7%,#006B3F 66.7% 100.0%)",
    "official_site": "https://cuiabaesporteclube.com.br",
    "official_tickets": "https://cuiabaesporteclube.com.br",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/cuiaba.html",
@@ -9046,6 +9279,7 @@
    "flag_css": "linear-gradient(90deg,#C8102E 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#C8102E 66.7% 100.0%)",
    "official_site": "https://nauticope.com",
    "official_tickets": "https://nauticope.com",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/nautico.html",
@@ -9085,6 +9319,7 @@
    "flag_css": "linear-gradient(90deg,#000000 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#000000 66.7% 100.0%)",
    "official_site": "https://operarioferroviario.com.br",
    "official_tickets": "https://operarioferroviario.com.br",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/operario-pr.html",
@@ -9120,6 +9355,7 @@
    "flag_css": "linear-gradient(90deg,#FFD200 0.0% 33.3%,#000000 33.3% 66.7%,#FFD200 66.7% 100.0%)",
    "official_site": "https://saobernardofc.soudaliga.com.br",
    "official_tickets": "https://saobernardofc.soudaliga.com.br",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/sao-bernardo.html",
@@ -9155,6 +9391,7 @@
    "flag_css": "linear-gradient(90deg,#E30613 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#E30613 66.7% 100.0%)",
    "official_site": "https://botafogofutebolsa.com.br",
    "official_tickets": "https://botafogofutebolsa.com.br",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/botafogo-sp.html",
@@ -9188,8 +9425,9 @@
     "#000000"
    ],
    "flag_css": "linear-gradient(90deg,#000000 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#000000 66.7% 100.0%)",
-   "official_site": "https://athleticclub.com.br",
-   "official_tickets": "https://athleticclub.com.br",
+   "official_site": null,
+   "official_tickets": null,
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/athletic-mg.html",
@@ -9225,6 +9463,7 @@
    "flag_css": "linear-gradient(90deg,#000000 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#000000 66.7% 100.0%)",
    "official_site": "https://maringafc.com.br",
    "official_tickets": "https://maringafc.com.br",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/maringa.html",
@@ -9260,6 +9499,7 @@
    "flag_css": "linear-gradient(90deg,#E30613 0.0% 33.3%,#000000 33.3% 66.7%,#E30613 66.7% 100.0%)",
    "official_site": "https://www.santacruzpe.com.br",
    "official_tickets": "https://www.santacruzpe.com.br",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/santa-cruz.html",
@@ -9295,6 +9535,7 @@
    "flag_css": "linear-gradient(90deg,#7B1E2B 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#7B1E2B 66.7% 100.0%)",
    "official_site": "https://www.ferroviariasa.com.br",
    "official_tickets": "https://www.ferroviariasa.com.br",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/ferroviaria.html",
@@ -9330,6 +9571,7 @@
    "flag_css": "linear-gradient(90deg,#000000 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#000000 66.7% 100.0%)",
    "official_site": "https://interdelimeira.com",
    "official_tickets": "https://interdelimeira.com",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/inter-limeira.html",
@@ -9365,6 +9607,7 @@
    "flag_css": "linear-gradient(90deg,#FFFFFF 0.0% 33.3%,#E30613 33.3% 66.7%,#FFFFFF 66.7% 100.0%)",
    "official_site": "https://www.riverplate.com",
    "official_tickets": "https://www.riverplate.com",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/river.html",
@@ -9400,6 +9643,7 @@
    "flag_css": "linear-gradient(90deg,#0A2D6E 0.0% 33.3%,#F7C600 33.3% 66.7%,#0A2D6E 66.7% 100.0%)",
    "official_site": "https://www.bocajuniors.com.ar",
    "official_tickets": "https://www.bocajuniors.com.ar",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/boca.html",
@@ -9435,6 +9679,7 @@
    "flag_css": "linear-gradient(90deg,#6CB4E4 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#6CB4E4 66.7% 100.0%)",
    "official_site": "https://www.racingclub.com.ar",
    "official_tickets": "https://www.racingclub.com.ar",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/racing-club.html",
@@ -9470,6 +9715,7 @@
    "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#D2001F 66.7% 100.0%)",
    "official_site": "https://www.clubaindependiente.com.ar",
    "official_tickets": "https://www.clubaindependiente.com.ar",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/independiente.html",
@@ -9512,6 +9758,7 @@
    "flag_css": "linear-gradient(90deg,#0A2A6B 0.0% 33.3%,#D2001F 33.3% 66.7%,#0A2A6B 66.7% 100.0%)",
    "official_site": "https://www.sanlorenzo.com.ar",
    "official_tickets": "https://www.sanlorenzo.com.ar",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/san-lorenzo.html",
@@ -9547,6 +9794,7 @@
    "flag_css": "linear-gradient(90deg,#FFFFFF 0.0% 33.3%,#D2001F 33.3% 66.7%,#FFFFFF 66.7% 100.0%)",
    "official_site": "https://www.clubahuracan.com.ar",
    "official_tickets": "https://www.clubahuracan.com.ar",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/huracan.html",
@@ -9582,6 +9830,7 @@
    "flag_css": "linear-gradient(90deg,#FFFFFF 0.0% 33.3%,#0A3B8C 33.3% 66.7%,#FFFFFF 66.7% 100.0%)",
    "official_site": "https://velez.com.ar",
    "official_tickets": "https://velez.com.ar",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/velez.html",
@@ -9617,6 +9866,7 @@
    "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#D2001F 66.7% 100.0%)",
    "official_site": "https://estudiantesdelaplata.com",
    "official_tickets": "https://estudiantesdelaplata.com",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/estudiantes.html",
@@ -9658,6 +9908,7 @@
    "flag_css": "linear-gradient(90deg,#FFFFFF 0.0% 33.3%,#0A2A5E 33.3% 66.7%,#FFFFFF 66.7% 100.0%)",
    "official_site": "https://www.gimnasia.org.ar",
    "official_tickets": "https://www.gimnasia.org.ar",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/gimnasia-lp.html",
@@ -9693,6 +9944,7 @@
    "flag_css": "linear-gradient(90deg,#7B1E2E 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#7B1E2E 66.7% 100.0%)",
    "official_site": "https://clublanus.com",
    "official_tickets": "https://clublanus.com",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/lanus.html",
@@ -9728,6 +9980,7 @@
    "flag_css": "linear-gradient(90deg,#00843D 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#00843D 66.7% 100.0%)",
    "official_site": "https://clubabanfield.org",
    "official_tickets": "https://clubabanfield.org",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/banfield.html",
@@ -9771,6 +10024,7 @@
    "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#D2001F 66.7% 100.0%)",
    "official_site": "https://argentinosjuniors.com.ar",
    "official_tickets": "https://argentinosjuniors.com.ar",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/argentinos.html",
@@ -9806,6 +10060,7 @@
    "flag_css": "linear-gradient(90deg,#0A2A6B 0.0% 33.3%,#D2001F 33.3% 66.7%,#0A2A6B 66.7% 100.0%)",
    "official_site": "https://catigre.com.ar",
    "official_tickets": "https://catigre.com.ar",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/tigre.html",
@@ -9845,6 +10100,7 @@
    "flag_css": "linear-gradient(90deg,#FFD100 0.0% 33.3%,#00843D 33.3% 66.7%,#FFD100 66.7% 100.0%)",
    "official_site": "https://www.defensayjusticia.org.ar",
    "official_tickets": "https://www.defensayjusticia.org.ar",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/defensa.html",
@@ -9880,6 +10136,7 @@
    "flag_css": "linear-gradient(90deg,#FFFFFF 0.0% 33.3%,#5C3A1E 33.3% 66.7%,#FFFFFF 66.7% 100.0%)",
    "official_site": "https://cap.org.ar",
    "official_tickets": "https://cap.org.ar",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/platense.html",
@@ -9919,6 +10176,7 @@
    "flag_css": "linear-gradient(90deg,#000000 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#000000 66.7% 100.0%)",
    "official_site": "https://deportivoriestra.com.ar",
    "official_tickets": "https://deportivoriestra.com.ar",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/riestra.html",
@@ -9954,6 +10212,7 @@
    "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#D2001F 66.7% 100.0%)",
    "official_site": "https://barracascentral.com",
    "official_tickets": "https://barracascentral.com",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/barracas.html",
@@ -9989,6 +10248,7 @@
    "flag_css": "linear-gradient(90deg,#0A2A5E 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#0A2A5E 66.7% 100.0%)",
    "official_site": "https://www.clubtalleres.com.ar",
    "official_tickets": "https://www.clubtalleres.com.ar",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/talleres.html",
@@ -10024,6 +10284,7 @@
    "flag_css": "linear-gradient(90deg,#6CB4E4 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#6CB4E4 66.7% 100.0%)",
    "official_site": "https://belgrano.com.ar",
    "official_tickets": "https://belgrano.com.ar",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/belgrano.html",
@@ -10059,6 +10320,7 @@
    "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#D2001F 66.7% 100.0%)",
    "official_site": "https://institutoacc.com.ar",
    "official_tickets": "https://institutoacc.com.ar",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/instituto.html",
@@ -10094,6 +10356,7 @@
    "flag_css": "linear-gradient(90deg,#6CB4E4 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#6CB4E4 66.7% 100.0%)",
    "official_site": "https://aaestudiantes.com.ar",
    "official_tickets": "https://aaestudiantes.com.ar",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/estudiantes-rc.html",
@@ -10129,6 +10392,7 @@
    "flag_css": "linear-gradient(90deg,#0A3B8C 0.0% 33.3%,#F7C600 33.3% 66.7%,#0A3B8C 66.7% 100.0%)",
    "official_site": "https://rosariocentral.com",
    "official_tickets": "https://rosariocentral.com",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/rosario-central.html",
@@ -10174,6 +10438,7 @@
    "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#000000 33.3% 66.7%,#D2001F 66.7% 100.0%)",
    "official_site": "https://newellsoldboys.com.ar",
    "official_tickets": "https://newellsoldboys.com.ar",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/newells.html",
@@ -10209,6 +10474,7 @@
    "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#D2001F 66.7% 100.0%)",
    "official_site": "https://clubaunion.com.ar",
    "official_tickets": "https://clubaunion.com.ar",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/union.html",
@@ -10244,6 +10510,7 @@
    "flag_css": "linear-gradient(90deg,#6CB4E4 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#6CB4E4 66.7% 100.0%)",
    "official_site": "https://www.clubatleticotucuman.com.ar",
    "official_tickets": "https://www.clubatleticotucuman.com.ar",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/atletico-tucuman.html",
@@ -10279,6 +10546,7 @@
    "flag_css": "linear-gradient(90deg,#000000 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#000000 66.7% 100.0%)",
    "official_site": "https://cacentralcordoba.com",
    "official_tickets": "https://cacentralcordoba.com",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/central-cordoba.html",
@@ -10314,6 +10582,7 @@
    "flag_css": "linear-gradient(90deg,#0A2A6B 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#0A2A6B 66.7% 100.0%)",
    "official_site": "https://csir.com.ar",
    "official_tickets": "https://csir.com.ar",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/ind-rivadavia.html",
@@ -10356,6 +10625,7 @@
    "flag_css": "linear-gradient(90deg,#FFFFFF 0.0% 33.3%,#000000 33.3% 66.7%,#FFFFFF 66.7% 100.0%)",
    "official_site": "https://gimnasiayesgrimamza.com.ar",
    "official_tickets": "https://gimnasiayesgrimamza.com.ar",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/gimnasia-mza.html",
@@ -10391,6 +10661,7 @@
    "flag_css": "linear-gradient(90deg,#00843D 0.0% 33.3%,#FFD100 33.3% 66.7%,#00843D 66.7% 100.0%)",
    "official_site": "https://aldosivi.com",
    "official_tickets": "https://aldosivi.com",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/aldosivi.html",
@@ -10426,6 +10697,7 @@
    "flag_css": "linear-gradient(90deg,#00843D 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#00843D 66.7% 100.0%)",
    "official_site": "https://clubatleticosarmiento.com",
    "official_tickets": "https://clubatleticosarmiento.com",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/sarmiento.html",
@@ -10461,6 +10733,7 @@
    "flag_css": "linear-gradient(90deg,#FFE600 0.0% 33.3%,#0A2A6B 33.3% 66.7%,#FFE600 66.7% 100.0%)",
    "official_site": "https://www.clubamerica.com.mx",
    "official_tickets": "https://www.clubamerica.com.mx",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/america.html",
@@ -10496,6 +10769,7 @@
    "flag_css": "linear-gradient(90deg,#C8102E 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#C8102E 66.7% 100.0%)",
    "official_site": "https://www.chivasdecorazon.com.mx",
    "official_tickets": "https://www.chivasdecorazon.com.mx",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/chivas.html",
@@ -10531,6 +10805,7 @@
    "flag_css": "linear-gradient(90deg,#0A3B8C 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#0A3B8C 66.7% 100.0%)",
    "official_site": "https://www.cruzazulfc.com.mx",
    "official_tickets": "https://www.cruzazulfc.com.mx",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/cruz-azul.html",
@@ -10566,6 +10841,7 @@
    "flag_css": "linear-gradient(90deg,#0A2240 0.0% 33.3%,#C5A253 33.3% 66.7%,#0A2240 66.7% 100.0%)",
    "official_site": "https://pumas.mx",
    "official_tickets": "https://pumas.mx",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/pumas.html",
@@ -10601,6 +10877,7 @@
    "flag_css": "linear-gradient(90deg,#FDB813 0.0% 33.3%,#0A3B8C 33.3% 66.7%,#FDB813 66.7% 100.0%)",
    "official_site": "https://www.tigres.com.mx",
    "official_tickets": "https://www.tigres.com.mx",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/tigres.html",
@@ -10636,6 +10913,7 @@
    "flag_css": "linear-gradient(90deg,#0A2240 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#0A2240 66.7% 100.0%)",
    "official_site": "https://www.rayados.com",
    "official_tickets": "https://www.rayados.com",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/monterrey.html",
@@ -10675,6 +10953,7 @@
    "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#D2001F 66.7% 100.0%)",
    "official_site": "https://www.tolucafc.com",
    "official_tickets": "https://www.tolucafc.com",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/toluca.html",
@@ -10710,6 +10989,7 @@
    "flag_css": "linear-gradient(90deg,#00843D 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#00843D 66.7% 100.0%)",
    "official_site": "https://www.clubsantos.mx",
    "official_tickets": "https://www.clubsantos.mx",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/santos-laguna.html",
@@ -10745,6 +11025,7 @@
    "flag_css": "linear-gradient(90deg,#0A2A6B 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#0A2A6B 66.7% 100.0%)",
    "official_site": "https://www.tuzos.com.mx",
    "official_tickets": "https://www.tuzos.com.mx",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/pachuca.html",
@@ -10780,6 +11061,7 @@
    "flag_css": "linear-gradient(90deg,#00843D 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#00843D 66.7% 100.0%)",
    "official_site": "https://www.clubleon.mx",
    "official_tickets": "https://www.clubleon.mx",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/leon.html",
@@ -10815,6 +11097,7 @@
    "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#000000 33.3% 66.7%,#D2001F 66.7% 100.0%)",
    "official_site": "https://atlasfc.com.mx",
    "official_tickets": "https://atlasfc.com.mx",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/atlas.html",
@@ -10850,6 +11133,7 @@
    "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#D2001F 66.7% 100.0%)",
    "official_site": "https://clubnecaxa.mx",
    "official_tickets": "https://clubnecaxa.mx",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/necaxa.html",
@@ -10885,6 +11169,7 @@
    "flag_css": "linear-gradient(90deg,#0A2A6B 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#0A2A6B 66.7% 100.0%)",
    "official_site": "https://www.clubpuebla.com",
    "official_tickets": "https://www.clubpuebla.com",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/puebla.html",
@@ -10920,6 +11205,7 @@
    "flag_css": "linear-gradient(90deg,#0A2A6B 0.0% 33.3%,#000000 33.3% 66.7%,#0A2A6B 66.7% 100.0%)",
    "official_site": "https://www.clubqueretaro.com",
    "official_tickets": "https://www.clubqueretaro.com",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/queretaro.html",
@@ -10955,6 +11241,7 @@
    "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#000000 33.3% 66.7%,#D2001F 66.7% 100.0%)",
    "official_site": "https://xolos.com.mx",
    "official_tickets": "https://xolos.com.mx",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/tijuana.html",
@@ -10990,6 +11277,7 @@
    "flag_css": "linear-gradient(90deg,#00843D 0.0% 33.3%,#D2001F 33.3% 66.7%,#00843D 66.7% 100.0%)",
    "official_site": "https://fcjuarez.com",
    "official_tickets": "https://fcjuarez.com",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/juarez.html",
@@ -11025,6 +11313,7 @@
    "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#0A2A6B 33.3% 66.7%,#D2001F 66.7% 100.0%)",
    "official_site": "https://www.atleticodesanluis.mx",
    "official_tickets": "https://www.atleticodesanluis.mx",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/san-luis.html",
@@ -11060,6 +11349,7 @@
    "flag_css": "linear-gradient(90deg,#0A2A6B 0.0% 33.3%,#D2001F 33.3% 66.7%,#0A2A6B 66.7% 100.0%)",
    "official_site": "https://atlantefutbol.com",
    "official_tickets": "https://atlantefutbol.com",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/atlante.html",
@@ -11095,6 +11385,7 @@
    "flag_css": "linear-gradient(90deg,#F58220 0.0% 33.3%,#00843D 33.3% 66.7%,#F58220 66.7% 100.0%)",
    "official_site": "https://www.alanyaspor.org.tr",
    "official_tickets": "https://www.passo.com.tr/",
+   "sells_via": "Passo",
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/alanyaspor.html",
@@ -11130,6 +11421,7 @@
    "flag_css": "linear-gradient(90deg,#00843D 0.0% 33.3%,#D2001F 33.3% 66.7%,#00843D 66.7% 100.0%)",
    "official_site": "https://www.amedsportif.com",
    "official_tickets": "https://www.passo.com.tr/",
+   "sells_via": "Passo",
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/amedspor.html",
@@ -11165,6 +11457,7 @@
    "flag_css": "linear-gradient(90deg,#F26522 0.0% 33.3%,#0A2240 33.3% 66.7%,#F26522 66.7% 100.0%)",
    "official_site": "https://ibfk.com.tr",
    "official_tickets": "https://www.passo.com.tr/",
+   "sells_via": "Passo",
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/basaksehir.html",
@@ -11200,6 +11493,7 @@
    "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#000000 33.3% 66.7%,#D2001F 66.7% 100.0%)",
    "official_site": "https://corumfk.com.tr",
    "official_tickets": "https://www.passo.com.tr/",
+   "sells_via": "Passo",
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/corum.html",
@@ -11235,6 +11529,7 @@
    "flag_css": "linear-gradient(90deg,#0A3B8C 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#0A3B8C 66.7% 100.0%)",
    "official_site": "https://erzurumsporfk.org",
    "official_tickets": "https://www.passo.com.tr/",
+   "sells_via": "Passo",
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/erzurumspor.html",
@@ -11270,6 +11565,7 @@
    "flag_css": "linear-gradient(90deg,#6A2C91 0.0% 33.3%,#FFD100 33.3% 66.7%,#6A2C91 66.7% 100.0%)",
    "official_site": "https://www.eyupspor.com",
    "official_tickets": "https://www.passo.com.tr/",
+   "sells_via": "Passo",
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/eyupspor.html",
@@ -11305,6 +11601,7 @@
    "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#000000 33.3% 66.7%,#D2001F 66.7% 100.0%)",
    "official_site": "https://gaziantepfk.org",
    "official_tickets": "https://www.passo.com.tr/",
+   "sells_via": "Passo",
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/gaziantep.html",
@@ -11340,6 +11637,7 @@
    "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#000000 33.3% 66.7%,#D2001F 66.7% 100.0%)",
    "official_site": "https://www.genclerbirligi.org.tr",
    "official_tickets": "https://www.passo.com.tr/",
+   "sells_via": "Passo",
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/genclerbirligi.html",
@@ -11375,6 +11673,7 @@
    "flag_css": "linear-gradient(90deg,#FFD100 0.0% 33.3%,#D2001F 33.3% 66.7%,#FFD100 66.7% 100.0%)",
    "official_site": "https://www.goztepe.org.tr",
    "official_tickets": "https://www.passo.com.tr/",
+   "sells_via": "Passo",
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/goztepe.html",
@@ -11414,6 +11713,7 @@
    "flag_css": "linear-gradient(90deg,#0A2A6B 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#0A2A6B 66.7% 100.0%)",
    "official_site": "https://www.kasimpasa.com.tr",
    "official_tickets": "https://www.passo.com.tr/",
+   "sells_via": "Passo",
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/kasimpasa.html",
@@ -11449,6 +11749,7 @@
    "flag_css": "linear-gradient(90deg,#00843D 0.0% 33.3%,#000000 33.3% 66.7%,#00843D 66.7% 100.0%)",
    "official_site": "https://kocaelispor.com.tr",
    "official_tickets": "https://www.passo.com.tr/",
+   "sells_via": "Passo",
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/kocaelispor.html",
@@ -11484,6 +11785,7 @@
    "flag_css": "linear-gradient(90deg,#00843D 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#00843D 66.7% 100.0%)",
    "official_site": "https://www.konyaspor.org.tr",
    "official_tickets": "https://www.passo.com.tr/",
+   "sells_via": "Passo",
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/konyaspor.html",
@@ -11519,6 +11821,7 @@
    "flag_css": "linear-gradient(90deg,#00843D 0.0% 33.3%,#0A3B8C 33.3% 66.7%,#00843D 66.7% 100.0%)",
    "official_site": "https://caykurrizespor.org.tr",
    "official_tickets": "https://www.passo.com.tr/",
+   "sells_via": "Passo",
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/rizespor.html",
@@ -11554,6 +11857,7 @@
    "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#D2001F 66.7% 100.0%)",
    "official_site": "https://www.samsunspor.org.tr",
    "official_tickets": "https://www.passo.com.tr/",
+   "sells_via": "Passo",
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/samsunspor.html",
@@ -11589,6 +11893,7 @@
    "flag_css": "linear-gradient(90deg,#7B1E3A 0.0% 33.3%,#5BC2E7 33.3% 66.7%,#7B1E3A 66.7% 100.0%)",
    "official_site": "https://www.trabzonspor.org.tr",
    "official_tickets": "https://www.passo.com.tr/",
+   "sells_via": "Passo",
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/trabzonspor.html",
@@ -11624,6 +11929,7 @@
    "flag_css": "linear-gradient(90deg,#000000 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#000000 66.7% 100.0%)",
    "official_site": "https://academicodeviseu.pt",
    "official_tickets": "https://academicodeviseu.pt/bilheteira/",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/academico-viseu.html",
@@ -11659,6 +11965,7 @@
    "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#D2001F 66.7% 100.0%)",
    "official_site": "https://www.fcalverca.pt",
    "official_tickets": "https://www.fcalverca.pt",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/alverca.html",
@@ -11694,6 +12001,7 @@
    "flag_css": "linear-gradient(90deg,#FFD100 0.0% 33.3%,#0A2A6B 33.3% 66.7%,#FFD100 66.7% 100.0%)",
    "official_site": "https://fcarouca.eu",
    "official_tickets": "https://fcarouca.eu",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/arouca.html",
@@ -11729,6 +12037,7 @@
    "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#D2001F 66.7% 100.0%)",
    "official_site": "https://scbraga.pt",
    "official_tickets": "https://scbraga.pt",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/braga.html",
@@ -11764,6 +12073,7 @@
    "flag_css": "linear-gradient(90deg,#000000 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#000000 66.7% 100.0%)",
    "official_site": "https://casapiaac.pt",
    "official_tickets": "https://casapiaac.pt",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/casa-pia.html",
@@ -11799,6 +12109,7 @@
    "flag_css": "linear-gradient(90deg,#FFD100 0.0% 33.3%,#0A2A6B 33.3% 66.7%,#FFD100 66.7% 100.0%)",
    "official_site": "https://www.estorilpraia.pt",
    "official_tickets": "https://www.estorilpraia.pt/bilheteira",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/estoril.html",
@@ -11834,6 +12145,7 @@
    "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#00843D 33.3% 66.7%,#D2001F 66.7% 100.0%)",
    "official_site": "https://www.cfeamadora.pt",
    "official_tickets": "https://www.cfeamadora.pt",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/estrela-amadora.html",
@@ -11869,6 +12181,7 @@
    "flag_css": "linear-gradient(90deg,#0A2A6B 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#0A2A6B 66.7% 100.0%)",
    "official_site": "https://www.fcfamalicao.pt",
    "official_tickets": "https://www.fcfamalicao.pt",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/famalicao.html",
@@ -11908,6 +12221,7 @@
    "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#0A2A6B 33.3% 66.7%,#D2001F 66.7% 100.0%)",
    "official_site": "https://gilvicentefc.pt",
    "official_tickets": "https://gilvicentefc.pt",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/gil-vicente.html",
@@ -11943,6 +12257,7 @@
    "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#00843D 33.3% 66.7%,#D2001F 66.7% 100.0%)",
    "official_site": "https://csmaritimo.pt",
    "official_tickets": "https://csmaritimo.pt/bilheteira",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/maritimo.html",
@@ -11978,6 +12293,7 @@
    "flag_css": "linear-gradient(90deg,#00843D 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#00843D 66.7% 100.0%)",
    "official_site": "https://moreirensefc.pt",
    "official_tickets": "https://moreirensefc.pt",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/moreirense.html",
@@ -12013,6 +12329,7 @@
    "flag_css": "linear-gradient(90deg,#000000 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#000000 66.7% 100.0%)",
    "official_site": "https://www.cdnacional.pt",
    "official_tickets": "https://www.cdnacional.pt/bilheteira/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/nacional.html",
@@ -12048,6 +12365,7 @@
    "flag_css": "linear-gradient(90deg,#00843D 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#00843D 66.7% 100.0%)",
    "official_site": "https://rioavefc.pt",
    "official_tickets": "https://rioavefc.pt",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/rio-ave.html",
@@ -12088,6 +12406,7 @@
    "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#D2001F 66.7% 100.0%)",
    "official_site": "https://www.cdsantaclara.pt",
    "official_tickets": "https://www.cdsantaclara.pt",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/santa-clara.html",
@@ -12123,6 +12442,7 @@
    "flag_css": "linear-gradient(90deg,#FFFFFF 0.0% 33.3%,#000000 33.3% 66.7%,#FFFFFF 66.7% 100.0%)",
    "official_site": "https://vitoriasc.pt",
    "official_tickets": "https://smartfan.vitoriasc.pt/bilheteira",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/vitoria-guimaraes.html",
@@ -12162,6 +12482,7 @@
    "flag_css": "linear-gradient(90deg,#FFD100 0.0% 33.3%,#00843D 33.3% 66.7%,#FFD100 66.7% 100.0%)",
    "official_site": "https://adodenhaag.nl",
    "official_tickets": "https://adodenhaag.nl",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/ado-den-haag.html",
@@ -12197,6 +12518,7 @@
    "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#D2001F 66.7% 100.0%)",
    "official_site": "https://www.az.nl",
    "official_tickets": "https://www.az.nl",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/az.html",
@@ -12232,6 +12554,7 @@
    "flag_css": "linear-gradient(90deg,#FFD100 0.0% 33.3%,#0A3B8C 33.3% 66.7%,#FFD100 66.7% 100.0%)",
    "official_site": "https://www.cambuur.nl",
    "official_tickets": "https://www.cambuur.nl",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/cambuur.html",
@@ -12267,6 +12590,7 @@
    "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#000000 33.3% 66.7%,#D2001F 66.7% 100.0%)",
    "official_site": "https://excelsiorrotterdam.nl",
    "official_tickets": "https://tickets.excelsiorrotterdam.nl/",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/excelsior.html",
@@ -12302,6 +12626,7 @@
    "flag_css": "linear-gradient(90deg,#FFD100 0.0% 33.3%,#00843D 33.3% 66.7%,#FFD100 66.7% 100.0%)",
    "official_site": "https://fortunasittard.nl",
    "official_tickets": "https://fortunasittard.nl/info/tickets",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/fortuna-sittard.html",
@@ -12337,6 +12662,7 @@
    "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#FFD100 33.3% 66.7%,#D2001F 66.7% 100.0%)",
    "official_site": "https://www.ga-eagles.nl",
    "official_tickets": "https://www.ga-eagles.nl",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/go-ahead-eagles.html",
@@ -12372,6 +12698,7 @@
    "flag_css": "linear-gradient(90deg,#00843D 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#00843D 66.7% 100.0%)",
    "official_site": "https://www.fcgroningen.nl",
    "official_tickets": "https://tickets.fcgroningen.nl/",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/groningen.html",
@@ -12407,6 +12734,7 @@
    "flag_css": "linear-gradient(90deg,#0A3B8C 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#0A3B8C 66.7% 100.0%)",
    "official_site": "https://www.sc-heerenveen.nl",
    "official_tickets": "https://www.sc-heerenveen.nl/supporters/ticketing",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/heerenveen.html",
@@ -12442,6 +12770,7 @@
    "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#00843D 33.3% 66.7%,#D2001F 66.7% 100.0%)",
    "official_site": "https://www.nec-nijmegen.nl",
    "official_tickets": "https://www.nec-nijmegen.nl",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/nec.html",
@@ -12485,6 +12814,7 @@
    "flag_css": "linear-gradient(90deg,#0A3B8C 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#0A3B8C 66.7% 100.0%)",
    "official_site": "https://peczwolle.nl",
    "official_tickets": "https://peczwolle.nl/kaartverkoopinformatie",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/pec-zwolle.html",
@@ -12530,6 +12860,7 @@
    "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#D2001F 66.7% 100.0%)",
    "official_site": "https://www.sparta-rotterdam.nl",
    "official_tickets": "https://www.sparta-rotterdam.nl/clubliefde/ticketinformatie/",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/sparta-rotterdam.html",
@@ -12565,6 +12896,7 @@
    "flag_css": "linear-gradient(90deg,#FFFFFF 0.0% 33.3%,#0A3B8C 33.3% 66.7%,#FFFFFF 66.7% 100.0%)",
    "official_site": "https://sctelstar.nl",
    "official_tickets": "https://sctelstar.nl",
+   "sells_via": null,
    "route": "direct",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/telstar.html",
@@ -12608,6 +12940,7 @@
    "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#D2001F 66.7% 100.0%)",
    "official_site": "https://fctwente.nl",
    "official_tickets": "https://fctwente.nl/wedstrijden/kaartverkoop",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/twente.html",
@@ -12643,6 +12976,7 @@
    "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#D2001F 66.7% 100.0%)",
    "official_site": "https://www.fcutrecht.nl",
    "official_tickets": "https://www.fcutrecht.nl/kaartverkoop/",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/utrecht.html",
@@ -12678,6 +13012,7 @@
    "flag_css": "linear-gradient(90deg,#D2001F 0.0% 33.3%,#FFFFFF 33.3% 66.7%,#D2001F 66.7% 100.0%)",
    "official_site": "https://www.willem-ii.nl",
    "official_tickets": "https://www.willem-ii.nl",
+   "sells_via": null,
    "route": "headline",
    "pages": {
     "es": "https://ticketwhistle.com/es/entradas/willem-ii.html",
