@@ -1,27 +1,28 @@
-# Accuracy check 2026-12-15 17:10 UTC
-Sales checked: 187 on 60 pages · accuracy 86.6% · {'VERIFIED': 162, 'CHECK': 15, 'MISMATCH': 3, 'NOT_ON_PAGE': 7, 'UNVERIFIABLE': 0}
-Tokens: {'input_tokens': 177352, 'output_tokens': 34889, 'cache_read_input_tokens': 42893, 'cache_creation_input_tokens': 727}
+# Accuracy check 2026-12-16 10:24 UTC
+Sales checked: 172 on 57 pages · accuracy 86.0% · {'VERIFIED': 148, 'MISMATCH': 3, 'CHECK': 13, 'NOT_ON_PAGE': 8, 'UNVERIFIABLE': 0}
+Tokens: {'input_tokens': 171697, 'output_tokens': 34417, 'cache_read_input_tokens': 40712, 'cache_creation_input_tokens': 727}
 
 ## Problems (fix these)
-- **CRITICAL** CHECK · Frosinone · Frosinone-Lazio, La Biglietteria · accessibility · our date 2026-12-16 not on page; page dates (MM-DD): 12-15 · https://www.frosinonecalcio.com/frosinone-lazio-la-biglietteria/
 - **CRITICAL** MISMATCH · Borussia Dortmund · Borussia Dortmund · AEK Athens (H) · Champions League · 27 Jan 2027 · general_sale · time: ours 12:00, page 00:00 (Europe/Berlin) · https://www.bvb.de/de/en/tickets/ticket-information/presale-schedule.html
 - **CRITICAL** MISMATCH · Hull City · Ticket Details: Nottingham Forest (A) · member_sale · time: ours 13:00, page 09:30 (Europe/London) · https://www.wearehullcity.co.uk/news/2026/december/15/ticket-details-nottingham-forest-a-26-27/
 - **CRITICAL** CHECK · Hull City · Ticket Details: Nottingham Forest (A) · member_sale · our date 2026-12-17 not on page; page dates (MM-DD): 12-16 · https://www.wearehullcity.co.uk/news/2026/december/15/ticket-details-nottingham-forest-a-26-27/
-- **CRITICAL** CHECK · Borussia Dortmund · Borussia Dortmund · 1. FC Köln (A) · Bundesliga · 12 Jan 2027 · member_sale · our date 2026-12-17 not on page; page dates (MM-DD): 01-12, 01-27, 12-16 · https://www.bvb.de/de/en/tickets/ticket-information/presale-schedule.html
+- **CRITICAL** CHECK · AFC Bournemouth · Ticket & points drop information Forest (A) · member_sale · our date 2026-12-17 not on page; page dates (MM-DD): 01-24 · https://www.afcb.co.uk/news/2026/december/14/Ticket---points-drop-information-Forest--A-/
+- **CRITICAL** MISMATCH · Borussia Dortmund · Borussia Dortmund · 1. FC Köln (A) · Bundesliga · 12 Jan 2027 · member_sale · time: ours 12:00, page 00:00 (Europe/Berlin) · https://www.bvb.de/de/en/tickets/ticket-information/presale-schedule.html
 - **CRITICAL** CHECK · Hull City · Ticket Details: Nottingham Forest (A) · member_sale · our date 2026-12-17 not on page; page dates (MM-DD): 12-16 · https://www.wearehullcity.co.uk/news/2026/december/15/ticket-details-nottingham-forest-a-26-27/
 - **CRITICAL** CHECK · Hull City · Ticket Details: Nottingham Forest (A) · member_sale · our date 2026-12-18 not on page; page dates (MM-DD): 12-16 · https://www.wearehullcity.co.uk/news/2026/december/15/ticket-details-nottingham-forest-a-26-27/
 - **CRITICAL** CHECK · Fiorentina · Fiorentina vs Bologna · on_sale · our date 2026-12-18 not on page; page dates (MM-DD): 11-19, 12-09, 12-14, 12-20 · https://www.acffiorentina.com/it/ticketing/a0c165bc-ecbd-47f5-be52-0ddc8869eb9a
 - **CRITICAL** CHECK · Hull City · Ticket Details: Nottingham Forest (A) · member_sale · our date 2026-12-18 not on page; page dates (MM-DD): 12-16 · https://www.wearehullcity.co.uk/news/2026/december/15/ticket-details-nottingham-forest-a-26-27/
-- **HIGH** CHECK · Galatasaray · Corendon Alanyaspor maçı biletleri öncelikli olarak satışta · member_sale · our date 2026-12-19 not on page; page dates (MM-DD): 12-15, 12-16 · https://www.galatasaray.org/haber/futbol/biletler/corendon-alanyaspor-maci-biletleri-oncelikli-olarak-satista/61637
+- **HIGH** CHECK · AFC Bournemouth · Ticket & points drop information Forest (A) · member_sale · our date 2026-12-20 not on page; page dates (MM-DD): 01-24 · https://www.afcb.co.uk/news/2026/december/14/Ticket---points-drop-information-Forest--A-/
 - **HIGH** CHECK · Hull City · Ticket Details: Nottingham Forest (A) · member_sale · our date 2026-12-21 not on page; page dates (MM-DD): 12-16 · https://www.wearehullcity.co.uk/news/2026/december/15/ticket-details-nottingham-forest-a-26-27/
 - **HIGH** CHECK · Hull City · Ticket Details: Nottingham Forest (A) · member_sale · our date 2026-12-21 not on page; page dates (MM-DD): 12-16 · https://www.wearehullcity.co.uk/news/2026/december/15/ticket-details-nottingham-forest-a-26-27/
 - **HIGH** CHECK · Hull City · Ticket Details: Nottingham Forest (A) · member_sale · our date 2026-12-22 not on page; page dates (MM-DD): 12-16 · https://www.wearehullcity.co.uk/news/2026/december/15/ticket-details-nottingham-forest-a-26-27/
+- **HIGH** CHECK · AFC Bournemouth · Ticket & points drop information Forest (A) · member_sale · our date 2026-12-22 not on page; page dates (MM-DD): 01-24 · https://www.afcb.co.uk/news/2026/december/14/Ticket---points-drop-information-Forest--A-/
+- **HIGH** NOT_ON_PAGE · Sunderland · Ticketing In December: The Key Dates · member_sale · page shows no dated sale · https://www.safc.com/news/2026/november/30/ticketing-in-december-the-key-dates/
 - **HIGH** NOT_ON_PAGE · Sunderland · Ticketing In December: The Key Dates · ballot · page shows no dated sale · https://www.safc.com/news/2026/november/30/ticketing-in-december-the-key-dates/
-- **HIGH** CHECK · Sunderland · Ticket Information: PFC Levski Sofia · general_sale · our date 2026-12-22 not on page; page dates (MM-DD): 01-02, 01-05, 01-07, 01-08, 12-15, 12-29 · https://www.safc.com/news/2026/december/15/levski-sofia--tickets-on-sale-15-december/
 - **HIGH** NOT_ON_PAGE · Sunderland · Ticketing In December: The Key Dates · member_sale · page shows no dated sale · https://www.safc.com/news/2026/november/30/ticketing-in-december-the-key-dates/
-- **HIGH** CHECK · Crystal Palace · Tickets for Chelsea (H) now on sale · resale · our date 2026-12-28 not on page; page dates (MM-DD): 11-30, 12-03, 12-08 · https://www.cpfc.co.uk/news/tickets/ticket-details-crystal-palace-chelsea-january-2027/
-- **HIGH** CHECK · Crystal Palace · Tickets for Chelsea (H) now on sale · resale · our date 2026-12-29 not on page; page dates (MM-DD): 11-30, 12-03, 12-08 · https://www.cpfc.co.uk/news/tickets/ticket-details-crystal-palace-chelsea-january-2027/
+- **HIGH** CHECK · AFC Bournemouth · Ticket & points drop information Forest (A) · general_sale · our date 2026-12-24 not on page; page dates (MM-DD): 01-24 · https://www.afcb.co.uk/news/2026/december/14/Ticket---points-drop-information-Forest--A-/
 - **HIGH** NOT_ON_PAGE · Sunderland · Ticketing In December: The Key Dates · member_sale · page shows no dated sale · https://www.safc.com/news/2026/november/30/ticketing-in-december-the-key-dates/
+- **HIGH** NOT_ON_PAGE · Sunderland · Ticketing In December: The Key Dates · ballot · page shows no dated sale · https://www.safc.com/news/2026/november/30/ticketing-in-december-the-key-dates/
 
 ## Duplicates (merge these in the engine; upcoming ones first, they can send two alert emails)
 - Bayer Leverkusen · member_sale · 2026-12-10T00:00:00+01:00 · 2 copies: Ticket-Überblick für die Spiele von Bayer 04 / Noch einfacher zum Heimspiel: Tickets künftig wieder direkt als ÖPNV-Fahrschein nutzbar · https://www.bayer04.de/de-de/news/bayer04/noch-einfacher-zum-heimspiel-tickets-kuenftig-wieder-direkt-als-oepnv-fahrschein-nutzbar https://www.bayer04.de/de-de/news/bayer04/ticket-ueberblick-fuer-die-spiele-von-bayer-04
