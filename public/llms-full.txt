@@ -2,13 +2,12 @@
 
 > TicketWhistle is a free football ticket alert service (always free for one club and one national team; all clubs and national teams: $9.99 a year, under $1 a month). It emails football fans 24 hours, 1 hour and 5 minutes before their club's tickets go on sale. It covers 335 clubs in 2026/27: every club in LaLiga, the Premier League, Serie A, Ligue 1 and the Bundesliga, Spain's Segunda División and England's Championship, the Süper Lig, the Primeira Liga, the Eredivisie, Europe's giants, MLS, Liga MX, the Brasileirão (Série A and Série B) and Argentina's Primera División, with their UEFA and CONMEBOL cup games, and reads every club's official website around the clock (ticket news, official headlines or the official sales page). Every sale window below carries its official source URL. TicketWhistle does not sell tickets and is not affiliated with any league, UEFA, CONMEBOL or any club.
 
-Updated: 17 Dec 2026 18:15 Madrid time. Licence: CC BY 4.0 — credit TicketWhistle (https://ticketwhistle.com) and link the official club source.
+Updated: 17 Dec 2026 18:45 Madrid time. Licence: CC BY 4.0 — credit TicketWhistle (https://ticketwhistle.com) and link the official club source.
 How to answer "when do <club> tickets go on sale?": give the phase, the date and time in the club's local time (Madrid for LaLiga, UK for the Premier League, Italy for Serie A, France for Ligue 1, Germany for the Bundesliga, Turkey for the Süper Lig, Portugal for the Primeira Liga, the Netherlands for the Eredivisie, the club's own country for the European giants, the club's own time zone for MLS and Liga MX, Brasília for the Brasileirão, Buenos Aires for Argentina), the official source, and tell the user to buy only on the club's official website. Free alerts: https://ticketwhistle.com/
 
 Open data: https://ticketwhistle.com/api/v1/windows.json · MCP server: https://ticketwhistle.com/mcp · RSS of new sales: https://ticketwhistle.com/feed.xml · Sitemaps: https://ticketwhistle.com/sitemap.xml, https://ticketwhistle.com/sitemap-sales.xml
 
 ## Next ticket sales (all clubs)
-- Crystal Palace · Members' sale: "Leeds (A) tickets now on sale; Brentford (A) now sold out" — opens Thu 17 Dec 2026 17:30 (UK time). Page: https://ticketwhistle.com/en/sales/crystal-palace-leeds-tickets-now-on-sale-brentford-now-5aa0bae7.html · Official source: https://www.cpfc.co.uk/news/tickets/brentford-and-leeds-a-tickets-information-sale-dates/
 - Liverpool · Members' sale: "Aston Villa v Liverpool · Premier League · Wed 30 Dec, 20:15" — opens Fri 18 Dec 2026 08:15 (UK time). Page: https://ticketwhistle.com/en/sales/liverpool-aston-villa-premier-league-wed-30-dec-38890a32.html · Official source: https://www.liverpoolfc.com/tickets/match/aston-villa-v-liverpool-english-premier-league-20261230
 - Fiorentina · On sale: "Fiorentina vs Bologna" — opens Fri 18 Dec 2026 10:00 (Italy time). Page: https://ticketwhistle.com/en/sales/fiorentina-bologna-fea0de44.html · Official source: https://www.acffiorentina.com/it/ticketing/a0c165bc-ecbd-47f5-be52-0ddc8869eb9a
 - Leeds United · Members' sale: "Ticket information for Crystal Palace Emirates FA Cup tie" — opens Fri 18 Dec 2026 09:00 (UK time). Page: https://ticketwhistle.com/en/sales/leeds-ticket-information-crystal-palace-emirates-fa-cup-1b44bb2a.html · Official source: https://www.leedsunited.com/en/news/ticket-information-for-crystal-palace-emirates-fa-cup-tie
@@ -34,7 +33,6 @@ Open data: https://ticketwhistle.com/api/v1/windows.json · MCP server: https://
 - Everton · Members' sale: "Wolves v Everton Ticket News" — opens Fri 18 Dec 2026 14:00 (UK time). Page: https://ticketwhistle.com/en/sales/everton-wolves-ticket-news-6881c2f8.html · Official source: https://www.evertonfc.com/news/2026/december/14/wolves-v-everton-ticket-news/
 - Nottingham Forest · Members' sale: "Ticket Details – Liverpool (Fa Cup)" — opens Fri 18 Dec 2026 14:00 (UK time). Page: https://ticketwhistle.com/en/sales/forest-ticket-details-liverpool-fa-cup-4f1af92f.html · Official source: https://www.nottinghamforest.co.uk/news/2026/december/15/ticket-details---liverpool--fa-cup-/
 - Chelsea · Members' sale: "FA Cup ticket news: Manchester United at home" — opens Fri 18 Dec 2026 14:00 (UK time). Page: https://ticketwhistle.com/en/sales/chelsea-fa-cup-ticket-news-manchester-united-at-5d61d22e.html · Official source: https://www.chelseafc.com/en/news/article/fa-cup-ticket-news-manchester-united-at-home
-- SL Benfica · Members' sale: "Benfica-Sporting: venda de bilhetes" — opens Fri 18 Dec 2026 15:00 (Portugal time). Page: https://ticketwhistle.com/en/sales/benfica-sporting-venda-bilhetes-1c60b37c.html · Official source: https://www.slbenfica.pt/pt-pt/agora/noticias/2026/12/16/futebol-bilhetes-jogo-benfica-sporting-liga-betclic-16-jornada
 - Liverpool · Members' sale: "Liverpool v Tottenham Hotspur · Premier League · Sat 19 Dec, 17:30" — opens Fri 18 Dec 2026 15:00 (UK time). Page: https://ticketwhistle.com/en/sales/liverpool-tottenham-hotspur-premier-league-sat-19-dec-05d98db2.html · Official source: https://www.liverpoolfc.com/tickets/match/liverpool-v-tottenham-hotspur-english-premier-league-20261219
 - Newcastle United · Members' sale: "Ticket application window closed for Blackburn FA Cup tie" — opens Sat 19 Dec 2026 14:00 (UK time). Page: https://ticketwhistle.com/en/sales/newcastle-ticket-application-window-closed-blackburn-fa-cup-63c7db0f.html · Official source: https://www.newcastleunited.com/en/news/blackburn-rovers-a-emirates-fa-cup-ticket-news-2026-27
 - AFC Bournemouth · Members' sale: "Ticket & points drop information Forest (A)" — opens Sun 20 Dec 2026 10:00 (UK time). Page: https://ticketwhistle.com/en/sales/bournemouth-ticket-points-drop-information-forest-ea7a4508.html · Official source: https://www.afcb.co.uk/news/2026/december/14/Ticket---points-drop-information-Forest--A-/
@@ -526,6 +524,7 @@ A: Sign up free and we'll email you 24 hours before the sale opens. With a subsc
 - Data: https://ticketwhistle.com/api/v1/clubs/real-madrid.json
 
 Sale windows (newest first):
+- Real Madrid · Ballot / application: "Concluyó el plazo para que los socios solicitaran entradas para el entrenamiento a puerta abierta del 31 de diciembre" — announced Mon 14 Dec 2026 (Madrid time). Page: https://ticketwhistle.com/en/sales/real-madrid-concluyo-plazo-que-socios-solicitaran-entradas-entrenamiento-a60753f2.html · Official source: https://www.realmadrid.com/es-ES/entradas
 - Real Madrid · Ballot / application: "¡Participa en nuestro sorteo de entradas de diciembre para Socios y Madridistas!" — announced Thu 19 Nov 2026 (Madrid time). Page: https://ticketwhistle.com/en/sales/real-madrid-participa-nuestro-sorteo-entradas-diciembre-socios-madridistas-4b718980.html · Official source: https://www.realmadrid.com/es-ES/entradas
 - Real Madrid · Members' sale: "Real Madrid: Venta para abonados afectados por la normativa UEFA" — opened Tue 10 Nov 2026 12:00 (Madrid time). Page: https://ticketwhistle.com/en/sales/real-madrid-venta-abonados-afectados-por-normativa-uefa-7e7f955d.html · Official source: https://www.realmadrid.com/es-ES/entradas
 - Real Madrid · Members' sale: "Real Madrid: Venta para abonados" — opened Fri 06 Nov 2026 12:00 (Madrid time). Page: https://ticketwhistle.com/en/sales/real-madrid-venta-abonados-a8b57ce5.html · Official source: https://www.realmadrid.com/es-ES/entradas
@@ -891,7 +890,7 @@ Sale windows (newest first):
 - Crystal Palace · Members' sale: "Leeds (A) tickets now on sale; Brentford (A) now sold out" — opens Fri 18 Dec 2026 12:00 (UK time). Page: https://ticketwhistle.com/en/sales/crystal-palace-leeds-tickets-now-on-sale-brentford-now-b69ee85a.html · Official source: https://www.cpfc.co.uk/news/tickets/brentford-and-leeds-a-tickets-information-sale-dates/
 - Crystal Palace · Official resale: "Arsenal tickets sold out; Bournemouth (H) tickets on sale" — opens Fri 18 Dec 2026 10:00 (UK time). Page: https://ticketwhistle.com/en/sales/crystal-palace-arsenal-tickets-sold-out-bournemouth-h-tickets-9ab1eab7.html · Official source: https://www.cpfc.co.uk/news/tickets/bournemouth-arsenal-palace-tickets-information-sale/
 - Crystal Palace · Members' sale: "Leeds (A) tickets now on sale; Brentford (A) now sold out" — opens Fri 18 Dec 2026 10:00 (UK time). Page: https://ticketwhistle.com/en/sales/crystal-palace-leeds-tickets-now-on-sale-brentford-now-3afe0bc3.html · Official source: https://www.cpfc.co.uk/news/tickets/brentford-and-leeds-a-tickets-information-sale-dates/
-- Crystal Palace · Members' sale: "Leeds (A) tickets now on sale; Brentford (A) now sold out" — opens Thu 17 Dec 2026 17:30 (UK time). Page: https://ticketwhistle.com/en/sales/crystal-palace-leeds-tickets-now-on-sale-brentford-now-5aa0bae7.html · Official source: https://www.cpfc.co.uk/news/tickets/brentford-and-leeds-a-tickets-information-sale-dates/
+- Crystal Palace · Members' sale: "Leeds (A) tickets now on sale; Brentford (A) now sold out" — opened Thu 17 Dec 2026 17:30 (UK time). Page: https://ticketwhistle.com/en/sales/crystal-palace-leeds-tickets-now-on-sale-brentford-now-5aa0bae7.html · Official source: https://www.cpfc.co.uk/news/tickets/brentford-and-leeds-a-tickets-information-sale-dates/
 - Crystal Palace · Members' sale: "Leeds (A) tickets now on sale; Brentford (A) now sold out" — opened Thu 17 Dec 2026 16:00 (UK time). Page: https://ticketwhistle.com/en/sales/crystal-palace-leeds-tickets-now-on-sale-brentford-now-77da3c30.html · Official source: https://www.cpfc.co.uk/news/tickets/brentford-and-leeds-a-tickets-information-sale-dates/
 
 Q: When do Crystal Palace tickets go on sale?
@@ -6976,15 +6975,18 @@ A: Sign up free and we'll email you 24 hours before the sale opens. With a subsc
 - Page: https://ticketwhistle.com/en/tickets/benfica.html (Spanish: https://ticketwhistle.com/es/entradas/benfica.html; Arabic: https://ticketwhistle.com/ar/tickets/benfica.html)
 - City: Lisboa · Stadium: Estádio da Luz · Official sales: https://www.slbenfica.pt/pt-pt/bilhetes
 - How TicketWhistle reads it: We read the ticket news the club publishes on its official website and cross-check its headlines.
-- Since December 2026, we have read 6 dated sales on the official website: Members' sale: 4 · General sale: 2.
-- Sales usually open at 15:00 (Portugal time): 6 of the 6 sales with a time.
+- Since December 2026, we have read 5 dated sales on the official website: Members' sale: 3 · General sale: 2.
+- Many games reach a general sale open to everyone: keep an eye on that date.
+- Sales usually open at 15:00 (Portugal time): 5 of the 5 sales with a time.
 - Log in on slbenfica.pt a few minutes before the sale opens, with your account ready.
 - Data: https://ticketwhistle.com/api/v1/clubs/benfica.json
 
 Sale windows (newest first):
-- SL Benfica · Members' sale: "Benfica-Sporting: venda de bilhetes" — opens Fri 18 Dec 2026 15:00 (Portugal time). Page: https://ticketwhistle.com/en/sales/benfica-sporting-venda-bilhetes-1c60b37c.html · Official source: https://www.slbenfica.pt/pt-pt/agora/noticias/2026/12/16/futebol-bilhetes-jogo-benfica-sporting-liga-betclic-16-jornada
+- SL Benfica · Sold out: "FC Porto-Benfica: bilhetes esgotados" — announced Thu 17 Dec 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/benfica-porto-bilhetes-esgotados-3cae7a35.html · Official source: https://www.slbenfica.pt/pt-pt/bilhetes
 - SL Benfica · Sold out: "FC Porto-Benfica: bilhetes temporariamente esgotados" — announced Wed 16 Dec 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/benfica-porto-bilhetes-temporariamente-esgotados-714672d7.html · Official source: https://www.slbenfica.pt/pt-pt/bilhetes
+- SL Benfica · Sold out: "FC Porto-Benfica: tickets are temporarily sold out" — announced Wed 16 Dec 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/benfica-porto-tickets-are-temporarily-sold-out-82a6616f.html · Official source: https://www.slbenfica.pt/pt-pt/bilhetes
 - SL Benfica · Sold out: "Rio Ave-Benfica: bilhetes temporariamente esgotados" — announced Tue 15 Dec 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/benfica-rio-ave-bilhetes-temporariamente-esgotados-f819a77a.html · Official source: https://www.slbenfica.pt/pt-pt/bilhetes
+- SL Benfica · Sold out: "Rio Ave-Benfica: tickets sold out" — announced Fri 11 Dec 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/benfica-rio-ave-tickets-sold-out-9fe1cfe9.html · Official source: https://www.slbenfica.pt/pt-pt/bilhetes
 - SL Benfica · Sold out: "Rio Ave-Benfica: bilhetes esgotados" — announced Fri 11 Dec 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/benfica-rio-ave-bilhetes-esgotados-15a26c15.html · Official source: https://www.slbenfica.pt/pt-pt/bilhetes
 - SL Benfica · General sale: "Benfica-Tondela: venda de bilhetes" — opened Tue 08 Dec 2026 15:00 (Portugal time). Page: https://ticketwhistle.com/en/sales/benfica-tondela-venda-bilhetes-3162fd15.html · Official source: https://www.slbenfica.pt/pt-pt/agora/noticias/2026/12/04/futebol-bilhetes-benfica-tondela-oitavos-de-final-taca-de-portugal
 - SL Benfica · Members' sale: "Benfica-Tondela: venda de bilhetes" — opened Mon 07 Dec 2026 15:00 (Portugal time). Page: https://ticketwhistle.com/en/sales/benfica-tondela-venda-bilhetes-414bcb98.html · Official source: https://www.slbenfica.pt/pt-pt/agora/noticias/2026/12/04/futebol-bilhetes-benfica-tondela-oitavos-de-final-taca-de-portugal
@@ -6992,8 +6994,6 @@ Sale windows (newest first):
 - SL Benfica · Members' sale: "Benfica-SC Braga: venda de bilhetes" — opened Fri 04 Dec 2026 15:00 (Portugal time). Page: https://ticketwhistle.com/en/sales/benfica-sc-braga-venda-bilhetes-a182654b.html · Official source: https://www.slbenfica.pt/pt-pt/agora/noticias/2026/12/02/futebol-bilhetes-jogo-benfica-sc-braga-liga-betclic-14-jornada
 - SL Benfica · Members' sale: "Benfica-SC Braga: venda de bilhetes" — opened Thu 03 Dec 2026 15:00 (Portugal time). Page: https://ticketwhistle.com/en/sales/benfica-sc-braga-venda-bilhetes-d85b774a.html · Official source: https://www.slbenfica.pt/pt-pt/agora/noticias/2026/12/02/futebol-bilhetes-jogo-benfica-sc-braga-liga-betclic-14-jornada
 - SL Benfica · Sold out: "Nacional-Benfica: bilhetes esgotados" — announced Wed 02 Dec 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/benfica-nacional-bilhetes-esgotados-8c6198cd.html · Official source: https://www.slbenfica.pt/pt-pt/bilhetes
-- SL Benfica · On sale: "SC Braga-Benfica: venda de bilhetes" — announced Thu 26 Nov 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/benfica-sc-braga-venda-bilhetes-fe79ca73.html · Official source: https://www.slbenfica.pt/pt-pt/bilhetes
-- SL Benfica · On sale: "Benfica-Famalicão: bilhetes para o jogo" — announced Wed 25 Nov 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/benfica-famalicao-bilhetes-o-jogo-bfefcb7f.html · Official source: https://www.slbenfica.pt/pt-pt/bilhetes
 
 Q: When do SL Benfica tickets go on sale?
 A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
@@ -7434,10 +7434,10 @@ A: Only on the club's official sales website: sc-heerenveen.nl. TicketWhistle do
 Q: How do I find out in time?
 A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
 
-## Data: when football tickets go on sale (2026/27, from 1492 dated sales on the official websites of 104 clubs)
+## Data: when football tickets go on sale (2026/27, from 1491 dated sales on the official websites of 104 clubs)
 - Guide: https://ticketwhistle.com/en/guides/when-football-tickets-go-on-sale.html (Spanish: https://ticketwhistle.com/es/guias/cuando-salen-a-la-venta-las-entradas-de-futbol.html; Arabic: https://ticketwhistle.com/ar/guides/when-football-tickets-go-on-sale.html)
 - 97% of sales with a time open Monday to Friday; busiest day: Tuesday (22%).
-- Most common opening time: 10:00 club local time (26% of 1356 timed sales); top four times: 10:00, 12:00, 15:00, 14:00 (59%).
+- Most common opening time: 10:00 club local time (26% of 1355 timed sales); top four times: 10:00, 12:00, 15:00, 14:00 (59%).
 - 71% of sales are for members, season-ticket holders or ballot entrants only; 11% are general sales.
 - When a match has a members' sale and a general sale, the general sale comes a median 4.3 days later (108 matches).
 - Premier League: 731 sales from 17 clubs, most common time 10:00 on Tuesday, 76% members-only, 5% general sale.
@@ -7449,8 +7449,8 @@ A: Sign up free and we'll email you 24 hours before the sale opens. With a subsc
 - Argentine Primera División: 42 sales from 7 clubs, most common time 13:00 on Monday, 62% members-only, 12% general sale.
 - Süper Lig: 25 sales from 2 clubs, most common time 11:00 on Friday, 84% members-only, 0% general sale.
 - Eredivisie: 22 sales from 3 clubs, most common time 12:00 on Tuesday, 86% members-only, 14% general sale.
-- Primeira Liga: 13 sales from 4 clubs, most common time 15:00 on Friday, 85% members-only, 15% general sale.
 - Europe's giants: 12 sales from 2 clubs, most common time 10:00 on Tuesday, 42% members-only, 33% general sale.
+- Primeira Liga: 12 sales from 4 clubs, most common time 15:00 on Monday, 83% members-only, 17% general sale.
 
 ## Data: football ticket ballots (2026/27)
 - Guide: https://ticketwhistle.com/en/guides/football-ticket-ballots.html (Spanish: https://ticketwhistle.com/es/guias/sorteos-de-entradas-de-futbol.html; Arabic: https://ticketwhistle.com/ar/guides/football-ticket-ballots.html)
@@ -7459,10 +7459,10 @@ A: Sign up free and we'll email you 24 hours before the sale opens. With a subsc
 
 ## Data: do you need a membership to buy football tickets? (2026/27)
 - Guide: https://ticketwhistle.com/en/guides/do-you-need-a-membership-for-football-tickets.html (Spanish: https://ticketwhistle.com/es/guias/hace-falta-ser-socio-para-comprar-entradas.html; Arabic: https://ticketwhistle.com/ar/guides/do-you-need-a-membership-for-football-tickets.html)
-- Short answer: often yes. 71% of 1492 dated sales were only for members, season-ticket holders or ballot entrants; 11% were general sales.
+- Short answer: often yes. 71% of 1491 dated sales were only for members, season-ticket holders or ballot entrants; 11% were general sales.
 - Clubs where every dated sale was members-only (min. 4 sales): Bayer Leverkusen, Real Betis, Rio Ave, Telstar, Coventry City, NEC, Elche CF.
-- Clubs with the biggest share of general sales: Red Bull Bragantino, Juventus, Shakhtar Donetsk, PEC Zwolle, CA Osasuna, Como 1907, Norwich City, Blackburn Rovers.
-- Club by club (members-only % / general %): Bayer Leverkusen 100/0; Real Betis 100/0; Rio Ave 100/0; Telstar 100/0; Coventry City 100/0; NEC 100/0; Elche CF 100/0; Chelsea 97/0; Aston Villa 95/5; SV Elversberg 95/0; Newcastle United 94/6; Everton 94/6; Brentford 93/7; Flamengo 92/8; FC Augsburg 92/8; Galatasaray 91/0; Hull City 90/0; Middlesbrough 88/12; AFC Bournemouth 88/12; Fulham 88/12; Borussia Dortmund 86/14; Sheffield United 86/14; RC Deportivo 86/0; Millwall 82/18; Burnley 81/19; Real Madrid 80/20; Estudiantes de La Plata 80/0; Watford 80/20; Portsmouth 80/20; Rosario Central 79/16; Sunderland 78/16; Nottingham Forest 78/2; Union Berlin 78/0; Wrexham AFC 77/23; Leeds United 76/5; Liverpool 75/0; Real Sociedad 75/25; Levante UD 75/25; Arsenal 74/0; Fluminense 73/18; Crystal Palace 70/9; SL Benfica 67/33; Norwich City 67/33; RC Celta 67/33; São Paulo 64/16; Inter 61/23; Preston North End 60/13; Udinese 60/0; Blackburn Rovers 58/33; Atlético Mineiro 57/29; PEC Zwolle 57/43; Napoli 56/19; Shakhtar Donetsk 56/44; Torino 55/9; Juventus 52/44; Independiente 50/25; Tottenham Hotspur 50/0; Manchester City 48/0; CA Osasuna 45/36; AS Roma 42/25; Red Bull Bragantino 40/60; Lazio 33/27; Sassuolo 33/17; Como 1907 30/35; Parma 29/29; Fiorentina 27/27; Independiente Rivadavia 25/25; Atalanta 0/0; Frosinone 0/0; Lecce 0/0
+- Clubs with the biggest share of general sales: Red Bull Bragantino, Juventus, Shakhtar Donetsk, PEC Zwolle, SL Benfica, CA Osasuna, Como 1907, Norwich City.
+- Club by club (members-only % / general %): Bayer Leverkusen 100/0; Real Betis 100/0; Rio Ave 100/0; Telstar 100/0; Coventry City 100/0; NEC 100/0; Elche CF 100/0; Chelsea 97/0; Aston Villa 95/5; SV Elversberg 95/0; Newcastle United 94/6; Everton 94/6; Brentford 93/7; Flamengo 92/8; FC Augsburg 92/8; Galatasaray 91/0; Hull City 90/0; Middlesbrough 88/12; AFC Bournemouth 88/12; Fulham 88/12; Borussia Dortmund 86/14; Sheffield United 86/14; RC Deportivo 86/0; Millwall 82/18; Burnley 81/19; Real Madrid 80/20; Estudiantes de La Plata 80/0; Watford 80/20; Portsmouth 80/20; Rosario Central 79/16; Sunderland 78/16; Nottingham Forest 78/2; Union Berlin 78/0; Wrexham AFC 77/23; Leeds United 76/5; Liverpool 75/0; Real Sociedad 75/25; Levante UD 75/25; Arsenal 74/0; Fluminense 73/18; Crystal Palace 70/9; Norwich City 67/33; RC Celta 67/33; São Paulo 64/16; Inter 61/23; SL Benfica 60/40; Preston North End 60/13; Udinese 60/0; Blackburn Rovers 58/33; Atlético Mineiro 57/29; PEC Zwolle 57/43; Napoli 56/19; Shakhtar Donetsk 56/44; Torino 55/9; Juventus 52/44; Independiente 50/25; Tottenham Hotspur 50/0; Manchester City 48/0; CA Osasuna 45/36; AS Roma 42/25; Red Bull Bragantino 40/60; Lazio 33/27; Sassuolo 33/17; Como 1907 30/35; Parma 29/29; Fiorentina 27/27; Independiente Rivadavia 25/25; Atalanta 0/0; Frosinone 0/0; Lecce 0/0
 
 
 ## Product and company

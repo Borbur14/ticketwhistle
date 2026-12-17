@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-12-17T17:15:25.900383+00:00",
- "last_scan": "2026-12-17T16:57:13.524826+00:00",
+ "generated_at": "2026-12-17T17:45:59.836341+00:00",
+ "last_scan": "2026-12-17T17:27:13.778245+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "club": {
   "id": "real-madrid",
@@ -57,6 +57,42 @@
   "popularity_rank": 1
  },
  "windows": [
+  {
+   "id": "a60753f2f07fa3e4",
+   "club_id": "real-madrid",
+   "club": "Real Madrid",
+   "title": "Concluyó el plazo para que los socios solicitaran entradas para el entrenamiento a puerta abierta del 31 de diciembre",
+   "match_name": null,
+   "phase": "ballot",
+   "phase_label_en": "Ballot / application",
+   "opens_at": null,
+   "announced_at": "2026-12-14T17:45:03+00:00",
+   "has_time": false,
+   "timezone": "Europe/Madrid",
+   "league": "LaLiga",
+   "competition": null,
+   "status": "on_sale_or_announced",
+   "source_url": "https://www.realmadrid.com/es-ES/entradas",
+   "source_kind": "headline",
+   "two_sources": false,
+   "match_at": null,
+   "match_verified": false,
+   "first_seen": "2026-12-17T17:27:13.778245+00:00",
+   "last_checked": "2026-12-17T17:27:13.778245+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/real-madrid.html",
+   "official_tickets": "https://www.realmadrid.com/es-ES/entradas",
+   "slug": "real-madrid-concluyo-plazo-que-socios-solicitaran-entradas-entrenamiento-a60753f2",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/real-madrid-concluyo-plazo-que-socios-solicitaran-entradas-entrenamiento-a60753f2.html",
+    "en": "https://ticketwhistle.com/en/sales/real-madrid-concluyo-plazo-que-socios-solicitaran-entradas-entrenamiento-a60753f2.html",
+    "ar": "https://ticketwhistle.com/ar/sales/real-madrid-concluyo-plazo-que-socios-solicitaran-entradas-entrenamiento-a60753f2.html",
+    "it": "https://ticketwhistle.com/it/vendite/real-madrid-concluyo-plazo-que-socios-solicitaran-entradas-entrenamiento-a60753f2.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/real-madrid-concluyo-plazo-que-socios-solicitaran-entradas-entrenamiento-a60753f2.html",
+    "de": "https://ticketwhistle.com/de/verkauf/real-madrid-concluyo-plazo-que-socios-solicitaran-entradas-entrenamiento-a60753f2.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/real-madrid-concluyo-plazo-que-socios-solicitaran-entradas-entrenamiento-a60753f2.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/real-madrid-concluyo-plazo-que-socios-solicitaran-entradas-entrenamiento-a60753f2.html"
+   }
+  },
   {
    "id": "4b718980ac513157",
    "club_id": "real-madrid",
