@@ -14,7 +14,7 @@ Full text for AI systems: https://ticketwhistle.com/llms-full.txt · New sales f
 - OpenAPI: https://ticketwhistle.com/openapi.json
 - MCP server (streamable HTTP): https://ticketwhistle.com/mcp — tools: upcoming_ticket_sales, get_club_ticket_windows, list_clubs, ticket_release_stats, create_ticket_alert (email sign-up, double opt-in)
 
-## Next sales (snapshot 17 Dec 2026 05:36 Madrid · 04:36 UK)
+## Next sales (snapshot 17 Dec 2026 06:07 Madrid · 05:07 UK)
 - [Liverpool: Members' sale — Liverpool v Tottenham Hotspur · Premier League · Sat 19 Dec, 17:30](https://ticketwhistle.com/en/sales/liverpool-tottenham-hotspur-premier-league-sat-19-dec-ddef73a9.html) — opens Thu 17 Dec 2026 08:15 UK time — official source https://www.liverpoolfc.com/tickets/match/liverpool-v-tottenham-hotspur-english-premier-league-20261219
 - [Liverpool: Accessible seats — Liverpool v Tottenham Hotspur · Premier League · Sat 19 Dec, 17:30](https://ticketwhistle.com/en/sales/liverpool-tottenham-hotspur-premier-league-sat-19-dec-e87bbf13.html) — opens Thu 17 Dec 2026 08:15 UK time — official source https://www.liverpoolfc.com/tickets/match/liverpool-v-tottenham-hotspur-english-premier-league-20261219
 - [Preston North End: General sale — Tickets – Middlesbrough (A)](https://ticketwhistle.com/en/sales/preston-tickets-middlesbrough-f9937038.html) — opens Thu 17 Dec 2026 09:00 UK time — official source https://www.pnefc.net/news/2026/december/11/tickets---middlesbrough--a-/
@@ -107,6 +107,7 @@ Every sale also has its own page: https://ticketwhistle.com/en/sales/<slug>.html
 - [Do you need a membership to buy football tickets?](https://ticketwhistle.com/en/guides/do-you-need-a-membership-for-football-tickets.html)
 - [Football ticket alerts compared: which service tells you when tickets go on sale?](https://ticketwhistle.com/en/guides/football-ticket-alerts-compared.html)
 - [How to buy national team tickets](https://ticketwhistle.com/en/guides/how-to-buy-national-team-tickets.html)
+- [How fast do football tickets sell out?](https://ticketwhistle.com/en/guides/how-fast-football-tickets-sell-out.html)
 
 ## How to buy tickets, club by club (official rules + our data)
 - [How to buy football tickets: club by club](https://ticketwhistle.com/en/guides/how-to-buy-football-tickets.html)
@@ -141,6 +142,7 @@ Every sale also has its own page: https://ticketwhistle.com/en/sales/<slug>.html
 - [How to buy Real Sociedad tickets](https://ticketwhistle.com/en/guides/how-to-buy-real-sociedad-tickets.html)
 - [How to buy Sevilla FC tickets](https://ticketwhistle.com/en/guides/how-to-buy-sevilla-tickets.html)
 - [How to buy Valencia CF tickets](https://ticketwhistle.com/en/guides/how-to-buy-valencia-tickets.html)
+- [How to buy Atalanta tickets](https://ticketwhistle.com/en/guides/how-to-buy-atalanta-tickets.html)
 - [How to buy Juventus tickets](https://ticketwhistle.com/en/guides/how-to-buy-juventus-tickets.html)
 - [How to buy Lazio tickets](https://ticketwhistle.com/en/guides/how-to-buy-lazio-tickets.html)
 - [How to buy AC Milan tickets](https://ticketwhistle.com/en/guides/how-to-buy-milan-tickets.html)
@@ -562,6 +564,7 @@ Every sale also has its own page: https://ticketwhistle.com/en/sales/<slug>.html
 - [¿Hace falta ser socio para comprar entradas de fútbol?](https://ticketwhistle.com/es/guias/hace-falta-ser-socio-para-comprar-entradas.html)
 - [Alertas de entradas de fútbol: ¿qué servicio te avisa cuando salen a la venta?](https://ticketwhistle.com/es/guias/alertas-de-entradas-de-futbol-comparativa.html)
 - [Cómo comprar entradas de selecciones](https://ticketwhistle.com/es/guias/como-comprar-entradas-de-selecciones.html)
+- [¿Cuánto tardan en agotarse las entradas de fútbol?](https://ticketwhistle.com/es/guias/cuanto-tardan-en-agotarse-las-entradas-de-futbol.html)
 - [Cómo comprar entradas de fútbol: club a club](https://ticketwhistle.com/es/guias/como-comprar-entradas-de-futbol.html)
 - [Cómo comprar entradas del Real Madrid](https://ticketwhistle.com/es/guias/como-comprar-entradas-real-madrid.html)
 - [Cómo comprar entradas del FC Barcelona](https://ticketwhistle.com/es/guias/como-comprar-entradas-barcelona.html)
@@ -611,6 +614,7 @@ Every sale also has its own page: https://ticketwhistle.com/en/sales/<slug>.html
 - [Cómo comprar entradas del Galatasaray](https://ticketwhistle.com/es/guias/como-comprar-entradas-galatasaray.html)
 - [Cómo comprar entradas del AS Roma](https://ticketwhistle.com/es/guias/como-comprar-entradas-roma.html)
 - [Cómo comprar entradas del Lazio](https://ticketwhistle.com/es/guias/como-comprar-entradas-lazio.html)
+- [Cómo comprar entradas del Atalanta](https://ticketwhistle.com/es/guias/como-comprar-entradas-atalanta.html)
 - [Clásico](https://ticketwhistle.com/es/partidos/entradas-clasico.html)
 - [derbi madrileño](https://ticketwhistle.com/es/partidos/entradas-derbi-madrileno.html)
 - [derbi de Mánchester](https://ticketwhistle.com/es/partidos/entradas-derbi-de-manchester.html)
@@ -661,6 +665,7 @@ Every sale also has its own page: https://ticketwhistle.com/en/sales/<slug>.html
 - [هل تحتاج إلى عضوية لشراء تذاكر كرة القدم؟](https://ticketwhistle.com/ar/guides/do-you-need-a-membership-for-football-tickets.html)
 - [مقارنة تنبيهات تذاكر كرة القدم: أي خدمة تخبرك متى تُطرح التذاكر للبيع؟](https://ticketwhistle.com/ar/guides/football-ticket-alerts-compared.html)
 - [كيف تشتري تذاكر المنتخبات](https://ticketwhistle.com/ar/guides/how-to-buy-national-team-tickets.html)
+- [كم تستغرق تذاكر كرة القدم حتى تنفد؟](https://ticketwhistle.com/ar/guides/how-fast-football-tickets-sell-out.html)
 - [كيف تشتري تذاكر كرة القدم: نادٍ تلو الآخر](https://ticketwhistle.com/ar/guides/how-to-buy-football-tickets.html)
 - [كيف تشتري تذاكر ريال مدريد](https://ticketwhistle.com/ar/guides/how-to-buy-real-madrid-tickets.html)
 - [كيف تشتري تذاكر برشلونة](https://ticketwhistle.com/ar/guides/how-to-buy-barcelona-tickets.html)
@@ -710,6 +715,7 @@ Every sale also has its own page: https://ticketwhistle.com/en/sales/<slug>.html
 - [كيف تشتري تذاكر غلطة سراي](https://ticketwhistle.com/ar/guides/how-to-buy-galatasaray-tickets.html)
 - [كيف تشتري تذاكر روما](https://ticketwhistle.com/ar/guides/how-to-buy-roma-tickets.html)
 - [كيف تشتري تذاكر لاتسيو](https://ticketwhistle.com/ar/guides/how-to-buy-lazio-tickets.html)
+- [كيف تشتري تذاكر أتالانتا](https://ticketwhistle.com/ar/guides/how-to-buy-atalanta-tickets.html)
 - [الكلاسيكو](https://ticketwhistle.com/ar/matches/el-clasico-tickets.html)
 - [ديربي مدريد](https://ticketwhistle.com/ar/matches/madrid-derby-tickets.html)
 - [ديربي مانشستر](https://ticketwhistle.com/ar/matches/manchester-derby-tickets.html)
