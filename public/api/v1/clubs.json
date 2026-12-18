@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-12-18T15:04:01.964256+00:00",
- "last_scan": "2026-12-18T14:45:10.150450+00:00",
+ "generated_at": "2026-12-18T15:34:04.057577+00:00",
+ "last_scan": "2026-12-18T15:15:10.076130+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "clubs": [
   {
@@ -99,17 +99,17 @@
     }
    ],
    "sale_patterns": {
-    "sales": 43,
+    "sales": 44,
     "since": "2026-11",
     "phases": {
-     "member_sale": 37,
+     "member_sale": 38,
      "ballot": 4,
      "general_sale": 2
     },
     "mostly": "members",
     "usual_time": "09:30",
-    "usual_time_count": 26,
-    "timed": 36
+    "usual_time_count": 27,
+    "timed": 37
    },
    "popularity_rank": 113
   },
@@ -684,12 +684,12 @@
     }
    ],
    "sale_patterns": {
-    "sales": 68,
+    "sales": 73,
     "since": "2026-11",
     "phases": {
-     "member_sale": 42,
+     "member_sale": 44,
      "accessibility": 17,
-     "registration": 9
+     "registration": 12
     },
     "mostly": "members"
    },
@@ -869,20 +869,19 @@
     }
    ],
    "sale_patterns": {
-    "sales": 46,
+    "sales": 45,
     "since": "2026-11",
     "phases": {
      "member_sale": 29,
      "ballot": 7,
      "resale": 4,
      "accessibility": 4,
-     "on_sale": 1,
-     "general_sale": 1
+     "on_sale": 1
     },
     "mostly": "members",
     "usual_time": "10:00",
     "usual_time_count": 23,
-    "timed": 46
+    "timed": 45
    },
    "popularity_rank": 271
   },
@@ -4318,8 +4317,8 @@
     "sales": 14,
     "since": "2026-08",
     "phases": {
-     "member_sale": 12,
-     "general_sale": 1,
+     "member_sale": 11,
+     "general_sale": 2,
      "on_sale": 1
     },
     "mostly": "members",

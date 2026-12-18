@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-12-18T15:04:01.964256+00:00",
- "last_scan": "2026-12-18T14:45:10.150450+00:00",
+ "generated_at": "2026-12-18T15:34:04.057577+00:00",
+ "last_scan": "2026-12-18T15:15:10.076130+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "club": {
   "id": "porto",
@@ -42,6 +42,42 @@
   "popularity_rank": 18
  },
  "windows": [
+  {
+   "id": "47b89812ad4d33e0",
+   "club_id": "porto",
+   "club": "FC Porto",
+   "title": "Notícias - Bilhetes esgotados para Famalicão",
+   "match_name": null,
+   "phase": "sold_out",
+   "phase_label_en": "Sold out",
+   "opens_at": null,
+   "announced_at": "2026-12-18T04:18:00+00:00",
+   "has_time": false,
+   "timezone": "Europe/Lisbon",
+   "league": "Primeira Liga",
+   "competition": null,
+   "status": "sold_out",
+   "source_url": "https://bilhetes.fcporto.pt/",
+   "source_kind": "headline",
+   "two_sources": false,
+   "match_at": null,
+   "match_verified": false,
+   "first_seen": "2026-12-18T15:15:10.076130+00:00",
+   "last_checked": "2026-12-18T15:15:10.076130+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/porto.html",
+   "official_tickets": "https://bilhetes.fcporto.pt/",
+   "slug": "porto-noticias-bilhetes-esgotados-famalicao-47b89812",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/porto-noticias-bilhetes-esgotados-famalicao-47b89812.html",
+    "en": "https://ticketwhistle.com/en/sales/porto-noticias-bilhetes-esgotados-famalicao-47b89812.html",
+    "ar": "https://ticketwhistle.com/ar/sales/porto-noticias-bilhetes-esgotados-famalicao-47b89812.html",
+    "it": "https://ticketwhistle.com/it/vendite/porto-noticias-bilhetes-esgotados-famalicao-47b89812.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/porto-noticias-bilhetes-esgotados-famalicao-47b89812.html",
+    "de": "https://ticketwhistle.com/de/verkauf/porto-noticias-bilhetes-esgotados-famalicao-47b89812.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/porto-noticias-bilhetes-esgotados-famalicao-47b89812.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/porto-noticias-bilhetes-esgotados-famalicao-47b89812.html"
+   }
+  },
   {
    "id": "b28cda3866b6b711",
    "club_id": "porto",
