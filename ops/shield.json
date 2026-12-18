@@ -1,6 +1,6 @@
 {
   "about": "Live block list for ticketwhistle.com's bouncer (netlify/lib/shield.mjs). Read every ~10 min by the site, no deploy needed. Only browser-looking user agents are ever blocked; declared bots (Googlebot, GPTBot, ClaudeBot...) never. Rules: {cidr} or {ua} (exact substring) or both (both must match) = block; {allow: cidr} = never block. Every block rule must have why, added and expires (max 30 days). Built-in (no rule needed): Alibaba, Tencent and Huawei Cloud networks. Kept by the daily TicketWhistle bot watchdog task.",
-  "updated": "2026-12-18T09:00:00Z",
+  "updated": "2026-12-18T05:40:00Z",
   "rules": [
     {
       "cidr": "206.135.176.0/20",
@@ -260,6 +260,15 @@
       "why": "LeaseWeb USA (hosting/proxy reseller): home of the rotating copier pool since 15 Dec. It keeps changing browser disguise (3 Mac strings, then Linux Chrome 159 running real JS that passes the doorman and fakes /api/hit), so this range is blocked for ALL browser-looking visitors, whatever the disguise. Approved by Borja 18 Dec ('stronger block'). 7-day check: only 1 non-copier visitor in all 11 ranges (172.252.31.0, 5 reads). Declared bots are never blocked.",
       "added": "2026-12-18",
       "expires": "2027-01-17"
+    },
+    {
+      "ua": [
+        "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+      ],
+      "action": "challenge",
+      "why": "Copier pool's Linux Chrome 159 disguise, still arriving from home lines (BR 189.81/189.104, Pilot Fiber NY) after the 18 Dec hosting block: ~50 reads/h, fires /api/hit. Challenge = real Linux Chrome users pass the 1-second check by themselves; mainly so /api/hit (12-17d) stops counting this string. Added for Borja's 'honest visitor count' (18 Dec).",
+      "added": "2026-12-18",
+      "expires": "2027-01-01"
     }
   ],
   "auto": {
