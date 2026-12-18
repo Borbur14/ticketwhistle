@@ -1,0 +1,2567 @@
+{
+ "run_at": "2026-12-18T02:49:12.616219+00:00",
+ "model": "claude-haiku-5-5",
+ "window_days": 14,
+ "pages": 55,
+ "sales_checked": 164,
+ "counts": {
+  "VERIFIED": 139,
+  "CHECK": 15,
+  "UNVERIFIABLE": 5,
+  "NOT_ON_PAGE": 5
+ },
+ "accuracy_pct": 87.4,
+ "usage": {
+  "input_tokens": 151581,
+  "output_tokens": 33789,
+  "cache_read_input_tokens": 37804,
+  "cache_creation_input_tokens": 727
+ },
+ "problems": [
+  {
+   "id": "e57db563c782acdb",
+   "club": "Millwall",
+   "title": "Tickets – Lincoln City v Millwall",
+   "phase": "member_sale",
+   "opens_at": "2026-12-18T09:30:00+00:00",
+   "source_url": "https://www.millwallfc.co.uk/news/2026/december/14/tickets---lincoln-city-v-millwall/",
+   "verdict": "CHECK",
+   "detail": "our date 2026-12-18 not on page; page dates (MM-DD): 01-16",
+   "quote": null,
+   "page_windows": [
+    {
+     "date": "2025-01-16",
+     "match": "Lincoln City v Millwall",
+     "phase": "away allocation",
+     "quote": "Millwall travel to Lincoln City in the Sky Bet Championship on Saturday 16th January (kick-off 3pm) - and The Lions' allocation of 1,440 tickets has now SOLD OUT.",
+     "status": "sold_out",
+     "time": "15:00",
+     "date_note": null
+    }
+   ],
+   "severity": "CRITICAL"
+  },
+  {
+   "id": "440cac7d6c1dd212",
+   "club": "Millwall",
+   "title": "Tickets – Lincoln City v Millwall",
+   "phase": "member_sale",
+   "opens_at": "2026-12-21T09:30:00+00:00",
+   "source_url": "https://www.millwallfc.co.uk/news/2026/december/14/tickets---lincoln-city-v-millwall/",
+   "verdict": "CHECK",
+   "detail": "our date 2026-12-21 not on page; page dates (MM-DD): 01-16",
+   "quote": null,
+   "page_windows": [
+    {
+     "date": "2025-01-16",
+     "match": "Lincoln City v Millwall",
+     "phase": "away allocation",
+     "quote": "Millwall travel to Lincoln City in the Sky Bet Championship on Saturday 16th January (kick-off 3pm) - and The Lions' allocation of 1,440 tickets has now SOLD OUT.",
+     "status": "sold_out",
+     "time": "15:00",
+     "date_note": null
+    }
+   ],
+   "severity": "HIGH"
+  },
+  {
+   "id": "cd151e76dc4bab77",
+   "club": "Millwall",
+   "title": "Tickets – Lincoln City v Millwall",
+   "phase": "member_sale",
+   "opens_at": "2026-12-22T09:30:00+00:00",
+   "source_url": "https://www.millwallfc.co.uk/news/2026/december/14/tickets---lincoln-city-v-millwall/",
+   "verdict": "CHECK",
+   "detail": "our date 2026-12-22 not on page; page dates (MM-DD): 01-16",
+   "quote": null,
+   "page_windows": [
+    {
+     "date": "2025-01-16",
+     "match": "Lincoln City v Millwall",
+     "phase": "away allocation",
+     "quote": "Millwall travel to Lincoln City in the Sky Bet Championship on Saturday 16th January (kick-off 3pm) - and The Lions' allocation of 1,440 tickets has now SOLD OUT.",
+     "status": "sold_out",
+     "time": "15:00",
+     "date_note": null
+    }
+   ],
+   "severity": "HIGH"
+  },
+  {
+   "id": "509a2e36e0ddd0f3",
+   "club": "Sunderland",
+   "title": "Ticketing In December: The Key Dates",
+   "phase": "member_sale",
+   "opens_at": "2026-12-22T15:00:00+00:00",
+   "source_url": "https://www.safc.com/news/2026/november/30/ticketing-in-december-the-key-dates/",
+   "verdict": "NOT_ON_PAGE",
+   "detail": "page shows no dated sale",
+   "quote": null,
+   "page_windows": [],
+   "severity": "HIGH"
+  },
+  {
+   "id": "476122429ffe7b91",
+   "club": "Sunderland",
+   "title": "Ticketing In December: The Key Dates",
+   "phase": "ballot",
+   "opens_at": "2026-12-22T15:00:00+00:00",
+   "source_url": "https://www.safc.com/news/2026/november/30/ticketing-in-december-the-key-dates/",
+   "verdict": "NOT_ON_PAGE",
+   "detail": "page shows no dated sale",
+   "quote": null,
+   "page_windows": [],
+   "severity": "HIGH"
+  },
+  {
+   "id": "8a2c4ad8bfa236e3",
+   "club": "Millwall",
+   "title": "Tickets – Lincoln City v Millwall",
+   "phase": "member_sale",
+   "opens_at": "2026-12-23T09:30:00+00:00",
+   "source_url": "https://www.millwallfc.co.uk/news/2026/december/14/tickets---lincoln-city-v-millwall/",
+   "verdict": "CHECK",
+   "detail": "our date 2026-12-23 not on page; page dates (MM-DD): 01-16",
+   "quote": null,
+   "page_windows": [
+    {
+     "date": "2025-01-16",
+     "match": "Lincoln City v Millwall",
+     "phase": "away allocation",
+     "quote": "Millwall travel to Lincoln City in the Sky Bet Championship on Saturday 16th January (kick-off 3pm) - and The Lions' allocation of 1,440 tickets has now SOLD OUT.",
+     "status": "sold_out",
+     "time": "15:00",
+     "date_note": null
+    }
+   ],
+   "severity": "HIGH"
+  },
+  {
+   "id": "527e8d45e905fcca",
+   "club": "Sunderland",
+   "title": "Ticketing In December: The Key Dates",
+   "phase": "member_sale",
+   "opens_at": "2026-12-23T15:00:00+00:00",
+   "source_url": "https://www.safc.com/news/2026/november/30/ticketing-in-december-the-key-dates/",
+   "verdict": "NOT_ON_PAGE",
+   "detail": "page shows no dated sale",
+   "quote": null,
+   "page_windows": [],
+   "severity": "HIGH"
+  },
+  {
+   "id": "b763cfddb8c05aca",
+   "club": "Crystal Palace",
+   "title": "Tickets for Chelsea (H) now on sale",
+   "phase": "resale",
+   "opens_at": "2026-12-28T10:00:00+00:00",
+   "source_url": "https://www.cpfc.co.uk/news/tickets/ticket-details-crystal-palace-chelsea-january-2027/",
+   "verdict": "CHECK",
+   "detail": "our date 2026-12-28 not on page; page dates (MM-DD): 11-30, 12-03, 12-08",
+   "quote": null,
+   "page_windows": [
+    {
+     "date": "2026-11-30",
+     "match": "Crystal Palace v Chelsea",
+     "phase": "Gold Members, Junior Gold Members and Season Ticket+ Holders",
+     "quote": "Monday, 30th November – Gold Members, Junior Gold Members and Season Ticket+ Holders. 1 ticket purchasable per Member/Season Ticket+ Holder.",
+     "status": null,
+     "time": "10:00"
+    },
+    {
+     "date": "2026-12-03",
+     "match": "Crystal Palace v Chelsea",
+     "phase": "Adult Members, Junior Members and International Members",
+     "quote": "Thursday, 3rd December – Adult Members, Junior Members and International Members. 1 ticket purchasable per Member.",
+     "status": null,
+     "time": "10:00"
+    },
+    {
+     "date": "2026-12-08",
+     "match": "Crystal Palace v Chelsea",
+     "phase": "Guest Tickets for Season Ticket+ Holders, Season Ticket Holders and Members",
+     "quote": "Tuesday, 8th December – Guest Ticket(s) available to purchase for all Season Ticket+ Holders, Season Ticket Holders and Members.",
+     "status": null,
+     "time": "10:00"
+    }
+   ],
+   "severity": "HIGH"
+  },
+  {
+   "id": "c87b9e10a10bf6f0",
+   "club": "Crystal Palace",
+   "title": "Tickets for Chelsea (H) now on sale",
+   "phase": "resale",
+   "opens_at": "2026-12-29T10:00:00+00:00",
+   "source_url": "https://www.cpfc.co.uk/news/tickets/ticket-details-crystal-palace-chelsea-january-2027/",
+   "verdict": "CHECK",
+   "detail": "our date 2026-12-29 not on page; page dates (MM-DD): 11-30, 12-03, 12-08",
+   "quote": null,
+   "page_windows": [
+    {
+     "date": "2026-11-30",
+     "match": "Crystal Palace v Chelsea",
+     "phase": "Gold Members, Junior Gold Members and Season Ticket+ Holders",
+     "quote": "Monday, 30th November – Gold Members, Junior Gold Members and Season Ticket+ Holders. 1 ticket purchasable per Member/Season Ticket+ Holder.",
+     "status": null,
+     "time": "10:00"
+    },
+    {
+     "date": "2026-12-03",
+     "match": "Crystal Palace v Chelsea",
+     "phase": "Adult Members, Junior Members and International Members",
+     "quote": "Thursday, 3rd December – Adult Members, Junior Members and International Members. 1 ticket purchasable per Member.",
+     "status": null,
+     "time": "10:00"
+    },
+    {
+     "date": "2026-12-08",
+     "match": "Crystal Palace v Chelsea",
+     "phase": "Guest Tickets for Season Ticket+ Holders, Season Ticket Holders and Members",
+     "quote": "Tuesday, 8th December – Guest Ticket(s) available to purchase for all Season Ticket+ Holders, Season Ticket Holders and Members.",
+     "status": null,
+     "time": "10:00"
+    }
+   ],
+   "severity": "HIGH"
+  },
+  {
+   "id": "e6e87b52f00329ca",
+   "club": "Sunderland",
+   "title": "Ticketing In December: The Key Dates",
+   "phase": "member_sale",
+   "opens_at": "2026-12-29T15:00:00+00:00",
+   "source_url": "https://www.safc.com/news/2026/november/30/ticketing-in-december-the-key-dates/",
+   "verdict": "NOT_ON_PAGE",
+   "detail": "page shows no dated sale",
+   "quote": null,
+   "page_windows": [],
+   "severity": "HIGH"
+  },
+  {
+   "id": "b45aedd49ee8a284",
+   "club": "Sunderland",
+   "title": "Ticketing In December: The Key Dates",
+   "phase": "ballot",
+   "opens_at": "2026-12-29T15:00:00+00:00",
+   "source_url": "https://www.safc.com/news/2026/november/30/ticketing-in-december-the-key-dates/",
+   "verdict": "NOT_ON_PAGE",
+   "detail": "page shows no dated sale",
+   "quote": null,
+   "page_windows": [],
+   "severity": "HIGH"
+  },
+  {
+   "id": "fb0390cea0511880",
+   "club": "Fiorentina",
+   "title": "Fiorentina vs Lazio",
+   "phase": "on_sale",
+   "opens_at": "2026-12-31T10:00:00+01:00",
+   "source_url": "https://www.acffiorentina.com/it/ticketing/07e40402-c836-4bae-bc21-9c8cce30a504",
+   "verdict": "CHECK",
+   "detail": "our date 2026-12-31 not on page; page dates (MM-DD): 01-02, 12-03, 12-17, 12-23",
+   "quote": null,
+   "page_windows": [
+    {
+     "date": "2026-12-03",
+     "match": "Fiorentina vs Lazio",
+     "phase": "Hospitality",
+     "quote": "Dal 03/12/2026 ore 12:00 fino alle 23:59 del 01/01/2027",
+     "status": null,
+     "time": "12:00"
+    },
+    {
+     "date": "2026-12-17",
+     "match": "Fiorentina vs Lazio",
+     "phase": "FASE 1 – INVIOLA PREMIUM CARD",
+     "quote": "Dal 17/12/2026 ore 12:00 fino alle 11:59 del 23/12/2026",
+     "status": null,
+     "time": "12:00"
+    },
+    {
+     "date": "2026-12-23",
+     "match": "Fiorentina vs Lazio",
+     "phase": "FASE 2 – VENDITA GENERALE",
+     "quote": "Dal 23/12/2026 ore 12:00 fino alle 08:59 del giorno della gara",
+     "status": null,
+     "time": "12:00"
+    },
+    {
+     "date": "2027-01-02",
+     "match": "Fiorentina vs Lazio",
+     "phase": "FASE 3 – MATCHDAY",
+     "quote": "Dalle ore 09:00 del giorno della partita fino al termine della gara",
+     "status": null,
+     "time": "09:00"
+    }
+   ],
+   "severity": "HIGH"
+  }
+ ],
+ "all": [
+  {
+   "id": "38890a3286846a73",
+   "club": "Liverpool",
+   "title": "Aston Villa v Liverpool · Premier League · Wed 30 Dec, 20:15",
+   "phase": "member_sale",
+   "opens_at": "2026-12-18T08:15:00+00:00",
+   "source_url": "https://www.liverpoolfc.com/tickets/match/aston-villa-v-liverpool-english-premier-league-20261230",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Buy online from 8.15am Friday 18 December. Tickets for this sale are subject to availability on a first come first served basis.",
+   "page_windows": null
+  },
+  {
+   "id": "5f4ffbf23ce69644",
+   "club": "Liverpool",
+   "title": "Aston Villa v Liverpool · Premier League · Wed 30 Dec, 20:15",
+   "phase": "member_sale",
+   "opens_at": "2026-12-17T15:00:00+00:00",
+   "source_url": "https://www.liverpoolfc.com/tickets/match/aston-villa-v-liverpool-english-premier-league-20261230",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Buy online from 11am until 12.45pm Thursday 17 December.. Tickets for this sale are guaranteed.",
+   "page_windows": null
+  },
+  {
+   "id": "745ca91dedc51035",
+   "club": "Liverpool",
+   "title": "Aston Villa v Liverpool · Premier League · Wed 30 Dec, 20:15",
+   "phase": "member_sale",
+   "opens_at": "2026-12-17T13:00:00+00:00",
+   "source_url": "https://www.liverpoolfc.com/tickets/match/aston-villa-v-liverpool-english-premier-league-20261230",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Buy online from 11am until 12.45pm Thursday 17 December.. Tickets for this sale are guaranteed.",
+   "page_windows": null
+  },
+  {
+   "id": "53fdbfbd42b791ab",
+   "club": "Liverpool",
+   "title": "Aston Villa v Liverpool · Premier League · Wed 30 Dec, 20:15",
+   "phase": "member_sale",
+   "opens_at": "2026-12-17T11:00:00+00:00",
+   "source_url": "https://www.liverpoolfc.com/tickets/match/aston-villa-v-liverpool-english-premier-league-20261230",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Buy online from 11am until 12.45pm Thursday 17 December.. Tickets for this sale are guaranteed.",
+   "page_windows": null
+  },
+  {
+   "id": "1b44bb2a358fdeb1",
+   "club": "Leeds United",
+   "title": "Ticket information for Crystal Palace Emirates FA Cup tie",
+   "phase": "member_sale",
+   "opens_at": "2026-12-18T09:00:00+00:00",
+   "source_url": "https://www.leedsunited.com/en/news/ticket-information-for-crystal-palace-emirates-fa-cup-tie",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Phase 1: Friday 18 December 9am Season Ticket Holders (Don't miss the chance to buy your own seat)*",
+   "page_windows": null
+  },
+  {
+   "id": "f47e66e956e7bb34",
+   "club": "Leeds United",
+   "title": "Ticket information for Crystal Palace Emirates FA Cup tie",
+   "phase": "member_sale",
+   "opens_at": "2026-12-21T09:00:00+00:00",
+   "source_url": "https://www.leedsunited.com/en/news/ticket-information-for-crystal-palace-emirates-fa-cup-tie",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Phase 2: Monday 21 December 9am My Leeds Priority Members on a first-come first-served basis",
+   "page_windows": null
+  },
+  {
+   "id": "30359b3ecf4871aa",
+   "club": "Leeds United",
+   "title": "Ticket information for Crystal Palace Emirates FA Cup tie",
+   "phase": "member_sale",
+   "opens_at": "2026-12-21T13:00:00+00:00",
+   "source_url": "https://www.leedsunited.com/en/news/ticket-information-for-crystal-palace-emirates-fa-cup-tie",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Phase 2: Monday 21 December 9am My Leeds Priority Members on a first-come first-served basis",
+   "page_windows": null
+  },
+  {
+   "id": "e22644346578a860",
+   "club": "Leeds United",
+   "title": "Ticket information for Crystal Palace Emirates FA Cup tie",
+   "phase": "member_sale",
+   "opens_at": "2026-12-22T09:00:00+00:00",
+   "source_url": "https://www.leedsunited.com/en/news/ticket-information-for-crystal-palace-emirates-fa-cup-tie",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Phase 4: Tuesday 22 December 9am All My Leeds Members on a first-come first-served basis",
+   "page_windows": null
+  },
+  {
+   "id": "5616304634880bae",
+   "club": "Leeds United",
+   "title": "Ticket information for Crystal Palace Emirates FA Cup tie",
+   "phase": "member_sale",
+   "opens_at": "2026-12-29T09:00:00+00:00",
+   "source_url": "https://www.leedsunited.com/en/news/ticket-information-for-crystal-palace-emirates-fa-cup-tie",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Phase 5: Tuesday 29 December 9am In the event that tickets remain after the sales periods listed above, Season Ticket Holders and Members may purchase additional tickets up to a maximum of four tickets",
+   "page_windows": null
+  },
+  {
+   "id": "2b8d24732063e2d1",
+   "club": "Leeds United",
+   "title": "Ticket information for Crystal Palace Emirates FA Cup tie",
+   "phase": "general_sale",
+   "opens_at": "2026-12-31T09:00:00+00:00",
+   "source_url": "https://www.leedsunited.com/en/news/ticket-information-for-crystal-palace-emirates-fa-cup-tie",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Phase 6: Thursday 31 December 9am General sale (subject to availability) on a first-come first-served basis",
+   "page_windows": null
+  },
+  {
+   "id": "2b1b5968c164d520",
+   "club": "Aston Villa",
+   "title": "Everton ticket details",
+   "phase": "ballot",
+   "opens_at": "2026-12-18T09:30:00+00:00",
+   "source_url": "https://www.avfc.co.uk/news/2026/december/12/ticketing-everton-away-ticket-details/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "ballot system... from 9.30am on Friday, December 18 and will close at 9.30am on Thursday, December 24",
+   "page_windows": null
+  },
+  {
+   "id": "184e80ca0a528cb6",
+   "club": "Aston Villa",
+   "title": "Everton ticket details",
+   "phase": "member_sale",
+   "opens_at": "2026-12-17T09:30:00+00:00",
+   "source_url": "https://www.avfc.co.uk/news/2026/december/12/ticketing-everton-away-ticket-details/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Thursday, December 17 All 2026/27 Season Ticket Holders (subject to availability)",
+   "page_windows": null
+  },
+  {
+   "id": "e57db563c782acdb",
+   "club": "Millwall",
+   "title": "Tickets – Lincoln City v Millwall",
+   "phase": "member_sale",
+   "opens_at": "2026-12-18T09:30:00+00:00",
+   "source_url": "https://www.millwallfc.co.uk/news/2026/december/14/tickets---lincoln-city-v-millwall/",
+   "verdict": "CHECK",
+   "detail": "our date 2026-12-18 not on page; page dates (MM-DD): 01-16",
+   "quote": null,
+   "page_windows": [
+    {
+     "date": "2025-01-16",
+     "match": "Lincoln City v Millwall",
+     "phase": "away allocation",
+     "quote": "Millwall travel to Lincoln City in the Sky Bet Championship on Saturday 16th January (kick-off 3pm) - and The Lions' allocation of 1,440 tickets has now SOLD OUT.",
+     "status": "sold_out",
+     "time": "15:00",
+     "date_note": null
+    }
+   ],
+   "severity": "CRITICAL"
+  },
+  {
+   "id": "440cac7d6c1dd212",
+   "club": "Millwall",
+   "title": "Tickets – Lincoln City v Millwall",
+   "phase": "member_sale",
+   "opens_at": "2026-12-21T09:30:00+00:00",
+   "source_url": "https://www.millwallfc.co.uk/news/2026/december/14/tickets---lincoln-city-v-millwall/",
+   "verdict": "CHECK",
+   "detail": "our date 2026-12-21 not on page; page dates (MM-DD): 01-16",
+   "quote": null,
+   "page_windows": [
+    {
+     "date": "2025-01-16",
+     "match": "Lincoln City v Millwall",
+     "phase": "away allocation",
+     "quote": "Millwall travel to Lincoln City in the Sky Bet Championship on Saturday 16th January (kick-off 3pm) - and The Lions' allocation of 1,440 tickets has now SOLD OUT.",
+     "status": "sold_out",
+     "time": "15:00",
+     "date_note": null
+    }
+   ],
+   "severity": "HIGH"
+  },
+  {
+   "id": "cd151e76dc4bab77",
+   "club": "Millwall",
+   "title": "Tickets – Lincoln City v Millwall",
+   "phase": "member_sale",
+   "opens_at": "2026-12-22T09:30:00+00:00",
+   "source_url": "https://www.millwallfc.co.uk/news/2026/december/14/tickets---lincoln-city-v-millwall/",
+   "verdict": "CHECK",
+   "detail": "our date 2026-12-22 not on page; page dates (MM-DD): 01-16",
+   "quote": null,
+   "page_windows": [
+    {
+     "date": "2025-01-16",
+     "match": "Lincoln City v Millwall",
+     "phase": "away allocation",
+     "quote": "Millwall travel to Lincoln City in the Sky Bet Championship on Saturday 16th January (kick-off 3pm) - and The Lions' allocation of 1,440 tickets has now SOLD OUT.",
+     "status": "sold_out",
+     "time": "15:00",
+     "date_note": null
+    }
+   ],
+   "severity": "HIGH"
+  },
+  {
+   "id": "8a2c4ad8bfa236e3",
+   "club": "Millwall",
+   "title": "Tickets – Lincoln City v Millwall",
+   "phase": "member_sale",
+   "opens_at": "2026-12-23T09:30:00+00:00",
+   "source_url": "https://www.millwallfc.co.uk/news/2026/december/14/tickets---lincoln-city-v-millwall/",
+   "verdict": "CHECK",
+   "detail": "our date 2026-12-23 not on page; page dates (MM-DD): 01-16",
+   "quote": null,
+   "page_windows": [
+    {
+     "date": "2025-01-16",
+     "match": "Lincoln City v Millwall",
+     "phase": "away allocation",
+     "quote": "Millwall travel to Lincoln City in the Sky Bet Championship on Saturday 16th January (kick-off 3pm) - and The Lions' allocation of 1,440 tickets has now SOLD OUT.",
+     "status": "sold_out",
+     "time": "15:00",
+     "date_note": null
+    }
+   ],
+   "severity": "HIGH"
+  },
+  {
+   "id": "0aa34ac4e9ea0f50",
+   "club": "Millwall",
+   "title": "Tickets – Lincoln City v Millwall",
+   "phase": "member_sale",
+   "opens_at": "2026-12-17T09:30:00+00:00",
+   "source_url": "https://www.millwallfc.co.uk/news/2026/december/14/tickets---lincoln-city-v-millwall/",
+   "verdict": "CHECK",
+   "detail": "our date 2026-12-17 not on page; page dates (MM-DD): 01-16",
+   "quote": null,
+   "page_windows": [
+    {
+     "date": "2025-01-16",
+     "match": "Lincoln City v Millwall",
+     "phase": "away allocation",
+     "quote": "Millwall travel to Lincoln City in the Sky Bet Championship on Saturday 16th January (kick-off 3pm) - and The Lions' allocation of 1,440 tickets has now SOLD OUT.",
+     "status": "sold_out",
+     "time": "15:00",
+     "date_note": null
+    }
+   ]
+  },
+  {
+   "id": "3c525228ff9d4700",
+   "club": "Fulham",
+   "title": "Brighton & Hove Albion: Emirates FA Cup Details",
+   "phase": "member_sale",
+   "opens_at": "2026-12-18T09:30:00+00:00",
+   "source_url": "https://www.fulhamfc.com/news/2026/december/14/brighton-hove-albion-emirates-fa-cup-tickets/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "2026/27 Members will be able to purchase up to four tickets per person from 9:30am on Friday 18th December",
+   "page_windows": null
+  },
+  {
+   "id": "b33026a443577851",
+   "club": "Fulham",
+   "title": "Brighton & Hove Albion: Emirates FA Cup Details",
+   "phase": "general_sale",
+   "opens_at": "2026-12-21T09:30:00+00:00",
+   "source_url": "https://www.fulhamfc.com/news/2026/december/14/brighton-hove-albion-emirates-fa-cup-tickets/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "before tickets go on General Sale* from 9:30am on Monday 21st December.",
+   "page_windows": null
+  },
+  {
+   "id": "e5a590d121122464",
+   "club": "Fulham",
+   "title": "Brighton & Hove Albion: Emirates FA Cup Details",
+   "phase": "member_sale",
+   "opens_at": "2026-12-17T09:30:00+00:00",
+   "source_url": "https://www.fulhamfc.com/news/2026/december/14/brighton-hove-albion-emirates-fa-cup-tickets/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Putney End Season Ticket Holders will have a choice to purchase any unreserved seats within the Johnny Haynes Stand, Hammersmith End or The Riverside from 9:30am, Thursday 17th December.",
+   "page_windows": null
+  },
+  {
+   "id": "094c045feaf3f677",
+   "club": "Hull City",
+   "title": "Ticket Details: Nottingham Forest (A)",
+   "phase": "member_sale",
+   "opens_at": "2026-12-18T09:30:00+00:00",
+   "source_url": "https://www.wearehullcity.co.uk/news/2026/december/15/ticket-details-nottingham-forest-a-26-27/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "270+ 678 9.30am – 18/12/26 12.30pm – 18/12/26 (Subject to availability)",
+   "page_windows": null
+  },
+  {
+   "id": "e3cd9abf1eab5dd0",
+   "club": "Hull City",
+   "title": "Ticket Details: Nottingham Forest (A)",
+   "phase": "member_sale",
+   "opens_at": "2026-12-18T13:00:00+00:00",
+   "source_url": "https://www.wearehullcity.co.uk/news/2026/december/15/ticket-details-nottingham-forest-a-26-27/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "270+ 678 9.30am – 18/12/26 12.30pm – 18/12/26 (Subject to availability)",
+   "page_windows": null
+  },
+  {
+   "id": "a64fb1bee0db2912",
+   "club": "Hull City",
+   "title": "Ticket Details: Nottingham Forest (A)",
+   "phase": "member_sale",
+   "opens_at": "2026-12-21T09:30:00+00:00",
+   "source_url": "https://www.wearehullcity.co.uk/news/2026/december/15/ticket-details-nottingham-forest-a-26-27/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "250+ 1384 9.30am – 21/12/26 12.30pm – 21/12/26 (Subject to availability)",
+   "page_windows": null
+  },
+  {
+   "id": "224f12af3d60aba5",
+   "club": "Hull City",
+   "title": "Ticket Details: Nottingham Forest (A)",
+   "phase": "member_sale",
+   "opens_at": "2026-12-21T13:00:00+00:00",
+   "source_url": "https://www.wearehullcity.co.uk/news/2026/december/15/ticket-details-nottingham-forest-a-26-27/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "250+ 1384 9.30am – 21/12/26 12.30pm – 21/12/26 (Subject to availability)",
+   "page_windows": null
+  },
+  {
+   "id": "f77d5b98a3870b9e",
+   "club": "Hull City",
+   "title": "Ticket Details: Nottingham Forest (A)",
+   "phase": "member_sale",
+   "opens_at": "2026-12-22T09:30:00+00:00",
+   "source_url": "https://www.wearehullcity.co.uk/news/2026/december/15/ticket-details-nottingham-forest-a-26-27/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "230+ 8460 9.30am – 22/12/26 12.30pm – 22/12/26 (Subject to availability)",
+   "page_windows": null
+  },
+  {
+   "id": "e1d31510eeb4472b",
+   "club": "Hull City",
+   "title": "Ticket Details: Nottingham Forest (A)",
+   "phase": "member_sale",
+   "opens_at": "2026-12-17T13:00:00+00:00",
+   "source_url": "https://www.wearehullcity.co.uk/news/2026/december/15/ticket-details-nottingham-forest-a-26-27/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "300+ 1405 9.30am – 17/12/26 12.30pm – 17/12/26 (Subject to availability)",
+   "page_windows": null
+  },
+  {
+   "id": "480535ee2767c23f",
+   "club": "Hull City",
+   "title": "Ticket Details: Nottingham Forest (A)",
+   "phase": "member_sale",
+   "opens_at": "2026-12-17T09:30:00+00:00",
+   "source_url": "https://www.wearehullcity.co.uk/news/2026/december/15/ticket-details-nottingham-forest-a-26-27/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "300+ 1405 9.30am – 17/12/26 12.30pm – 17/12/26 (Subject to availability)",
+   "page_windows": null
+  },
+  {
+   "id": "9ab1eab745a9728a",
+   "club": "Crystal Palace",
+   "title": "Arsenal tickets sold out; Bournemouth (H) tickets on sale",
+   "phase": "resale",
+   "opens_at": "2026-12-18T10:00:00+00:00",
+   "source_url": "https://www.cpfc.co.uk/news/tickets/bournemouth-arsenal-palace-tickets-information-sale/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Friday, 18th December – Ticket Resale for Arsenal (H) open to all Adult Members, Junior Members and International Members.",
+   "page_windows": null
+  },
+  {
+   "id": "bc65362a18cd0219",
+   "club": "Crystal Palace",
+   "title": "Arsenal tickets sold out; Bournemouth (H) tickets on sale",
+   "phase": "resale",
+   "opens_at": "2026-12-21T10:00:00+00:00",
+   "source_url": "https://www.cpfc.co.uk/news/tickets/bournemouth-arsenal-palace-tickets-information-sale/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Monday, 21st December – Ticket Resale for Bournemouth (H) open to all Gold Members and Junior Gold Members.",
+   "page_windows": null
+  },
+  {
+   "id": "5bab21c4b8f893ac",
+   "club": "Crystal Palace",
+   "title": "Arsenal tickets sold out; Bournemouth (H) tickets on sale",
+   "phase": "resale",
+   "opens_at": "2026-12-22T10:00:00+00:00",
+   "source_url": "https://www.cpfc.co.uk/news/tickets/bournemouth-arsenal-palace-tickets-information-sale/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Tuesday, 22nd December – Ticket Resale for Bournemouth (H) open to all Adult Members, Junior Members and International Members.",
+   "page_windows": null
+  },
+  {
+   "id": "747fba04f9de7a0e",
+   "club": "Crystal Palace",
+   "title": "Arsenal tickets sold out; Bournemouth (H) tickets on sale",
+   "phase": "resale",
+   "opens_at": "2026-12-17T10:00:00+00:00",
+   "source_url": "https://www.cpfc.co.uk/news/tickets/bournemouth-arsenal-palace-tickets-information-sale/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Thursday, 17th December – Ticket Resale for Arsenal (H) open to all Gold Members and Junior Gold Members.",
+   "page_windows": null
+  },
+  {
+   "id": "df9be88675946148",
+   "club": "Everton",
+   "title": "Ticket News: Everton v Aston Villa",
+   "phase": "member_sale",
+   "opens_at": "2026-12-18T10:00:00+00:00",
+   "source_url": "https://www.evertonfc.com/news/2026/december/11/ticket-news-everton-v-aston-villa/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "a second sales window will open at 10am on Friday 18 December for Forever Blue Members.",
+   "page_windows": null
+  },
+  {
+   "id": "c5207c2148a8af70",
+   "club": "Everton",
+   "title": "Wolves v Everton Ticket News",
+   "phase": "member_sale",
+   "opens_at": "2026-12-18T10:00:00+00:00",
+   "source_url": "https://www.evertonfc.com/news/2026/december/14/wolves-v-everton-ticket-news/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "*26/27 STM with 3+ credits from the 26/27 season from Friday 18 December at 10am",
+   "page_windows": null
+  },
+  {
+   "id": "6881c2f84e86b58c",
+   "club": "Everton",
+   "title": "Wolves v Everton Ticket News",
+   "phase": "member_sale",
+   "opens_at": "2026-12-18T14:00:00+00:00",
+   "source_url": "https://www.evertonfc.com/news/2026/december/14/wolves-v-everton-ticket-news/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "*26/27 STM with 3+ credits from the 26/27 season from Friday 18 December at 10am",
+   "page_windows": null
+  },
+  {
+   "id": "3f27623e7c008f96",
+   "club": "Everton",
+   "title": "Wolves v Everton Ticket News",
+   "phase": "member_sale",
+   "opens_at": "2026-12-17T14:00:00+00:00",
+   "source_url": "https://www.evertonfc.com/news/2026/december/14/wolves-v-everton-ticket-news/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "26/27 STM with 7+ credits from the 26/27 season from Thursday 17 December at 10am",
+   "page_windows": null
+  },
+  {
+   "id": "246fbf527f99f31e",
+   "club": "Everton",
+   "title": "Wolves v Everton Ticket News",
+   "phase": "member_sale",
+   "opens_at": "2026-12-17T10:00:00+00:00",
+   "source_url": "https://www.evertonfc.com/news/2026/december/14/wolves-v-everton-ticket-news/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "26/27 STM with 7+ credits from the 26/27 season from Thursday 17 December at 10am",
+   "page_windows": null
+  },
+  {
+   "id": "fef3c5ed202ee7e3",
+   "club": "Burnley",
+   "title": "Tickets: Wolves 2027",
+   "phase": "member_sale",
+   "opens_at": "2026-12-18T10:00:00+00:00",
+   "source_url": "https://www.burnleyfootballclub.com/media-article/tickets-wolves-2027",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Friday 18th December: BFC Premium Members & 2026/27 Hospitality Season Ticket Holders, Season Ticket Holders with more than 2,500 loyalty points",
+   "page_windows": null
+  },
+  {
+   "id": "bad22973ee47aeb6",
+   "club": "Burnley",
+   "title": "Tickets: Wolves 2027",
+   "phase": "member_sale",
+   "opens_at": "2026-12-21T00:00:00+00:00",
+   "source_url": "https://www.burnleyfootballclub.com/media-article/tickets-wolves-2027",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Monday 21st December: 2026/27 Season Ticket Holders with more than 1,000 loyalty points",
+   "page_windows": null
+  },
+  {
+   "id": "cd95d68b2907141c",
+   "club": "Burnley",
+   "title": "Tickets: Wolves 2027",
+   "phase": "member_sale",
+   "opens_at": "2026-12-22T00:00:00+00:00",
+   "source_url": "https://www.burnleyfootballclub.com/media-article/tickets-wolves-2027",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Tuesday 22nd December: Season Ticket Holders and BFC Extra & Junior Members",
+   "page_windows": null
+  },
+  {
+   "id": "5578911802284a3f",
+   "club": "Burnley",
+   "title": "Tickets: Wolves 2027",
+   "phase": "general_sale",
+   "opens_at": "2026-12-23T00:00:00+00:00",
+   "source_url": "https://www.burnleyfootballclub.com/media-article/tickets-wolves-2027",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Wednesday 23rd December: General Sale",
+   "page_windows": null
+  },
+  {
+   "id": "3afe0bc3809beea4",
+   "club": "Crystal Palace",
+   "title": "Leeds (A) tickets now on sale; Brentford (A) now sold out",
+   "phase": "member_sale",
+   "opens_at": "2026-12-18T10:00:00+00:00",
+   "source_url": "https://www.cpfc.co.uk/news/tickets/brentford-and-leeds-a-tickets-information-sale-dates/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Phase 5: Thursday 17th December, 17:30 online only and 09:00 Friday 18th December via all methods – Season Ticket holders and Members 3000+ points required",
+   "page_windows": null
+  },
+  {
+   "id": "b69ee85a325499e4",
+   "club": "Crystal Palace",
+   "title": "Leeds (A) tickets now on sale; Brentford (A) now sold out",
+   "phase": "member_sale",
+   "opens_at": "2026-12-18T12:00:00+00:00",
+   "source_url": "https://www.cpfc.co.uk/news/tickets/brentford-and-leeds-a-tickets-information-sale-dates/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Phase 5: Thursday 17th December, 17:30 online only and 09:00 Friday 18th December via all methods – Season Ticket holders and Members 3000+ points required",
+   "page_windows": null
+  },
+  {
+   "id": "5aa0bae79a84c917",
+   "club": "Crystal Palace",
+   "title": "Leeds (A) tickets now on sale; Brentford (A) now sold out",
+   "phase": "member_sale",
+   "opens_at": "2026-12-17T17:30:00+00:00",
+   "source_url": "https://www.cpfc.co.uk/news/tickets/brentford-and-leeds-a-tickets-information-sale-dates/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Phase 1: Thursday 17th December, 10:00 GMT via all methods – Season Ticket holders and Members with 11500+ points or more.",
+   "page_windows": null
+  },
+  {
+   "id": "77da3c300c933ef4",
+   "club": "Crystal Palace",
+   "title": "Leeds (A) tickets now on sale; Brentford (A) now sold out",
+   "phase": "member_sale",
+   "opens_at": "2026-12-17T16:00:00+00:00",
+   "source_url": "https://www.cpfc.co.uk/news/tickets/brentford-and-leeds-a-tickets-information-sale-dates/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Phase 1: Thursday 17th December, 10:00 GMT via all methods – Season Ticket holders and Members with 11500+ points or more.",
+   "page_windows": null
+  },
+  {
+   "id": "1b43efe717ce190d",
+   "club": "Crystal Palace",
+   "title": "Leeds (A) tickets now on sale; Brentford (A) now sold out",
+   "phase": "member_sale",
+   "opens_at": "2026-12-17T14:00:00+00:00",
+   "source_url": "https://www.cpfc.co.uk/news/tickets/brentford-and-leeds-a-tickets-information-sale-dates/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Phase 1: Thursday 17th December, 10:00 GMT via all methods – Season Ticket holders and Members with 11500+ points or more.",
+   "page_windows": null
+  },
+  {
+   "id": "f09e38ab45f6450b",
+   "club": "Crystal Palace",
+   "title": "Leeds (A) tickets now on sale; Brentford (A) now sold out",
+   "phase": "member_sale",
+   "opens_at": "2026-12-17T12:00:00+00:00",
+   "source_url": "https://www.cpfc.co.uk/news/tickets/brentford-and-leeds-a-tickets-information-sale-dates/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Phase 1: Thursday 17th December, 10:00 GMT via all methods – Season Ticket holders and Members with 11500+ points or more.",
+   "page_windows": null
+  },
+  {
+   "id": "e9a3f5ba97c3250e",
+   "club": "Crystal Palace",
+   "title": "Leeds (A) tickets now on sale; Brentford (A) now sold out",
+   "phase": "member_sale",
+   "opens_at": "2026-12-17T10:00:00+00:00",
+   "source_url": "https://www.cpfc.co.uk/news/tickets/brentford-and-leeds-a-tickets-information-sale-dates/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Phase 1: Thursday 17th December, 10:00 GMT via all methods – Season Ticket holders and Members with 11500+ points or more.",
+   "page_windows": null
+  },
+  {
+   "id": "84bf4a9b6eba55a9",
+   "club": "Chelsea",
+   "title": "FA Cup ticket news: Manchester United at home",
+   "phase": "member_sale",
+   "opens_at": "2026-12-18T10:00:00+00:00",
+   "source_url": "https://www.chelseafc.com/en/news/article/fa-cup-ticket-news-manchester-united-at-home",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Friday 18 December from 10am until 5pm: Season tickets holders on the cup scheme will have payment for their seat automatically processed.",
+   "page_windows": null
+  },
+  {
+   "id": "5d61d22ec69f427e",
+   "club": "Chelsea",
+   "title": "FA Cup ticket news: Manchester United at home",
+   "phase": "member_sale",
+   "opens_at": "2026-12-18T14:00:00+00:00",
+   "source_url": "https://www.chelseafc.com/en/news/article/fa-cup-ticket-news-manchester-united-at-home",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Friday 18 December from 10am until 5pm: Season tickets holders on the cup scheme will have payment for their seat automatically processed.",
+   "page_windows": null
+  },
+  {
+   "id": "a1be357244391980",
+   "club": "Chelsea",
+   "title": "FA Cup ticket news: Manchester United at home",
+   "phase": "ballot",
+   "opens_at": "2026-12-21T12:00:00+00:00",
+   "source_url": "https://www.chelseafc.com/en/news/article/fa-cup-ticket-news-manchester-united-at-home",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Ticket application window opens – Monday 21 December 12pm",
+   "page_windows": null
+  },
+  {
+   "id": "187136c1325a270d",
+   "club": "Chelsea",
+   "title": "FA Cup ticket news: Manchester United at home",
+   "phase": "accessibility",
+   "opens_at": "2026-12-21T12:00:00+00:00",
+   "source_url": "https://www.chelseafc.com/en/news/article/fa-cup-ticket-news-manchester-united-at-home",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Ticket application window opens – Monday 21 December 12pm",
+   "page_windows": null
+  },
+  {
+   "id": "91cef35f73c55317",
+   "club": "AFC Bournemouth",
+   "title": "Information & points drop: Ipswich Town FA Cup (A)",
+   "phase": "member_sale",
+   "opens_at": "2026-12-18T10:00:00+00:00",
+   "source_url": "https://www.afcb.co.uk/news/2026/december/16/information---points-drop--ipswich-town-fa-cup--a-/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Friday 18th December 10am*\t2+ Cup Points",
+   "page_windows": null
+  },
+  {
+   "id": "7e06ac57349ed6e2",
+   "club": "AFC Bournemouth",
+   "title": "Information & points drop: Ipswich Town FA Cup (A)",
+   "phase": "member_sale",
+   "opens_at": "2026-12-21T10:00:00+00:00",
+   "source_url": "https://www.afcb.co.uk/news/2026/december/16/information---points-drop--ipswich-town-fa-cup--a-/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Monday 21st December 10am*\t1+ Cup Point",
+   "page_windows": null
+  },
+  {
+   "id": "b4438870c4ada01b",
+   "club": "AFC Bournemouth",
+   "title": "Information & points drop: Ipswich Town FA Cup (A)",
+   "phase": "member_sale",
+   "opens_at": "2026-12-22T14:00:00+00:00",
+   "source_url": "https://www.afcb.co.uk/news/2026/december/16/information---points-drop--ipswich-town-fa-cup--a-/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Tuesday 22nd December 2pm*\tSeason Ticket Holders & 1+ Away Point",
+   "page_windows": null
+  },
+  {
+   "id": "f0455a9ae8ec1fc0",
+   "club": "AFC Bournemouth",
+   "title": "Information & points drop: Ipswich Town FA Cup (A)",
+   "phase": "general_sale",
+   "opens_at": "2026-12-23T10:00:00+00:00",
+   "source_url": "https://www.afcb.co.uk/news/2026/december/16/information---points-drop--ipswich-town-fa-cup--a-/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Wednesday 23rd December 10am*\tGeneral Sale",
+   "page_windows": null
+  },
+  {
+   "id": "2f8dcbb9e0f2f8bc",
+   "club": "AFC Bournemouth",
+   "title": "Information & points drop: Ipswich Town FA Cup (A)",
+   "phase": "member_sale",
+   "opens_at": "2026-12-17T14:00:00+00:00",
+   "source_url": "https://www.afcb.co.uk/news/2026/december/16/information---points-drop--ipswich-town-fa-cup--a-/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Thursday 17th December 2pm\t3+ Cup Points",
+   "page_windows": null
+  },
+  {
+   "id": "fea0de44fb4405cc",
+   "club": "Fiorentina",
+   "title": "Fiorentina vs Bologna",
+   "phase": "on_sale",
+   "opens_at": "2026-12-18T10:00:00+01:00",
+   "source_url": "https://www.acffiorentina.com/it/ticketing/a0c165bc-ecbd-47f5-be52-0ddc8869eb9a",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Tariffa Disponibile dalle ore 10:00 del 18/12/2026 solo presso FIORENTINAPOINT",
+   "page_windows": null
+  },
+  {
+   "id": "3cc212aa996c6a47",
+   "club": "Liverpool",
+   "title": "Liverpool v Tottenham Hotspur · Premier League · Sat 19 Dec, 17:30",
+   "phase": "member_sale",
+   "opens_at": "2026-12-18T11:00:00+00:00",
+   "source_url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-tottenham-hotspur-english-premier-league-20261219",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Buy online from 11am until 2.45pm Friday 18 December.",
+   "page_windows": null
+  },
+  {
+   "id": "05d98db2e6c8e900",
+   "club": "Liverpool",
+   "title": "Liverpool v Tottenham Hotspur · Premier League · Sat 19 Dec, 17:30",
+   "phase": "member_sale",
+   "opens_at": "2026-12-18T15:00:00+00:00",
+   "source_url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-tottenham-hotspur-english-premier-league-20261219",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Buy online from 11am until 2.45pm Friday 18 December.",
+   "page_windows": null
+  },
+  {
+   "id": "ddef73a993515509",
+   "club": "Liverpool",
+   "title": "Liverpool v Tottenham Hotspur · Premier League · Sat 19 Dec, 17:30",
+   "phase": "member_sale",
+   "opens_at": "2026-12-17T08:15:00+00:00",
+   "source_url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-tottenham-hotspur-english-premier-league-20261219",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Buy online from 8.15am Thursday 17 December.",
+   "page_windows": null
+  },
+  {
+   "id": "e87bbf13f712be6f",
+   "club": "Liverpool",
+   "title": "Liverpool v Tottenham Hotspur · Premier League · Sat 19 Dec, 17:30",
+   "phase": "accessibility",
+   "opens_at": "2026-12-17T08:15:00+00:00",
+   "source_url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-tottenham-hotspur-english-premier-league-20261219",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Buy online from 8.15am Thursday 17 December.",
+   "page_windows": null
+  },
+  {
+   "id": "0d001e73fe1f9503",
+   "club": "Sunderland",
+   "title": "Ticket Information: Coventry City",
+   "phase": "member_sale",
+   "opens_at": "2026-12-18T12:00:00+00:00",
+   "source_url": "https://www.safc.com/news/2026/december/15/ticket-information--coventry-city/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "seat selection will open on Friday 18 December at 12pm, before closing on Monday 21 December at 12pm.",
+   "page_windows": null
+  },
+  {
+   "id": "a99537f3e9de72dc",
+   "club": "Sunderland",
+   "title": "Ticket Information: Coventry City",
+   "phase": "general_sale",
+   "opens_at": "2026-12-22T15:00:00+00:00",
+   "source_url": "https://www.safc.com/news/2026/december/15/ticket-information--coventry-city/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Any remaining tickets go on sale at 3pm on Tuesday 22 December.",
+   "page_windows": null
+  },
+  {
+   "id": "3c440c36c79fb1c6",
+   "club": "Watford",
+   "title": "Emirates FA Cup: Wrexham Ticket Information",
+   "phase": "member_sale",
+   "opens_at": "2026-12-18T12:00:00+00:00",
+   "source_url": "https://www.watfordfc.com/news/2026/december/15/away-tickets-wrexham-information-fa-cup/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Away Group C 12noon, Friday December 18",
+   "page_windows": null
+  },
+  {
+   "id": "5b1e73be91e8b20b",
+   "club": "Watford",
+   "title": "Emirates FA Cup: Wrexham Ticket Information",
+   "phase": "member_sale",
+   "opens_at": "2026-12-21T12:00:00+00:00",
+   "source_url": "https://www.watfordfc.com/news/2026/december/15/away-tickets-wrexham-information-fa-cup/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Away Group D 12noon, Monday December 21",
+   "page_windows": null
+  },
+  {
+   "id": "a6e7a2787a15fa78",
+   "club": "Watford",
+   "title": "Emirates FA Cup: Wrexham Ticket Information",
+   "phase": "member_sale",
+   "opens_at": "2026-12-23T10:00:00+00:00",
+   "source_url": "https://www.watfordfc.com/news/2026/december/15/away-tickets-wrexham-information-fa-cup/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Away Group E 10:00am, Wednesday December 23",
+   "page_windows": null
+  },
+  {
+   "id": "a21e5ef1b6e980b4",
+   "club": "Watford",
+   "title": "Emirates FA Cup: Wrexham Ticket Information",
+   "phase": "general_sale",
+   "opens_at": "2026-12-23T15:00:00+00:00",
+   "source_url": "https://www.watfordfc.com/news/2026/december/15/away-tickets-wrexham-information-fa-cup/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Away Group E 10:00am, Wednesday December 23",
+   "page_windows": null
+  },
+  {
+   "id": "9d364168ba36912f",
+   "club": "Telstar",
+   "title": "Uitwedstrijd ADO Den Haag - Telstar I Informatie kaartverkoop",
+   "phase": "member_sale",
+   "opens_at": "2026-12-18T12:00:00+01:00",
+   "source_url": "https://sctelstar.nl/informatie-kaartverkoop-ado-telstar",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Vrijdag 18 december om 12.00 uur Uitkaart Plus",
+   "page_windows": null
+  },
+  {
+   "id": "98960c85d7a18933",
+   "club": "Telstar",
+   "title": "Uitwedstrijd ADO Den Haag - Telstar I Informatie kaartverkoop",
+   "phase": "member_sale",
+   "opens_at": "2026-12-21T12:00:00+01:00",
+   "source_url": "https://sctelstar.nl/informatie-kaartverkoop-ado-telstar",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Maandag 21 december om 12.00 uur Seizoenkaarthouders en leden van de Supportersvereniging",
+   "page_windows": null
+  },
+  {
+   "id": "4bdfdfa121b5aa21",
+   "club": "Telstar",
+   "title": "Uitwedstrijd ADO Den Haag - Telstar I Informatie kaartverkoop",
+   "phase": "member_sale",
+   "opens_at": "2026-12-22T12:00:00+01:00",
+   "source_url": "https://sctelstar.nl/informatie-kaartverkoop-ado-telstar",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Dinsdag 22 december om 12.00 uur Overige supporters met een geldige uitkaartregistratie",
+   "page_windows": null
+  },
+  {
+   "id": "64630ffcbb63718d",
+   "club": "Telstar",
+   "title": "Uitwedstrijd ADO Den Haag - Telstar I Informatie kaartverkoop",
+   "phase": "member_sale",
+   "opens_at": "2026-12-17T12:00:00+01:00",
+   "source_url": "https://sctelstar.nl/informatie-kaartverkoop-ado-telstar",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Donderdag 17 december om 12.00 uur 63% Club",
+   "page_windows": null
+  },
+  {
+   "id": "e3c6601bd7a87735",
+   "club": "Lazio",
+   "title": "Serie A Enilive – Lazio-Inter, la vendita dei tagliandi",
+   "phase": "general_sale",
+   "opens_at": "2026-12-18T12:00:00+01:00",
+   "source_url": "https://www.sslazio.it/it/news/biglietteria/serie-a-enilive-or-lazio-inter-la-vendita-dei-tagliandi-bewf",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "dalle ore 12:00 di venerdì 18 dicembre, fino alle ore 23:59 di domenica 20 dicembre",
+   "page_windows": null
+  },
+  {
+   "id": "4749ddc02085b797",
+   "club": "Newcastle United",
+   "title": "Ticket application window closed for Arsenal clash",
+   "phase": "member_sale",
+   "opens_at": "2026-12-18T14:00:00+00:00",
+   "source_url": "https://www.newcastleunited.com/en/news/arsenal-a-premier-league-ticket-news-2026-27",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Phase 4 – Friday, 18th December – 2pm Once the purchase window for successful applicants closes, any remaining tickets that haven't been purchased will be offered to those who applied",
+   "page_windows": null
+  },
+  {
+   "id": "4f1af92f6a5137f4",
+   "club": "Nottingham Forest",
+   "title": "Ticket Details – Liverpool (Fa Cup)",
+   "phase": "member_sale",
+   "opens_at": "2026-12-18T14:00:00+00:00",
+   "source_url": "https://www.nottinghamforest.co.uk/news/2026/december/15/ticket-details---liverpool--fa-cup-/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "MyForest members can secure their seats from 2pm GMT on Friday 18 December",
+   "page_windows": null
+  },
+  {
+   "id": "63c7db0f8e267d6b",
+   "club": "Newcastle United",
+   "title": "Ticket application window closed for Blackburn FA Cup tie",
+   "phase": "member_sale",
+   "opens_at": "2026-12-19T14:00:00+00:00",
+   "source_url": "https://www.newcastleunited.com/en/news/blackburn-rovers-a-emirates-fa-cup-ticket-news-2026-27",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Phase 4 – Saturday, 19th December – 2pm Once the purchase window for successful applicants closes, any remaining tickets that haven't been purchased will be offered...",
+   "page_windows": null
+  },
+  {
+   "id": "691814ba2ae4a79a",
+   "club": "Newcastle United",
+   "title": "Ticket application window closed for Blackburn FA Cup tie",
+   "phase": "member_sale",
+   "opens_at": "2026-12-17T14:00:00+00:00",
+   "source_url": "https://www.newcastleunited.com/en/news/blackburn-rovers-a-emirates-fa-cup-ticket-news-2026-27",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Phase 3 – Thursday, 17th December – 2pm Supporters who are successful in the application process will now be emailed with a window to go online and purchase their ticket(s) for the fixture.",
+   "page_windows": null
+  },
+  {
+   "id": "ea7a45082afe8714",
+   "club": "AFC Bournemouth",
+   "title": "Ticket & points drop information Forest (A)",
+   "phase": "member_sale",
+   "opens_at": "2026-12-20T10:00:00+00:00",
+   "source_url": "https://www.afcb.co.uk/news/2026/december/14/Ticket---points-drop-information-Forest--A-/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "4+ Away Points\tSunday 20th December 10am*",
+   "page_windows": null
+  },
+  {
+   "id": "ad43d38ecb807ede",
+   "club": "AFC Bournemouth",
+   "title": "Ticket & points drop information Forest (A)",
+   "phase": "member_sale",
+   "opens_at": "2026-12-22T10:00:00+00:00",
+   "source_url": "https://www.afcb.co.uk/news/2026/december/14/Ticket---points-drop-information-Forest--A-/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "1+ Away Point\tTuesday 22nd December 10am*",
+   "page_windows": null
+  },
+  {
+   "id": "46c8b3833d6fd136",
+   "club": "AFC Bournemouth",
+   "title": "Ticket & points drop information Forest (A)",
+   "phase": "general_sale",
+   "opens_at": "2026-12-24T10:00:00+00:00",
+   "source_url": "https://www.afcb.co.uk/news/2026/december/14/Ticket---points-drop-information-Forest--A-/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "General Sale\tThursday 24th December 10am*",
+   "page_windows": null
+  },
+  {
+   "id": "9034ed469e1f33e1",
+   "club": "AFC Bournemouth",
+   "title": "Ticket & points drop information Forest (A)",
+   "phase": "member_sale",
+   "opens_at": "2026-12-17T10:00:00+00:00",
+   "source_url": "https://www.afcb.co.uk/news/2026/december/14/Ticket---points-drop-information-Forest--A-/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "7+ Away Points\tThursday 17th December 10am",
+   "page_windows": null
+  },
+  {
+   "id": "321ebf69e261109c",
+   "club": "Liverpool",
+   "title": "Nottingham Forest v Liverpool · FA Cup · Sat 9 Jan, 17:15",
+   "phase": "member_sale",
+   "opens_at": "2026-12-21T08:15:00+00:00",
+   "source_url": "https://www.liverpoolfc.com/tickets/match/nottingham-forest-v-liverpool-english-fa-cup-20270109",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Buy online from 8.15am Monday 21 December until 12.30pm Tuesday 22 December.",
+   "page_windows": null
+  },
+  {
+   "id": "bf358be5d387b865",
+   "club": "Liverpool",
+   "title": "Nottingham Forest v Liverpool · FA Cup · Sat 9 Jan, 17:15",
+   "phase": "member_sale",
+   "opens_at": "2026-12-22T13:00:00+00:00",
+   "source_url": "https://www.liverpoolfc.com/tickets/match/nottingham-forest-v-liverpool-english-fa-cup-20270109",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Buy online from 1pm Tuesday 22 December until 7.30am Wednesday 23 December.",
+   "page_windows": null
+  },
+  {
+   "id": "e24c1a97e6a80ab2",
+   "club": "Liverpool",
+   "title": "Nottingham Forest v Liverpool · FA Cup · Sat 9 Jan, 17:15",
+   "phase": "member_sale",
+   "opens_at": "2026-12-23T08:15:00+00:00",
+   "source_url": "https://www.liverpoolfc.com/tickets/match/nottingham-forest-v-liverpool-english-fa-cup-20270109",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Buy online from 8.15am until 1.30pm Wednesday 23 December.",
+   "page_windows": null
+  },
+  {
+   "id": "d6484f5aad638383",
+   "club": "Liverpool",
+   "title": "Nottingham Forest v Liverpool · FA Cup · Sat 9 Jan, 17:15",
+   "phase": "member_sale",
+   "opens_at": "2026-12-23T14:00:00+00:00",
+   "source_url": "https://www.liverpoolfc.com/tickets/match/nottingham-forest-v-liverpool-english-fa-cup-20270109",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Buy online from 8.15am until 1.30pm Wednesday 23 December.",
+   "page_windows": null
+  },
+  {
+   "id": "e107a4cc680f61ef",
+   "club": "Sheffield United",
+   "title": "Wrexham away – ticket details",
+   "phase": "member_sale",
+   "opens_at": "2026-12-21T09:00:00+00:00",
+   "source_url": "https://www.sufc.co.uk/news/2026/december/16/wrexham-away-tickets/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Monday 21st December, 9am 70,000+ Loyalty Points Tickets will be on sale to members with 70,000 loyalty points or above.",
+   "page_windows": null
+  },
+  {
+   "id": "a62cf1153bc94827",
+   "club": "Sheffield United",
+   "title": "Wrexham away – ticket details",
+   "phase": "member_sale",
+   "opens_at": "2026-12-21T11:00:00+00:00",
+   "source_url": "https://www.sufc.co.uk/news/2026/december/16/wrexham-away-tickets/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Monday 21st December, 9am 70,000+ Loyalty Points Tickets will be on sale to members with 70,000 loyalty points or above.",
+   "page_windows": null
+  },
+  {
+   "id": "17d5004e4bd57764",
+   "club": "Sheffield United",
+   "title": "Wrexham away – ticket details",
+   "phase": "member_sale",
+   "opens_at": "2026-12-21T13:00:00+00:00",
+   "source_url": "https://www.sufc.co.uk/news/2026/december/16/wrexham-away-tickets/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Monday 21st December, 9am 70,000+ Loyalty Points Tickets will be on sale to members with 70,000 loyalty points or above.",
+   "page_windows": null
+  },
+  {
+   "id": "ba73bdf31bed4fe4",
+   "club": "Sheffield United",
+   "title": "Wrexham away – ticket details",
+   "phase": "member_sale",
+   "opens_at": "2026-12-21T15:00:00+00:00",
+   "source_url": "https://www.sufc.co.uk/news/2026/december/16/wrexham-away-tickets/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Monday 21st December, 9am 70,000+ Loyalty Points Tickets will be on sale to members with 70,000 loyalty points or above.",
+   "page_windows": null
+  },
+  {
+   "id": "00825371f32a00ed",
+   "club": "Sheffield United",
+   "title": "Wrexham away – ticket details",
+   "phase": "member_sale",
+   "opens_at": "2026-12-22T09:00:00+00:00",
+   "source_url": "https://www.sufc.co.uk/news/2026/december/16/wrexham-away-tickets/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Tuesday 22nd December, 9am 50,000+ Loyalty Points Tickets will be on sale to members with 50,000 loyalty points or above.",
+   "page_windows": null
+  },
+  {
+   "id": "abc3bfc0857abc99",
+   "club": "Sheffield United",
+   "title": "Wrexham away – ticket details",
+   "phase": "member_sale",
+   "opens_at": "2026-12-22T11:00:00+00:00",
+   "source_url": "https://www.sufc.co.uk/news/2026/december/16/wrexham-away-tickets/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Tuesday 22nd December, 9am 50,000+ Loyalty Points Tickets will be on sale to members with 50,000 loyalty points or above.",
+   "page_windows": null
+  },
+  {
+   "id": "8d3993a5396deab2",
+   "club": "Sheffield United",
+   "title": "Wrexham away – ticket details",
+   "phase": "member_sale",
+   "opens_at": "2026-12-22T13:00:00+00:00",
+   "source_url": "https://www.sufc.co.uk/news/2026/december/16/wrexham-away-tickets/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Tuesday 22nd December, 9am 50,000+ Loyalty Points Tickets will be on sale to members with 50,000 loyalty points or above.",
+   "page_windows": null
+  },
+  {
+   "id": "d0c3f92ddba78105",
+   "club": "Sheffield United",
+   "title": "Wrexham away – ticket details",
+   "phase": "member_sale",
+   "opens_at": "2026-12-22T15:00:00+00:00",
+   "source_url": "https://www.sufc.co.uk/news/2026/december/16/wrexham-away-tickets/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Tuesday 22nd December, 9am 50,000+ Loyalty Points Tickets will be on sale to members with 50,000 loyalty points or above.",
+   "page_windows": null
+  },
+  {
+   "id": "a0804974fa30398e",
+   "club": "Sheffield United",
+   "title": "Wrexham away – ticket details",
+   "phase": "member_sale",
+   "opens_at": "2026-12-23T09:00:00+00:00",
+   "source_url": "https://www.sufc.co.uk/news/2026/december/16/wrexham-away-tickets/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Wednesday 23rd December, 9am 10,000+ Loyalty Points Tickets will be on sale to members with 10,000 loyalty points or above.",
+   "page_windows": null
+  },
+  {
+   "id": "e27ba95bc4d58a79",
+   "club": "Sheffield United",
+   "title": "Wrexham away – ticket details",
+   "phase": "general_sale",
+   "opens_at": "2026-12-23T09:00:00+00:00",
+   "source_url": "https://www.sufc.co.uk/news/2026/december/16/wrexham-away-tickets/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Wednesday 23rd December, 9am 10,000+ Loyalty Points Tickets will be on sale to members with 10,000 loyalty points or above.",
+   "page_windows": null
+  },
+  {
+   "id": "9bf0559428237cf0",
+   "club": "Sheffield United",
+   "title": "Wrexham away – ticket details",
+   "phase": "member_sale",
+   "opens_at": "2026-12-23T11:00:00+00:00",
+   "source_url": "https://www.sufc.co.uk/news/2026/december/16/wrexham-away-tickets/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Wednesday 23rd December, 9am 10,000+ Loyalty Points Tickets will be on sale to members with 10,000 loyalty points or above.",
+   "page_windows": null
+  },
+  {
+   "id": "f4e1204493df1535",
+   "club": "Sheffield United",
+   "title": "Wrexham away – ticket details",
+   "phase": "member_sale",
+   "opens_at": "2026-12-23T13:00:00+00:00",
+   "source_url": "https://www.sufc.co.uk/news/2026/december/16/wrexham-away-tickets/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Wednesday 23rd December, 9am 10,000+ Loyalty Points Tickets will be on sale to members with 10,000 loyalty points or above.",
+   "page_windows": null
+  },
+  {
+   "id": "e19dafda2133a667",
+   "club": "Sheffield United",
+   "title": "Wrexham away – ticket details",
+   "phase": "general_sale",
+   "opens_at": "2026-12-23T15:00:00+00:00",
+   "source_url": "https://www.sufc.co.uk/news/2026/december/16/wrexham-away-tickets/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Wednesday 23rd December, 9am 10,000+ Loyalty Points Tickets will be on sale to members with 10,000 loyalty points or above.",
+   "page_windows": null
+  },
+  {
+   "id": "e9f467a62c92f4a8",
+   "club": "Sheffield United",
+   "title": "Preston Home Ticket Details",
+   "phase": "member_sale",
+   "opens_at": "2026-12-21T09:00:00+00:00",
+   "source_url": "https://www.sufc.co.uk/news/2026/december/17/preston-home-tickets/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Monday 21st December, 9am 2026/27 Membership Card Holders One ticket per customer number.",
+   "page_windows": null
+  },
+  {
+   "id": "5937a9411a77a9cf",
+   "club": "Sheffield United",
+   "title": "Preston Home Ticket Details",
+   "phase": "general_sale",
+   "opens_at": "2026-12-23T09:00:00+00:00",
+   "source_url": "https://www.sufc.co.uk/news/2026/december/17/preston-home-tickets/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Wednesday 23rd December, 9am General Sale. One ticket per customer number.",
+   "page_windows": null
+  },
+  {
+   "id": "40c8ebbd721c1142",
+   "club": "Aston Villa",
+   "title": "Villa Park anniversary match",
+   "phase": "general_sale",
+   "opens_at": "2026-12-21T09:30:00+00:00",
+   "source_url": "https://www.avfc.co.uk/news/2026/december/11/ticketing-bristol-city-fa-cup-details/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Monday, December 21 (from 9.30am) General Sale",
+   "page_windows": null
+  },
+  {
+   "id": "2cf354ce3ba3a9d6",
+   "club": "Aston Villa",
+   "title": "Villa Park anniversary match",
+   "phase": "member_sale",
+   "opens_at": "2026-12-17T09:30:00+00:00",
+   "source_url": "https://www.avfc.co.uk/news/2026/december/11/ticketing-bristol-city-fa-cup-details/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Thursday, December 17 (from 9.30am) Adult & Junior Members",
+   "page_windows": null
+  },
+  {
+   "id": "0ac60eb325c122e2",
+   "club": "Fulham",
+   "title": "Newcastle (A) tickets",
+   "phase": "member_sale",
+   "opens_at": "2026-12-21T09:30:00+00:00",
+   "source_url": "https://www.fulhamfc.com/news/2026/december/14/newcastle-away-tickets/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "2026/27 Members able to secure their seat from Monday 21st December at 9:30am",
+   "page_windows": null
+  },
+  {
+   "id": "d935213d68dcf85a",
+   "club": "Fulham",
+   "title": "Newcastle (A) tickets",
+   "phase": "member_sale",
+   "opens_at": "2026-12-22T09:30:00+00:00",
+   "source_url": "https://www.fulhamfc.com/news/2026/december/14/newcastle-away-tickets/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Any remaining tickets will then go sale to Supporters with Previous Booking History from 9:30am on Tuesday 22nd December",
+   "page_windows": null
+  },
+  {
+   "id": "8c70a200068a2abc",
+   "club": "Fulham",
+   "title": "Newcastle (A) tickets",
+   "phase": "member_sale",
+   "opens_at": "2026-12-17T09:30:00+00:00",
+   "source_url": "https://www.fulhamfc.com/news/2026/december/14/newcastle-away-tickets/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Tickets for this fixture will go on sale to 2026/27 Season Ticket Holders from 9:30am on Thursday 17th December",
+   "page_windows": null
+  },
+  {
+   "id": "2e068b7510b3f5e3",
+   "club": "Aston Villa",
+   "title": "Fulham ticket details",
+   "phase": "member_sale",
+   "opens_at": "2026-12-21T09:30:00+00:00",
+   "source_url": "https://www.avfc.co.uk/news/2026/december/17/ticketing-fulham-away-ticket-details-26-27/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Monday, December 21 2026/27 Season Ticket Holders with 1,120+ Away Points",
+   "page_windows": null
+  },
+  {
+   "id": "330c7da72277a94f",
+   "club": "Aston Villa",
+   "title": "Fulham ticket details",
+   "phase": "member_sale",
+   "opens_at": "2026-12-22T09:30:00+00:00",
+   "source_url": "https://www.avfc.co.uk/news/2026/december/17/ticketing-fulham-away-ticket-details-26-27/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Tuesday, December 22 2026/27 Season Ticket Holders with 1,100+ Away Points (subject to availability)",
+   "page_windows": null
+  },
+  {
+   "id": "af1d9cccad9190bc",
+   "club": "Aston Villa",
+   "title": "Fulham ticket details",
+   "phase": "member_sale",
+   "opens_at": "2026-12-23T09:30:00+00:00",
+   "source_url": "https://www.avfc.co.uk/news/2026/december/17/ticketing-fulham-away-ticket-details-26-27/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Wednesday, December 23 2026/27 Season Ticket Holders with 1,080+ Away Points (subject to availability)",
+   "page_windows": null
+  },
+  {
+   "id": "8bcb23d1eaaff449",
+   "club": "Nottingham Forest",
+   "title": "Ticket Details – Afc Bournemouth (H)",
+   "phase": "member_sale",
+   "opens_at": "2026-12-21T10:00:00+00:00",
+   "source_url": "https://www.nottinghamforest.co.uk/news/2026/december/17/ticket-details---afc-bournemouth--h-/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Monday 21 December | 10am | Online only* | MyForest Pro members | One ticket per customer number",
+   "page_windows": null
+  },
+  {
+   "id": "1b899a39b80d2503",
+   "club": "Nottingham Forest",
+   "title": "Ticket Details – Afc Bournemouth (H)",
+   "phase": "member_sale",
+   "opens_at": "2026-12-22T10:00:00+00:00",
+   "source_url": "https://www.nottinghamforest.co.uk/news/2026/december/17/ticket-details---afc-bournemouth--h-/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Tuesday 22 December | 10am | Online only* | MyForest Plus members | One ticket per customer number",
+   "page_windows": null
+  },
+  {
+   "id": "5925c19316611c20",
+   "club": "Nottingham Forest",
+   "title": "Ticket Details – Afc Bournemouth (H)",
+   "phase": "member_sale",
+   "opens_at": "2026-12-23T10:00:00+00:00",
+   "source_url": "https://www.nottinghamforest.co.uk/news/2026/december/17/ticket-details---afc-bournemouth--h-/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Wednesday 23 December | 10am | Online only* | MyForest Core members | Junior Reds | International Reds",
+   "page_windows": null
+  },
+  {
+   "id": "cbee199f6b9bfe9c",
+   "club": "Nottingham Forest",
+   "title": "Ticket Details – Afc Bournemouth (H)",
+   "phase": "resale",
+   "opens_at": "2026-12-23T12:00:00+00:00",
+   "source_url": "https://www.nottinghamforest.co.uk/news/2026/december/17/ticket-details---afc-bournemouth--h-/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Wednesday 23 December | 10am | Online only* | MyForest Core members | Junior Reds | International Reds",
+   "page_windows": null
+  },
+  {
+   "id": "5cbfdb3c9b402966",
+   "club": "Norwich City",
+   "title": "Ticket Information – Derby County (H) FA Cup",
+   "opens_at": "2026-12-21T11:30:00+00:00",
+   "source_url": "https://www.canaries.co.uk/news/ticket-information-derby-county-h-fa-cup",
+   "verdict": "UNVERIFIABLE",
+   "detail": "blocked"
+  },
+  {
+   "id": "026ffa787df1c89c",
+   "club": "Wrexham AFC",
+   "title": "Wrexham AFC vs Watford (FA Cup Third Round) – tickets and hospitality on sale now",
+   "phase": "general_sale",
+   "opens_at": "2026-12-22T00:00:00+00:00",
+   "source_url": "https://www.wrexhamafc.co.uk/news/2026/december/15/wrexham-afc-vs-watford--fa-cup-third-round----tickets-and-hospitality-on-sale-now/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Season-Ticket Holders – Priority Window open now, until Tuesday December 22",
+   "page_windows": null
+  },
+  {
+   "id": "fc517596b91055bc",
+   "club": "Wrexham AFC",
+   "title": "Wrexham AFC vs Watford (FA Cup Third Round) – tickets and hospitality on sale now",
+   "phase": "member_sale",
+   "opens_at": "2026-12-22T00:00:00+00:00",
+   "source_url": "https://www.wrexhamafc.co.uk/news/2026/december/15/wrexham-afc-vs-watford--fa-cup-third-round----tickets-and-hospitality-on-sale-now/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Season-Ticket Holders – Priority Window open now, until Tuesday December 22",
+   "page_windows": null
+  },
+  {
+   "id": "a7481d7c4dc6962f",
+   "club": "Millwall",
+   "title": "Tickets – Millwall v Birmingham City",
+   "phase": "general_sale",
+   "opens_at": "2026-12-22T09:30:00+00:00",
+   "source_url": "https://www.millwallfc.co.uk/news/2026/december/15/tickets---millwall-v-birmingham-city/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Any tickets remaining will go on general sale from 9.30am on Tuesday 22nd December.",
+   "page_windows": null
+  },
+  {
+   "id": "a8fcf0870b8d8ed9",
+   "club": "Millwall",
+   "title": "Tickets – Millwall v Birmingham City",
+   "phase": "member_sale",
+   "opens_at": "2026-12-17T09:30:00+00:00",
+   "source_url": "https://www.millwallfc.co.uk/news/2026/december/15/tickets---millwall-v-birmingham-city/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "tickets will go on sale to Official, Junior Lion and Wallwide members from 9.30am on Thursday 17th December.",
+   "page_windows": null
+  },
+  {
+   "id": "0256b6212fbb21f6",
+   "club": "Millwall",
+   "title": "Tickets – Millwall v West Bromwich Albion",
+   "phase": "general_sale",
+   "opens_at": "2026-12-22T09:30:00+00:00",
+   "source_url": "https://www.millwallfc.co.uk/news/2026/december/15/tickets---millwall-v-west-bromwich-albion/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Any tickets remaining will go on general sale from 9.30am on Tuesday 22nd December.",
+   "page_windows": null
+  },
+  {
+   "id": "5c54ea6dd9b9468e",
+   "club": "Norwich City",
+   "title": "Ticket Information – Watford (A)",
+   "opens_at": "2026-12-22T09:30:00+00:00",
+   "source_url": "https://www.canaries.co.uk/news/ticket-information-watford",
+   "verdict": "UNVERIFIABLE",
+   "detail": "blocked"
+  },
+  {
+   "id": "06265cd2d72e683b",
+   "club": "Norwich City",
+   "title": "Ticket Information – Watford (A)",
+   "opens_at": "2026-12-23T09:30:00+00:00",
+   "source_url": "https://www.canaries.co.uk/news/ticket-information-watford",
+   "verdict": "UNVERIFIABLE",
+   "detail": "blocked"
+  },
+  {
+   "id": "35cbd19b8c70d89c",
+   "club": "Norwich City",
+   "title": "Ticket Information – Watford (A)",
+   "opens_at": "2026-12-24T09:30:00+00:00",
+   "source_url": "https://www.canaries.co.uk/news/ticket-information-watford",
+   "verdict": "UNVERIFIABLE",
+   "detail": "blocked"
+  },
+  {
+   "id": "efe24187156618fc",
+   "club": "Norwich City",
+   "title": "Ticket Information – Watford (A)",
+   "opens_at": "2026-12-29T09:30:00+00:00",
+   "source_url": "https://www.canaries.co.uk/news/ticket-information-watford",
+   "verdict": "UNVERIFIABLE",
+   "detail": "blocked"
+  },
+  {
+   "id": "a0712bff4d91866e",
+   "club": "Crystal Palace",
+   "title": "Tottenham (H) tickets now on sale to all members",
+   "phase": "member_sale",
+   "opens_at": "2026-12-22T10:00:00+00:00",
+   "source_url": "https://www.cpfc.co.uk/news/tickets/tottenham-h-tickets-on-sale-from-monday/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Tuesday, 22nd December – Guest Ticket(s) available to purchase for all Season Ticket+ Holders, Season Ticket Holders and Members.",
+   "page_windows": null
+  },
+  {
+   "id": "19137f40455be7ef",
+   "club": "Crystal Palace",
+   "title": "Tottenham (H) tickets now on sale to all members",
+   "phase": "member_sale",
+   "opens_at": "2026-12-17T10:00:00+00:00",
+   "source_url": "https://www.cpfc.co.uk/news/tickets/tottenham-h-tickets-on-sale-from-monday/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Thursday, 17th December – Adult Members, Junior Members and International Members. 1 ticket purchasable per Member.",
+   "page_windows": null
+  },
+  {
+   "id": "b862f4aa71f84e1e",
+   "club": "Leeds United",
+   "title": "Ticket information for New Year's Day fixture against Everton",
+   "phase": "resale",
+   "opens_at": "2026-12-22T10:30:00+00:00",
+   "source_url": "https://www.leedsunited.com/en/news/ticket-information-for-new-years-day-fixture-against-everton",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "10.30am Tuesday 22 December* - My Leeds Priority & My Leeds+ Members",
+   "page_windows": null
+  },
+  {
+   "id": "53afe34b632ff6e5",
+   "club": "Leeds United",
+   "title": "Ticket information for New Year's Day fixture against Everton",
+   "phase": "resale",
+   "opens_at": "2026-12-23T10:30:00+00:00",
+   "source_url": "https://www.leedsunited.com/en/news/ticket-information-for-new-years-day-fixture-against-everton",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "10.30am Wednesday 23 December* - All My Leeds Members",
+   "page_windows": null
+  },
+  {
+   "id": "509a2e36e0ddd0f3",
+   "club": "Sunderland",
+   "title": "Ticketing In December: The Key Dates",
+   "phase": "member_sale",
+   "opens_at": "2026-12-22T15:00:00+00:00",
+   "source_url": "https://www.safc.com/news/2026/november/30/ticketing-in-december-the-key-dates/",
+   "verdict": "NOT_ON_PAGE",
+   "detail": "page shows no dated sale",
+   "quote": null,
+   "page_windows": [],
+   "severity": "HIGH"
+  },
+  {
+   "id": "476122429ffe7b91",
+   "club": "Sunderland",
+   "title": "Ticketing In December: The Key Dates",
+   "phase": "ballot",
+   "opens_at": "2026-12-22T15:00:00+00:00",
+   "source_url": "https://www.safc.com/news/2026/november/30/ticketing-in-december-the-key-dates/",
+   "verdict": "NOT_ON_PAGE",
+   "detail": "page shows no dated sale",
+   "quote": null,
+   "page_windows": [],
+   "severity": "HIGH"
+  },
+  {
+   "id": "527e8d45e905fcca",
+   "club": "Sunderland",
+   "title": "Ticketing In December: The Key Dates",
+   "phase": "member_sale",
+   "opens_at": "2026-12-23T15:00:00+00:00",
+   "source_url": "https://www.safc.com/news/2026/november/30/ticketing-in-december-the-key-dates/",
+   "verdict": "NOT_ON_PAGE",
+   "detail": "page shows no dated sale",
+   "quote": null,
+   "page_windows": [],
+   "severity": "HIGH"
+  },
+  {
+   "id": "e6e87b52f00329ca",
+   "club": "Sunderland",
+   "title": "Ticketing In December: The Key Dates",
+   "phase": "member_sale",
+   "opens_at": "2026-12-29T15:00:00+00:00",
+   "source_url": "https://www.safc.com/news/2026/november/30/ticketing-in-december-the-key-dates/",
+   "verdict": "NOT_ON_PAGE",
+   "detail": "page shows no dated sale",
+   "quote": null,
+   "page_windows": [],
+   "severity": "HIGH"
+  },
+  {
+   "id": "b45aedd49ee8a284",
+   "club": "Sunderland",
+   "title": "Ticketing In December: The Key Dates",
+   "phase": "ballot",
+   "opens_at": "2026-12-29T15:00:00+00:00",
+   "source_url": "https://www.safc.com/news/2026/november/30/ticketing-in-december-the-key-dates/",
+   "verdict": "NOT_ON_PAGE",
+   "detail": "page shows no dated sale",
+   "quote": null,
+   "page_windows": [],
+   "severity": "HIGH"
+  },
+  {
+   "id": "2ec090007b48b0fe",
+   "club": "Preston North End",
+   "title": "Tickets – West Ham United (FA Cup Third Round)",
+   "phase": "general_sale",
+   "opens_at": "2026-12-23T09:00:00+00:00",
+   "source_url": "https://www.pnefc.net/news/2026/december/14/tickets---west-ham-united--fa-cup-third-round-/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "From 9am on Wednesday 23rd December, all unclaimed seats will be made available for general sale.",
+   "page_windows": null
+  },
+  {
+   "id": "5a14265dcd39233f",
+   "club": "Liverpool",
+   "title": "Liverpool v Coventry City · Premier League · Sat 2 Jan, 15:00",
+   "phase": "member_sale",
+   "opens_at": "2026-12-23T11:00:00+00:00",
+   "source_url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-coventry-english-premier-league-20270201",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "TICKET SALE From 11am Wednesday 23 December. Eligible supporters will be sent a unique link on Monday 21 December.",
+   "page_windows": null
+  },
+  {
+   "id": "78782ae8dc9c73f9",
+   "club": "Blackburn Rovers",
+   "title": "Ticket news: Rovers v Newcastle United",
+   "phase": "general_sale",
+   "opens_at": "2026-12-23T12:00:00+00:00",
+   "source_url": "https://www.rovers.co.uk/news/2026/december/11/ticket-news--rovers-v-newcastle-united/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "General Sale: Unclaimed seats Wednesday 23rd December (12pm) All supporters",
+   "page_windows": null
+  },
+  {
+   "id": "192a518326478cbd",
+   "club": "Fiorentina",
+   "title": "Fiorentina vs Lazio",
+   "phase": "general_sale",
+   "opens_at": "2026-12-23T12:00:00+01:00",
+   "source_url": "https://www.acffiorentina.com/it/ticketing/07e40402-c836-4bae-bc21-9c8cce30a504",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Dal 23/12/2026 ore 12:00 fino alle 08:59 del giorno della gara",
+   "page_windows": null
+  },
+  {
+   "id": "fb0390cea0511880",
+   "club": "Fiorentina",
+   "title": "Fiorentina vs Lazio",
+   "phase": "on_sale",
+   "opens_at": "2026-12-31T10:00:00+01:00",
+   "source_url": "https://www.acffiorentina.com/it/ticketing/07e40402-c836-4bae-bc21-9c8cce30a504",
+   "verdict": "CHECK",
+   "detail": "our date 2026-12-31 not on page; page dates (MM-DD): 01-02, 12-03, 12-17, 12-23",
+   "quote": null,
+   "page_windows": [
+    {
+     "date": "2026-12-03",
+     "match": "Fiorentina vs Lazio",
+     "phase": "Hospitality",
+     "quote": "Dal 03/12/2026 ore 12:00 fino alle 23:59 del 01/01/2027",
+     "status": null,
+     "time": "12:00"
+    },
+    {
+     "date": "2026-12-17",
+     "match": "Fiorentina vs Lazio",
+     "phase": "FASE 1 – INVIOLA PREMIUM CARD",
+     "quote": "Dal 17/12/2026 ore 12:00 fino alle 11:59 del 23/12/2026",
+     "status": null,
+     "time": "12:00"
+    },
+    {
+     "date": "2026-12-23",
+     "match": "Fiorentina vs Lazio",
+     "phase": "FASE 2 – VENDITA GENERALE",
+     "quote": "Dal 23/12/2026 ore 12:00 fino alle 08:59 del giorno della gara",
+     "status": null,
+     "time": "12:00"
+    },
+    {
+     "date": "2027-01-02",
+     "match": "Fiorentina vs Lazio",
+     "phase": "FASE 3 – MATCHDAY",
+     "quote": "Dalle ore 09:00 del giorno della partita fino al termine della gara",
+     "status": null,
+     "time": "09:00"
+    }
+   ],
+   "severity": "HIGH"
+  },
+  {
+   "id": "391cafe5aed61e8d",
+   "club": "Fiorentina",
+   "title": "Fiorentina vs Lazio",
+   "phase": "member_sale",
+   "opens_at": "2026-12-17T12:00:00+01:00",
+   "source_url": "https://www.acffiorentina.com/it/ticketing/07e40402-c836-4bae-bc21-9c8cce30a504",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Dal 17/12/2026 ore 12:00 fino alle 11:59 del 23/12/2026",
+   "page_windows": null
+  },
+  {
+   "id": "9eb88e1fa3ef3ff7",
+   "club": "Nottingham Forest",
+   "title": "Ticket Details – Sheffield United (H)",
+   "phase": "general_sale",
+   "opens_at": "2026-12-27T00:00:00+00:00",
+   "source_url": "https://www.nottinghamforest.co.uk/news/2026/december/14/ticket-details---sheffield-united--h-/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Sunday 27 December 12am GMT Online only* General Sale One ticket per customer number",
+   "page_windows": null
+  },
+  {
+   "id": "b763cfddb8c05aca",
+   "club": "Crystal Palace",
+   "title": "Tickets for Chelsea (H) now on sale",
+   "phase": "resale",
+   "opens_at": "2026-12-28T10:00:00+00:00",
+   "source_url": "https://www.cpfc.co.uk/news/tickets/ticket-details-crystal-palace-chelsea-january-2027/",
+   "verdict": "CHECK",
+   "detail": "our date 2026-12-28 not on page; page dates (MM-DD): 11-30, 12-03, 12-08",
+   "quote": null,
+   "page_windows": [
+    {
+     "date": "2026-11-30",
+     "match": "Crystal Palace v Chelsea",
+     "phase": "Gold Members, Junior Gold Members and Season Ticket+ Holders",
+     "quote": "Monday, 30th November – Gold Members, Junior Gold Members and Season Ticket+ Holders. 1 ticket purchasable per Member/Season Ticket+ Holder.",
+     "status": null,
+     "time": "10:00"
+    },
+    {
+     "date": "2026-12-03",
+     "match": "Crystal Palace v Chelsea",
+     "phase": "Adult Members, Junior Members and International Members",
+     "quote": "Thursday, 3rd December – Adult Members, Junior Members and International Members. 1 ticket purchasable per Member.",
+     "status": null,
+     "time": "10:00"
+    },
+    {
+     "date": "2026-12-08",
+     "match": "Crystal Palace v Chelsea",
+     "phase": "Guest Tickets for Season Ticket+ Holders, Season Ticket Holders and Members",
+     "quote": "Tuesday, 8th December – Guest Ticket(s) available to purchase for all Season Ticket+ Holders, Season Ticket Holders and Members.",
+     "status": null,
+     "time": "10:00"
+    }
+   ],
+   "severity": "HIGH"
+  },
+  {
+   "id": "c87b9e10a10bf6f0",
+   "club": "Crystal Palace",
+   "title": "Tickets for Chelsea (H) now on sale",
+   "phase": "resale",
+   "opens_at": "2026-12-29T10:00:00+00:00",
+   "source_url": "https://www.cpfc.co.uk/news/tickets/ticket-details-crystal-palace-chelsea-january-2027/",
+   "verdict": "CHECK",
+   "detail": "our date 2026-12-29 not on page; page dates (MM-DD): 11-30, 12-03, 12-08",
+   "quote": null,
+   "page_windows": [
+    {
+     "date": "2026-11-30",
+     "match": "Crystal Palace v Chelsea",
+     "phase": "Gold Members, Junior Gold Members and Season Ticket+ Holders",
+     "quote": "Monday, 30th November – Gold Members, Junior Gold Members and Season Ticket+ Holders. 1 ticket purchasable per Member/Season Ticket+ Holder.",
+     "status": null,
+     "time": "10:00"
+    },
+    {
+     "date": "2026-12-03",
+     "match": "Crystal Palace v Chelsea",
+     "phase": "Adult Members, Junior Members and International Members",
+     "quote": "Thursday, 3rd December – Adult Members, Junior Members and International Members. 1 ticket purchasable per Member.",
+     "status": null,
+     "time": "10:00"
+    },
+    {
+     "date": "2026-12-08",
+     "match": "Crystal Palace v Chelsea",
+     "phase": "Guest Tickets for Season Ticket+ Holders, Season Ticket Holders and Members",
+     "quote": "Tuesday, 8th December – Guest Ticket(s) available to purchase for all Season Ticket+ Holders, Season Ticket Holders and Members.",
+     "status": null,
+     "time": "10:00"
+    }
+   ],
+   "severity": "HIGH"
+  },
+  {
+   "id": "373423643189e4b4",
+   "club": "Como 1907",
+   "title": "Como 1907-Lecce – Info e",
+   "phase": "on_sale",
+   "opens_at": "2026-12-28T15:00:00+01:00",
+   "source_url": "https://comofootball.com/como-1907-lecce-info-e-modalita-di-vendita/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Inizio vendita: lunedì 28/12/2026 alle ore 15. Chiusura: alle ore 19.00 del 02/01/2027 o ad esaurimento dei posti disponibili.",
+   "page_windows": null
+  },
+  {
+   "id": "3076c1f85894edae",
+   "club": "Leeds United",
+   "title": "Ticket information for Manchester City fixture",
+   "phase": "resale",
+   "opens_at": "2026-12-29T10:30:00+00:00",
+   "source_url": "https://www.leedsunited.com/en/news/ticket-information-for-manchester-city-fixture",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "10.30am Tuesday 29 December* - My Leeds Priority & My Leeds+ Members",
+   "page_windows": null
+  },
+  {
+   "id": "9fbdcdc2b38a52f2",
+   "club": "Leeds United",
+   "title": "Ticket information for Manchester City fixture",
+   "phase": "resale",
+   "opens_at": "2026-12-30T10:30:00+00:00",
+   "source_url": "https://www.leedsunited.com/en/news/ticket-information-for-manchester-city-fixture",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "10.30am Wednesday 30 December* - All My Leeds Members",
+   "page_windows": null
+  },
+  {
+   "id": "019d34e617418926",
+   "club": "Leeds United",
+   "title": "Ticket information for Manchester City fixture",
+   "phase": "ballot",
+   "opens_at": "2026-12-17T10:00:00+00:00",
+   "source_url": "https://www.leedsunited.com/en/news/ticket-information-for-manchester-city-fixture",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Thursday 17 December - Ballot opens at 10am and closes at midnight",
+   "page_windows": null
+  },
+  {
+   "id": "8165887db96a215d",
+   "club": "Sunderland",
+   "title": "Ticket Information: PFC Levski Sofia",
+   "phase": "member_sale",
+   "opens_at": "2026-12-30T10:00:00+00:00",
+   "source_url": "https://www.safc.com/news/2026/december/15/levski-sofia--tickets-on-sale-15-december/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Wednesday 30 December, from 10am Season Ticket Holders seat reservations opens Non-Cup Scheme Season Ticket Holders",
+   "page_windows": null
+  },
+  {
+   "id": "5039ce94f38d4dfd",
+   "club": "Manchester City",
+   "title": "Exeter City v Man City – Ticket Information 26/27",
+   "phase": "member_sale",
+   "opens_at": "2026-12-17T16:00:00+00:00",
+   "source_url": "https://www.mancity.com/tickets/mens/exeter-city-v-man-city-ticket-information-2627",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Season Ticket Members on the FA Cup Scheme with 30000 points Thursday 17th December 10am",
+   "page_windows": null
+  },
+  {
+   "id": "2ca5348e7c47f30c",
+   "club": "Manchester City",
+   "title": "Exeter City v Man City – Ticket Information 26/27",
+   "phase": "accessibility",
+   "opens_at": "2026-12-17T16:00:00+00:00",
+   "source_url": "https://www.mancity.com/tickets/mens/exeter-city-v-man-city-ticket-information-2627",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Season Ticket Members on the FA Cup Scheme with 30000 points Thursday 17th December 10am",
+   "page_windows": null
+  },
+  {
+   "id": "3cd8d4b4ecaa46f4",
+   "club": "Manchester City",
+   "title": "Exeter City v Man City – Ticket Information 26/27",
+   "phase": "member_sale",
+   "opens_at": "2026-12-17T13:00:00+00:00",
+   "source_url": "https://www.mancity.com/tickets/mens/exeter-city-v-man-city-ticket-information-2627",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Season Ticket Members on the FA Cup Scheme with 30000 points Thursday 17th December 10am",
+   "page_windows": null
+  },
+  {
+   "id": "697185ee31be4705",
+   "club": "Manchester City",
+   "title": "Exeter City v Man City – Ticket Information 26/27",
+   "phase": "accessibility",
+   "opens_at": "2026-12-17T13:00:00+00:00",
+   "source_url": "https://www.mancity.com/tickets/mens/exeter-city-v-man-city-ticket-information-2627",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Season Ticket Members on the FA Cup Scheme with 30000 points Thursday 17th December 10am",
+   "page_windows": null
+  },
+  {
+   "id": "c35a151f3bf4406b",
+   "club": "Manchester City",
+   "title": "Exeter City v Man City – Ticket Information 26/27",
+   "phase": "member_sale",
+   "opens_at": "2026-12-17T10:00:00+00:00",
+   "source_url": "https://www.mancity.com/tickets/mens/exeter-city-v-man-city-ticket-information-2627",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Season Ticket Members on the FA Cup Scheme with 30000 points Thursday 17th December 10am",
+   "page_windows": null
+  },
+  {
+   "id": "f5e95bfbb9382e95",
+   "club": "Manchester City",
+   "title": "Exeter City v Man City – Ticket Information 26/27",
+   "phase": "accessibility",
+   "opens_at": "2026-12-17T10:00:00+00:00",
+   "source_url": "https://www.mancity.com/tickets/mens/exeter-city-v-man-city-ticket-information-2627",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Season Ticket Members on the FA Cup Scheme with 30000 points Thursday 17th December 10am",
+   "page_windows": null
+  },
+  {
+   "id": "b0fb1f8e68449110",
+   "club": "Portsmouth",
+   "title": "Ticket News: Luton (A)",
+   "phase": "general_sale",
+   "opens_at": "2026-12-17T16:00:00+00:00",
+   "source_url": "https://www.portsmouthfc.co.uk/news/2026/december/14/ticket-news--luton--a-/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "75+ Loyalty Points Thursday, December 17 (10am)",
+   "page_windows": null
+  },
+  {
+   "id": "db2cffd93764890a",
+   "club": "Portsmouth",
+   "title": "Ticket News: Luton (A)",
+   "phase": "member_sale",
+   "opens_at": "2026-12-17T13:00:00+00:00",
+   "source_url": "https://www.portsmouthfc.co.uk/news/2026/december/14/ticket-news--luton--a-/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "75+ Loyalty Points Thursday, December 17 (10am)",
+   "page_windows": null
+  },
+  {
+   "id": "9c2d6b9ed2455c6b",
+   "club": "Portsmouth",
+   "title": "Ticket News: Luton (A)",
+   "phase": "member_sale",
+   "opens_at": "2026-12-17T10:00:00+00:00",
+   "source_url": "https://www.portsmouthfc.co.uk/news/2026/december/14/ticket-news--luton--a-/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "75+ Loyalty Points Thursday, December 17 (10am)",
+   "page_windows": null
+  },
+  {
+   "id": "6f632a3536c35f31",
+   "club": "Manchester City",
+   "title": "Leeds United v Man City – Ticket Information 26/27",
+   "phase": "member_sale",
+   "opens_at": "2026-12-17T16:00:00+00:00",
+   "source_url": "https://www.mancity.com/tickets/mens/leeds-united-v-man-city-ticket-information-2627",
+   "verdict": "CHECK",
+   "detail": "our date 2026-12-17 not on page; page dates (MM-DD): 12-14",
+   "quote": null,
+   "page_windows": [
+    {
+     "date": "2026-12-14",
+     "match": "Leeds United v Man City",
+     "phase": "General sale",
+     "quote": "On sale Monday 14 December, 10am",
+     "status": null,
+     "time": "10:00"
+    }
+   ]
+  },
+  {
+   "id": "d9cb738027589984",
+   "club": "Manchester City",
+   "title": "Leeds United v Man City – Ticket Information 26/27",
+   "phase": "accessibility",
+   "opens_at": "2026-12-17T16:00:00+00:00",
+   "source_url": "https://www.mancity.com/tickets/mens/leeds-united-v-man-city-ticket-information-2627",
+   "verdict": "CHECK",
+   "detail": "our date 2026-12-17 not on page; page dates (MM-DD): 12-14",
+   "quote": null,
+   "page_windows": [
+    {
+     "date": "2026-12-14",
+     "match": "Leeds United v Man City",
+     "phase": "General sale",
+     "quote": "On sale Monday 14 December, 10am",
+     "status": null,
+     "time": "10:00"
+    }
+   ]
+  },
+  {
+   "id": "b4519ccd41a2e4ea",
+   "club": "Manchester City",
+   "title": "Leeds United v Man City – Ticket Information 26/27",
+   "phase": "member_sale",
+   "opens_at": "2026-12-17T13:00:00+00:00",
+   "source_url": "https://www.mancity.com/tickets/mens/leeds-united-v-man-city-ticket-information-2627",
+   "verdict": "CHECK",
+   "detail": "our date 2026-12-17 not on page; page dates (MM-DD): 12-14",
+   "quote": null,
+   "page_windows": [
+    {
+     "date": "2026-12-14",
+     "match": "Leeds United v Man City",
+     "phase": "General sale",
+     "quote": "On sale Monday 14 December, 10am",
+     "status": null,
+     "time": "10:00"
+    }
+   ]
+  },
+  {
+   "id": "60cc93045ba35a08",
+   "club": "Manchester City",
+   "title": "Leeds United v Man City – Ticket Information 26/27",
+   "phase": "accessibility",
+   "opens_at": "2026-12-17T13:00:00+00:00",
+   "source_url": "https://www.mancity.com/tickets/mens/leeds-united-v-man-city-ticket-information-2627",
+   "verdict": "CHECK",
+   "detail": "our date 2026-12-17 not on page; page dates (MM-DD): 12-14",
+   "quote": null,
+   "page_windows": [
+    {
+     "date": "2026-12-14",
+     "match": "Leeds United v Man City",
+     "phase": "General sale",
+     "quote": "On sale Monday 14 December, 10am",
+     "status": null,
+     "time": "10:00"
+    }
+   ]
+  },
+  {
+   "id": "61ae9c6f8da8dca0",
+   "club": "Manchester City",
+   "title": "Leeds United v Man City – Ticket Information 26/27",
+   "phase": "member_sale",
+   "opens_at": "2026-12-17T10:00:00+00:00",
+   "source_url": "https://www.mancity.com/tickets/mens/leeds-united-v-man-city-ticket-information-2627",
+   "verdict": "CHECK",
+   "detail": "our date 2026-12-17 not on page; page dates (MM-DD): 12-14",
+   "quote": null,
+   "page_windows": [
+    {
+     "date": "2026-12-14",
+     "match": "Leeds United v Man City",
+     "phase": "General sale",
+     "quote": "On sale Monday 14 December, 10am",
+     "status": null,
+     "time": "10:00"
+    }
+   ]
+  },
+  {
+   "id": "32d9eb829cfbf0d4",
+   "club": "Manchester City",
+   "title": "Leeds United v Man City – Ticket Information 26/27",
+   "phase": "accessibility",
+   "opens_at": "2026-12-17T10:00:00+00:00",
+   "source_url": "https://www.mancity.com/tickets/mens/leeds-united-v-man-city-ticket-information-2627",
+   "verdict": "CHECK",
+   "detail": "our date 2026-12-17 not on page; page dates (MM-DD): 12-14",
+   "quote": null,
+   "page_windows": [
+    {
+     "date": "2026-12-14",
+     "match": "Leeds United v Man City",
+     "phase": "General sale",
+     "quote": "On sale Monday 14 December, 10am",
+     "status": null,
+     "time": "10:00"
+    }
+   ]
+  },
+  {
+   "id": "3bb7a375ff01f686",
+   "club": "SV Elversberg",
+   "title": "Ticket-VVK und Fanbus zum Auswärtsspiel bei Werder Bremen | 17.01.27",
+   "phase": "member_sale",
+   "opens_at": "2026-12-17T15:00:00+01:00",
+   "source_url": "https://sv07elversberg.de/ticket-vvk-und-fanbus-zum-auswaertsspiel-bei-werder-bremen-17-01-27/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "die zweite Verkaufsphase (ab Donnerstag, 17. Dezember, 15.00 Uhr) nur für Fans freigeschaltet",
+   "page_windows": null
+  },
+  {
+   "id": "19f94b3bbd642c70",
+   "club": "Brentford",
+   "title": "Brentford v Brighton and Hove Albion – Ticket Information",
+   "phase": "member_sale",
+   "opens_at": "2026-12-17T14:00:00+00:00",
+   "source_url": "https://www.brentfordfc.com/en/brentford-v-brighton-ticket-information-26-27",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "All My Bees members (+2 extra tickets): Thursday 17 December, 2pm",
+   "page_windows": null
+  },
+  {
+   "id": "2038fbc447a0d945",
+   "club": "Borussia Dortmund",
+   "title": "Borussia Dortmund · 1. FC Köln (A) · Bundesliga · 12 Jan 2027",
+   "phase": "member_sale",
+   "opens_at": "2026-12-17T12:00:00+01:00",
+   "source_url": "https://www.bvb.de/de/en/tickets/ticket-information/presale-schedule.html",
+   "verdict": "CHECK",
+   "detail": "our date 2026-12-17 not on page; page dates (MM-DD): 01-12",
+   "quote": null,
+   "page_windows": [
+    {
+     "date": "2027-01-12",
+     "match": "Borussia Dortmund · 1. FC Köln (A) · Bundesliga · 12 Jan 2027",
+     "phase": "Member Pre-Sale",
+     "quote": "12/17/26, 12 am (2 tickets per member)",
+     "status": null,
+     "time": "00:00"
+    },
+    {
+     "date": null,
+     "match": "Borussia Dortmund · 1. FC Köln (A) · Bundesliga · 12 Jan 2027",
+     "phase": "Open Pre-Sale",
+     "quote": "–",
+     "status": null,
+     "time": null
+    }
+   ]
+  },
+  {
+   "id": "f99370380ee947db",
+   "club": "Preston North End",
+   "title": "Tickets – Middlesbrough (A)",
+   "phase": "general_sale",
+   "opens_at": "2026-12-17T09:00:00+00:00",
+   "source_url": "https://www.pnefc.net/news/2026/december/11/tickets---middlesbrough--a-/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Thursday 17th December at 9am: General sale",
+   "page_windows": null
+  },
+  {
+   "id": "fda11987617fa202",
+   "club": "Sheffield United",
+   "title": "Bristol City Home Ticket Details",
+   "phase": "general_sale",
+   "opens_at": "2026-12-17T09:00:00+00:00",
+   "source_url": "https://www.sufc.co.uk/news/2026/december/15/bristolcity-home-tickets/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Thursday 17th December, 9am General Sale. One ticket per customer number.",
+   "page_windows": null
+  }
+ ],
+ "duplicates": [
+  {
+   "club": "Chelsea",
+   "phase": "member_sale",
+   "opens_at": "2026-12-11T10:00:00+00:00",
+   "upcoming": false,
+   "ids": [
+    "24e78fe560c15c85",
+    "9f17c28363b4f800"
+   ],
+   "titles": [
+    "Premier League ticket news: Ipswich Town and Crystal Palace away",
+    "Premier League ticket news: Crystal Palace away – loyalty point update for members"
+   ],
+   "source_urls": [
+    "https://www.chelseafc.com/en/news/article/premier-league-ticket-news-crystal-palace-away-loyalty-point-update",
+    "https://www.chelseafc.com/en/news/article/premier-league-ticket-news-ipswich-town-and-crystal-palace-away"
+   ]
+  },
+  {
+   "club": "Chelsea",
+   "phase": "member_sale",
+   "opens_at": "2026-12-11T12:00:00+00:00",
+   "upcoming": false,
+   "ids": [
+    "b1cc09bd19492dc0",
+    "46a2440c6f0fd69f"
+   ],
+   "titles": [
+    "Premier League ticket news: Ipswich Town and Crystal Palace away",
+    "Premier League ticket news: Crystal Palace away – loyalty point update for members"
+   ],
+   "source_urls": [
+    "https://www.chelseafc.com/en/news/article/premier-league-ticket-news-crystal-palace-away-loyalty-point-update",
+    "https://www.chelseafc.com/en/news/article/premier-league-ticket-news-ipswich-town-and-crystal-palace-away"
+   ]
+  },
+  {
+   "club": "Chelsea",
+   "phase": "member_sale",
+   "opens_at": "2026-12-11T14:00:00+00:00",
+   "upcoming": false,
+   "ids": [
+    "6238708aff975554",
+    "25587113365ae7f3"
+   ],
+   "titles": [
+    "Premier League ticket news: Ipswich Town and Crystal Palace away",
+    "Premier League ticket news: Crystal Palace away – loyalty point update for members"
+   ],
+   "source_urls": [
+    "https://www.chelseafc.com/en/news/article/premier-league-ticket-news-crystal-palace-away-loyalty-point-update",
+    "https://www.chelseafc.com/en/news/article/premier-league-ticket-news-ipswich-town-and-crystal-palace-away"
+   ]
+  },
+  {
+   "club": "Chelsea",
+   "phase": "member_sale",
+   "opens_at": "2026-12-11T16:00:00+00:00",
+   "upcoming": false,
+   "ids": [
+    "c9c338d29603b4b9",
+    "a022a22ec3fb7e7f"
+   ],
+   "titles": [
+    "Premier League ticket news: Ipswich Town and Crystal Palace away",
+    "Premier League ticket news: Crystal Palace away – loyalty point update for members"
+   ],
+   "source_urls": [
+    "https://www.chelseafc.com/en/news/article/premier-league-ticket-news-crystal-palace-away-loyalty-point-update",
+    "https://www.chelseafc.com/en/news/article/premier-league-ticket-news-ipswich-town-and-crystal-palace-away"
+   ]
+  },
+  {
+   "club": "Bayer Leverkusen",
+   "phase": "member_sale",
+   "opens_at": "2026-12-12T00:00:00+01:00",
+   "upcoming": false,
+   "ids": [
+    "699da99fcca9d76c",
+    "d6820aa15c371e4c",
+    "71e725e9fac7cd3a"
+   ],
+   "titles": [
+    "Ticket-Überblick für die Spiele von Bayer 04",
+    "Noch einfacher zum Heimspiel: Tickets künftig wieder direkt als ÖPNV-Fahrschein nutzbar",
+    "Auf Pokal folgen Bundesliga und Europa League: Großer Andrang auf Tickets für Heim- und Auswärtsspiele"
+   ],
+   "source_urls": [
+    "https://www.bayer04.de/de-de/news/bayer04/auf-pokal-folgen-bundesliga-und-europa-league-grosser-andrang-auf-tickets-fuer-heim-und-auswaertsspiele",
+    "https://www.bayer04.de/de-de/news/bayer04/noch-einfacher-zum-heimspiel-tickets-kuenftig-wieder-direkt-als-oepnv-fahrschein-nutzbar",
+    "https://www.bayer04.de/de-de/news/bayer04/ticket-ueberblick-fuer-die-spiele-von-bayer-04"
+   ]
+  }
+ ]
+}
