@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-12-18T09:14:11.712912+00:00",
- "last_scan": "2026-12-18T08:56:18.660907+00:00",
+ "generated_at": "2026-12-18T09:44:28.644576+00:00",
+ "last_scan": "2026-12-18T09:26:17.950232+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "club": {
   "id": "go-ahead-eagles",
@@ -42,6 +42,42 @@
   "popularity_rank": 237
  },
  "windows": [
+  {
+   "id": "e26c07025a6d5857",
+   "club_id": "go-ahead-eagles",
+   "club": "Go Ahead Eagles",
+   "title": "Kaartverkoop bekerwedstrijd Go Ahead Eagles – NAC Breda",
+   "match_name": null,
+   "phase": "on_sale",
+   "phase_label_en": "On sale",
+   "opens_at": null,
+   "announced_at": "2026-12-18T09:07:47+00:00",
+   "has_time": false,
+   "timezone": "Europe/Amsterdam",
+   "league": "Eredivisie",
+   "competition": null,
+   "status": "on_sale_or_announced",
+   "source_url": "https://www.ga-eagles.nl",
+   "source_kind": "headline",
+   "two_sources": false,
+   "match_at": null,
+   "match_verified": false,
+   "first_seen": "2026-12-18T09:26:17.950232+00:00",
+   "last_checked": "2026-12-18T09:26:17.950232+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/go-ahead-eagles.html",
+   "official_tickets": "https://www.ga-eagles.nl",
+   "slug": "go-ahead-eagles-kaartverkoop-bekerwedstrijd-nac-breda-e26c0702",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/go-ahead-eagles-kaartverkoop-bekerwedstrijd-nac-breda-e26c0702.html",
+    "en": "https://ticketwhistle.com/en/sales/go-ahead-eagles-kaartverkoop-bekerwedstrijd-nac-breda-e26c0702.html",
+    "ar": "https://ticketwhistle.com/ar/sales/go-ahead-eagles-kaartverkoop-bekerwedstrijd-nac-breda-e26c0702.html",
+    "it": "https://ticketwhistle.com/it/vendite/go-ahead-eagles-kaartverkoop-bekerwedstrijd-nac-breda-e26c0702.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/go-ahead-eagles-kaartverkoop-bekerwedstrijd-nac-breda-e26c0702.html",
+    "de": "https://ticketwhistle.com/de/verkauf/go-ahead-eagles-kaartverkoop-bekerwedstrijd-nac-breda-e26c0702.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/go-ahead-eagles-kaartverkoop-bekerwedstrijd-nac-breda-e26c0702.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/go-ahead-eagles-kaartverkoop-bekerwedstrijd-nac-breda-e26c0702.html"
+   }
+  },
   {
    "id": "dbc052a2ad095270",
    "club_id": "go-ahead-eagles",
