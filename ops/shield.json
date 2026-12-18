@@ -1,6 +1,6 @@
 {
   "about": "Live block list for ticketwhistle.com's bouncer (netlify/lib/shield.mjs). Read every ~10 min by the site, no deploy needed. Only browser-looking user agents are ever blocked; declared bots (Googlebot, GPTBot, ClaudeBot...) never. Rules: {cidr} or {ua} (exact substring) or both (both must match) = block; {allow: cidr} = never block. Every block rule must have why, added and expires (max 30 days). Built-in (no rule needed): Alibaba, Tencent and Huawei Cloud networks. Kept by the daily TicketWhistle bot watchdog task.",
-  "updated": "2026-12-18T03:05:00Z",
+  "updated": "2026-12-18T09:00:00Z",
   "rules": [
     {
       "cidr": "206.135.176.0/20",
@@ -178,34 +178,6 @@
       "expires": "2026-12-29"
     },
     {
-      "cidr": "172.120.0.0/15",
-      "ua": "Macintosh; Intel Mac OS X 10",
-      "why": "EGIHosting: RCN Mac scraper pool moved here after the 14 Dec block: same 3 exact Mac UAs (Chrome 149 / Firefox 151 / Edge 148), hundreds of rotating addresses in this hosting/proxy range, 0 /api/hit. Mac-only substring to spare other browsers.",
-      "added": "2026-12-15",
-      "expires": "2026-12-29"
-    },
-    {
-      "cidr": "104.164.0.0/15",
-      "ua": "Macintosh; Intel Mac OS X 10",
-      "why": "EGIHosting: RCN Mac scraper pool moved here after the 14 Dec block: same 3 exact Mac UAs (Chrome 149 / Firefox 151 / Edge 148), hundreds of rotating addresses in this hosting/proxy range, 0 /api/hit. Mac-only substring to spare other browsers.",
-      "added": "2026-12-15",
-      "expires": "2026-12-29"
-    },
-    {
-      "cidr": "104.252.0.0/15",
-      "ua": "Macintosh; Intel Mac OS X 10",
-      "why": "Subnet Digital: RCN Mac scraper pool moved here after the 14 Dec block: same 3 exact Mac UAs (Chrome 149 / Firefox 151 / Edge 148), hundreds of rotating addresses in this hosting/proxy range, 0 /api/hit. Mac-only substring to spare other browsers.",
-      "added": "2026-12-15",
-      "expires": "2026-12-29"
-    },
-    {
-      "cidr": "72.63.0.0/16",
-      "ua": "Macintosh; Intel Mac OS X 10",
-      "why": "code200 UAB: RCN Mac scraper pool moved here after the 14 Dec block: same 3 exact Mac UAs (Chrome 149 / Firefox 151 / Edge 148), hundreds of rotating addresses in this hosting/proxy range, 0 /api/hit. Mac-only substring to spare other browsers.",
-      "added": "2026-12-15",
-      "expires": "2026-12-29"
-    },
-    {
       "cidr": "35.208.0.0/12",
       "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
       "why": "Backstop for the 15 Dec Google Cloud scraper (35.208.227.176): same exact old Chrome 131 UA from any machine in this Google Cloud block, in case it moves to a new address. Borja confirmed 15 Dec it is not ours and asked for all necessary measures.",
@@ -224,74 +196,70 @@
       "expires": "2027-01-14"
     },
     {
-      "cidr": "192.177.0.0/16",
-      "ua": "Macintosh; Intel Mac OS X 10",
-      "why": "EGIHosting: RCN Mac copier pool (same 3 exact Mac browser strings, 1-2 reads per rotating address, 0 sign-ups/hits) restarted 16 Dec ~00:00 UTC at ~400 reads/h from new hosting ranges. Watchdog 16 Dec.",
-      "added": "2026-12-16",
-      "expires": "2026-12-30"
-    },
-    {
-      "cidr": "45.38.0.0/15",
-      "ua": "Macintosh; Intel Mac OS X 10",
-      "why": "Subnet Digital: RCN Mac copier pool (same 3 exact Mac browser strings, 1-2 reads per rotating address, 0 sign-ups/hits) restarted 16 Dec ~00:00 UTC at ~400 reads/h from new hosting ranges. Watchdog 16 Dec.",
-      "added": "2026-12-16",
-      "expires": "2026-12-30"
-    },
-    {
-      "cidr": "172.252.0.0/16",
-      "ua": "Macintosh; Intel Mac OS X 10",
-      "why": "Subnet Digital: RCN Mac copier pool (same 3 exact Mac browser strings, 1-2 reads per rotating address, 0 sign-ups/hits) restarted 16 Dec ~00:00 UTC at ~400 reads/h from new hosting ranges. Watchdog 16 Dec.",
-      "added": "2026-12-16",
-      "expires": "2026-12-30"
-    },
-    {
-      "cidr": "207.32.128.0/19",
-      "ua": "Macintosh; Intel Mac OS X 10",
-      "why": "20 Point Networks: RCN Mac copier pool (same 3 exact Mac browser strings, 1-2 reads per rotating address, 0 sign-ups/hits) restarted 16 Dec ~00:00 UTC at ~400 reads/h from new hosting ranges. Watchdog 16 Dec.",
-      "added": "2026-12-16",
-      "expires": "2026-12-30"
-    },
-    {
-      "cidr": "201.25.160.0/19",
-      "ua": "Macintosh; Intel Mac OS X 10",
-      "why": "Ace Data Centers: RCN Mac copier pool (same 3 exact Mac browser strings, 1-2 reads per rotating address, 0 sign-ups/hits) restarted 16 Dec ~00:00 UTC at ~400 reads/h from new hosting ranges. Watchdog 16 Dec.",
-      "added": "2026-12-16",
-      "expires": "2026-12-30"
-    },
-    {
       "cidr": "172.120.0.0/15",
-      "ua": "X11; Linux x86_64",
-      "why": "EGIHosting: Mac copier pool switched disguise on 17 Dec to a Linux Chrome 159 string and now runs a real browser (loads favicon/JS, fires /api/hit, passes the doorman check). ~1.2k reads/24 h and rising, 243 rotating addresses, mostly the same hosting ranges as the Mac rules; 144 reads from this range. Linux-desktop-only substring to spare everyone else.",
+      "why": "EGIHosting (hosting/proxy reseller): home of the rotating copier pool since 15 Dec. It keeps changing browser disguise (3 Mac strings, then Linux Chrome 159 running real JS that passes the doorman and fakes /api/hit), so this range is blocked for ALL browser-looking visitors, whatever the disguise. Approved by Borja 18 Dec ('stronger block'). 7-day check: only 1 non-copier visitor in all 11 ranges (172.252.31.0, 5 reads). Declared bots are never blocked.",
       "added": "2026-12-18",
-      "expires": "2027-01-01"
-    },
-    {
-      "cidr": "104.252.0.0/15",
-      "ua": "X11; Linux x86_64",
-      "why": "Subnet Digital: Mac copier pool switched disguise on 17 Dec to a Linux Chrome 159 string and now runs a real browser (loads favicon/JS, fires /api/hit, passes the doorman check). ~1.2k reads/24 h and rising, 243 rotating addresses, mostly the same hosting ranges as the Mac rules; 107 reads from this range. Linux-desktop-only substring to spare everyone else.",
-      "added": "2026-12-18",
-      "expires": "2027-01-01"
+      "expires": "2027-01-17"
     },
     {
       "cidr": "104.164.0.0/15",
-      "ua": "X11; Linux x86_64",
-      "why": "EGIHosting: Mac copier pool switched disguise on 17 Dec to a Linux Chrome 159 string and now runs a real browser (loads favicon/JS, fires /api/hit, passes the doorman check). ~1.2k reads/24 h and rising, 243 rotating addresses, mostly the same hosting ranges as the Mac rules; 102 reads from this range. Linux-desktop-only substring to spare everyone else.",
+      "why": "EGIHosting (hosting/proxy reseller): home of the rotating copier pool since 15 Dec. It keeps changing browser disguise (3 Mac strings, then Linux Chrome 159 running real JS that passes the doorman and fakes /api/hit), so this range is blocked for ALL browser-looking visitors, whatever the disguise. Approved by Borja 18 Dec ('stronger block'). 7-day check: only 1 non-copier visitor in all 11 ranges (172.252.31.0, 5 reads). Declared bots are never blocked.",
       "added": "2026-12-18",
-      "expires": "2027-01-01"
+      "expires": "2027-01-17"
+    },
+    {
+      "cidr": "192.177.0.0/16",
+      "why": "EGIHosting (hosting/proxy reseller): home of the rotating copier pool since 15 Dec. It keeps changing browser disguise (3 Mac strings, then Linux Chrome 159 running real JS that passes the doorman and fakes /api/hit), so this range is blocked for ALL browser-looking visitors, whatever the disguise. Approved by Borja 18 Dec ('stronger block'). 7-day check: only 1 non-copier visitor in all 11 ranges (172.252.31.0, 5 reads). Declared bots are never blocked.",
+      "added": "2026-12-18",
+      "expires": "2027-01-17"
+    },
+    {
+      "cidr": "104.252.0.0/15",
+      "why": "Subnet Digital (hosting/proxy reseller): home of the rotating copier pool since 15 Dec. It keeps changing browser disguise (3 Mac strings, then Linux Chrome 159 running real JS that passes the doorman and fakes /api/hit), so this range is blocked for ALL browser-looking visitors, whatever the disguise. Approved by Borja 18 Dec ('stronger block'). 7-day check: only 1 non-copier visitor in all 11 ranges (172.252.31.0, 5 reads). Declared bots are never blocked.",
+      "added": "2026-12-18",
+      "expires": "2027-01-17"
+    },
+    {
+      "cidr": "45.38.0.0/15",
+      "why": "Subnet Digital (hosting/proxy reseller): home of the rotating copier pool since 15 Dec. It keeps changing browser disguise (3 Mac strings, then Linux Chrome 159 running real JS that passes the doorman and fakes /api/hit), so this range is blocked for ALL browser-looking visitors, whatever the disguise. Approved by Borja 18 Dec ('stronger block'). 7-day check: only 1 non-copier visitor in all 11 ranges (172.252.31.0, 5 reads). Declared bots are never blocked.",
+      "added": "2026-12-18",
+      "expires": "2027-01-17"
+    },
+    {
+      "cidr": "172.252.0.0/16",
+      "why": "Subnet Digital (hosting/proxy reseller): home of the rotating copier pool since 15 Dec. It keeps changing browser disguise (3 Mac strings, then Linux Chrome 159 running real JS that passes the doorman and fakes /api/hit), so this range is blocked for ALL browser-looking visitors, whatever the disguise. Approved by Borja 18 Dec ('stronger block'). 7-day check: only 1 non-copier visitor in all 11 ranges (172.252.31.0, 5 reads). Declared bots are never blocked.",
+      "added": "2026-12-18",
+      "expires": "2027-01-17"
     },
     {
       "cidr": "72.63.0.0/16",
-      "ua": "X11; Linux x86_64",
-      "why": "code200 UAB: Mac copier pool switched disguise on 17 Dec to a Linux Chrome 159 string and now runs a real browser (loads favicon/JS, fires /api/hit, passes the doorman check). ~1.2k reads/24 h and rising, 243 rotating addresses, mostly the same hosting ranges as the Mac rules; 74 reads from this range. Linux-desktop-only substring to spare everyone else.",
+      "why": "code200 UAB (hosting/proxy reseller): home of the rotating copier pool since 15 Dec. It keeps changing browser disguise (3 Mac strings, then Linux Chrome 159 running real JS that passes the doorman and fakes /api/hit), so this range is blocked for ALL browser-looking visitors, whatever the disguise. Approved by Borja 18 Dec ('stronger block'). 7-day check: only 1 non-copier visitor in all 11 ranges (172.252.31.0, 5 reads). Declared bots are never blocked.",
       "added": "2026-12-18",
-      "expires": "2027-01-01"
+      "expires": "2027-01-17"
+    },
+    {
+      "cidr": "174.140.216.0/22",
+      "why": "code200 UAB (hosting/proxy reseller): home of the rotating copier pool since 15 Dec. It keeps changing browser disguise (3 Mac strings, then Linux Chrome 159 running real JS that passes the doorman and fakes /api/hit), so this range is blocked for ALL browser-looking visitors, whatever the disguise. Approved by Borja 18 Dec ('stronger block'). 7-day check: only 1 non-copier visitor in all 11 ranges (172.252.31.0, 5 reads). Declared bots are never blocked.",
+      "added": "2026-12-18",
+      "expires": "2027-01-17"
     },
     {
       "cidr": "207.32.128.0/19",
-      "ua": "X11; Linux x86_64",
-      "why": "20 Point Networks: Mac copier pool switched disguise on 17 Dec to a Linux Chrome 159 string and now runs a real browser (loads favicon/JS, fires /api/hit, passes the doorman check). ~1.2k reads/24 h and rising, 243 rotating addresses, mostly the same hosting ranges as the Mac rules; 57 reads from this range. Linux-desktop-only substring to spare everyone else.",
+      "why": "20 Point Networks (hosting/proxy reseller): home of the rotating copier pool since 15 Dec. It keeps changing browser disguise (3 Mac strings, then Linux Chrome 159 running real JS that passes the doorman and fakes /api/hit), so this range is blocked for ALL browser-looking visitors, whatever the disguise. Approved by Borja 18 Dec ('stronger block'). 7-day check: only 1 non-copier visitor in all 11 ranges (172.252.31.0, 5 reads). Declared bots are never blocked.",
       "added": "2026-12-18",
-      "expires": "2027-01-01"
+      "expires": "2027-01-17"
+    },
+    {
+      "cidr": "201.25.160.0/19",
+      "why": "Ace Data Centers (hosting/proxy reseller): home of the rotating copier pool since 15 Dec. It keeps changing browser disguise (3 Mac strings, then Linux Chrome 159 running real JS that passes the doorman and fakes /api/hit), so this range is blocked for ALL browser-looking visitors, whatever the disguise. Approved by Borja 18 Dec ('stronger block'). 7-day check: only 1 non-copier visitor in all 11 ranges (172.252.31.0, 5 reads). Declared bots are never blocked.",
+      "added": "2026-12-18",
+      "expires": "2027-01-17"
+    },
+    {
+      "cidr": "23.108.64.0/19",
+      "why": "LeaseWeb USA (hosting/proxy reseller): home of the rotating copier pool since 15 Dec. It keeps changing browser disguise (3 Mac strings, then Linux Chrome 159 running real JS that passes the doorman and fakes /api/hit), so this range is blocked for ALL browser-looking visitors, whatever the disguise. Approved by Borja 18 Dec ('stronger block'). 7-day check: only 1 non-copier visitor in all 11 ranges (172.252.31.0, 5 reads). Declared bots are never blocked.",
+      "added": "2026-12-18",
+      "expires": "2027-01-17"
     }
   ],
   "auto": {
