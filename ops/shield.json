@@ -1,6 +1,6 @@
 {
   "about": "Live block list for ticketwhistle.com's bouncer (netlify/lib/shield.mjs). Read every ~10 min by the site, no deploy needed. Only browser-looking user agents are ever blocked; declared bots (Googlebot, GPTBot, ClaudeBot...) never. Rules: {cidr} or {ua} (exact substring) or both (both must match) = block; {allow: cidr} = never block. Every block rule must have why, added and expires (max 30 days). Built-in (no rule needed): Alibaba, Tencent and Huawei Cloud networks. Kept by the daily TicketWhistle bot watchdog task.",
-  "updated": "2026-12-17T02:55:00Z",
+  "updated": "2026-12-18T03:05:00Z",
   "rules": [
     {
       "cidr": "206.135.176.0/20",
@@ -257,6 +257,41 @@
       "why": "Ace Data Centers: RCN Mac copier pool (same 3 exact Mac browser strings, 1-2 reads per rotating address, 0 sign-ups/hits) restarted 16 Dec ~00:00 UTC at ~400 reads/h from new hosting ranges. Watchdog 16 Dec.",
       "added": "2026-12-16",
       "expires": "2026-12-30"
+    },
+    {
+      "cidr": "172.120.0.0/15",
+      "ua": "X11; Linux x86_64",
+      "why": "EGIHosting: Mac copier pool switched disguise on 17 Dec to a Linux Chrome 159 string and now runs a real browser (loads favicon/JS, fires /api/hit, passes the doorman check). ~1.2k reads/24 h and rising, 243 rotating addresses, mostly the same hosting ranges as the Mac rules; 144 reads from this range. Linux-desktop-only substring to spare everyone else.",
+      "added": "2026-12-18",
+      "expires": "2027-01-01"
+    },
+    {
+      "cidr": "104.252.0.0/15",
+      "ua": "X11; Linux x86_64",
+      "why": "Subnet Digital: Mac copier pool switched disguise on 17 Dec to a Linux Chrome 159 string and now runs a real browser (loads favicon/JS, fires /api/hit, passes the doorman check). ~1.2k reads/24 h and rising, 243 rotating addresses, mostly the same hosting ranges as the Mac rules; 107 reads from this range. Linux-desktop-only substring to spare everyone else.",
+      "added": "2026-12-18",
+      "expires": "2027-01-01"
+    },
+    {
+      "cidr": "104.164.0.0/15",
+      "ua": "X11; Linux x86_64",
+      "why": "EGIHosting: Mac copier pool switched disguise on 17 Dec to a Linux Chrome 159 string and now runs a real browser (loads favicon/JS, fires /api/hit, passes the doorman check). ~1.2k reads/24 h and rising, 243 rotating addresses, mostly the same hosting ranges as the Mac rules; 102 reads from this range. Linux-desktop-only substring to spare everyone else.",
+      "added": "2026-12-18",
+      "expires": "2027-01-01"
+    },
+    {
+      "cidr": "72.63.0.0/16",
+      "ua": "X11; Linux x86_64",
+      "why": "code200 UAB: Mac copier pool switched disguise on 17 Dec to a Linux Chrome 159 string and now runs a real browser (loads favicon/JS, fires /api/hit, passes the doorman check). ~1.2k reads/24 h and rising, 243 rotating addresses, mostly the same hosting ranges as the Mac rules; 74 reads from this range. Linux-desktop-only substring to spare everyone else.",
+      "added": "2026-12-18",
+      "expires": "2027-01-01"
+    },
+    {
+      "cidr": "207.32.128.0/19",
+      "ua": "X11; Linux x86_64",
+      "why": "20 Point Networks: Mac copier pool switched disguise on 17 Dec to a Linux Chrome 159 string and now runs a real browser (loads favicon/JS, fires /api/hit, passes the doorman check). ~1.2k reads/24 h and rising, 243 rotating addresses, mostly the same hosting ranges as the Mac rules; 57 reads from this range. Linux-desktop-only substring to spare everyone else.",
+      "added": "2026-12-18",
+      "expires": "2027-01-01"
     }
   ],
   "auto": {
