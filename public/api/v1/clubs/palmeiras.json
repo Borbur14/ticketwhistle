@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-12-19T18:10:53.680790+00:00",
- "last_scan": "2026-12-19T17:52:45.799310+00:00",
+ "generated_at": "2026-12-19T18:30:25.232221+00:00",
+ "last_scan": "2026-12-19T18:11:55.503587+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "club": {
   "id": "palmeiras",
@@ -42,6 +42,42 @@
   "popularity_rank": 37
  },
  "windows": [
+  {
+   "id": "1112a0071d89fff8",
+   "club_id": "palmeiras",
+   "club": "Palmeiras",
+   "title": "21.500 ingressos vendidos para o clássico; Vendas continuam",
+   "match_name": null,
+   "phase": "on_sale",
+   "phase_label_en": "On sale",
+   "opens_at": null,
+   "announced_at": "2026-12-19T09:03:20+00:00",
+   "has_time": false,
+   "timezone": "America/Sao_Paulo",
+   "league": "Brasileirão",
+   "competition": null,
+   "status": "on_sale_or_announced",
+   "source_url": "https://palmeiras.com.br",
+   "source_kind": "headline",
+   "two_sources": false,
+   "match_at": null,
+   "match_verified": false,
+   "first_seen": "2026-12-19T18:11:55.503587+00:00",
+   "last_checked": "2026-12-19T18:11:55.503587+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/palmeiras.html",
+   "official_tickets": "https://palmeiras.com.br",
+   "slug": "palmeiras-21-500-ingressos-vendidos-o-classico-vendas-1112a007",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/palmeiras-21-500-ingressos-vendidos-o-classico-vendas-1112a007.html",
+    "en": "https://ticketwhistle.com/en/sales/palmeiras-21-500-ingressos-vendidos-o-classico-vendas-1112a007.html",
+    "ar": "https://ticketwhistle.com/ar/sales/palmeiras-21-500-ingressos-vendidos-o-classico-vendas-1112a007.html",
+    "it": "https://ticketwhistle.com/it/vendite/palmeiras-21-500-ingressos-vendidos-o-classico-vendas-1112a007.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/palmeiras-21-500-ingressos-vendidos-o-classico-vendas-1112a007.html",
+    "de": "https://ticketwhistle.com/de/verkauf/palmeiras-21-500-ingressos-vendidos-o-classico-vendas-1112a007.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/palmeiras-21-500-ingressos-vendidos-o-classico-vendas-1112a007.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/palmeiras-21-500-ingressos-vendidos-o-classico-vendas-1112a007.html"
+   }
+  },
   {
    "id": "8868a173f603ef4a",
    "club_id": "palmeiras",
