@@ -1,6 +1,6 @@
 {
   "about": "Live block list for ticketwhistle.com's bouncer (netlify/lib/shield.mjs). Read every ~10 min by the site, no deploy needed. Only browser-looking user agents are ever blocked; declared bots (Googlebot, GPTBot, ClaudeBot...) never. Rules: {cidr} or {ua} (exact substring) or both (both must match) = block; {allow: cidr} = never block. Every block rule must have why, added and expires (max 30 days). Built-in (no rule needed): Alibaba, Tencent and Huawei Cloud networks. Kept by the daily TicketWhistle bot watchdog task.",
-  "updated": "2026-12-18T05:40:00Z",
+  "updated": "2026-12-19T02:55:00Z",
   "rules": [
     {
       "cidr": "206.135.176.0/20",
@@ -269,6 +269,20 @@
       "why": "Copier pool's Linux Chrome 159 disguise, still arriving from home lines (BR 189.81/189.104, Pilot Fiber NY) after the 18 Dec hosting block: ~50 reads/h, fires /api/hit. Challenge = real Linux Chrome users pass the 1-second check by themselves; mainly so /api/hit (12-17d) stops counting this string. Added for Borja's 'honest visitor count' (18 Dec).",
       "added": "2026-12-18",
       "expires": "2027-01-01"
+    },
+    {
+      "cidr": "35.206.92.205/32",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+      "why": "Google Cloud scraper (same fake Windows Chrome 131 as 35.208.*): 32.1k reads incl. 13.5k calendar-file function calls in 3 h on 18 Dec 03:00-06:00 UTC, 0 /api/hit",
+      "added": "2026-12-19",
+      "expires": "2027-01-18"
+    },
+    {
+      "cidr": "35.192.0.0/12",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+      "why": "Backstop for the same Google Cloud scraper (it hops inside GOOGLE-CLOUD 35.192.0.0-35.207.255.255); exact fake UA only",
+      "added": "2026-12-19",
+      "expires": "2027-01-18"
     }
   ],
   "auto": {
