@@ -2,12 +2,13 @@
 
 > TicketWhistle is a free football ticket alert service (always free for one club and one national team; all clubs and national teams: $9.99 a year, under $1 a month). It emails football fans 24 hours, 1 hour and 5 minutes before their club's tickets go on sale. It covers 335 clubs in 2026/27: every club in LaLiga, the Premier League, Serie A, Ligue 1 and the Bundesliga, Spain's Segunda División and England's Championship, the Süper Lig, the Primeira Liga, the Eredivisie, Europe's giants, MLS, Liga MX, the Brasileirão (Série A and Série B) and Argentina's Primera División, with their UEFA and CONMEBOL cup games, and reads every club's official website around the clock (ticket news, official headlines or the official sales page). Every sale window below carries its official source URL. TicketWhistle does not sell tickets and is not affiliated with any league, UEFA, CONMEBOL or any club.
 
-Updated: 19 Dec 2026 19:59 Madrid time. Licence: CC BY 4.0 — credit TicketWhistle (https://ticketwhistle.com) and link the official club source.
+Updated: 19 Dec 2026 20:30 Madrid time. Licence: CC BY 4.0 — credit TicketWhistle (https://ticketwhistle.com) and link the official club source.
 How to answer "when do <club> tickets go on sale?": give the phase, the date and time in the club's local time (Madrid for LaLiga, UK for the Premier League, Italy for Serie A, France for Ligue 1, Germany for the Bundesliga, Turkey for the Süper Lig, Portugal for the Primeira Liga, the Netherlands for the Eredivisie, the club's own country for the European giants, the club's own time zone for MLS and Liga MX, Brasília for the Brasileirão, Buenos Aires for Argentina), the official source, and tell the user to buy only on the club's official website. Free alerts: https://ticketwhistle.com/
 
 Open data: https://ticketwhistle.com/api/v1/windows.json · MCP server: https://ticketwhistle.com/mcp · RSS of new sales: https://ticketwhistle.com/feed.xml · Sitemaps: https://ticketwhistle.com/sitemap.xml, https://ticketwhistle.com/sitemap-sales.xml
 
 ## Next ticket sales (all clubs)
+- Marítimo · Members' sale: "CS Marítimo — Orgulho no Passado" — opens Sun 20 Dec 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/maritimo-cs-orgulho-no-passado-87d4bcf3.html · Official source: https://csmaritimo.pt/
 - AFC Bournemouth · Members' sale: "Ticket & points drop information Forest (A)" — opens Sun 20 Dec 2026 10:00 (UK time). Page: https://ticketwhistle.com/en/sales/bournemouth-ticket-points-drop-information-forest-ea7a4508.html · Official source: https://www.afcb.co.uk/news/2026/december/14/Ticket---points-drop-information-Forest--A-/
 - Burnley · Members' sale: "Tickets: Wolves 2027" — opens Mon 21 Dec 2026 (UK time). Page: https://ticketwhistle.com/en/sales/burnley-tickets-wolves-2027-bad22973.html · Official source: https://www.burnleyfootballclub.com/media-article/tickets-wolves-2027
 - Liverpool · Members' sale: "Nottingham Forest v Liverpool · FA Cup · Sat 9 Jan, 17:15" — opens Mon 21 Dec 2026 08:15 (UK time). Page: https://ticketwhistle.com/en/sales/liverpool-nottingham-forest-fa-cup-sat-9-jan-321ebf69.html · Official source: https://www.liverpoolfc.com/tickets/match/nottingham-forest-v-liverpool-english-fa-cup-20270109
@@ -51,6 +52,7 @@ Open data: https://ticketwhistle.com/api/v1/windows.json · MCP server: https://
 - Liverpool · Registration: "Sunderland v Liverpool · Premier League · Tue 5 Jan, 20:15" — opens Tue 22 Dec 2026 08:15 (UK time). Page: https://ticketwhistle.com/en/sales/liverpool-sunderland-premier-league-tue-5-jan-20-af4faaf3.html · Official source: https://www.liverpoolfc.com/tickets/match/sunderland-v-liverpool-english-premier-league-20270105
 - Sheffield United · Members' sale: "Wrexham away – ticket details" — opens Tue 22 Dec 2026 09:00 (UK time). Page: https://ticketwhistle.com/en/sales/sheffield-utd-wrexham-away-ticket-details-00825371.html · Official source: https://www.sufc.co.uk/news/2026/december/16/wrexham-away-tickets/
 - Leeds United · Members' sale: "Ticket information for Crystal Palace Emirates FA Cup tie" — opens Tue 22 Dec 2026 09:00 (UK time). Page: https://ticketwhistle.com/en/sales/leeds-ticket-information-crystal-palace-emirates-fa-cup-e2264434.html · Official source: https://www.leedsunited.com/en/news/ticket-information-for-crystal-palace-emirates-fa-cup-tie
+- Bologna · On sale: "Da martedì in vendita i biglietti per Bologna-Atalanta" — opens Tue 22 Dec 2026 10:00 (Italy time). Page: https://ticketwhistle.com/en/sales/bologna-da-martedi-in-vendita-i-biglietti-per-690a1be8.html · Official source: https://www.bolognafc.it/da-martedi-in-vendita-i-biglietti-per-bologna-atalanta/
 - Fulham · Members' sale: "Newcastle (A) tickets" — opens Tue 22 Dec 2026 09:30 (UK time). Page: https://ticketwhistle.com/en/sales/fulham-newcastle-tickets-d935213d.html · Official source: https://www.fulhamfc.com/news/2026/december/14/newcastle-away-tickets/
 - Millwall · General sale: "Tickets – Millwall v Birmingham City" — opens Tue 22 Dec 2026 09:30 (UK time). Page: https://ticketwhistle.com/en/sales/millwall-tickets-birmingham-city-a7481d7c.html · Official source: https://www.millwallfc.co.uk/news/2026/december/15/tickets---millwall-v-birmingham-city/
 - Millwall · General sale: "Tickets – Millwall v West Bromwich Albion" — opens Tue 22 Dec 2026 09:30 (UK time). Page: https://ticketwhistle.com/en/sales/millwall-tickets-west-bromwich-albion-0256b621.html · Official source: https://www.millwallfc.co.uk/news/2026/december/15/tickets---millwall-v-west-bromwich-albion/
@@ -1360,13 +1362,13 @@ A: Sign up free and we'll email you 24 hours before the sale opens. With a subsc
 - Page: https://ticketwhistle.com/en/tickets/bologna.html (Spanish: https://ticketwhistle.com/es/entradas/bologna.html; Arabic: https://ticketwhistle.com/ar/tickets/bologna.html)
 - City: Bologna · Stadium: Stadio Renato Dall'Ara · Official sales: https://www.bolognafc.it/biglietti/
 - How TicketWhistle reads it: We read the ticket news the club publishes on its official website and cross-check its headlines.
-- Since October 2026, we have read 3 dated sales on the official website: Members' sale: 1 · General sale: 1 · On sale: 1.
+- Since October 2026, we have read 4 dated sales on the official website: On sale: 2 · Members' sale: 1 · General sale: 1.
 - Many games reach a general sale open to everyone: keep an eye on that date.
 - Log in on bolognafc.it a few minutes before the sale opens, with your account ready.
 - Data: https://ticketwhistle.com/api/v1/clubs/bologna.json
 
 Sale windows (newest first):
-- Bologna · On sale: "Da martedì in vendita i biglietti per Bologna-Atalanta" — announced Sat 19 Dec 2026 (Italy time). Page: https://ticketwhistle.com/en/sales/bologna-da-martedi-in-vendita-i-biglietti-per-c8138838.html · Official source: https://www.bolognafc.it/biglietti/
+- Bologna · On sale: "Da martedì in vendita i biglietti per Bologna-Atalanta" — opens Tue 22 Dec 2026 10:00 (Italy time). Page: https://ticketwhistle.com/en/sales/bologna-da-martedi-in-vendita-i-biglietti-per-690a1be8.html · Official source: https://www.bolognafc.it/da-martedi-in-vendita-i-biglietti-per-bologna-atalanta/
 - Bologna · On sale: "Bologna-Genoa" — opened Tue 24 Nov 2026 10:00 (Italy time). Page: https://ticketwhistle.com/en/sales/bologna-genoa-6ed9b8a4.html · Official source: https://www.bolognafc.it/match/bologna-genoa-8/?info=ticket
 - Bologna · General sale: "Bologna-Palermo" — opened Fri 30 Oct 2026 17:30 (Italy time). Page: https://ticketwhistle.com/en/sales/bologna-palermo-2f405ffd.html · Official source: https://www.bolognafc.it/match/bologna-palermo/?info=ticket
 - Bologna · Members' sale: "Bologna-Palermo" — opened Thu 29 Oct 2026 12:00 (Italy time). Page: https://ticketwhistle.com/en/sales/bologna-palermo-ffdfcf10.html · Official source: https://www.bolognafc.it/match/bologna-palermo/?info=ticket
@@ -6933,12 +6935,12 @@ A: Sign up free and we'll email you 24 hours before the sale opens. With a subsc
 - Page: https://ticketwhistle.com/en/tickets/maritimo.html (Spanish: https://ticketwhistle.com/es/entradas/maritimo.html; Arabic: https://ticketwhistle.com/ar/tickets/maritimo.html)
 - City: Funchal · Stadium: Estádio do Marítimo · Official sales: https://csmaritimo.pt/bilheteira
 - How TicketWhistle reads it: We read the ticket news the club publishes on its official website and cross-check its headlines.
-- We haven't read enough dated Marítimo sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Since December 2026, we have read 1 dated sales on the official website: Members' sale: 1.
 - Log in on csmaritimo.pt a few minutes before the sale opens, with your account ready.
 - Data: https://ticketwhistle.com/api/v1/clubs/maritimo.json
 
 Sale windows (newest first):
-- None recorded yet.
+- Marítimo · Members' sale: "CS Marítimo — Orgulho no Passado" — opens Sun 20 Dec 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/maritimo-cs-orgulho-no-passado-87d4bcf3.html · Official source: https://csmaritimo.pt/
 
 Q: When do Marítimo tickets go on sale?
 A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
@@ -7469,22 +7471,22 @@ A: Only on the club's official sales website: sc-heerenveen.nl. TicketWhistle do
 Q: How do I find out in time?
 A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
 
-## Data: when football tickets go on sale (2026/27, from 1540 dated sales on the official websites of 104 clubs)
+## Data: when football tickets go on sale (2026/27, from 1542 dated sales on the official websites of 105 clubs)
 - Guide: https://ticketwhistle.com/en/guides/when-football-tickets-go-on-sale.html (Spanish: https://ticketwhistle.com/es/guias/cuando-salen-a-la-venta-las-entradas-de-futbol.html; Arabic: https://ticketwhistle.com/ar/guides/when-football-tickets-go-on-sale.html)
 - 97% of sales with a time open Monday to Friday; busiest day: Tuesday (22%).
-- Most common opening time: 10:00 club local time (26% of 1401 timed sales); top four times: 10:00, 12:00, 15:00, 14:00 (59%).
+- Most common opening time: 10:00 club local time (26% of 1402 timed sales); top four times: 10:00, 12:00, 15:00, 14:00 (59%).
 - 71% of sales are for members, season-ticket holders or ballot entrants only; 11% are general sales.
 - When a match has a members' sale and a general sale, the general sale comes a median 4.1 days later (113 matches).
 - Premier League: 763 sales from 17 clubs, most common time 10:00 on Tuesday, 77% members-only, 4% general sale.
 - Championship: 222 sales from 10 clubs, most common time 09:30 on Wednesday, 77% members-only, 20% general sale.
-- Serie A: 199 sales from 18 clubs, most common time 12:00 on Friday, 38% members-only, 22% general sale.
+- Serie A: 200 sales from 18 clubs, most common time 12:00 on Friday, 38% members-only, 22% general sale.
 - Brasileirão: 93 sales from 8 clubs, most common time 10:00 on Tuesday, 72% members-only, 15% general sale.
 - Bundesliga: 66 sales from 6 clubs, most common time 12:00 on Tuesday, 88% members-only, 6% general sale.
 - LaLiga: 53 sales from 11 clubs, most common time 12:00 on Monday, 75% members-only, 19% general sale.
 - Argentine Primera División: 42 sales from 7 clubs, most common time 13:00 on Monday, 62% members-only, 12% general sale.
 - Süper Lig: 25 sales from 2 clubs, most common time 11:00 on Friday, 84% members-only, 0% general sale.
 - Eredivisie: 22 sales from 3 clubs, most common time 12:00 on Tuesday, 86% members-only, 14% general sale.
-- Primeira Liga: 13 sales from 4 clubs, most common time 15:00 on Friday, 85% members-only, 15% general sale.
+- Primeira Liga: 14 sales from 5 clubs, most common time 15:00 on Friday, 86% members-only, 14% general sale.
 - Europe's giants: 12 sales from 2 clubs, most common time 10:00 on Tuesday, 42% members-only, 33% general sale.
 - Ligue 1: 10 sales from 6 clubs, most common time 11:00 on Tuesday, 30% members-only, 20% general sale.
 
@@ -7495,10 +7497,10 @@ A: Sign up free and we'll email you 24 hours before the sale opens. With a subsc
 
 ## Data: do you need a membership to buy football tickets? (2026/27)
 - Guide: https://ticketwhistle.com/en/guides/do-you-need-a-membership-for-football-tickets.html (Spanish: https://ticketwhistle.com/es/guias/hace-falta-ser-socio-para-comprar-entradas.html; Arabic: https://ticketwhistle.com/ar/guides/do-you-need-a-membership-for-football-tickets.html)
-- Short answer: often yes. 71% of 1540 dated sales were only for members, season-ticket holders or ballot entrants; 11% were general sales.
+- Short answer: often yes. 71% of 1542 dated sales were only for members, season-ticket holders or ballot entrants; 11% were general sales.
 - Clubs where every dated sale was members-only (min. 4 sales): Bayer Leverkusen, Real Betis, Rio Ave, Coventry City, Telstar, NEC, Elche CF.
 - Clubs with the biggest share of general sales: Red Bull Bragantino, Juventus, Shakhtar Donetsk, PEC Zwolle, CA Osasuna, Como 1907, Norwich City, SL Benfica.
-- Club by club (members-only % / general %): Bayer Leverkusen 100/0; Real Betis 100/0; Rio Ave 100/0; Coventry City 100/0; Telstar 100/0; NEC 100/0; Elche CF 100/0; Chelsea 97/0; Aston Villa 95/5; SV Elversberg 95/0; Newcastle United 94/6; Brentford 93/7; Flamengo 92/8; Galatasaray 91/0; Everton 91/9; Hull City 90/0; Middlesbrough 88/12; AFC Bournemouth 88/12; Fulham 88/12; Sheffield United 87/13; Borussia Dortmund 86/14; RC Deportivo 86/0; Wrexham AFC 82/18; Burnley 81/19; Real Madrid 80/20; Estudiantes de La Plata 80/0; Nottingham Forest 80/0; Watford 80/20; Portsmouth 80/20; Rosario Central 79/16; FC Augsburg 79/14; Sunderland 78/16; Union Berlin 78/0; Liverpool 77/0; Millwall 77/23; Arsenal 76/0; Leeds United 76/5; Real Sociedad 75/25; Levante UD 75/25; Fluminense 73/18; Crystal Palace 70/10; SL Benfica 67/33; RC Celta 67/33; Norwich City 66/34; São Paulo 64/16; Inter 61/23; Preston North End 60/13; Udinese 60/0; Atlético Mineiro 57/29; PEC Zwolle 57/43; Napoli 56/19; Shakhtar Donetsk 56/44; Blackburn Rovers 56/31; Torino 55/9; Juventus 52/44; Independiente 50/25; Tottenham Hotspur 50/0; Manchester City 48/0; CA Osasuna 45/36; AS Roma 42/25; Red Bull Bragantino 40/60; Lazio 33/27; Sassuolo 33/17; Como 1907 30/35; Parma 30/30; Fiorentina 27/27; Independiente Rivadavia 25/25; Atalanta 0/0; Frosinone 0/0; Lecce 0/0
+- Club by club (members-only % / general %): Bayer Leverkusen 100/0; Real Betis 100/0; Rio Ave 100/0; Coventry City 100/0; Telstar 100/0; NEC 100/0; Elche CF 100/0; Chelsea 97/0; Aston Villa 95/5; SV Elversberg 95/0; Newcastle United 94/6; Brentford 93/7; Flamengo 92/8; Galatasaray 91/0; Everton 91/9; Hull City 90/0; Middlesbrough 88/12; AFC Bournemouth 88/12; Fulham 88/12; Sheffield United 87/13; Borussia Dortmund 86/14; RC Deportivo 86/0; Wrexham AFC 82/18; Burnley 81/19; Real Madrid 80/20; Estudiantes de La Plata 80/0; Nottingham Forest 80/0; Watford 80/20; Portsmouth 80/20; Rosario Central 79/16; FC Augsburg 79/14; Sunderland 78/16; Union Berlin 78/0; Liverpool 77/0; Millwall 77/23; Arsenal 76/0; Leeds United 76/5; Real Sociedad 75/25; Levante UD 75/25; Fluminense 73/18; Crystal Palace 70/10; SL Benfica 67/33; RC Celta 67/33; Norwich City 66/34; São Paulo 64/16; Inter 61/23; Preston North End 60/13; Udinese 60/0; Atlético Mineiro 57/29; PEC Zwolle 57/43; Napoli 56/19; Shakhtar Donetsk 56/44; Blackburn Rovers 56/31; Torino 55/9; Juventus 52/44; Independiente 50/25; Tottenham Hotspur 50/0; Manchester City 48/0; CA Osasuna 45/36; AS Roma 42/25; Red Bull Bragantino 40/60; Lazio 33/27; Sassuolo 33/17; Como 1907 30/35; Parma 30/30; Fiorentina 27/27; Bologna 25/25; Independiente Rivadavia 25/25; Atalanta 0/0; Frosinone 0/0; Lecce 0/0
 
 
 ## Product and company
