@@ -1,20 +1,18 @@
-# Accuracy check 2026-12-20 02:27 UTC
-Sales checked: 132 on 52 pages · accuracy 85.0% · {'CHECK': 6, 'VERIFIED': 108, 'NOT_ON_PAGE': 11, 'UNVERIFIABLE': 5, 'MISMATCH': 2}
-Tokens: {'input_tokens': 121612, 'output_tokens': 30819, 'cache_read_input_tokens': 35623, 'cache_creation_input_tokens': 727}
+# Accuracy check 2026-12-21 02:45 UTC
+Sales checked: 145 on 54 pages · accuracy 89.3% · {'VERIFIED': 125, 'MISMATCH': 2, 'NOT_ON_PAGE': 10, 'UNVERIFIABLE': 5, 'CHECK': 3}
+Tokens: {'input_tokens': 132946, 'output_tokens': 32553, 'cache_read_input_tokens': 37077, 'cache_creation_input_tokens': 727}
 
 ## Problems (fix these)
-- **CRITICAL** CHECK · AFC Bournemouth · Ticket & points drop information Forest (A) · member_sale · our date 2026-12-20 not on page; page dates (MM-DD): 01-22, 01-24 · https://www.afcb.co.uk/news/2026/december/14/Ticket---points-drop-information-Forest--A-/
 - **CRITICAL** NOT_ON_PAGE · Hull City · Ticket Details: Nottingham Forest (A) · member_sale · page shows no dated sale · https://www.wearehullcity.co.uk/news/2026/december/15/ticket-details-nottingham-forest-a-26-27/
 - **CRITICAL** NOT_ON_PAGE · Hull City · Ticket Details: Nottingham Forest (A) · member_sale · page shows no dated sale · https://www.wearehullcity.co.uk/news/2026/december/15/ticket-details-nottingham-forest-a-26-27/
 - **CRITICAL** NOT_ON_PAGE · Hull City · Ticket Details: Nottingham Forest (A) · member_sale · page shows no dated sale · https://www.wearehullcity.co.uk/news/2026/december/15/ticket-details-nottingham-forest-a-26-27/
-- **CRITICAL** CHECK · AFC Bournemouth · Ticket & points drop information Forest (A) · member_sale · our date 2026-12-22 not on page; page dates (MM-DD): 01-22, 01-24 · https://www.afcb.co.uk/news/2026/december/14/Ticket---points-drop-information-Forest--A-/
 - **CRITICAL** NOT_ON_PAGE · Coventry City · Ticket news: Ipswich Town (A) · member_sale · page shows no dated sale · https://www.ccfc.co.uk/news/2026/december/18/ticket-news--ipswich-town--a-/
 - **CRITICAL** MISMATCH · Blackburn Rovers · Ticket news: Stoke City v Rovers · on_sale · time: ours 14:00, page 12:00 (Europe/London) · https://www.rovers.co.uk/news/2026/december/18/ticket-news--stoke-city-v-rovers/
 - **CRITICAL** NOT_ON_PAGE · Sunderland · Ticketing In December: The Key Dates · member_sale · page shows no dated sale · https://www.safc.com/news/2026/november/30/ticketing-in-december-the-key-dates/
 - **CRITICAL** NOT_ON_PAGE · Sunderland · Ticketing In December: The Key Dates · ballot · page shows no dated sale · https://www.safc.com/news/2026/november/30/ticketing-in-december-the-key-dates/
-- **HIGH** NOT_ON_PAGE · Coventry City · Ticket news: Ipswich Town (A) · member_sale · page shows no dated sale · https://www.ccfc.co.uk/news/2026/december/18/ticket-news--ipswich-town--a-/
-- **HIGH** NOT_ON_PAGE · Sunderland · Ticketing In December: The Key Dates · member_sale · page shows no dated sale · https://www.safc.com/news/2026/november/30/ticketing-in-december-the-key-dates/
-- **HIGH** CHECK · AFC Bournemouth · Ticket & points drop information Forest (A) · general_sale · our date 2026-12-24 not on page; page dates (MM-DD): 01-22, 01-24 · https://www.afcb.co.uk/news/2026/december/14/Ticket---points-drop-information-Forest--A-/
+- **CRITICAL** NOT_ON_PAGE · Coventry City · Ticket news: Ipswich Town (A) · member_sale · page shows no dated sale · https://www.ccfc.co.uk/news/2026/december/18/ticket-news--ipswich-town--a-/
+- **CRITICAL** MISMATCH · Sheffield United · Wrexham away – ticket details · general_sale · time: ours 15:00, page 09:00/11:00/13:00 (Europe/London) · https://www.sufc.co.uk/news/2026/december/16/wrexham-away-tickets/
+- **CRITICAL** NOT_ON_PAGE · Sunderland · Ticketing In December: The Key Dates · member_sale · page shows no dated sale · https://www.safc.com/news/2026/november/30/ticketing-in-december-the-key-dates/
 - **HIGH** CHECK · Crystal Palace · Tickets for Chelsea (H) now on sale · resale · our date 2026-12-28 not on page; page dates (MM-DD): 11-30, 12-03, 12-08 · https://www.cpfc.co.uk/news/tickets/ticket-details-crystal-palace-chelsea-january-2027/
 - **HIGH** CHECK · Crystal Palace · Tickets for Chelsea (H) now on sale · resale · our date 2026-12-29 not on page; page dates (MM-DD): 11-30, 12-03, 12-08 · https://www.cpfc.co.uk/news/tickets/ticket-details-crystal-palace-chelsea-january-2027/
 - **HIGH** NOT_ON_PAGE · Sunderland · Ticketing In December: The Key Dates · member_sale · page shows no dated sale · https://www.safc.com/news/2026/november/30/ticketing-in-december-the-key-dates/
