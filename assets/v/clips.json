@@ -1,21 +1,27 @@
 {
- "generated_at": "2026-12-21T04:00:00.000Z",
+ "generated_at": "2026-12-22T04:00:00.000Z",
  "clips": [
   {
-   "id": "79c136e9fc65de7c",
-   "file": "/assets/v/internazionale-v-liverpool-79c136e9fc65de7c.mp4",
-   "text": "⏰ Opens Monday: Internazionale v Liverpool\n🏟️ Match day: Tue 19 Jan\nRegistration opens Mon 21 Dec, 11:00 (UK time)\n\nFree email alerts before it opens: link in bio\n#Internazionale #Liverpool",
-   "text_social": "⏰ Opens Monday: Internazionale v Liverpool\n🏟️ Match day: Tue 19 Jan\nRegistration opens Mon 21 Dec, 11:00 (UK time)\n\nFree email alerts before it opens: link in bio\n#Internazionale #Liverpool #ChampionsLeague",
-   "opens_at": "2026-12-21T11:00:00+00:00",
-   "post_after": "2026-12-21T04:00:00.000Z",
-   "source": "https://www.liverpoolfc.com/tickets/match/liverpool-champions-league-internazionale-202627",
-   "match_at": "2027-01-19T20:00:00+00:00",
-   "match_line": "Internazionale v Liverpool",
+   "id": "842fc6daa0a10f65",
+   "file": "/assets/v/crystal-palace-v-sparta-prague-842fc6daa0a10f65.mp4",
+   "text": "⏰ Tomorrow: Crystal Palace v Sparta Prague\nGeneral sale opens Wed 23 Dec, 17:30 (UK time)\n\nFree email alerts before it opens: link in bio\n#CrystalPalace #SpartaPrague",
+   "text_social": "⏰ Tomorrow: Crystal Palace v Sparta Prague\nGeneral sale opens Wed 23 Dec, 17:30 (UK time)\n\nFree email alerts before it opens: link in bio\n#CrystalPalace #SpartaPrague #EuropaLeague",
+   "opens_at": "2026-12-23T17:30:00+00:00",
+   "post_after": "2026-12-22T04:00:00.000Z",
+   "source": "https://www.cpfc.co.uk/news/tickets/sparta-prague-h-tickets-information-sales-palace-europa-league/",
+   "match_at": null,
+   "match_line": "Crystal Palace v Sparta Prague",
    "tier": 1,
-   "phase": "registration"
+   "phase": "general_sale"
   }
  ],
  "history": [
+  {
+   "match_line": "Crystal Palace v Sparta Prague",
+   "phase": "general_sale",
+   "id": "842fc6daa0a10f65",
+   "at": "2026-12-22T04:00:00.000Z"
+  },
   {
    "match_line": "Internazionale v Liverpool",
    "phase": "registration",
@@ -57,12 +63,6 @@
    "phase": "member_sale",
    "id": "fa5d29b50e877850",
    "at": "2026-12-15T06:51:29.000Z"
-  },
-  {
-   "match_line": "Borussia Dortmund v AEK Athens",
-   "phase": "general_sale",
-   "id": "594f4ff590dac2d8",
-   "at": "2026-12-14T06:50:30.000Z"
   }
  ]
 }
