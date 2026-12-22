@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-12-22T19:07:30.603115+00:00",
- "last_scan": "2026-12-22T18:47:54.742739+00:00",
+ "generated_at": "2026-12-22T19:37:33.138404+00:00",
+ "last_scan": "2026-12-22T19:17:55.107909+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "club": {
   "id": "lille",
@@ -37,16 +37,16 @@
   },
   "official_alternatives": [],
   "sale_patterns": {
-   "sales": 6,
+   "sales": 5,
    "since": "2026-12",
    "phases": {
     "member_sale": 3,
-    "general_sale": 2,
-    "accessibility": 1
+    "general_sale": 2
    },
+   "mostly": "general",
    "usual_time": "15:00",
-   "usual_time_count": 4,
-   "timed": 5
+   "usual_time_count": 3,
+   "timed": 4
   },
   "popularity_rank": 73
  },
@@ -72,7 +72,7 @@
    "match_at": "2027-01-09T18:00:00+01:00",
    "match_verified": false,
    "first_seen": "2026-12-22T09:07:57.914864+00:00",
-   "last_checked": "2026-12-22T18:47:54.742739+00:00",
+   "last_checked": "2026-12-22T19:17:55.107909+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/lille.html",
    "official_tickets": "https://billetterie.losc.fr/",
    "slug": "lille-losc-estac-ouverture-billetterie-et-priorite-dachat-f606e061",
@@ -85,42 +85,6 @@
     "de": "https://ticketwhistle.com/de/verkauf/lille-losc-estac-ouverture-billetterie-et-priorite-dachat-f606e061.html",
     "pt": "https://ticketwhistle.com/pt/vendas/lille-losc-estac-ouverture-billetterie-et-priorite-dachat-f606e061.html",
     "tr": "https://ticketwhistle.com/tr/satislar/lille-losc-estac-ouverture-billetterie-et-priorite-dachat-f606e061.html"
-   }
-  },
-  {
-   "id": "2c6b20a5ca621ba8",
-   "club_id": "lille",
-   "club": "LOSC Lille",
-   "title": "LOSC-ESTAC : ouverture de la billetterie et priorité d’achat pour les abonnés",
-   "match_name": "Losc – Estac",
-   "phase": "accessibility",
-   "phase_label_en": "Accessible seats",
-   "opens_at": "2026-12-23T15:00:00+01:00",
-   "announced_at": null,
-   "has_time": true,
-   "timezone": "Europe/Paris",
-   "league": "Ligue 1",
-   "competition": null,
-   "status": "upcoming",
-   "source_url": "https://www.losc.fr/actualites/2026-12-22/losc-estac-ouverture-de-la-billetterie-et-priorite-dachat-pour-les-abonnes",
-   "source_kind": "article",
-   "two_sources": false,
-   "match_at": "2027-01-09T18:00:00+01:00",
-   "match_verified": false,
-   "first_seen": "2026-12-22T09:07:57.914864+00:00",
-   "last_checked": "2026-12-22T18:47:54.742739+00:00",
-   "club_page": "https://ticketwhistle.com/en/tickets/lille.html",
-   "official_tickets": "https://billetterie.losc.fr/",
-   "slug": "lille-losc-estac-ouverture-billetterie-et-priorite-dachat-2c6b20a5",
-   "pages": {
-    "es": "https://ticketwhistle.com/es/ventas/lille-losc-estac-ouverture-billetterie-et-priorite-dachat-2c6b20a5.html",
-    "en": "https://ticketwhistle.com/en/sales/lille-losc-estac-ouverture-billetterie-et-priorite-dachat-2c6b20a5.html",
-    "ar": "https://ticketwhistle.com/ar/sales/lille-losc-estac-ouverture-billetterie-et-priorite-dachat-2c6b20a5.html",
-    "it": "https://ticketwhistle.com/it/vendite/lille-losc-estac-ouverture-billetterie-et-priorite-dachat-2c6b20a5.html",
-    "fr": "https://ticketwhistle.com/fr/ventes/lille-losc-estac-ouverture-billetterie-et-priorite-dachat-2c6b20a5.html",
-    "de": "https://ticketwhistle.com/de/verkauf/lille-losc-estac-ouverture-billetterie-et-priorite-dachat-2c6b20a5.html",
-    "pt": "https://ticketwhistle.com/pt/vendas/lille-losc-estac-ouverture-billetterie-et-priorite-dachat-2c6b20a5.html",
-    "tr": "https://ticketwhistle.com/tr/satislar/lille-losc-estac-ouverture-billetterie-et-priorite-dachat-2c6b20a5.html"
    }
   },
   {
@@ -180,7 +144,7 @@
    "match_at": "2027-01-09T18:00:00+01:00",
    "match_verified": false,
    "first_seen": "2026-12-22T09:07:57.914864+00:00",
-   "last_checked": "2026-12-22T18:47:54.742739+00:00",
+   "last_checked": "2026-12-22T19:17:55.107909+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/lille.html",
    "official_tickets": "https://billetterie.losc.fr/",
    "slug": "lille-losc-estac-ouverture-billetterie-et-priorite-dachat-90ac6350",

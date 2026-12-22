@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-12-22T19:07:30.603115+00:00",
- "last_scan": "2026-12-22T18:47:54.742739+00:00",
+ "generated_at": "2026-12-22T19:37:33.138404+00:00",
+ "last_scan": "2026-12-22T19:17:55.107909+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "club": {
   "id": "willem-ii",
@@ -42,6 +42,42 @@
   "popularity_rank": 333
  },
  "windows": [
+  {
+   "id": "e1e8154e205419bc",
+   "club_id": "willem-ii",
+   "club": "Willem II",
+   "title": "Ticketinfo sc Cambuur",
+   "match_name": null,
+   "phase": "on_sale",
+   "phase_label_en": "On sale",
+   "opens_at": null,
+   "announced_at": "2026-12-22T19:00:48+00:00",
+   "has_time": false,
+   "timezone": "Europe/Amsterdam",
+   "league": "Eredivisie",
+   "competition": null,
+   "status": "on_sale_or_announced",
+   "source_url": "https://www.willem-ii.nl",
+   "source_kind": "headline",
+   "two_sources": false,
+   "match_at": null,
+   "match_verified": false,
+   "first_seen": "2026-12-22T19:17:55.107909+00:00",
+   "last_checked": "2026-12-22T19:17:55.107909+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/willem-ii.html",
+   "official_tickets": "https://www.willem-ii.nl",
+   "slug": "willem-ii-ticketinfo-sc-cambuur-e1e8154e",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/willem-ii-ticketinfo-sc-cambuur-e1e8154e.html",
+    "en": "https://ticketwhistle.com/en/sales/willem-ii-ticketinfo-sc-cambuur-e1e8154e.html",
+    "ar": "https://ticketwhistle.com/ar/sales/willem-ii-ticketinfo-sc-cambuur-e1e8154e.html",
+    "it": "https://ticketwhistle.com/it/vendite/willem-ii-ticketinfo-sc-cambuur-e1e8154e.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/willem-ii-ticketinfo-sc-cambuur-e1e8154e.html",
+    "de": "https://ticketwhistle.com/de/verkauf/willem-ii-ticketinfo-sc-cambuur-e1e8154e.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/willem-ii-ticketinfo-sc-cambuur-e1e8154e.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/willem-ii-ticketinfo-sc-cambuur-e1e8154e.html"
+   }
+  },
   {
    "id": "811e82b22711671b",
    "club_id": "willem-ii",
