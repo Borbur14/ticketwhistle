@@ -1,6 +1,6 @@
 {
   "about": "Live block list for ticketwhistle.com's bouncer (netlify/lib/shield.mjs). Read every ~10 min by the site, no deploy needed. Only browser-looking user agents are ever blocked; declared bots (Googlebot, GPTBot, ClaudeBot...) never. Rules: {cidr} or {ua} (exact substring) or both (both must match) = block; {allow: cidr} = never block. Every block rule must have why, added and expires (max 30 days). Built-in (no rule needed): Alibaba, Tencent and Huawei Cloud networks. Kept by the daily TicketWhistle bot watchdog task.",
-  "updated": "2026-12-21T02:55:00Z",
+  "updated": "2026-12-22T02:55:00Z",
   "rules": [
     {
       "cidr": "206.135.176.0/20",
@@ -292,6 +292,20 @@
       "why": "Copier pool new disguise from ~09:00 UTC 20 Dec: old Mac Chrome 142, ~1.3k reads/24 h, 1-3 reads per address over proxy + home lines (incl. BR 189.104 seen with the pool before), all languages + calendar files, 0 /api/hit. Challenge only: real Mac Chrome 142 users pass the 1-second check by themselves.",
       "added": "2026-12-21",
       "expires": "2027-01-04"
+    },
+    {
+      "ua": [
+        "Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/89.0.4389.9 Safari/537.36",
+        "Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/89.0.4382.0 Safari/537.36",
+        "Mozilla/5.0 (Windows NT 6.1; WOW64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/86.0.4240.198 Safari/537.36",
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_6) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/86.0.4240.110 Safari/537.36",
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_13_5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/88.0.4324.96 Safari/537.36",
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 11_1_0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/89.0.4341.0 Safari/537.36"
+      ],
+      "action": "challenge",
+      "why": "Copier rotating 6 fixed 2020-21 Chrome strings (86-89, incl. dev builds), ~1.27k reads/24 h and rising all week, 1-4 reads per address, mostly US hosting/proxy space, sale + club pages in all languages, 0 /api/hit in 6 days. Challenge only: a real browser passes the 1-second check by itself.",
+      "added": "2026-12-22",
+      "expires": "2027-01-05"
     }
   ],
   "auto": {
