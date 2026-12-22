@@ -1,21 +1,27 @@
 {
- "generated_at": "2026-12-22T04:00:00.000Z",
+ "generated_at": "2026-12-23T04:00:00.000Z",
  "clips": [
   {
-   "id": "842fc6daa0a10f65",
-   "file": "/assets/v/crystal-palace-v-sparta-prague-842fc6daa0a10f65.mp4",
-   "text": "⏰ Tomorrow: Crystal Palace v Sparta Prague\nGeneral sale opens Wed 23 Dec, 17:30 (UK time)\n\nFree email alerts before it opens: link in bio\n#CrystalPalace #SpartaPrague",
-   "text_social": "⏰ Tomorrow: Crystal Palace v Sparta Prague\nGeneral sale opens Wed 23 Dec, 17:30 (UK time)\n\nFree email alerts before it opens: link in bio\n#CrystalPalace #SpartaPrague #EuropaLeague",
-   "opens_at": "2026-12-23T17:30:00+00:00",
-   "post_after": "2026-12-22T04:00:00.000Z",
-   "source": "https://www.cpfc.co.uk/news/tickets/sparta-prague-h-tickets-information-sales-palace-europa-league/",
-   "match_at": null,
-   "match_line": "Crystal Palace v Sparta Prague",
-   "tier": 1,
-   "phase": "general_sale"
+   "id": "eec1eb5aa1354984",
+   "file": "/assets/v/internazionale-v-liverpool-eec1eb5aa1354984.mp4",
+   "text": "⏰ Opens Tuesday: Internazionale v Liverpool\n🏟️ Match day: Tue 19 Jan\nMembers' sale opens Tue 29 Dec, 08:15 (UK time)\n\nFree email alerts before it opens: link in bio\n#Internazionale #Liverpool",
+   "text_social": "⏰ Opens Tuesday: Internazionale v Liverpool\n🏟️ Match day: Tue 19 Jan\nMembers' sale opens Tue 29 Dec, 08:15 (UK time)\n\nFree email alerts before it opens: link in bio\n#Internazionale #Liverpool #ChampionsLeague",
+   "opens_at": "2026-12-29T08:15:00+00:00",
+   "post_after": "2026-12-23T04:00:00.000Z",
+   "source": "https://www.liverpoolfc.com/tickets/match/liverpool-champions-league-internazionale-202627",
+   "match_at": "2027-01-19T20:00:00+00:00",
+   "match_line": "Internazionale v Liverpool",
+   "tier": 2,
+   "phase": "member_sale"
   }
  ],
  "history": [
+  {
+   "match_line": "Internazionale v Liverpool",
+   "phase": "member_sale",
+   "id": "eec1eb5aa1354984",
+   "at": "2026-12-23T04:00:00.000Z"
+  },
   {
    "match_line": "Crystal Palace v Sparta Prague",
    "phase": "general_sale",
@@ -57,12 +63,6 @@
    "phase": "member_sale",
    "id": "2038fbc447a0d945",
    "at": "2026-12-16T08:44:27.000Z"
-  },
-  {
-   "match_line": "Hull City v Liverpool",
-   "phase": "member_sale",
-   "id": "fa5d29b50e877850",
-   "at": "2026-12-15T06:51:29.000Z"
   }
  ]
 }
