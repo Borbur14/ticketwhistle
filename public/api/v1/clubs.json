@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-12-22T04:37:15.962407+00:00",
- "last_scan": "2026-12-22T04:17:52.125975+00:00",
+ "generated_at": "2026-12-22T04:57:04.179716+00:00",
+ "last_scan": "2026-12-22T04:38:26.129281+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "clubs": [
   {
@@ -337,15 +337,15 @@
     }
    ],
    "sale_patterns": {
-    "sales": 9,
+    "sales": 15,
     "since": "2026-11",
     "phases": {
-     "member_sale": 9
+     "member_sale": 15
     },
     "mostly": "members",
     "usual_time": "10:00",
     "usual_time_count": 6,
-    "timed": 9,
+    "timed": 15,
     "usual_weekday": 1
    },
    "popularity_rank": 198
@@ -493,16 +493,16 @@
     }
    ],
    "sale_patterns": {
-    "sales": 15,
+    "sales": 16,
     "since": "2026-11",
     "phases": {
      "member_sale": 14,
-     "general_sale": 1
+     "general_sale": 2
     },
     "mostly": "members",
     "usual_time": "09:30",
-    "usual_time_count": 14,
-    "timed": 15
+    "usual_time_count": 15,
+    "timed": 16
    },
    "popularity_rank": 229
   },
@@ -868,10 +868,10 @@
     }
    ],
    "sale_patterns": {
-    "sales": 46,
+    "sales": 50,
     "since": "2026-11",
     "phases": {
-     "member_sale": 29,
+     "member_sale": 33,
      "ballot": 8,
      "resale": 4,
      "accessibility": 4,
@@ -880,7 +880,7 @@
     "mostly": "members",
     "usual_time": "10:00",
     "usual_time_count": 24,
-    "timed": 46
+    "timed": 50
    },
    "popularity_rank": 271
   },
@@ -1100,16 +1100,13 @@
     }
    ],
    "sale_patterns": {
-    "sales": 5,
+    "sales": 11,
     "since": "2026-10",
     "phases": {
-     "member_sale": 4,
-     "general_sale": 1
+     "member_sale": 8,
+     "general_sale": 3
     },
     "mostly": "members",
-    "usual_time": "12:00",
-    "usual_time_count": 4,
-    "timed": 5,
     "usual_weekday": 1
    },
    "popularity_rank": 1
@@ -1699,13 +1696,13 @@
    },
    "official_alternatives": [],
    "sale_patterns": {
-    "sales": 6,
+    "sales": 4,
     "since": "2026-06",
     "phases": {
-     "member_sale": 4,
-     "general_sale": 1,
-     "on_sale": 1
-    }
+     "member_sale": 2,
+     "general_sale": 2
+    },
+    "mostly": "general"
    },
    "popularity_rank": 61
   },
@@ -6767,7 +6764,17 @@
    },
    "official_alternatives": [],
    "sale_patterns": {
-    "sales": 0
+    "sales": 4,
+    "since": "2026-12",
+    "phases": {
+     "member_sale": 2,
+     "general_sale": 2
+    },
+    "mostly": "general",
+    "usual_time": "10:00",
+    "usual_time_count": 3,
+    "timed": 4,
+    "usual_weekday": 1
    },
    "popularity_rank": 312
   },
@@ -12228,11 +12235,7 @@
    },
    "official_alternatives": [],
    "sale_patterns": {
-    "sales": 1,
-    "since": "2026-12",
-    "phases": {
-     "general_sale": 1
-    }
+    "sales": 0
    },
    "popularity_rank": 234
   },

@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-12-22T04:37:15.962407+00:00",
- "last_scan": "2026-12-22T04:17:52.125975+00:00",
+ "generated_at": "2026-12-22T04:57:04.179716+00:00",
+ "last_scan": "2026-12-22T04:38:26.129281+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "club": {
   "id": "gil-vicente",
@@ -37,50 +37,9 @@
   },
   "official_alternatives": [],
   "sale_patterns": {
-   "sales": 1,
-   "since": "2026-12",
-   "phases": {
-    "general_sale": 1
-   }
+   "sales": 0
   },
   "popularity_rank": 234
  },
- "windows": [
-  {
-   "id": "40a192b84224f31e",
-   "club_id": "gil-vicente",
-   "club": "Gil Vicente",
-   "title": "Bilhetes à venda para a receção ao fc arouca",
-   "match_name": null,
-   "phase": "general_sale",
-   "phase_label_en": "General sale",
-   "opens_at": "2026-12-23T00:00:00+00:00",
-   "announced_at": null,
-   "has_time": false,
-   "timezone": "Europe/Lisbon",
-   "league": "Primeira Liga",
-   "competition": null,
-   "status": "upcoming",
-   "source_url": "https://gilvicentefc.pt/bilhetes-a-venda-para-a-rececao-ao-fc-arouca-2/",
-   "source_kind": "article",
-   "two_sources": false,
-   "match_at": null,
-   "match_verified": false,
-   "first_seen": "2026-12-21T18:28:22.119347+00:00",
-   "last_checked": "2026-12-22T04:17:52.125975+00:00",
-   "club_page": "https://ticketwhistle.com/en/tickets/gil-vicente.html",
-   "official_tickets": "https://gilvicentefc.pt",
-   "slug": "gil-vicente-bilhetes-venda-rececao-ao-arouca-40a192b8",
-   "pages": {
-    "es": "https://ticketwhistle.com/es/ventas/gil-vicente-bilhetes-venda-rececao-ao-arouca-40a192b8.html",
-    "en": "https://ticketwhistle.com/en/sales/gil-vicente-bilhetes-venda-rececao-ao-arouca-40a192b8.html",
-    "ar": "https://ticketwhistle.com/ar/sales/gil-vicente-bilhetes-venda-rececao-ao-arouca-40a192b8.html",
-    "it": "https://ticketwhistle.com/it/vendite/gil-vicente-bilhetes-venda-rececao-ao-arouca-40a192b8.html",
-    "fr": "https://ticketwhistle.com/fr/ventes/gil-vicente-bilhetes-venda-rececao-ao-arouca-40a192b8.html",
-    "de": "https://ticketwhistle.com/de/verkauf/gil-vicente-bilhetes-venda-rececao-ao-arouca-40a192b8.html",
-    "pt": "https://ticketwhistle.com/pt/vendas/gil-vicente-bilhetes-venda-rececao-ao-arouca-40a192b8.html",
-    "tr": "https://ticketwhistle.com/tr/satislar/gil-vicente-bilhetes-venda-rececao-ao-arouca-40a192b8.html"
-   }
-  }
- ]
+ "windows": []
 }

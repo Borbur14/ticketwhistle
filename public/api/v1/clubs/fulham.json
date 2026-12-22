@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-12-22T04:37:15.962407+00:00",
- "last_scan": "2026-12-22T04:17:52.125975+00:00",
+ "generated_at": "2026-12-22T04:57:04.179716+00:00",
+ "last_scan": "2026-12-22T04:38:26.129281+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "club": {
   "id": "fulham",
@@ -42,16 +42,16 @@
    }
   ],
   "sale_patterns": {
-   "sales": 15,
+   "sales": 16,
    "since": "2026-11",
    "phases": {
     "member_sale": 14,
-    "general_sale": 1
+    "general_sale": 2
    },
    "mostly": "members",
    "usual_time": "09:30",
-   "usual_time_count": 14,
-   "timed": 15
+   "usual_time_count": 15,
+   "timed": 16
   },
   "popularity_rank": 229
  },
@@ -77,7 +77,7 @@
    "match_at": "2027-01-16T15:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-14T18:14:30.065626+00:00",
-   "last_checked": "2026-12-22T04:17:52.125975+00:00",
+   "last_checked": "2026-12-22T04:38:26.129281+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/fulham.html",
    "official_tickets": "https://www.fulhamfc.com/tickets-and-hospitality",
    "slug": "fulham-newcastle-tickets-d935213d",
@@ -90,6 +90,42 @@
     "de": "https://ticketwhistle.com/de/verkauf/fulham-newcastle-tickets-d935213d.html",
     "pt": "https://ticketwhistle.com/pt/vendas/fulham-newcastle-tickets-d935213d.html",
     "tr": "https://ticketwhistle.com/tr/satislar/fulham-newcastle-tickets-d935213d.html"
+   }
+  },
+  {
+   "id": "b33026a443577851",
+   "club_id": "fulham",
+   "club": "Fulham",
+   "title": "Brighton & Hove Albion: Emirates FA Cup Details",
+   "match_name": null,
+   "phase": "general_sale",
+   "phase_label_en": "General sale",
+   "opens_at": "2026-12-21T09:30:00+00:00",
+   "announced_at": null,
+   "has_time": true,
+   "timezone": "Europe/London",
+   "league": "Premier League",
+   "competition": null,
+   "status": "past",
+   "source_url": "https://www.fulhamfc.com/news/2026/december/14/brighton-hove-albion-emirates-fa-cup-tickets/",
+   "source_kind": "article",
+   "two_sources": false,
+   "match_at": "2027-01-09T15:00:00+00:00",
+   "match_verified": false,
+   "first_seen": "2026-12-14T14:22:18.815938+00:00",
+   "last_checked": "2026-12-22T04:38:26.129281+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/fulham.html",
+   "official_tickets": "https://www.fulhamfc.com/tickets-and-hospitality",
+   "slug": "fulham-brighton-hove-albion-emirates-fa-cup-details-b33026a4",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/fulham-brighton-hove-albion-emirates-fa-cup-details-b33026a4.html",
+    "en": "https://ticketwhistle.com/en/sales/fulham-brighton-hove-albion-emirates-fa-cup-details-b33026a4.html",
+    "ar": "https://ticketwhistle.com/ar/sales/fulham-brighton-hove-albion-emirates-fa-cup-details-b33026a4.html",
+    "it": "https://ticketwhistle.com/it/vendite/fulham-brighton-hove-albion-emirates-fa-cup-details-b33026a4.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/fulham-brighton-hove-albion-emirates-fa-cup-details-b33026a4.html",
+    "de": "https://ticketwhistle.com/de/verkauf/fulham-brighton-hove-albion-emirates-fa-cup-details-b33026a4.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/fulham-brighton-hove-albion-emirates-fa-cup-details-b33026a4.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/fulham-brighton-hove-albion-emirates-fa-cup-details-b33026a4.html"
    }
   },
   {
@@ -113,7 +149,7 @@
    "match_at": "2027-01-16T15:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-14T18:14:30.065626+00:00",
-   "last_checked": "2026-12-22T04:17:52.125975+00:00",
+   "last_checked": "2026-12-22T04:38:26.129281+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/fulham.html",
    "official_tickets": "https://www.fulhamfc.com/tickets-and-hospitality",
    "slug": "fulham-newcastle-tickets-0ac60eb3",
@@ -149,7 +185,7 @@
    "match_at": "2027-01-09T15:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-15T02:52:06.621065+00:00",
-   "last_checked": "2026-12-22T04:17:52.125975+00:00",
+   "last_checked": "2026-12-22T04:38:26.129281+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/fulham.html",
    "official_tickets": "https://www.fulhamfc.com/tickets-and-hospitality",
    "slug": "fulham-brighton-hove-albion-emirates-fa-cup-details-3c525228",
@@ -185,7 +221,7 @@
    "match_at": "2027-01-16T15:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-14T18:14:30.065626+00:00",
-   "last_checked": "2026-12-22T04:17:52.125975+00:00",
+   "last_checked": "2026-12-22T04:38:26.129281+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/fulham.html",
    "official_tickets": "https://www.fulhamfc.com/tickets-and-hospitality",
    "slug": "fulham-newcastle-tickets-8c70a200",
@@ -221,7 +257,7 @@
    "match_at": "2027-01-09T15:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-14T14:22:18.815938+00:00",
-   "last_checked": "2026-12-22T04:17:52.125975+00:00",
+   "last_checked": "2026-12-22T04:38:26.129281+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/fulham.html",
    "official_tickets": "https://www.fulhamfc.com/tickets-and-hospitality",
    "slug": "fulham-brighton-hove-albion-emirates-fa-cup-details-8da7574f",
@@ -329,7 +365,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-14T03:17:33.622795+00:00",
-   "last_checked": "2026-12-22T04:17:52.125975+00:00",
+   "last_checked": "2026-12-22T04:38:26.129281+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/fulham.html",
    "official_tickets": "https://www.fulhamfc.com/tickets-and-hospitality",
    "slug": "fulham-brighton-sold-out-ticket-exchange-open-47da2b7b",
