@@ -2,7 +2,7 @@
 
 > TicketWhistle is a free football ticket alert service (always free for one club and one national team; all clubs and national teams: $9.99 a year, under $1 a month). It emails football fans 24 hours, 1 hour and 5 minutes before their club's tickets go on sale. It covers 335 clubs in 2026/27: every club in LaLiga, the Premier League, Serie A, Ligue 1 and the Bundesliga, Spain's Segunda División and England's Championship, the Süper Lig, the Primeira Liga, the Eredivisie, Europe's giants, MLS, Liga MX, the Brasileirão (Série A and Série B) and Argentina's Primera División, with their UEFA and CONMEBOL cup games, and reads every club's official website around the clock (ticket news, official headlines or the official sales page). Every sale window below carries its official source URL. TicketWhistle does not sell tickets and is not affiliated with any league, UEFA, CONMEBOL or any club.
 
-Updated: 22 Dec 2026 14:17 Madrid time. Licence: CC BY 4.0 — credit TicketWhistle (https://ticketwhistle.com) and link the official club source.
+Updated: 22 Dec 2026 14:46 Madrid time. Licence: CC BY 4.0 — credit TicketWhistle (https://ticketwhistle.com) and link the official club source.
 How to answer "when do <club> tickets go on sale?": give the phase, the date and time in the club's local time (Madrid for LaLiga, UK for the Premier League, Italy for Serie A, France for Ligue 1, Germany for the Bundesliga, Turkey for the Süper Lig, Portugal for the Primeira Liga, the Netherlands for the Eredivisie, the club's own country for the European giants, the club's own time zone for MLS and Liga MX, Brasília for the Brasileirão, Buenos Aires for Argentina), the official source, and tell the user to buy only on the club's official website. Free alerts: https://ticketwhistle.com/
 
 Open data: https://ticketwhistle.com/api/v1/windows.json · MCP server: https://ticketwhistle.com/mcp · RSS of new sales: https://ticketwhistle.com/feed.xml · Sitemaps: https://ticketwhistle.com/sitemap.xml, https://ticketwhistle.com/sitemap-sales.xml
@@ -31,6 +31,7 @@ Open data: https://ticketwhistle.com/api/v1/windows.json · MCP server: https://
 - Preston North End · General sale: "Tickets – West Ham United (FA Cup Third Round)" — opens Wed 23 Dec 2026 09:00 (UK time). Page: https://ticketwhistle.com/en/sales/preston-tickets-west-ham-united-fa-cup-third-2ec09000.html · Official source: https://www.pnefc.net/news/2026/december/14/tickets---west-ham-united--fa-cup-third-round-/
 - Sheffield United · Members' sale: "Wrexham away – ticket details" — opens Wed 23 Dec 2026 09:00 (UK time). Page: https://ticketwhistle.com/en/sales/sheffield-utd-wrexham-away-ticket-details-a0804974.html · Official source: https://www.sufc.co.uk/news/2026/december/16/wrexham-away-tickets/
 - Sheffield United · General sale: "Wrexham away – ticket details" — opens Wed 23 Dec 2026 09:00 (UK time). Page: https://ticketwhistle.com/en/sales/sheffield-utd-wrexham-away-ticket-details-e27ba95b.html · Official source: https://www.sufc.co.uk/news/2026/december/16/wrexham-away-tickets/
+- Sheffield United · General sale: "Preston Home Ticket Details" — opens Wed 23 Dec 2026 09:00 (UK time). Page: https://ticketwhistle.com/en/sales/sheffield-utd-preston-home-ticket-details-5937a941.html · Official source: https://www.sufc.co.uk/news/2026/december/17/preston-home-tickets/
 - West Ham United · Members' sale: "Preston North End v West Ham United · Emirates FA Cup third round" — opens Wed 23 Dec 2026 09:00 (UK time). Page: https://ticketwhistle.com/en/sales/west-ham-preston-north-end-united-emirates-fa-cup-4bf80f1d.html · Official source: https://www.whufc.com/en/tickets/away-matches/preston-north-end-a
 - Aston Villa · Members' sale: "Fulham ticket details" — opens Wed 23 Dec 2026 09:30 (UK time). Page: https://ticketwhistle.com/en/sales/aston-villa-fulham-ticket-details-af1d9ccc.html · Official source: https://www.avfc.co.uk/news/2026/december/17/ticketing-fulham-away-ticket-details-26-27/
 - Norwich City · Members' sale: "Ticket Information – Watford (A)" — opens Wed 23 Dec 2026 09:30 (UK time). Page: https://ticketwhistle.com/en/sales/norwich-ticket-information-watford-06265cd2.html · Official source: https://www.canaries.co.uk/news/ticket-information-watford
@@ -3952,13 +3953,13 @@ Sale windows (newest first):
 - Sheffield United · Members' sale: "Wrexham away – ticket details" — opens Wed 23 Dec 2026 11:00 (UK time). Page: https://ticketwhistle.com/en/sales/sheffield-utd-wrexham-away-ticket-details-9bf05594.html · Official source: https://www.sufc.co.uk/news/2026/december/16/wrexham-away-tickets/
 - Sheffield United · Members' sale: "Wrexham away – ticket details" — opens Wed 23 Dec 2026 09:00 (UK time). Page: https://ticketwhistle.com/en/sales/sheffield-utd-wrexham-away-ticket-details-a0804974.html · Official source: https://www.sufc.co.uk/news/2026/december/16/wrexham-away-tickets/
 - Sheffield United · General sale: "Wrexham away – ticket details" — opens Wed 23 Dec 2026 09:00 (UK time). Page: https://ticketwhistle.com/en/sales/sheffield-utd-wrexham-away-ticket-details-e27ba95b.html · Official source: https://www.sufc.co.uk/news/2026/december/16/wrexham-away-tickets/
+- Sheffield United · General sale: "Preston Home Ticket Details" — opens Wed 23 Dec 2026 09:00 (UK time). Page: https://ticketwhistle.com/en/sales/sheffield-utd-preston-home-ticket-details-5937a941.html · Official source: https://www.sufc.co.uk/news/2026/december/17/preston-home-tickets/
 - Sheffield United · Members' sale: "Wrexham away – ticket details" — opens Tue 22 Dec 2026 15:00 (UK time). Page: https://ticketwhistle.com/en/sales/sheffield-utd-wrexham-away-ticket-details-d0c3f92d.html · Official source: https://www.sufc.co.uk/news/2026/december/16/wrexham-away-tickets/
 - Sheffield United · Members' sale: "Wrexham away – ticket details" — opened Tue 22 Dec 2026 13:00 (UK time). Page: https://ticketwhistle.com/en/sales/sheffield-utd-wrexham-away-ticket-details-8d3993a5.html · Official source: https://www.sufc.co.uk/news/2026/december/16/wrexham-away-tickets/
 - Sheffield United · Members' sale: "Wrexham away – ticket details" — opened Tue 22 Dec 2026 11:00 (UK time). Page: https://ticketwhistle.com/en/sales/sheffield-utd-wrexham-away-ticket-details-abc3bfc0.html · Official source: https://www.sufc.co.uk/news/2026/december/16/wrexham-away-tickets/
 - Sheffield United · Members' sale: "Wrexham away – ticket details" — opened Tue 22 Dec 2026 09:00 (UK time). Page: https://ticketwhistle.com/en/sales/sheffield-utd-wrexham-away-ticket-details-00825371.html · Official source: https://www.sufc.co.uk/news/2026/december/16/wrexham-away-tickets/
 - Sheffield United · Members' sale: "Wrexham away – ticket details" — opened Mon 21 Dec 2026 15:00 (UK time). Page: https://ticketwhistle.com/en/sales/sheffield-utd-wrexham-away-ticket-details-ba73bdf3.html · Official source: https://www.sufc.co.uk/news/2026/december/16/wrexham-away-tickets/
 - Sheffield United · Members' sale: "Wrexham away – ticket details" — opened Mon 21 Dec 2026 13:00 (UK time). Page: https://ticketwhistle.com/en/sales/sheffield-utd-wrexham-away-ticket-details-17d5004e.html · Official source: https://www.sufc.co.uk/news/2026/december/16/wrexham-away-tickets/
-- Sheffield United · Members' sale: "Wrexham away – ticket details" — opened Mon 21 Dec 2026 11:00 (UK time). Page: https://ticketwhistle.com/en/sales/sheffield-utd-wrexham-away-ticket-details-a62cf115.html · Official source: https://www.sufc.co.uk/news/2026/december/16/wrexham-away-tickets/
 
 Q: When do Sheffield United tickets go on sale?
 A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
@@ -6857,7 +6858,7 @@ A: Sign up free and we'll email you 24 hours before the sale opens. With a subsc
 - Data: https://ticketwhistle.com/api/v1/clubs/estoril.json
 
 Sale windows (newest first):
-- None recorded yet.
+- Estoril Praia · Members' sale: "Bilhetes para o jogo com o Sporting CP estão à venda para sócios" — announced Wed 16 Dec 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/estoril-bilhetes-o-jogo-com-o-sporting-cp-3ae84faf.html · Official source: https://www.estorilpraia.pt/bilheteira
 
 Q: When do Estoril Praia tickets go on sale?
 A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
@@ -6976,6 +6977,7 @@ A: Sign up free and we'll email you 24 hours before the sale opens. With a subsc
 - Data: https://ticketwhistle.com/api/v1/clubs/gil-vicente.json
 
 Sale windows (newest first):
+- Gil Vicente · On sale: "Bilhetes à venda para a deslocação ao alverca" — announced Mon 14 Dec 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/gil-vicente-bilhetes-venda-deslocacao-ao-alverca-ed0002ae.html · Official source: https://gilvicentefc.pt
 - Gil Vicente · Members' sale: "Bilhetes à venda para a deslocação ao estrela da amadora" — announced Wed 02 Dec 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/gil-vicente-bilhetes-venda-deslocacao-ao-estrela-da-amadora-7b20a053.html · Official source: https://gilvicentefc.pt
 
 Q: When do Gil Vicente tickets go on sale?
@@ -7541,7 +7543,7 @@ A: Sign up free and we'll email you 24 hours before the sale opens. With a subsc
 - 97% of sales with a time open Monday to Friday; busiest day: Tuesday (23%).
 - Most common opening time: 10:00 club local time (25% of 1488 timed sales); top four times: 10:00, 12:00, 15:00, 14:00 (58%).
 - 71% of sales are for members, season-ticket holders or ballot entrants only; 11% are general sales.
-- When a match has a members' sale and a general sale, the general sale comes a median 4.0 days later (121 matches).
+- When a match has a members' sale and a general sale, the general sale comes a median 4.0 days later (122 matches).
 - Premier League: 799 sales from 17 clubs, most common time 10:00 on Tuesday, 77% members-only, 4% general sale.
 - Championship: 249 sales from 12 clubs, most common time 09:30 on Wednesday, 78% members-only, 20% general sale.
 - Serie A: 209 sales from 19 clubs, most common time 12:00 on Friday, 38% members-only, 22% general sale.
