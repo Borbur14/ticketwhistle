@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-12-23T09:38:12.062136+00:00",
- "last_scan": "2026-12-23T09:18:28.407693+00:00",
+ "generated_at": "2026-12-23T10:08:04.754435+00:00",
+ "last_scan": "2026-12-23T09:48:28.810275+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "club": {
   "id": "betis",
@@ -42,16 +42,52 @@
    }
   ],
   "sale_patterns": {
-   "sales": 6,
+   "sales": 7,
    "since": "2026-11",
    "phases": {
-    "ballot": 6
+    "ballot": 7
    },
    "mostly": "members"
   },
   "popularity_rank": 75
  },
  "windows": [
+  {
+   "id": "b651ad6b4ea6e7df",
+   "club_id": "betis",
+   "club": "Real Betis",
+   "title": "Abierto el proceso de entradas para el CD CASTELLÓN– REAL BETIS BALOMPIÉ - Real Betis Balompié",
+   "match_name": null,
+   "phase": "ballot",
+   "phase_label_en": "Ballot / application",
+   "opens_at": "2026-12-23T00:00:00+01:00",
+   "announced_at": null,
+   "has_time": false,
+   "timezone": "Europe/Madrid",
+   "league": "LaLiga",
+   "competition": null,
+   "status": "past",
+   "source_url": "https://www.realbetisbalompie.es/noticias/noticias/abierto-el-proceso-de-entradas-para-el-cd-castellon-ndash-real-betis-balompie-32967",
+   "source_kind": "article",
+   "two_sources": true,
+   "match_at": "2027-01-07T19:00:00+01:00",
+   "match_verified": false,
+   "first_seen": "2026-12-23T09:48:28.810275+00:00",
+   "last_checked": "2026-12-23T09:48:28.810275+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/betis.html",
+   "official_tickets": "https://www.realbetisbalompie.es/entradas",
+   "slug": "betis-abierto-proceso-entradas-cd-castellon-real-balompie-b651ad6b",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/betis-abierto-proceso-entradas-cd-castellon-real-balompie-b651ad6b.html",
+    "en": "https://ticketwhistle.com/en/sales/betis-abierto-proceso-entradas-cd-castellon-real-balompie-b651ad6b.html",
+    "ar": "https://ticketwhistle.com/ar/sales/betis-abierto-proceso-entradas-cd-castellon-real-balompie-b651ad6b.html",
+    "it": "https://ticketwhistle.com/it/vendite/betis-abierto-proceso-entradas-cd-castellon-real-balompie-b651ad6b.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/betis-abierto-proceso-entradas-cd-castellon-real-balompie-b651ad6b.html",
+    "de": "https://ticketwhistle.com/de/verkauf/betis-abierto-proceso-entradas-cd-castellon-real-balompie-b651ad6b.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/betis-abierto-proceso-entradas-cd-castellon-real-balompie-b651ad6b.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/betis-abierto-proceso-entradas-cd-castellon-real-balompie-b651ad6b.html"
+   }
+  },
   {
    "id": "38eb2467a2f82ec0",
    "club_id": "betis",
@@ -73,7 +109,7 @@
    "match_at": "2027-01-10T16:15:00+01:00",
    "match_verified": false,
    "first_seen": "2026-12-18T11:15:10.678156+00:00",
-   "last_checked": "2026-12-23T09:18:28.407693+00:00",
+   "last_checked": "2026-12-23T09:48:28.810275+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/betis.html",
    "official_tickets": "https://www.realbetisbalompie.es/entradas",
    "slug": "betis-abierto-proceso-entradas-espanyol-real-real-balompie-38eb2467",
