@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T04:00:00.000Z",
+ "generated_at": "2026-12-25T04:00:00.000Z",
  "clips": [
   {
    "id": "6acc5d131304767f",
@@ -13,9 +13,28 @@
    "match_line": "Liverpool v Crystal Palace",
    "tier": 2,
    "phase": "registration"
+  },
+  {
+   "id": "812ecfdf45282c69",
+   "file": "/assets/v/sunderland-v-liverpool-812ecfdf45282c69.mp4",
+   "text": "⏰ Opens Thursday: Sunderland v Liverpool\n🏟️ Match day: Tue 5 Jan\nMembers' sale opens Thu 31 Dec, 08:15 (UK time)\n\nFree email alerts before it opens: link in bio\n#Sunderland #Liverpool",
+   "text_social": "⏰ Opens Thursday: Sunderland v Liverpool\n🏟️ Match day: Tue 5 Jan\nMembers' sale opens Thu 31 Dec, 08:15 (UK time)\n\nFree email alerts before it opens: link in bio\n#Sunderland #Liverpool #PremierLeague",
+   "opens_at": "2026-12-31T08:15:00+00:00",
+   "post_after": "2026-12-25T04:00:00.000Z",
+   "source": "https://www.liverpoolfc.com/tickets/match/sunderland-v-liverpool-english-premier-league-20270105",
+   "match_at": "2027-01-05T20:15:00+00:00",
+   "match_line": "Sunderland v Liverpool",
+   "tier": 2,
+   "phase": "member_sale"
   }
  ],
  "history": [
+  {
+   "match_line": "Sunderland v Liverpool",
+   "phase": "member_sale",
+   "id": "812ecfdf45282c69",
+   "at": "2026-12-25T04:00:00.000Z"
+  },
   {
    "match_line": "Liverpool v Crystal Palace",
    "phase": "registration",
@@ -45,12 +64,6 @@
    "phase": "registration",
    "id": "af4faaf39dc132a5",
    "at": "2026-12-19T02:41:16.000Z"
-  },
-  {
-   "match_line": "Nottingham Forest v Liverpool",
-   "phase": "member_sale",
-   "id": "321ebf69e261109c",
-   "at": "2026-12-18T02:40:20.000Z"
   }
  ]
 }
