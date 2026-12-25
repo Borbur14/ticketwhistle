@@ -1,19 +1,6 @@
 {
- "generated_at": "2026-12-25T04:00:00.000Z",
+ "generated_at": "2026-12-26T04:00:00.000Z",
  "clips": [
-  {
-   "id": "6acc5d131304767f",
-   "file": "/assets/v/liverpool-v-crystal-palace-6acc5d131304767f.mp4",
-   "text": "⏰ Opens Wednesday: Liverpool v Crystal Palace\nRegistration opens Wed 30 Dec, 10:00 (UK time)\n\nFree email alerts before it opens: link in bio\n#Liverpool #CrystalPalace",
-   "text_social": "⏰ Opens Wednesday: Liverpool v Crystal Palace\nRegistration opens Wed 30 Dec, 10:00 (UK time)\n\nFree email alerts before it opens: link in bio\n#Liverpool #CrystalPalace #CarabaoCup",
-   "opens_at": "2026-12-30T10:00:00+00:00",
-   "post_after": "2026-12-24T04:00:00.000Z",
-   "source": "https://www.liverpoolfc.com/tickets/match/liverpool-v-crystal-palace-english-league-cup-20270113",
-   "match_at": null,
-   "match_line": "Liverpool v Crystal Palace",
-   "tier": 2,
-   "phase": "registration"
-  },
   {
    "id": "812ecfdf45282c69",
    "file": "/assets/v/sunderland-v-liverpool-812ecfdf45282c69.mp4",
@@ -26,9 +13,28 @@
    "match_line": "Sunderland v Liverpool",
    "tier": 2,
    "phase": "member_sale"
+  },
+  {
+   "id": "62a8ebcb07636da2",
+   "file": "/assets/v/everton-v-man-city-62a8ebcb07636da2.mp4",
+   "text": "⏰ Opens Tuesday: Everton v Man City\nMembers' sale opens Tue 29 Dec, 09:00 (UK time)\n\nFree email alerts before it opens: link in bio\n#Everton #ManCity",
+   "text_social": "⏰ Opens Tuesday: Everton v Man City\nMembers' sale opens Tue 29 Dec, 09:00 (UK time)\n\nFree email alerts before it opens: link in bio\n#Everton #ManCity #CarabaoCup",
+   "opens_at": "2026-12-29T09:00:00+00:00",
+   "post_after": "2026-12-26T04:00:00.000Z",
+   "source": "https://www.mancity.com/tickets/mens/everton-v-man-city-carabao-cup-ticket-information-2627",
+   "match_at": null,
+   "match_line": "Everton v Man City",
+   "tier": 2,
+   "phase": "member_sale"
   }
  ],
  "history": [
+  {
+   "match_line": "Everton v Man City",
+   "phase": "member_sale",
+   "id": "62a8ebcb07636da2",
+   "at": "2026-12-26T04:00:00.000Z"
+  },
   {
    "match_line": "Sunderland v Liverpool",
    "phase": "member_sale",
@@ -58,12 +64,6 @@
    "phase": "registration",
    "id": "79c136e9fc65de7c",
    "at": "2026-12-21T04:00:00.000Z"
-  },
-  {
-   "match_line": "Sunderland v Liverpool",
-   "phase": "registration",
-   "id": "af4faaf39dc132a5",
-   "at": "2026-12-19T02:41:16.000Z"
   }
  ]
 }
