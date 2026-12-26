@@ -1,7 +1,11 @@
 {
   "about": "Live block list for ticketwhistle.com's bouncer (netlify/lib/shield.mjs). Read every ~10 min by the site, no deploy needed. Only browser-looking user agents are ever blocked; declared bots (Googlebot, GPTBot, ClaudeBot...) never. Rules: {cidr} or {ua} (exact substring) or both (both must match) = block; {allow: cidr} = never block. Every block rule must have why, added and expires (max 30 days). Built-in (no rule needed): Alibaba, Tencent and Huawei Cloud networks. Kept by the daily TicketWhistle bot watchdog task.",
-  "updated": "2026-12-22T02:55:00Z",
+  "updated": "2026-12-26T07:50:00Z",
   "rules": [
+    {
+      "allow": "57.141.0.0/16",
+      "why": "Meta's unlabelled page fetcher uses the plain Linux Chrome 156 string; keep it out of the 26 Dec challenge rule (GEO/link previews). Added 26 Dec 2026 by the bot watchdog."
+    },
     {
       "cidr": "206.135.176.0/20",
       "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
@@ -306,6 +310,15 @@
       "why": "Copier rotating 6 fixed 2020-21 Chrome strings (86-89, incl. dev builds), ~1.27k reads/24 h and rising all week, 1-4 reads per address, mostly US hosting/proxy space, sale + club pages in all languages, 0 /api/hit in 6 days. Challenge only: a real browser passes the 1-second check by itself.",
       "added": "2026-12-22",
       "expires": "2027-01-05"
+    },
+    {
+      "ua": [
+        "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      ],
+      "action": "challenge",
+      "why": "Residential-proxy copier: 7.0k reads/24 h and rising (1,375 in 3 h), home lines BR/US/AR/PK/IN/VN/BD/MX/CO, 1-4 reads per address, club pages, 0 /api/hit. Real browsers pass the check by themselves. Approved by Borja on a card 26 Dec 07:45 UTC.",
+      "added": "2026-12-26",
+      "expires": "2027-01-09"
     }
   ],
   "auto": {
