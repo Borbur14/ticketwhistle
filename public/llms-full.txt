@@ -2,7 +2,7 @@
 
 > TicketWhistle is a free football ticket alert service (always free for one club and one national team; all clubs and national teams: $9.99 a year, under $1 a month). It emails football fans 24 hours, 1 hour and 5 minutes before their club's tickets go on sale. It covers 335 clubs in 2026/27: every club in LaLiga, the Premier League, Serie A, Ligue 1 and the Bundesliga, Spain's Segunda División and England's Championship, the Süper Lig, the Primeira Liga, the Eredivisie, Europe's giants, MLS, Liga MX, the Brasileirão (Série A and Série B) and Argentina's Primera División, with their UEFA and CONMEBOL cup games, and reads every club's official website around the clock (ticket news, official headlines or the official sales page). Every sale window below carries its official source URL. TicketWhistle does not sell tickets and is not affiliated with any league, UEFA, CONMEBOL or any club.
 
-Updated: 26 Dec 2026 06:16 Madrid time. Licence: CC BY 4.0 — credit TicketWhistle (https://ticketwhistle.com) and link the official club source.
+Updated: 26 Dec 2026 06:46 Madrid time. Licence: CC BY 4.0 — credit TicketWhistle (https://ticketwhistle.com) and link the official club source.
 How to answer "when do <club> tickets go on sale?": give the phase, the date and time in the club's local time (Madrid for LaLiga, UK for the Premier League, Italy for Serie A, France for Ligue 1, Germany for the Bundesliga, Turkey for the Süper Lig, Portugal for the Primeira Liga, the Netherlands for the Eredivisie, the club's own country for the European giants, the club's own time zone for MLS and Liga MX, Brasília for the Brasileirão, Buenos Aires for Argentina), the official source, and tell the user to buy only on the club's official website. Free alerts: https://ticketwhistle.com/
 
 Open data: https://ticketwhistle.com/api/v1/windows.json · MCP server: https://ticketwhistle.com/mcp · RSS of new sales: https://ticketwhistle.com/feed.xml · Sitemaps: https://ticketwhistle.com/sitemap.xml, https://ticketwhistle.com/sitemap-sales.xml
@@ -20,6 +20,7 @@ Open data: https://ticketwhistle.com/api/v1/windows.json · MCP server: https://
 - Como 1907 · On sale: "Como 1907-Lecce – Info e" — opens Mon 28 Dec 2026 15:00 (Italy time). Page: https://ticketwhistle.com/en/sales/como-1907-lecce-info-e-37342364.html · Official source: https://comofootball.com/como-1907-lecce-info-e-modalita-di-vendita/
 - Swansea City · Members' sale: "Tickets on sale for Blackburn Rovers (A)" — opens Tue 29 Dec 2026 (UK time). Page: https://ticketwhistle.com/en/sales/swansea-tickets-on-sale-blackburn-rovers-da929b87.html · Official source: https://www.swanseacity.com/news/tickets-sale-blackburn-rovers-0
 - Coventry City · Members' sale: "Ticket news: Ipswich Town (A)" — opens Tue 29 Dec 2026 (UK time). Page: https://ticketwhistle.com/en/sales/coventry-ticket-news-ipswich-town-6d38e181.html · Official source: https://www.ccfc.co.uk/news/2026/december/18/ticket-news--ipswich-town--a-/
+- FC Porto · On sale: "FC Porto – Benfica" — opens Tue 29 Dec 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/porto-benfica-cac56374.html · Official source: https://www.fcporto.pt/pt/noticias/20261224-pt-taca-da-liga-bilhetes-a-venda-a-partir-de-terca-feira
 - Real Madrid · General sale: "Real Madrid CF - LASK" — opens Tue 29 Dec 2026 09:00 (Madrid time). Page: https://ticketwhistle.com/en/sales/real-madrid-lask-249b0487.html · Official source: https://www.realmadrid.com/es-ES/futbol/partidos/entradas/real-madrid-lask-19-01-2027
 - Liverpool · Members' sale: "Internazionale v Liverpool · Champions League · Tue 19 Jan, 20:00" — opens Tue 29 Dec 2026 08:15 (UK time). Page: https://ticketwhistle.com/en/sales/liverpool-internazionale-champions-league-tue-19-jan-20-eec1eb5a.html · Official source: https://www.liverpoolfc.com/tickets/match/liverpool-champions-league-internazionale-202627
 - Leeds United · Members' sale: "Ticket information for Crystal Palace Emirates FA Cup tie" — opens Tue 29 Dec 2026 09:00 (UK time). Page: https://ticketwhistle.com/en/sales/leeds-ticket-information-crystal-palace-emirates-fa-cup-56163046.html · Official source: https://www.leedsunited.com/en/news/ticket-information-for-crystal-palace-emirates-fa-cup-tie
@@ -2164,24 +2165,12 @@ A: Sign up free and we'll email you 24 hours before the sale opens. With a subsc
 - Page: https://ticketwhistle.com/en/tickets/leverkusen.html (Spanish: https://ticketwhistle.com/es/entradas/leverkusen.html; Arabic: https://ticketwhistle.com/ar/tickets/leverkusen.html)
 - City: Leverkusen · Stadium: BayArena · Official sales: https://ticketshop.bayer04.de
 - How TicketWhistle reads it: We read the ticket news the club publishes on its official website and cross-check its headlines.
-- Since August 2026, we have read 9 dated sales on the official website: Members' sale: 8 · Registration: 1.
-- Most sales are for members, season-ticket holders or ballot entrants: being a member is the surest way in.
+- Since August 2026, we have read 1 dated sales on the official website: Registration: 1.
 - Log in on ticketshop.bayer04.de a few minutes before the sale opens, with your account ready.
 - Data: https://ticketwhistle.com/api/v1/clubs/leverkusen.json
 
 Sale windows (newest first):
-- Bayer Leverkusen · Members' sale: "Ticket-Überblick für die Spiele von Bayer 04" — opened Fri 25 Dec 2026 (Germany time). Page: https://ticketwhistle.com/en/sales/leverkusen-ticket-uberblick-fur-die-spiele-von-bayer-c5105298.html · Official source: https://www.bayer04.de/de-de/news/bayer04/ticket-ueberblick-fuer-die-spiele-von-bayer-04
-- Bayer Leverkusen · Members' sale: "Ticket-Überblick für die Spiele von Bayer 04" — opened Tue 22 Dec 2026 (Germany time). Page: https://ticketwhistle.com/en/sales/leverkusen-ticket-uberblick-fur-die-spiele-von-bayer-6606ee23.html · Official source: https://www.bayer04.de/de-de/news/bayer04/ticket-ueberblick-fuer-die-spiele-von-bayer-04
-- Bayer Leverkusen · Members' sale: "Ticket-Überblick für die Spiele von Bayer 04" — opened Sat 19 Dec 2026 (Germany time). Page: https://ticketwhistle.com/en/sales/leverkusen-ticket-uberblick-fur-die-spiele-von-bayer-a4b79519.html · Official source: https://www.bayer04.de/de-de/news/bayer04/ticket-ueberblick-fuer-die-spiele-von-bayer-04
-- Bayer Leverkusen · Members' sale: "Auf Pokal folgen Bundesliga und Europa League: Großer Andrang auf Tickets für Heim- und Auswärtsspiele" — opened Sat 19 Dec 2026 (Germany time). Page: https://ticketwhistle.com/en/sales/leverkusen-auf-pokal-folgen-bundesliga-und-europa-league-354d70e4.html · Official source: https://www.bayer04.de/de-de/news/bayer04/auf-pokal-folgen-bundesliga-und-europa-league-grosser-andrang-auf-tickets-fuer-heim-und-auswaertsspiele
-- Bayer Leverkusen · Members' sale: "Ticket-Überblick für die Spiele von Bayer 04" — opened Fri 18 Dec 2026 (Germany time). Page: https://ticketwhistle.com/en/sales/leverkusen-ticket-uberblick-fur-die-spiele-von-bayer-16657dba.html · Official source: https://www.bayer04.de/de-de/news/bayer04/ticket-ueberblick-fuer-die-spiele-von-bayer-04
-- Bayer Leverkusen · Members' sale: "Ticket-Überblick für die Spiele von Bayer 04" — opened Sat 12 Dec 2026 (Germany time). Page: https://ticketwhistle.com/en/sales/leverkusen-ticket-uberblick-fur-die-spiele-von-bayer-699da99f.html · Official source: https://www.bayer04.de/de-de/news/bayer04/ticket-ueberblick-fuer-die-spiele-von-bayer-04
-- Bayer Leverkusen · Members' sale: "Noch einfacher zum Heimspiel: Tickets künftig wieder direkt als ÖPNV-Fahrschein nutzbar" — opened Sat 12 Dec 2026 (Germany time). Page: https://ticketwhistle.com/en/sales/leverkusen-noch-einfacher-zum-heimspiel-tickets-kunftig-wieder-d6820aa1.html · Official source: https://www.bayer04.de/de-de/news/bayer04/noch-einfacher-zum-heimspiel-tickets-kuenftig-wieder-direkt-als-oepnv-fahrschein-nutzbar
-- Bayer Leverkusen · Members' sale: "Auf Pokal folgen Bundesliga und Europa League: Großer Andrang auf Tickets für Heim- und Auswärtsspiele" — opened Sat 12 Dec 2026 (Germany time). Page: https://ticketwhistle.com/en/sales/leverkusen-auf-pokal-folgen-bundesliga-und-europa-league-71e725e9.html · Official source: https://www.bayer04.de/de-de/news/bayer04/auf-pokal-folgen-bundesliga-und-europa-league-grosser-andrang-auf-tickets-fuer-heim-und-auswaertsspiele
-- Bayer Leverkusen · Members' sale: "Ticket-Überblick für die Spiele von Bayer 04" — opened Thu 10 Dec 2026 (Germany time). Page: https://ticketwhistle.com/en/sales/leverkusen-ticket-uberblick-fur-die-spiele-von-bayer-b4abc9f8.html · Official source: https://www.bayer04.de/de-de/news/bayer04/ticket-ueberblick-fuer-die-spiele-von-bayer-04
-- Bayer Leverkusen · Members' sale: "Noch einfacher zum Heimspiel: Tickets künftig wieder direkt als ÖPNV-Fahrschein nutzbar" — opened Thu 10 Dec 2026 (Germany time). Page: https://ticketwhistle.com/en/sales/leverkusen-noch-einfacher-zum-heimspiel-tickets-kunftig-wieder-f4c7aaa1.html · Official source: https://www.bayer04.de/de-de/news/bayer04/noch-einfacher-zum-heimspiel-tickets-kuenftig-wieder-direkt-als-oepnv-fahrschein-nutzbar
-- Bayer Leverkusen · Members' sale: "Ticket-Überblick für die Spiele von Bayer 04" — opened Tue 08 Dec 2026 (Germany time). Page: https://ticketwhistle.com/en/sales/leverkusen-ticket-uberblick-fur-die-spiele-von-bayer-0bc8578e.html · Official source: https://www.bayer04.de/de-de/news/bayer04/ticket-ueberblick-fuer-die-spiele-von-bayer-04
-- Bayer Leverkusen · Members' sale: "Noch einfacher zum Heimspiel: Tickets künftig wieder direkt als ÖPNV-Fahrschein nutzbar" — opened Tue 08 Dec 2026 (Germany time). Page: https://ticketwhistle.com/en/sales/leverkusen-noch-einfacher-zum-heimspiel-tickets-kunftig-wieder-c49c3baf.html · Official source: https://www.bayer04.de/de-de/news/bayer04/noch-einfacher-zum-heimspiel-tickets-kuenftig-wieder-direkt-als-oepnv-fahrschein-nutzbar
+- Bayer Leverkusen · Registration: "Auf Pokal folgen Bundesliga und Europa League: Großer Andrang auf Tickets für Heim- und Auswärtsspiele" — opened Thu 27 Aug 2026 23:59 (Germany time). Page: https://ticketwhistle.com/en/sales/leverkusen-auf-pokal-folgen-bundesliga-und-europa-league-ff69514d.html · Official source: https://www.bayer04.de/de-de/news/bayer04/auf-pokal-folgen-bundesliga-und-europa-league-grosser-andrang-auf-tickets-fuer-heim-und-auswaertsspiele
 
 Q: When do Bayer Leverkusen tickets go on sale?
 A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
@@ -6920,11 +6909,12 @@ A: Sign up free and we'll email you 24 hours before the sale opens. With a subsc
 - Page: https://ticketwhistle.com/en/tickets/porto.html (Spanish: https://ticketwhistle.com/es/entradas/porto.html; Arabic: https://ticketwhistle.com/ar/tickets/porto.html)
 - City: Porto · Stadium: Estádio do Dragão · Official sales: https://bilhetes.fcporto.pt/
 - How TicketWhistle reads it: We read the ticket news the club publishes on its official website and cross-check its headlines.
-- We haven't read enough dated FC Porto sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Since December 2026, we have read 1 dated sales on the official website: On sale: 1.
 - Log in on bilhetes.fcporto.pt a few minutes before the sale opens, with your account ready.
 - Data: https://ticketwhistle.com/api/v1/clubs/porto.json
 
 Sale windows (newest first):
+- FC Porto · On sale: "FC Porto – Benfica" — opens Tue 29 Dec 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/porto-benfica-cac56374.html · Official source: https://www.fcporto.pt/pt/noticias/20261224-pt-taca-da-liga-bilhetes-a-venda-a-partir-de-terca-feira
 - FC Porto · On sale: "Taça da Liga: bilhetes à venda a partir de terça-feira" — announced Thu 24 Dec 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/porto-taca-da-liga-bilhetes-venda-partir-terca-78f9afc9.html · Official source: https://bilhetes.fcporto.pt/
 - FC Porto · On sale: "FC Porto – Casa Pia" — announced Tue 22 Dec 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/porto-casa-pia-e2e93880.html · Official source: https://www.fcporto.pt/pt/noticias/20261222-pt-bilhetes-a-venda-para-o-fc-porto-casa-pia
 - FC Porto · On sale: "FC Porto – Académico" — announced Tue 22 Dec 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/porto-academico-4d015783.html · Official source: https://www.fcporto.pt/pt/noticias/20261222-pt-bilhetes-a-venda-para-o-fc-porto-academico-de-viseu
@@ -6936,7 +6926,6 @@ Sale windows (newest first):
 - FC Porto · On sale: "Nova tranche de bilhetes para Leiria" — announced Mon 14 Dec 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/porto-nova-tranche-bilhetes-leiria-64ac61aa.html · Official source: https://bilhetes.fcporto.pt/
 - FC Porto · On sale: "Bilhetes para Leiria à venda online" — announced Sat 12 Dec 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/porto-bilhetes-leiria-venda-online-53381c49.html · Official source: https://bilhetes.fcporto.pt/
 - FC Porto · On sale: "Bilhetes à venda para o FC Porto-SK Slavia Praha" — announced Wed 25 Nov 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/porto-bilhetes-venda-o-sk-slavia-praha-b28cda38.html · Official source: https://bilhetes.fcporto.pt/
-- FC Porto · On sale: "Informação sobre os bilhetes para o FC Porto-Benfica" — announced Mon 23 Nov 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/porto-informacao-sobre-os-bilhetes-o-benfica-6d9b4d44.html · Official source: https://bilhetes.fcporto.pt/
 
 Q: When do FC Porto tickets go on sale?
 A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
@@ -7519,7 +7508,7 @@ A: Only on the club's official sales website: sc-heerenveen.nl. TicketWhistle do
 Q: How do I find out in time?
 A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
 
-## Data: when football tickets go on sale (2026/27, from 1683 dated sales on the official websites of 107 clubs)
+## Data: when football tickets go on sale (2026/27, from 1676 dated sales on the official websites of 108 clubs)
 - Guide: https://ticketwhistle.com/en/guides/when-football-tickets-go-on-sale.html (Spanish: https://ticketwhistle.com/es/guias/cuando-salen-a-la-venta-las-entradas-de-futbol.html; Arabic: https://ticketwhistle.com/ar/guides/when-football-tickets-go-on-sale.html)
 - 97% of sales with a time open Monday to Friday; busiest day: Tuesday (23%).
 - Most common opening time: 10:00 club local time (25% of 1536 timed sales); top four times: 10:00, 12:00, 15:00, 14:00 (57%).
@@ -7529,13 +7518,13 @@ A: Sign up free and we'll email you 24 hours before the sale opens. With a subsc
 - Championship: 258 sales from 12 clubs, most common time 09:30 on Wednesday, 78% members-only, 20% general sale.
 - Serie A: 209 sales from 19 clubs, most common time 12:00 on Friday, 39% members-only, 22% general sale.
 - Brasileirão: 93 sales from 8 clubs, most common time 10:00 on Tuesday, 72% members-only, 15% general sale.
-- Bundesliga: 68 sales from 6 clubs, most common time 12:00 on Tuesday, 88% members-only, 6% general sale.
 - LaLiga: 62 sales from 11 clubs, most common time 12:00 on Monday, 76% members-only, 21% general sale.
+- Bundesliga: 60 sales from 6 clubs, most common time 12:00 on Tuesday, 87% members-only, 7% general sale.
 - Argentine Primera División: 42 sales from 7 clubs, most common time 13:00 on Monday, 62% members-only, 12% general sale.
 - Süper Lig: 27 sales from 2 clubs, most common time 11:00 on Friday, 85% members-only, 0% general sale.
 - Eredivisie: 22 sales from 3 clubs, most common time 12:00 on Tuesday, 86% members-only, 14% general sale.
 - Ligue 1: 14 sales from 6 clubs, most common time 15:00 on Tuesday, 36% members-only, 36% general sale.
-- Primeira Liga: 13 sales from 4 clubs, most common time 15:00 on Friday, 85% members-only, 15% general sale.
+- Primeira Liga: 14 sales from 5 clubs, most common time 15:00 on Friday, 79% members-only, 14% general sale.
 - Europe's giants: 12 sales from 2 clubs, most common time 10:00 on Tuesday, 42% members-only, 33% general sale.
 
 ## Data: football ticket ballots (2026/27)
@@ -7545,10 +7534,10 @@ A: Sign up free and we'll email you 24 hours before the sale opens. With a subsc
 
 ## Data: do you need a membership to buy football tickets? (2026/27)
 - Guide: https://ticketwhistle.com/en/guides/do-you-need-a-membership-for-football-tickets.html (Spanish: https://ticketwhistle.com/es/guias/hace-falta-ser-socio-para-comprar-entradas.html; Arabic: https://ticketwhistle.com/ar/guides/do-you-need-a-membership-for-football-tickets.html)
-- Short answer: often yes. 71% of 1683 dated sales were only for members, season-ticket holders or ballot entrants; 11% were general sales.
-- Clubs where every dated sale was members-only (min. 4 sales): Bayer Leverkusen, Real Betis, Rio Ave, Coventry City, Telstar, NEC, Elche CF, RC Deportivo.
+- Short answer: often yes. 71% of 1676 dated sales were only for members, season-ticket holders or ballot entrants; 11% were general sales.
+- Clubs where every dated sale was members-only (min. 4 sales): Real Betis, Rio Ave, Coventry City, Telstar, NEC, Elche CF, RC Deportivo.
 - Clubs with the biggest share of general sales: Red Bull Bragantino, RC Lens, Real Sporting de Gijón, Juventus, Shakhtar Donetsk, RC Celta, PEC Zwolle, LOSC Lille.
-- Club by club (members-only % / general %): Bayer Leverkusen 100/0; Real Betis 100/0; Rio Ave 100/0; Coventry City 100/0; Telstar 100/0; NEC 100/0; Elche CF 100/0; RC Deportivo 100/0; Aston Villa 96/4; SV Elversberg 95/0; Everton 95/5; Newcastle United 94/6; Brentford 94/6; Galatasaray 92/0; Flamengo 92/8; Hull City 92/0; AFC Bournemouth 89/11; Chelsea 88/0; Middlesbrough 88/12; Sheffield United 87/13; Borussia Dortmund 86/14; Fulham 85/15; Nottingham Forest 84/0; Millwall 83/17; West Ham United 80/20; Estudiantes de La Plata 80/0; Watford 80/20; Portsmouth 80/20; Burnley 79/21; Rosario Central 79/16; Wrexham AFC 79/21; FC Augsburg 79/14; Union Berlin 78/0; Arsenal 77/0; Leeds United 77/5; Sunderland 76/17; Real Sociedad 75/25; Levante UD 75/25; Liverpool 74/0; Crystal Palace 74/9; Real Madrid 73/27; Fluminense 73/18; Swansea City 73/27; SL Benfica 67/33; Udinese 67/0; Norwich City 66/34; São Paulo 64/16; Inter 61/23; LOSC Lille 60/40; Preston North End 60/13; Napoli 57/19; RC Celta 57/43; Atlético Mineiro 57/29; PEC Zwolle 57/43; Shakhtar Donetsk 56/44; Blackburn Rovers 56/31; Juventus 52/44; RC Lens 50/50; Independiente 50/25; Real Sporting de Gijón 50/50; Tottenham Hotspur 50/0; CA Osasuna 50/33; Manchester City 48/0; Parma 44/25; Torino 43/0; AS Roma 42/25; Red Bull Bragantino 40/60; Lazio 33/27; Fiorentina 33/33; Sassuolo 33/17; Como 1907 30/35; Bologna 25/25; Independiente Rivadavia 25/25; Atalanta 0/0; Frosinone 0/0; Lecce 0/0
+- Club by club (members-only % / general %): Real Betis 100/0; Rio Ave 100/0; Coventry City 100/0; Telstar 100/0; NEC 100/0; Elche CF 100/0; RC Deportivo 100/0; Aston Villa 96/4; SV Elversberg 95/0; Everton 95/5; Newcastle United 94/6; Brentford 94/6; Galatasaray 92/0; Flamengo 92/8; Hull City 92/0; AFC Bournemouth 89/11; Chelsea 88/0; Middlesbrough 88/12; Sheffield United 87/13; Borussia Dortmund 86/14; Fulham 85/15; Nottingham Forest 84/0; Millwall 83/17; West Ham United 80/20; Estudiantes de La Plata 80/0; Watford 80/20; Portsmouth 80/20; Burnley 79/21; Rosario Central 79/16; Wrexham AFC 79/21; FC Augsburg 79/14; Union Berlin 78/0; Arsenal 77/0; Leeds United 77/5; Sunderland 76/17; Real Sociedad 75/25; Levante UD 75/25; Liverpool 74/0; Crystal Palace 74/9; Real Madrid 73/27; Fluminense 73/18; Swansea City 73/27; SL Benfica 67/33; Udinese 67/0; Norwich City 66/34; São Paulo 64/16; Inter 61/23; LOSC Lille 60/40; Preston North End 60/13; Napoli 57/19; RC Celta 57/43; Atlético Mineiro 57/29; PEC Zwolle 57/43; Shakhtar Donetsk 56/44; Blackburn Rovers 56/31; Juventus 52/44; RC Lens 50/50; Independiente 50/25; Real Sporting de Gijón 50/50; Tottenham Hotspur 50/0; CA Osasuna 50/33; Manchester City 48/0; Parma 44/25; Torino 43/0; AS Roma 42/25; Red Bull Bragantino 40/60; Lazio 33/27; Fiorentina 33/33; Sassuolo 33/17; Como 1907 30/35; Bologna 25/25; Independiente Rivadavia 25/25; Atalanta 0/0; Frosinone 0/0; Lecce 0/0
 
 
 ## Product and company
