@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-12-27T12:20:33.814035+00:00",
- "last_scan": "2026-12-27T12:01:59.887559+00:00",
+ "generated_at": "2026-12-27T12:39:22.344594+00:00",
+ "last_scan": "2026-12-27T12:21:42.422057+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "club": {
   "id": "paderborn",
@@ -80,6 +80,42 @@
     "de": "https://ticketwhistle.com/de/verkauf/paderborn-auf-nach-berlin-4df985c8.html",
     "pt": "https://ticketwhistle.com/pt/vendas/paderborn-auf-nach-berlin-4df985c8.html",
     "tr": "https://ticketwhistle.com/tr/satislar/paderborn-auf-nach-berlin-4df985c8.html"
+   }
+  },
+  {
+   "id": "0f89ccb02610da6c",
+   "club_id": "paderborn",
+   "club": "SC Paderborn",
+   "title": "Freier Verkauf",
+   "match_name": null,
+   "phase": "general_sale",
+   "phase_label_en": "General sale",
+   "opens_at": null,
+   "announced_at": "2026-12-10T11:09:21+00:00",
+   "has_time": false,
+   "timezone": "Europe/Berlin",
+   "league": "Bundesliga",
+   "competition": null,
+   "status": "on_sale_or_announced",
+   "source_url": "https://www.scp07.de/Tickets-kaufen/",
+   "source_kind": "headline",
+   "two_sources": false,
+   "match_at": null,
+   "match_verified": false,
+   "first_seen": "2026-12-27T12:21:42.422057+00:00",
+   "last_checked": "2026-12-27T12:21:42.422057+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/paderborn.html",
+   "official_tickets": "https://www.scp07.de/Tickets-kaufen/",
+   "slug": "paderborn-freier-verkauf-0f89ccb0",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/paderborn-freier-verkauf-0f89ccb0.html",
+    "en": "https://ticketwhistle.com/en/sales/paderborn-freier-verkauf-0f89ccb0.html",
+    "ar": "https://ticketwhistle.com/ar/sales/paderborn-freier-verkauf-0f89ccb0.html",
+    "it": "https://ticketwhistle.com/it/vendite/paderborn-freier-verkauf-0f89ccb0.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/paderborn-freier-verkauf-0f89ccb0.html",
+    "de": "https://ticketwhistle.com/de/verkauf/paderborn-freier-verkauf-0f89ccb0.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/paderborn-freier-verkauf-0f89ccb0.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/paderborn-freier-verkauf-0f89ccb0.html"
    }
   },
   {
