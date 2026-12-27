@@ -2,7 +2,7 @@
 
 > TicketWhistle is a free football ticket alert service (always free for one club and one national team; all clubs and national teams: $9.99 a year, under $1 a month). It emails football fans 24 hours, 1 hour and 5 minutes before their club's tickets go on sale. It covers 335 clubs in 2026/27: every club in LaLiga, the Premier League, Serie A, Ligue 1 and the Bundesliga, Spain's Segunda División and England's Championship, the Süper Lig, the Primeira Liga, the Eredivisie, Europe's giants, MLS, Liga MX, the Brasileirão (Série A and Série B) and Argentina's Primera División, with their UEFA and CONMEBOL cup games, and reads every club's official website around the clock (ticket news, official headlines or the official sales page). Every sale window below carries its official source URL. TicketWhistle does not sell tickets and is not affiliated with any league, UEFA, CONMEBOL or any club.
 
-Updated: 27 Dec 2026 22:26 Madrid time. Licence: CC BY 4.0 — credit TicketWhistle (https://ticketwhistle.com) and link the official club source.
+Updated: 27 Dec 2026 22:55 Madrid time. Licence: CC BY 4.0 — credit TicketWhistle (https://ticketwhistle.com) and link the official club source.
 How to answer "when do <club> tickets go on sale?": give the phase, the date and time in the club's local time (Madrid for LaLiga, UK for the Premier League, Italy for Serie A, France for Ligue 1, Germany for the Bundesliga, Turkey for the Süper Lig, Portugal for the Primeira Liga, the Netherlands for the Eredivisie, the club's own country for the European giants, the club's own time zone for MLS and Liga MX, Brasília for the Brasileirão, Buenos Aires for Argentina), the official source, and tell the user to buy only on the club's official website. Free alerts: https://ticketwhistle.com/
 
 Open data: https://ticketwhistle.com/api/v1/windows.json · MCP server: https://ticketwhistle.com/mcp · RSS of new sales: https://ticketwhistle.com/feed.xml · Sitemaps: https://ticketwhistle.com/sitemap.xml, https://ticketwhistle.com/sitemap-sales.xml
@@ -3665,6 +3665,7 @@ A: Sign up free and we'll email you 24 hours before the sale opens. With a subsc
 - Data: https://ticketwhistle.com/api/v1/clubs/charlton.json
 
 Sale windows (newest first):
+- Charlton Athletic · On sale: "Get your tickets for a busy January at The Valley!" — announced Sun 27 Dec 2026 (UK time). Page: https://ticketwhistle.com/en/sales/charlton-get-your-tickets-busy-january-at-valley-fc632644.html · Official source: https://www.cafc.co.uk
 - Charlton Athletic · On sale: "Get your tickets for Watford clash!" — announced Sat 26 Dec 2026 (UK time). Page: https://ticketwhistle.com/en/sales/charlton-get-your-tickets-watford-clash-321d50f3.html · Official source: https://www.cafc.co.uk
 - Charlton Athletic · On sale: "Get your tickets for the final three home games of the season" — announced Wed 23 Dec 2026 (UK time). Page: https://ticketwhistle.com/en/sales/charlton-get-your-tickets-final-three-home-games-7c2d3870.html · Official source: https://www.cafc.co.uk
 - Charlton Athletic · On sale: "Chelsea tickets on sale now! (A)" — announced Mon 21 Dec 2026 (UK time). Page: https://ticketwhistle.com/en/sales/charlton-chelsea-tickets-on-sale-now-f9f191d9.html · Official source: https://www.cafc.co.uk
@@ -3676,7 +3677,6 @@ Sale windows (newest first):
 - Charlton Athletic · On sale: "Ticket information for Watford & Middlesbrough" — announced Fri 11 Dec 2026 (UK time). Page: https://ticketwhistle.com/en/sales/charlton-ticket-information-watford-middlesbrough-ca60896d.html · Official source: https://www.cafc.co.uk
 - Charlton Athletic · On sale: "Tickets for Birmingham City & Crystal Palace (H) on sale now" — announced Thu 10 Dec 2026 (UK time). Page: https://ticketwhistle.com/en/sales/charlton-tickets-birmingham-city-crystal-palace-h-on-e6a0e90f.html · Official source: https://www.cafc.co.uk
 - Charlton Athletic · On sale: "Ticketing information for Swansea trip" — announced Thu 10 Dec 2026 (UK time). Page: https://ticketwhistle.com/en/sales/charlton-ticketing-information-swansea-trip-127d5e85.html · Official source: https://www.cafc.co.uk
-- Charlton Athletic · On sale: "Get your Swansea City tickets now!" — announced Sat 05 Dec 2026 (UK time). Page: https://ticketwhistle.com/en/sales/charlton-get-your-swansea-city-tickets-now-a7df603c.html · Official source: https://www.cafc.co.uk
 
 Q: When do Charlton Athletic tickets go on sale?
 A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
@@ -4063,6 +4063,7 @@ A: Sign up free and we'll email you 24 hours before the sale opens. With a subsc
 - Data: https://ticketwhistle.com/api/v1/clubs/west-brom.json
 
 Sale windows (newest first):
+- West Bromwich Albion · On sale: "Delay to tickets for Southampton and Millwall trips" — announced Sat 26 Dec 2026 (UK time). Page: https://ticketwhistle.com/en/sales/west-brom-delay-to-tickets-southampton-and-millwall-trips-07188f4c.html · Official source: https://www.wba.co.uk/tickets
 - West Bromwich Albion · Official resale: "Ticket Exchange open for Preston showdown" — announced Wed 23 Dec 2026 (UK time). Page: https://ticketwhistle.com/en/sales/west-brom-ticket-exchange-open-preston-showdown-b3792c73.html · Official source: https://www.wba.co.uk/tickets
 - West Bromwich Albion · On sale: "FA Cup ticket details – Stoke City" — announced Fri 18 Dec 2026 (UK time). Page: https://ticketwhistle.com/en/sales/west-brom-fa-cup-ticket-details-stoke-city-3be5d395.html · Official source: https://www.wba.co.uk/tickets
 - West Bromwich Albion · On sale: "Away ticket details – Blackburn Rovers" — announced Mon 14 Dec 2026 (UK time). Page: https://ticketwhistle.com/en/sales/west-brom-away-ticket-details-blackburn-rovers-12c5ee50.html · Official source: https://www.wba.co.uk/tickets
@@ -4074,7 +4075,6 @@ Sale windows (newest first):
 - West Bromwich Albion · On sale: "Away ticket details – Bolton Wanderers" — announced Tue 24 Nov 2026 (UK time). Page: https://ticketwhistle.com/en/sales/west-brom-away-ticket-details-bolton-wanderers-88fd371a.html · Official source: https://www.wba.co.uk/tickets
 - West Bromwich Albion · On sale: "Home ticket details – Bristol City" — announced Tue 24 Nov 2026 (UK time). Page: https://ticketwhistle.com/en/sales/west-brom-home-ticket-details-bristol-city-c6c2027f.html · Official source: https://www.wba.co.uk/tickets
 - West Bromwich Albion · On sale: "Home ticket details – Charlton Athletic" — announced Mon 23 Nov 2026 (UK time). Page: https://ticketwhistle.com/en/sales/west-brom-home-ticket-details-charlton-athletic-1040cafb.html · Official source: https://www.wba.co.uk/tickets
-- West Bromwich Albion · On sale: "Away ticket details – Lincoln City" — announced Mon 23 Nov 2026 (UK time). Page: https://ticketwhistle.com/en/sales/west-brom-away-ticket-details-lincoln-city-3110ff7b.html · Official source: https://www.wba.co.uk/tickets
 
 Q: When do West Bromwich Albion tickets go on sale?
 A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
