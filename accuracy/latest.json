@@ -1,20 +1,20 @@
 {
- "run_at": "2026-12-26T03:26:52.335817+00:00",
+ "run_at": "2026-12-27T02:56:00.021799+00:00",
  "model": "claude-haiku-5-5",
  "window_days": 14,
- "pages": 36,
- "sales_checked": 98,
+ "pages": 39,
+ "sales_checked": 104,
  "counts": {
-  "VERIFIED": 85,
-  "NOT_ON_PAGE": 8,
+  "VERIFIED": 88,
+  "NOT_ON_PAGE": 11,
   "CHECK": 2,
   "UNVERIFIABLE": 3
  },
- "accuracy_pct": 89.5,
+ "accuracy_pct": 87.1,
  "usage": {
-  "input_tokens": 78221,
-  "output_tokens": 23828,
-  "cache_read_input_tokens": 23991,
+  "input_tokens": 99792,
+  "output_tokens": 24626,
+  "cache_read_input_tokens": 26172,
   "cache_creation_input_tokens": 727
  },
  "problems": [
@@ -70,6 +70,28 @@
    "severity": "CRITICAL"
   },
   {
+   "id": "7e3402d51027c727",
+   "club": "Sporting CP",
+   "title": "Sporting CP – CF Estrela da Amadora",
+   "phase": "member_sale",
+   "opens_at": "2026-12-28T11:00:00+00:00",
+   "source_url": "https://sporting.pt/noticias/bilhetes-para-a-recepcao-ao-cf-estrela-da-amadora-com-desconto-ate-55-para-socio",
+   "verdict": "NOT_ON_PAGE",
+   "detail": "page shows no dated sale",
+   "quote": null,
+   "page_windows": [
+    {
+     "date": null,
+     "match": "Sporting CP – CF Estrela da Amadora",
+     "phase": "Sócios",
+     "quote": "Bilhetes para a recepção ao CF Estrela da Amadora com desconto até 55% para Sócios em Early Lion - Sporting CP",
+     "status": null,
+     "time": null
+    }
+   ],
+   "severity": "CRITICAL"
+  },
+  {
    "id": "766ed3ef00c5aae4",
    "club": "Real Madrid",
    "title": "Real Madrid CF - LASK",
@@ -80,6 +102,28 @@
    "detail": "page shows no dated sale",
    "quote": null,
    "page_windows": [],
+   "severity": "CRITICAL"
+  },
+  {
+   "id": "b44ec0c5be4328b5",
+   "club": "Sporting CP",
+   "title": "Sporting CP – CF Estrela da Amadora",
+   "phase": "member_sale",
+   "opens_at": "2026-12-28T14:00:00+00:00",
+   "source_url": "https://sporting.pt/noticias/bilhetes-para-a-recepcao-ao-cf-estrela-da-amadora-com-desconto-ate-55-para-socio",
+   "verdict": "NOT_ON_PAGE",
+   "detail": "page shows no dated sale",
+   "quote": null,
+   "page_windows": [
+    {
+     "date": null,
+     "match": "Sporting CP – CF Estrela da Amadora",
+     "phase": "Sócios",
+     "quote": "Bilhetes para a recepção ao CF Estrela da Amadora com desconto até 55% para Sócios em Early Lion - Sporting CP",
+     "status": null,
+     "time": null
+    }
+   ],
    "severity": "CRITICAL"
   },
   {
@@ -106,7 +150,7 @@
    "detail": "page shows no dated sale",
    "quote": null,
    "page_windows": [],
-   "severity": "HIGH"
+   "severity": "CRITICAL"
   },
   {
    "id": "c87b9e10a10bf6f0",
@@ -144,7 +188,29 @@
      "time": "10:00"
     }
    ],
-   "severity": "HIGH"
+   "severity": "CRITICAL"
+  },
+  {
+   "id": "ab0def0d6cbfa6ee",
+   "club": "Sporting CP",
+   "title": "Sporting CP – CF Estrela da Amadora",
+   "phase": "general_sale",
+   "opens_at": "2026-12-29T11:00:00+00:00",
+   "source_url": "https://sporting.pt/noticias/bilhetes-para-a-recepcao-ao-cf-estrela-da-amadora-com-desconto-ate-55-para-socio",
+   "verdict": "NOT_ON_PAGE",
+   "detail": "page shows no dated sale",
+   "quote": null,
+   "page_windows": [
+    {
+     "date": null,
+     "match": "Sporting CP – CF Estrela da Amadora",
+     "phase": "Sócios",
+     "quote": "Bilhetes para a recepção ao CF Estrela da Amadora com desconto até 55% para Sócios em Early Lion - Sporting CP",
+     "status": null,
+     "time": null
+    }
+   ],
+   "severity": "CRITICAL"
   },
   {
    "id": "d5208410ddc51fa9",
@@ -157,7 +223,7 @@
    "detail": "page shows no dated sale",
    "quote": null,
    "page_windows": [],
-   "severity": "HIGH"
+   "severity": "CRITICAL"
   },
   {
    "id": "b45aedd49ee8a284",
@@ -170,7 +236,7 @@
    "detail": "page shows no dated sale",
    "quote": null,
    "page_windows": [],
-   "severity": "HIGH"
+   "severity": "CRITICAL"
   },
   {
    "id": "0ecd96a7aecbf49e",
@@ -200,18 +266,6 @@
   }
  ],
  "all": [
-  {
-   "id": "4043d3e2ad07de87",
-   "club": "Blackburn Rovers",
-   "title": "Ticket news: Stoke City v Rovers",
-   "phase": "general_sale",
-   "opens_at": "2026-12-26T12:00:00+00:00",
-   "source_url": "https://www.rovers.co.uk/news/2026/december/18/ticket-news--stoke-city-v-rovers/",
-   "verdict": "VERIFIED",
-   "detail": null,
-   "quote": "Phase 4\tGeneral Sale\tSaturday 26th December (12pm)",
-   "page_windows": null
-  },
   {
    "id": "53d5d206febcfdcc",
    "club": "AFC Bournemouth",
@@ -298,6 +352,30 @@
    "page_windows": null
   },
   {
+   "id": "cb8495d4b3434cfb",
+   "club": "CA Osasuna",
+   "title": "El lunes se ponen a la venta las entradas del partido ante el F. C. Barcelona en El Sadar",
+   "phase": "member_sale",
+   "opens_at": "2026-12-28T09:30:00+01:00",
+   "source_url": "https://www.osasuna.es/entradas-osasunabarcelona-2026/27",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Desde ese día y hasta el miércoles 30 de diciembre a las 23:59 horas únicamente pueden comprar entradas los socios y los titulares del carnet 'Soy Rojill@' en el periodo de venta preferente.",
+   "page_windows": null
+  },
+  {
+   "id": "8587271c5c746548",
+   "club": "CA Osasuna",
+   "title": "El lunes se ponen a la venta las entradas del partido ante el F. C. Barcelona en El Sadar",
+   "phase": "general_sale",
+   "opens_at": "2026-12-31T09:30:00+01:00",
+   "source_url": "https://www.osasuna.es/entradas-osasunabarcelona-2026/27",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "A partir del jueves 31 de diciembre las 9:30 horas y hasta la hora de inicio del encuentro la venta se habilitará al público general.",
+   "page_windows": null
+  },
+  {
    "id": "b763cfddb8c05aca",
    "club": "Crystal Palace",
    "title": "Tickets for Chelsea (H) now on sale",
@@ -371,7 +449,73 @@
      "time": "10:00"
     }
    ],
-   "severity": "HIGH"
+   "severity": "CRITICAL"
+  },
+  {
+   "id": "7e3402d51027c727",
+   "club": "Sporting CP",
+   "title": "Sporting CP – CF Estrela da Amadora",
+   "phase": "member_sale",
+   "opens_at": "2026-12-28T11:00:00+00:00",
+   "source_url": "https://sporting.pt/noticias/bilhetes-para-a-recepcao-ao-cf-estrela-da-amadora-com-desconto-ate-55-para-socio",
+   "verdict": "NOT_ON_PAGE",
+   "detail": "page shows no dated sale",
+   "quote": null,
+   "page_windows": [
+    {
+     "date": null,
+     "match": "Sporting CP – CF Estrela da Amadora",
+     "phase": "Sócios",
+     "quote": "Bilhetes para a recepção ao CF Estrela da Amadora com desconto até 55% para Sócios em Early Lion - Sporting CP",
+     "status": null,
+     "time": null
+    }
+   ],
+   "severity": "CRITICAL"
+  },
+  {
+   "id": "b44ec0c5be4328b5",
+   "club": "Sporting CP",
+   "title": "Sporting CP – CF Estrela da Amadora",
+   "phase": "member_sale",
+   "opens_at": "2026-12-28T14:00:00+00:00",
+   "source_url": "https://sporting.pt/noticias/bilhetes-para-a-recepcao-ao-cf-estrela-da-amadora-com-desconto-ate-55-para-socio",
+   "verdict": "NOT_ON_PAGE",
+   "detail": "page shows no dated sale",
+   "quote": null,
+   "page_windows": [
+    {
+     "date": null,
+     "match": "Sporting CP – CF Estrela da Amadora",
+     "phase": "Sócios",
+     "quote": "Bilhetes para a recepção ao CF Estrela da Amadora com desconto até 55% para Sócios em Early Lion - Sporting CP",
+     "status": null,
+     "time": null
+    }
+   ],
+   "severity": "CRITICAL"
+  },
+  {
+   "id": "ab0def0d6cbfa6ee",
+   "club": "Sporting CP",
+   "title": "Sporting CP – CF Estrela da Amadora",
+   "phase": "general_sale",
+   "opens_at": "2026-12-29T11:00:00+00:00",
+   "source_url": "https://sporting.pt/noticias/bilhetes-para-a-recepcao-ao-cf-estrela-da-amadora-com-desconto-ate-55-para-socio",
+   "verdict": "NOT_ON_PAGE",
+   "detail": "page shows no dated sale",
+   "quote": null,
+   "page_windows": [
+    {
+     "date": null,
+     "match": "Sporting CP – CF Estrela da Amadora",
+     "phase": "Sócios",
+     "quote": "Bilhetes para a recepção ao CF Estrela da Amadora com desconto até 55% para Sócios em Early Lion - Sporting CP",
+     "status": null,
+     "time": null
+    }
+   ],
+   "severity": "CRITICAL"
   },
   {
    "id": "b863e17e11541520",
@@ -445,7 +589,7 @@
    "detail": "page shows no dated sale",
    "quote": null,
    "page_windows": [],
-   "severity": "HIGH"
+   "severity": "CRITICAL"
   },
   {
    "id": "373423643189e4b4",
@@ -489,6 +633,18 @@
    "quote": null,
    "page_windows": [],
    "severity": "CRITICAL"
+  },
+  {
+   "id": "cac5637472dcd248",
+   "club": "FC Porto",
+   "title": "FC Porto – Benfica",
+   "phase": "on_sale",
+   "opens_at": "2026-12-29T00:00:00+00:00",
+   "source_url": "https://www.fcporto.pt/pt/noticias/20261224-pt-taca-da-liga-bilhetes-a-venda-a-partir-de-terca-feira",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "A venda de ingressos para a meia-final da Taça da Liga arranca na próxima terça-feira, dia 29 de dezembro, na plataforma bilhetes.fcporto.pt",
+   "page_windows": null
   },
   {
    "id": "eec1eb5aa1354984",
@@ -583,7 +739,7 @@
    "source_url": "https://www.mancity.com/tickets/mens/everton-v-man-city-carabao-cup-ticket-information-2627",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "On sale Tuesday 29 December, 9am",
+   "quote": "Season Ticket Members on the League Cup Scheme with 30000 points Tuesday 29th December 9am",
    "page_windows": null
   },
   {
@@ -595,7 +751,7 @@
    "source_url": "https://www.mancity.com/tickets/mens/everton-v-man-city-carabao-cup-ticket-information-2627",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "On sale Tuesday 29 December, 9am",
+   "quote": "Season Ticket Members on the League Cup Scheme with 30000 points Tuesday 29th December 9am",
    "page_windows": null
   },
   {
@@ -607,7 +763,7 @@
    "source_url": "https://www.mancity.com/tickets/mens/everton-v-man-city-carabao-cup-ticket-information-2627",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "On sale Tuesday 29 December, 9am",
+   "quote": "Season Ticket Members on the League Cup Scheme with 30000 points Tuesday 29th December 9am",
    "page_windows": null
   },
   {
@@ -619,7 +775,7 @@
    "source_url": "https://www.mancity.com/tickets/mens/everton-v-man-city-carabao-cup-ticket-information-2627",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "On sale Tuesday 29 December, 9am",
+   "quote": "Season Ticket Members on the League Cup Scheme with 30000 points Tuesday 29th December 9am",
    "page_windows": null
   },
   {
@@ -631,7 +787,7 @@
    "source_url": "https://www.mancity.com/tickets/mens/everton-v-man-city-carabao-cup-ticket-information-2627",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "On sale Tuesday 29 December, 9am",
+   "quote": "Season Ticket Members on the League Cup Scheme with 30000 points Tuesday 29th December 9am",
    "page_windows": null
   },
   {
@@ -643,7 +799,7 @@
    "source_url": "https://www.mancity.com/tickets/mens/everton-v-man-city-carabao-cup-ticket-information-2627",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "On sale Tuesday 29 December, 9am",
+   "quote": "Season Ticket Members on the League Cup Scheme with 30000 points Tuesday 29th December 9am",
    "page_windows": null
   },
   {
@@ -655,7 +811,7 @@
    "source_url": "https://www.mancity.com/tickets/mens/everton-v-man-city-carabao-cup-ticket-information-2627",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "On sale Tuesday 29 December, 9am",
+   "quote": "Season Ticket Members on the League Cup Scheme with 30000 points Tuesday 29th December 9am",
    "page_windows": null
   },
   {
@@ -667,7 +823,7 @@
    "source_url": "https://www.mancity.com/tickets/mens/everton-v-man-city-carabao-cup-ticket-information-2627",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "On sale Tuesday 29 December, 9am",
+   "quote": "Season Ticket Members on the League Cup Scheme with 30000 points Tuesday 29th December 9am",
    "page_windows": null
   },
   {
@@ -679,7 +835,7 @@
    "source_url": "https://www.mancity.com/tickets/mens/everton-v-man-city-carabao-cup-ticket-information-2627",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "On sale Tuesday 29 December, 9am",
+   "quote": "Season Ticket Members on the League Cup Scheme with 30000 points Tuesday 29th December 9am",
    "page_windows": null
   },
   {
@@ -691,7 +847,7 @@
    "source_url": "https://www.mancity.com/tickets/mens/everton-v-man-city-carabao-cup-ticket-information-2627",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "On sale Tuesday 29 December, 9am",
+   "quote": "Season Ticket Members on the League Cup Scheme with 30000 points Tuesday 29th December 9am",
    "page_windows": null
   },
   {
@@ -856,7 +1012,7 @@
    "source_url": "https://www.wearehullcity.co.uk/news/2026/december/20/ticket-details-brentford-a-26-27/",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "270+ | 678 | 9.30am – 29/12/26 | 12.30pm – 29/12/26 (Subject to availability)",
+   "quote": "270+ 678 9.30am – 29/12/26 12.30pm – 29/12/26 (Subject to availability)",
    "page_windows": null
   },
   {
@@ -868,7 +1024,7 @@
    "source_url": "https://www.wearehullcity.co.uk/news/2026/december/20/ticket-details-brentford-a-26-27/",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "270+ | 678 | 9.30am – 29/12/26 | 12.30pm – 29/12/26 (Subject to availability)",
+   "quote": "270+ 678 9.30am – 29/12/26 12.30pm – 29/12/26 (Subject to availability)",
    "page_windows": null
   },
   {
@@ -880,7 +1036,7 @@
    "source_url": "https://www.wearehullcity.co.uk/news/2026/december/20/ticket-details-brentford-a-26-27/",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "250+ | 1384 | 9.30am – 30/12/26 | 12.30pm – 30/12/26 (Subject to availability)",
+   "quote": "250+ 1384 9.30am – 30/12/26 12.30pm – 30/12/26 (Subject to availability)",
    "page_windows": null
   },
   {
@@ -892,7 +1048,7 @@
    "source_url": "https://www.wearehullcity.co.uk/news/2026/december/20/ticket-details-brentford-a-26-27/",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "250+ | 1384 | 9.30am – 30/12/26 | 12.30pm – 30/12/26 (Subject to availability)",
+   "quote": "250+ 1384 9.30am – 30/12/26 12.30pm – 30/12/26 (Subject to availability)",
    "page_windows": null
   },
   {
@@ -904,7 +1060,7 @@
    "source_url": "https://www.wearehullcity.co.uk/news/2026/december/20/ticket-details-brentford-a-26-27/",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "230+ | 8431 | 9.30am – 04/01/27 | 12.30pm – 04/01/27 (Subject to availability)",
+   "quote": "230+ 8431 9.30am – 04/01/27 12.30pm – 04/01/27 (Subject to availability)",
    "page_windows": null
   },
   {
@@ -942,7 +1098,7 @@
    "detail": "page shows no dated sale",
    "quote": null,
    "page_windows": [],
-   "severity": "HIGH"
+   "severity": "CRITICAL"
   },
   {
    "id": "d632b4e4fa7fe737",
@@ -979,7 +1135,7 @@
    "detail": "page shows no dated sale",
    "quote": null,
    "page_windows": [],
-   "severity": "HIGH"
+   "severity": "CRITICAL"
   },
   {
    "id": "0ecd96a7aecbf49e",
@@ -1112,7 +1268,7 @@
    "source_url": "https://www.safc.com/news/2026/december/24/middlesbrough-fa-cup-tickets-on-sale-tuesday-29-december/",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "Season Ticket Holder priority window | 3pm, Tuesday 29 December | 12 noon, Thursday 31 December",
+   "quote": "3pm, Tuesday 29 December",
    "page_windows": null
   },
   {
@@ -1124,7 +1280,7 @@
    "source_url": "https://www.safc.com/news/2026/december/24/middlesbrough-fa-cup-tickets-on-sale-tuesday-29-december/",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "Black Cats Members’ sale window | 1pm, Thursday 31 December | 12 noon, Saturday 2 January",
+   "quote": "1pm, Thursday 31 December",
    "page_windows": null
   },
   {
@@ -1136,7 +1292,7 @@
    "source_url": "https://www.safc.com/news/2026/december/24/middlesbrough-fa-cup-tickets-on-sale-tuesday-29-december/",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "General sale (if tickets remain) | 3pm, Monday 4 January | Kick-off, Saturday 9 January",
+   "quote": "3pm, Monday 4 January",
    "page_windows": null
   },
   {
@@ -1148,7 +1304,7 @@
    "source_url": "https://www.wrexhamafc.co.uk/news/2026/december/23/Wrexham-AFC-vs-Watford-tickets-now-on-sale-to-Members/",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "they will go on general sale to all supporters on Wednesday December 30.",
+   "quote": "Should there be tickets available, they will go on general sale to all supporters on Wednesday December 30.",
    "page_windows": null
   },
   {
@@ -1208,7 +1364,7 @@
    "source_url": "https://www.safc.com/news/2026/december/15/levski-sofia--tickets-on-sale-15-december/",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "Wednesday 30 December, from 10am — Season Ticket Holders seat reservations opens — Non-Cup Scheme Season Ticket Holders",
+   "quote": "Season Ticket Holders seat reservations opens",
    "page_windows": null
   },
   {
@@ -1220,7 +1376,7 @@
    "source_url": "https://www.safc.com/news/2026/december/15/levski-sofia--tickets-on-sale-15-december/",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "Tuesday 5 January, from 12pm — Members notified, and seat selection opens — Successful Ballot Winners",
+   "quote": "Members notified, and seat selection opens",
    "page_windows": null
   },
   {
@@ -1232,7 +1388,7 @@
    "source_url": "https://www.safc.com/news/2026/december/15/levski-sofia--tickets-on-sale-15-december/",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "Friday 8 January, 3pm — General sale — Everyone",
+   "quote": "General sale",
    "page_windows": null
   },
   {
@@ -1268,7 +1424,7 @@
    "source_url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-crystal-palace-english-league-cup-20270113",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "Registration: Opens 10am Wednesday 30 December until 9am Thursday 31 December.",
+   "quote": "Registration: Opens 10am Wednesday 30 December until 9am Thursday 31 December. Ballot: Takes place from Monday 4 January.",
    "page_windows": null
   },
   {
@@ -1280,7 +1436,7 @@
    "source_url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-crystal-palace-english-league-cup-20270113",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "Buy online from 1pm until 3pm Tuesday 5 January. Guaranteed sale",
+   "quote": "Buy online from 1pm until 3pm Tuesday 5 January. Guaranteed sale - one ticket per eligible supporter up to a maximum of four tickets per booking.",
    "page_windows": null
   },
   {
@@ -1292,7 +1448,7 @@
    "source_url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-crystal-palace-english-league-cup-20270113",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "Buy online from 1pm until 3pm Tuesday 5 January. Guaranteed sale",
+   "quote": "Buy online from 1pm until 3pm Tuesday 5 January. Guaranteed sale - one ticket per eligible supporter up to a maximum of four tickets per booking.",
    "page_windows": null
   },
   {
@@ -1304,7 +1460,7 @@
    "source_url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-crystal-palace-english-league-cup-20270113",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "Buy online from 1pm until 3pm Tuesday 5 January. Guaranteed sale",
+   "quote": "Buy online from 1pm until 3pm Tuesday 5 January. Guaranteed sale - one ticket per eligible supporter up to a maximum of four tickets per booking.",
    "page_windows": null
   },
   {
@@ -1340,7 +1496,7 @@
    "source_url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-crystal-palace-english-league-cup-20270113",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "Buy online from 11am Thursday 7 January.",
+   "quote": "ONLY IN THE EVENT TICKETS REMAIN. Buy online from 11am Thursday 7 January.",
    "page_windows": null
   },
   {
@@ -1425,6 +1581,18 @@
    "verdict": "VERIFIED",
    "detail": null,
    "quote": "Date de mise en vente des contremarques : Mardi 5 janvier à 13h00 sur notre billetterie en ligne",
+   "page_windows": null
+  },
+  {
+   "id": "4043d3e2ad07de87",
+   "club": "Blackburn Rovers",
+   "title": "Ticket news: Stoke City v Rovers",
+   "phase": "general_sale",
+   "opens_at": "2026-12-26T12:00:00+00:00",
+   "source_url": "https://www.rovers.co.uk/news/2026/december/18/ticket-news--stoke-city-v-rovers/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Phase 4 General Sale Saturday 26th December (12pm)",
    "page_windows": null
   }
  ],
