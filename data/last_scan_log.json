@@ -1,26 +1,23 @@
 {
- "man-utd": [
-  "https://www.manutd.com/sitemaps/sitemap/0.xml 200",
-  "gnews 503"
- ],
- "aston-villa": [
-  "https://www.avfc.co.uk/news/tickets 200"
+ "man-city": [
+  "https://www.mancity.com/tickets/mens 200"
  ],
  "spurs": [
   "https://www.tottenhamhotspur.com/news/1076534/ticket-information-on-sale-dates-for-our-202627-premier-league-home-fixtures 200"
  ],
- "man-city": [
-  "https://www.mancity.com/tickets/mens ERROR ReadTimeout"
- ],
  "brighton": [
   "https://www.brightonandhovealbion.com 200",
-  "gnews 503"
+  "gnews 429"
  ],
- "liverpool": [
-  "https://www.liverpoolfc.com/tickets?category=mens 200"
+ "aston-villa": [
+  "https://www.avfc.co.uk/news/tickets 200"
  ],
  "ipswich": [
   "https://www.itfc.co.uk/sitemap.xml 200",
+  "gnews 503"
+ ],
+ "man-utd": [
+  "https://www.manutd.com/sitemaps/sitemap/0.xml 200",
   "gnews 503"
  ],
  "brentford": [
@@ -29,37 +26,40 @@
  "leeds": [
   "https://www.leedsunited.com/sitemaps/sitemap/0.xml 200"
  ],
+ "newcastle": [
+  "https://www.newcastleunited.com/sitemaps/latest-news-sitemap.xml 200"
+ ],
  "chelsea": [
   "https://www.chelseafc.com/en/sitemap.xml 200"
  ],
- "newcastle": [
-  "https://www.newcastleunited.com/sitemaps/latest-news-sitemap.xml 200"
+ "liverpool": [
+  "https://www.liverpoolfc.com/tickets?category=mens 200"
  ],
  "crystal-palace": [
   "https://www.cpfc.co.uk/news/tickets/ 200"
  ],
- "real-madrid": [
-  "https://www.realmadrid.com/es-ES/entradas 503",
-  "gnews 503"
- ],
  "barcelona": [
   "https://www.fcbarcelona.com/en/tickets/football/regular/champions-league 200",
+  "gnews 503"
+ ],
+ "psg": [
+  "https://www.psg.fr/sitemap.xml 200",
+  "gnews 503"
+ ],
+ "real-madrid": [
+  "https://www.realmadrid.com/es-ES/entradas 503",
   "gnews 503"
  ],
  "atletico": [
   "https://www.atleticodemadrid.com 403",
   "gnews 503"
  ],
- "dortmund": [
-  "https://www.bvb.de/de/en/tickets/ticket-information/presale-schedule.html 200",
-  "gnews 503"
- ],
  "roma": [
   "https://www.asroma.com/sitemaps/news-sitemap-it.xml 200",
   "gnews 503"
  ],
- "psg": [
-  "https://www.psg.fr/sitemap.xml 200",
+ "dortmund": [
+  "https://www.bvb.de/de/en/tickets/ticket-information/presale-schedule.html 200",
   "gnews 503"
  ],
  "lille": [
@@ -78,14 +78,6 @@
   "https://www.vfb.de/sitemap.xml 200",
   "gnews 503"
  ],
- "leipzig": [
-  "https://www.rbleipzig.com/de/news/ 200",
-  "  https://tickets.rbleipzig.com/content?lang=en 403",
-  "  https://servicecenter.rbleipzig.com/hc/de/requests/new?ticket_form_id=14301620079506 403",
-  "  https://servicecenter.rbleipzig.com/hc/de/requests/new?ticket_form_id=33882805733650 403",
-  "  https://servicecenter.rbleipzig.com/hc/de/requests/new?ticket_form_id=14301696912786 403",
-  "gnews 503"
- ],
  "inter": [
   "https://www.inter.it/it/notizie/categoria/stadio-e-biglietti 200",
   "gnews 503"
@@ -98,16 +90,16 @@
   "https://fcbayern.com/de/news/ticketing ERROR ReadTimeout",
   "gnews 503"
  ],
- "porto": [
-  "https://www.fcporto.pt/pt/noticias 200",
+ "leipzig": [
+  "https://www.rbleipzig.com/de/news/ 200",
+  "  https://tickets.rbleipzig.com/content?lang=en 403",
+  "  https://servicecenter.rbleipzig.com/hc/de/requests/new?ticket_form_id=14301620079506 403",
+  "  https://servicecenter.rbleipzig.com/hc/de/requests/new?ticket_form_id=33882805733650 403",
+  "  https://servicecenter.rbleipzig.com/hc/de/requests/new?ticket_form_id=14301696912786 403",
   "gnews 503"
  ],
- "arsenal": [
-  "https://www.arsenal.com/sitemaps/articles/sitemap.xml 200",
-  "  https://www.arsenal.com/ticket-information/ticket-information-crystal-palace-v-arsenal-a57uq0L9P2Qf ERROR ReadTimeout"
- ],
- "benfica": [
-  "https://www.slbenfica.pt/pt-pt/agora/noticias 200",
+ "porto": [
+  "https://www.fcporto.pt/pt/noticias 200",
   "gnews 503"
  ],
  "ajax": [
@@ -116,21 +108,22 @@
  "psv": [
   "gnews 503"
  ],
- "feyenoord": [
+ "shakhtar": [
+  "https://shakhtar.com/en/news/tickets-news/ 200",
   "gnews 503"
  ],
  "besiktas": [
   "gnews 503"
  ],
- "shakhtar": [
-  "https://shakhtar.com/en/news/tickets-news/ 200",
+ "feyenoord": [
   "gnews 503"
  ],
  "como": [
   "https://comofootball.com/sitemap.xml 200",
   "gnews 503"
  ],
- "rangers": [
+ "benfica": [
+  "https://www.slbenfica.pt/pt-pt/agora/noticias 200",
   "gnews 503"
  ],
  "fenerbahce": [
@@ -140,55 +133,60 @@
   "https://www.rclens.fr/sitemap.club-fr.xml 200",
   "gnews 503"
  ],
- "red-star": [
+ "partizan": [
   "gnews 503"
  ],
- "partizan": [
+ "red-star": [
   "gnews 503"
  ],
  "anderlecht": [
   "gnews 503"
  ],
- "copenhagen": [
+ "rangers": [
   "gnews 503"
  ],
- "dynamo-kyiv": [
-  "gnews 503"
- ],
- "brondby": [
+ "olympiacos": [
   "gnews 503"
  ],
  "dinamo-zagreb": [
   "gnews 503"
  ],
- "malmo": [
+ "brondby": [
   "gnews 503"
  ],
  "galatasaray": [
   "https://www.galatasaray.org/haberler/futbol/biletler/321 200",
   "gnews 503"
  ],
- "olympiacos": [
+ "dynamo-kyiv": [
   "gnews 503"
  ],
- "rosenborg": [
-  "gnews 503"
- ],
- "bodo-glimt": [
-  "https://www.glimt.no/nyheter 200",
-  "gnews 503"
- ],
- "club-brugge": [
-  "gnews 503"
- ],
- "slavia": [
+ "copenhagen": [
   "gnews 503"
  ],
  "celtic": [
   "https://www.celticfc.com/googlenews.xml 200",
   "gnews 503"
  ],
- "slovan": [
+ "malmo": [
+  "gnews 503"
+ ],
+ "rosenborg": [
+  "gnews 503"
+ ],
+ "arsenal": [
+  "https://www.arsenal.com/sitemaps/articles/sitemap.xml 200",
+  "  https://www.arsenal.com/ticket-information/ticket-information-arsenal-v-sabah-fk-ab7a21A928mj 503",
+  "  https://www.arsenal.com/ticket-information/ticket-information-bradford-city-v-arsenal-a34x30R74EMh ERROR ReadTimeout"
+ ],
+ "bodo-glimt": [
+  "https://www.glimt.no/nyheter 200",
+  "gnews 503"
+ ],
+ "slavia": [
+  "gnews 503"
+ ],
+ "club-brugge": [
   "gnews 503"
  ],
  "aek": [
@@ -197,34 +195,37 @@
  "viking": [
   "gnews 503"
  ],
- "athletic": [
-  "https://www.athletic-club.eus 403",
-  "gnews 503"
- ],
- "sabah": [
+ "slovan": [
   "gnews 503"
  ],
  "lask": [
   "gnews 503"
  ],
- "levante": [
-  "https://www.levanteud.com/noticias 200",
+ "sabah": [
+  "gnews 503"
+ ],
+ "athletic": [
+  "https://www.athletic-club.eus 403",
   "gnews 503"
  ],
  "espanyol": [
   "https://www.rcdespanyol.com/es/noticias 200",
   "gnews 503"
  ],
- "elche": [
-  "https://www.elchecf.es/noticias 200",
+ "real-sociedad": [
+  "https://www.realsociedad.eus/es/noticias 200",
   "gnews 503"
  ],
  "getafe": [
   "https://www.getafecf.com/noticias 200",
   "gnews 503"
  ],
- "real-sociedad": [
-  "https://www.realsociedad.eus/es/noticias 200",
+ "levante": [
+  "https://www.levanteud.com/noticias 200",
+  "gnews 503"
+ ],
+ "elche": [
+  "https://www.elchecf.es/noticias 200",
   "gnews 503"
  ],
  "rayo": [
@@ -235,36 +236,40 @@
   "https://www.deportivoalaves.com/sitemap-deportivo-alaves.xml 200",
   "gnews 503"
  ],
- "deportivo": [
-  "https://www.rcdeportivo.es/es/sitemap.xml 200",
-  "gnews 503"
- ],
  "valencia": [
   "https://www.valenciacf.com/entradas 200",
   "gnews 503"
  ],
- "celta": [
-  "https://rccelta.es/sitemap_index.xml 200",
+ "deportivo": [
+  "https://www.rcdeportivo.es/es/sitemap.xml 200",
   "gnews 503"
  ],
  "malaga": [
   "https://www.malagacf.com/noticias 200",
   "gnews 503"
  ],
+ "racing": [
+  "https://realracingclub.es/sitemap.xml 200",
+  "gnews 503"
+ ],
+ "celta": [
+  "https://rccelta.es/sitemap_index.xml 200",
+  "gnews 503"
+ ],
  "osasuna": [
   "https://www.osasuna.es/sitemap.xml 200",
+  "gnews 503"
+ ],
+ "cagliari": [
+  "https://www.cagliaricalcio.com 200",
   "gnews 503"
  ],
  "atalanta": [
   "https://www.atalanta.it/sitemap-article.xml 200",
   "gnews 503"
  ],
- "racing": [
-  "https://realracingclub.es/sitemap.xml 200",
-  "gnews 503"
- ],
- "cagliari": [
-  "https://www.cagliaricalcio.com 200",
+ "sevilla": [
+  "https://sevillafc.es/sitemap/sitemap1.xml.gz 200",
   "gnews 503"
  ],
  "genoa": [
@@ -274,10 +279,6 @@
  "bologna": [
   "https://www.bolognafc.it/biglietti/ 200",
   "https://www.bolognafc.it/feed/ 200",
-  "gnews 503"
- ],
- "sevilla": [
-  "https://sevillafc.es/sitemap/sitemap1.xml.gz 200",
   "gnews 503"
  ],
  "auxerre": [
@@ -290,47 +291,47 @@
   "https://hac.football/fr/posts 200",
   "gnews 503"
  ],
- "lyon": [
-  "gnews 503"
- ],
  "brest": [
   "https://www.sb29.bzh/fr_fr,sitemap.xml 200",
+  "gnews 429"
+ ],
+ "fiorentina": [
+  "https://www.acffiorentina.com/ticketing/prima-squadra-maschile 200",
   "gnews 503"
  ],
- "nice": [
+ "lyon": [
   "gnews 503"
  ],
  "marseille": [
   "https://www.om.fr/news-sitemap.xml 200",
   "gnews 503"
  ],
- "fiorentina": [
-  "https://www.acffiorentina.com/ticketing/prima-squadra-maschile 200",
-  "gnews 503"
- ],
- "frosinone": [
-  "https://www.frosinonecalcio.com/sitemap_index.xml 200",
+ "nice": [
   "gnews 503"
  ],
  "lorient": [
   "https://www.fclorient.bzh/sitemap_index.xml 200",
   "gnews 503"
  ],
- "angers": [
-  "https://www.angers-sco.fr/sitemap_index.xml 200",
-  "gnews 503"
- ],
- "strasbourg": [
+ "frosinone": [
+  "https://www.frosinonecalcio.com/sitemap_index.xml 200",
   "gnews 503"
  ],
  "toulouse": [
   "gnews 503"
  ],
- "juventus": [
-  "https://www.juventus.com/it/xml-sitemap/sitemap_site.xml 200",
+ "strasbourg": [
+  "gnews 503"
+ ],
+ "angers": [
+  "https://www.angers-sco.fr/sitemap_index.xml 200",
   "gnews 503"
  ],
  "union-berlin": [
+  "gnews 503"
+ ],
+ "juventus": [
+  "https://www.juventus.com/it/xml-sitemap/sitemap_site.xml 200",
   "gnews 503"
  ],
  "bremen": [
@@ -338,6 +339,9 @@
  ],
  "monaco": [
   "https://www.asmonaco.com/sitemap.club-fr.xml 200",
+  "gnews 503"
+ ],
+ "freiburg": [
   "gnews 503"
  ],
  "frankfurt": [
@@ -350,13 +354,7 @@
  "hoffenheim": [
   "gnews 503"
  ],
- "freiburg": [
-  "gnews 503"
- ],
  "koeln": [
-  "gnews 503"
- ],
- "mainz": [
   "gnews 503"
  ],
  "rennes": [
@@ -367,37 +365,37 @@
   "https://www.fcaugsburg.de/search/tag/tickets 200",
   "gnews 503"
  ],
+ "schalke": [
+  "gnews 429"
+ ],
  "troyes": [
   "https://www.estac.fr/sitemap_index.xml 200",
   "gnews 503"
  ],
- "gladbach": [
+ "mainz": [
   "gnews 503"
  ],
  "paderborn": [
   "https://www.scp07.de/Newsarchiv/ 200",
   "gnews 503"
  ],
- "elversberg": [
-  "https://www.sv07elversberg.de/sitemap_index.xml 200",
-  "gnews 503"
- ],
- "schalke": [
+ "gladbach": [
   "gnews 503"
  ],
  "hamburg": [
   "https://www.hsv.de/sitemap.xml 200",
   "gnews 503"
  ],
- "leverkusen": [
-  "https://www.bayer04.de/sitemap/sitemap.xml 200",
+ "elversberg": [
+  "https://www.sv07elversberg.de/sitemap_index.xml 200",
   "gnews 503"
  ],
  "monza": [
   "https://www.acmonza.com/ 200",
   "gnews 503"
  ],
- "almeria": [
+ "leverkusen": [
+  "https://www.bayer04.de/sitemap/sitemap.xml 200",
   "gnews 503"
  ],
  "venezia": [
@@ -407,80 +405,87 @@
  "albacete": [
   "gnews 503"
  ],
+ "almeria": [
+  "gnews 503"
+ ],
  "lazio": [
   "https://www.sslazio.it/it/news/biglietteria 200",
-  "gnews 503"
- ],
- "burgos": [
-  "gnews 503"
- ],
- "andorra": [
-  "gnews 503"
- ],
- "lecce": [
-  "https://uslecce.it/sitemap_index.xml 200",
   "gnews 503"
  ],
  "milan": [
   "https://www.acmilan.com/it/news/articoli/ticketing 200",
   "gnews 503"
  ],
- "parma": [
-  "https://www.parmacalcio1913.com/sitemap_index.xml 200",
+ "andorra": [
   "gnews 503"
  ],
- "sassuolo": [
-  "https://www.sassuolocalcio.it/sitemap_index.xml 200",
+ "cadiz": [
   "gnews 503"
  ],
  "torino": [
   "https://www.torinofc.it/news/biglietteria 200",
   "gnews 503"
  ],
+ "burgos": [
+  "gnews 503"
+ ],
  "castellon": [
+  "gnews 503"
+ ],
+ "lecce": [
+  "https://uslecce.it/sitemap_index.xml 200",
+  "gnews 503"
+ ],
+ "celta-b": [
+  "gnews 503"
+ ],
+ "sassuolo": [
+  "https://www.sassuolocalcio.it/sitemap_index.xml 200",
+  "gnews 503"
+ ],
+ "parma": [
+  "https://www.parmacalcio1913.com/sitemap_index.xml 200",
   "gnews 503"
  ],
  "udinese": [
   "https://www.udinese.it/news/biglietti 200",
   "gnews 503"
  ],
- "celta-b": [
-  "gnews 503"
- ],
- "cadiz": [
-  "gnews 503"
- ],
  "ceuta": [
-  "gnews 503"
- ],
- "cordoba": [
   "gnews 503"
  ],
  "eibar": [
   "gnews 503"
  ],
+ "cordoba": [
+  "gnews 503"
+ ],
  "eldense": [
-  "gnews 503"
- ],
- "girona": [
-  "gnews 503"
- ],
- "leganes": [
-  "gnews 503"
- ],
- "las-palmas": [
   "gnews 503"
  ],
  "granada": [
   "gnews 503"
  ],
- "mallorca": [
-  "gnews 503"
- ],
  "real-sociedad-b": [
   "gnews 503"
  ],
+ "las-palmas": [
+  "gnews 503"
+ ],
+ "mallorca": [
+  "gnews 503"
+ ],
+ "girona": [
+  "gnews 503"
+ ],
  "oviedo": [
+  "gnews 503"
+ ],
+ "leganes": [
+  "gnews 503"
+ ],
+ "sporting-gijon": [
+  "https://www.realsporting.com/noticias 200",
   "gnews 503"
  ],
  "tenerife": [
@@ -489,12 +494,9 @@
  "valladolid": [
   "gnews 503"
  ],
- "sporting-gijon": [
-  "https://www.realsporting.com/noticias 200",
-  "gnews 503"
- ],
- "bolton": [
-  "gnews 503"
+ "burnley": [
+  "https://www.burnleyfootballclub.com/sitemap-news.xml 200",
+  "gnews 429"
  ],
  "birmingham": [
   "gnews 503"
@@ -502,20 +504,19 @@
  "bristol-city": [
   "gnews 503"
  ],
- "cardiff": [
+ "bolton": [
+  "gnews 503"
+ ],
+ "derby": [
   "gnews 503"
  ],
  "charlton": [
   "gnews 503"
  ],
- "burnley": [
-  "https://www.burnleyfootballclub.com/sitemap-news.xml 200",
-  "gnews 503"
- ],
  "lincoln": [
   "gnews 503"
  ],
- "derby": [
+ "cardiff": [
   "gnews 503"
  ],
  "qpr": [
@@ -525,29 +526,25 @@
   "https://www.southamptonfc.com/en/news-sitemap.xml 200",
   "gnews 503"
  ],
- "stoke": [
-  "gnews 503"
- ],
  "sabadell": [
   "https://www.cesabadellfc.com/sitemap.xml 200",
   "gnews 503"
  ],
+ "stoke": [
+  "gnews 503"
+ ],
  "west-brom": [
-  "gnews 503"
- ],
- "wolves": [
-  "gnews 503"
- ],
- "inter-miami": [
-  "https://www.intermiamicf.com/news/ 200",
   "gnews 503"
  ],
  "la-galaxy": [
   "https://www.lagalaxy.com/news/ 200",
   "gnews 503"
  ],
- "nycfc": [
-  "https://www.newyorkcityfc.com/news/ 200",
+ "inter-miami": [
+  "https://www.intermiamicf.com/news/ 200",
+  "gnews 503"
+ ],
+ "wolves": [
   "gnews 503"
  ],
  "lafc": [
@@ -556,6 +553,10 @@
  ],
  "swansea": [
   "https://www.swanseacity.com/rss.xml 200",
+  "gnews 503"
+ ],
+ "nycfc": [
+  "https://www.newyorkcityfc.com/news/ 200",
   "gnews 503"
  ],
  "ny-red-bulls": [
@@ -574,16 +575,20 @@
   "https://www.canaries.co.uk/sitemap.xml 200",
   "gnews 503"
  ],
- "seattle": [
-  "https://www.soundersfc.com/news/ 200",
+ "portland": [
+  "https://www.timbers.com/news/ 200",
   "gnews 503"
  ],
  "austin": [
   "https://www.austinfc.com/news/ 200",
   "gnews 503"
  ],
- "cf-montreal": [
-  "https://en.cfmontreal.com/news/ 200",
+ "seattle": [
+  "https://www.soundersfc.com/news/ 200",
+  "gnews 503"
+ ],
+ "cincinnati": [
+  "https://www.fccincinnati.com/news/ 200",
   "gnews 503"
  ],
  "west-ham": [
@@ -591,32 +596,36 @@
   "https://www.whufc.com/en/tickets/away-matches 200",
   "gnews 503"
  ],
- "portland": [
-  "https://www.timbers.com/news/ 200",
-  "gnews 503"
- ],
  "nashville": [
   "https://www.nashvillesc.com/news/ 200",
   "gnews 503"
  ],
- "philadelphia": [
-  "https://www.philadelphiaunion.com/news/ 200",
-  "gnews 429"
- ],
- "cincinnati": [
-  "https://www.fccincinnati.com/news/ 200",
-  "gnews 503"
- ],
- "columbus": [
-  "https://www.columbuscrew.com/news/ 200",
+ "cf-montreal": [
+  "https://en.cfmontreal.com/news/ 200",
   "gnews 503"
  ],
  "orlando": [
   "https://www.orlandocitysc.com/news/ 200",
   "gnews 503"
  ],
+ "columbus": [
+  "https://www.columbuscrew.com/news/ 200",
+  "gnews 503"
+ ],
+ "philadelphia": [
+  "https://www.philadelphiaunion.com/news/ 200",
+  "gnews 503"
+ ],
  "chicago-fire": [
   "https://www.chicagofirefc.com/news/ 200",
+  "gnews 503"
+ ],
+ "new-england": [
+  "https://www.revolutionsoccer.net/news/ 200",
+  "gnews 503"
+ ],
+ "dc-united": [
+  "https://www.dcunited.com/news/ 200",
   "gnews 503"
  ],
  "st-louis": [
@@ -627,20 +636,12 @@
   "https://www.sportingkc.com/news/ 200",
   "gnews 503"
  ],
- "new-england": [
-  "https://www.revolutionsoccer.net/news/ 200",
-  "gnews 503"
- ],
- "minnesota": [
-  "https://www.mnufc.com/news/ 200",
-  "gnews 503"
- ],
- "dc-united": [
-  "https://www.dcunited.com/news/ 200",
-  "gnews 503"
- ],
  "colorado": [
   "https://www.coloradorapids.com/news/ 200",
+  "gnews 503"
+ ],
+ "charlotte": [
+  "https://www.charlottefootballclub.com/news/ 200",
   "gnews 503"
  ],
  "real-salt-lake": [
@@ -651,8 +652,12 @@
   "https://www.houstondynamofc.com/news/ 200",
   "gnews 503"
  ],
- "charlotte": [
-  "https://www.charlottefootballclub.com/news/ 200",
+ "minnesota": [
+  "https://www.mnufc.com/news/ 200",
+  "gnews 503"
+ ],
+ "fc-dallas": [
+  "https://www.fcdallas.com/news/ 200",
   "gnews 503"
  ],
  "san-jose": [
@@ -662,29 +667,28 @@
  "atletico-mg": [
   "https://atletico.com.br/noticias/ 200"
  ],
- "fc-dallas": [
-  "https://www.fcdallas.com/news/ 200",
+ "corinthians": [
   "gnews 503"
+ ],
+ "flamengo": [
+  "https://www.flamengo.com.br/noticias/ingressos 200"
  ],
  "vancouver": [
   "https://www.whitecapsfc.com/news/ 200",
+  "gnews 503"
+ ],
+ "san-diego": [
+  "https://www.sandiegofc.com/news/ 200",
+  "gnews 503"
+ ],
+ "vasco": [
   "gnews 503"
  ],
  "palmeiras": [
   "https://palmeiras.com.br/central-de-midia/noticias/ 200",
   "gnews 503"
  ],
- "flamengo": [
-  "https://www.flamengo.com.br/noticias/ingressos 200"
- ],
- "san-diego": [
-  "https://www.sandiegofc.com/news/ 200",
-  "gnews 503"
- ],
  "santos": [
-  "gnews 503"
- ],
- "gremio": [
   "gnews 503"
  ],
  "fluminense": [
@@ -695,39 +699,33 @@
  "bahia": [
   "gnews 503"
  ],
- "vasco": [
-  "gnews 503"
+ "sao-paulo": [
+  "https://www.saopaulofc.net/categoria/ingressos/ 200"
  ],
- "cruzeiro": [
-  "gnews 503"
- ],
- "corinthians": [
+ "gremio": [
   "gnews 503"
  ],
  "novorizontino": [
   "https://www.gremionovorizontino.com.br/?s=ingressos&orderby=date&order=DESC 200"
  ],
- "athletico": [
+ "cruzeiro": [
   "gnews 503"
  ],
- "sao-paulo": [
-  "https://www.saopaulofc.net/categoria/ingressos/ 200"
+ "athletico": [
+  "gnews 429"
  ],
  "sport": [
   "https://sportrecife.com.br/?s=ingressos&orderby=date&order=DESC 200"
+ ],
+ "coritiba": [
+  "gnews 503"
  ],
  "mirassol": [
   "https://mirassolfc.com.br/blogs/news 200",
   "gnews 503"
  ],
- "coritiba": [
-  "gnews 503"
- ],
  "fortaleza": [
   "https://fortaleza1918.com.br/?s=ingressos&orderby=date&order=DESC 200"
- ],
- "vila-nova": [
-  "gnews 503"
  ],
  "juventude": [
   "https://www.juventude.com.br/blog/categoria/servico-de-jogo 200"
@@ -735,10 +733,13 @@
  "internacional": [
   "https://internacional.com.br/noticias 200"
  ],
+ "botafogo": [
+  "gnews 503"
+ ],
  "bragantino": [
   "https://www.redbullbragantino.com/sitemap.xml 200"
  ],
- "botafogo": [
+ "vila-nova": [
   "gnews 503"
  ],
  "sao-bernardo": [],
@@ -748,27 +749,28 @@
  "chapecoense": [
   "gnews 503"
  ],
+ "ceara": [
+  "gnews 503"
+ ],
  "remo": [
   "https://clubedoremo.com.br/noticias 200",
   "gnews 503"
  ],
- "ceara": [
-  "gnews 503"
- ],
- "goias": [
+ "criciuma": [
   "gnews 503"
  ],
  "maringa": [
   "https://maringafc.com.br/?s=ingressos&orderby=date&order=DESC 200"
  ],
- "criciuma": [
+ "goias": [
   "gnews 503"
  ],
  "cuiaba": [
   "gnews 503"
  ],
- "nautico": [
-  "https://nauticope.com/?s=ingressos&orderby=date&order=DESC 200"
+ "vitoria": [
+  "https://ecvitoria.com.br/sitemap_index.xml 200",
+  "gnews 503"
  ],
  "independiente": [
   "https://www.clubaindependiente.com.ar/futbol/noticias 200"
@@ -779,70 +781,73 @@
  "inter-limeira": [
   "https://interdelimeira.com/?s=ingressos&orderby=date&order=DESC 200"
  ],
- "operario-pr": [
-  "gnews 503"
- ],
- "vitoria": [
-  "https://ecvitoria.com.br/sitemap_index.xml 200",
-  "gnews 503"
+ "nautico": [
+  "https://nauticope.com/?s=ingressos&orderby=date&order=DESC 200"
  ],
  "santa-cruz": [
+  "gnews 503"
+ ],
+ "operario-pr": [
   "gnews 503"
  ],
  "athletic-mg": [
   "gnews 503"
  ],
+ "ferroviaria": [
+  "gnews 503"
+ ],
  "botafogo-sp": [
   "https://botafogofutebolsa.com.br/?s=ingressos&orderby=date&order=DESC 200"
  ],
- "ferroviaria": [
+ "river": [
   "gnews 503"
+ ],
+ "san-lorenzo": [
+  "gnews 429"
  ],
  "boca": [
   "gnews 503"
  ],
- "river": [
+ "lanus": [
+  "https://clublanus.com/?s=entradas&orderby=date&order=DESC 999",
+  "gnews 429"
+ ],
+ "velez": [
   "gnews 503"
  ],
  "racing-club": [
   "gnews 503"
  ],
- "velez": [
-  "gnews 503"
- ],
  "huracan": [
-  "gnews 503"
- ],
- "lanus": [
-  "https://clublanus.com/?s=entradas&orderby=date&order=DESC 999",
-  "gnews 503"
- ],
- "san-lorenzo": [
-  "gnews 503"
- ],
- "estudiantes": [
-  "https://estudiantesdelaplata.com/?s=entradas&orderby=date&order=DESC 200",
   "gnews 503"
  ],
  "argentinos": [
   "https://argentinosjuniors.com.ar/?s=entradas&orderby=date&order=DESC 200",
   "gnews 503"
  ],
- "defensa": [
-  "https://www.defensayjusticia.org.ar/?s=entradas&orderby=date&order=DESC 200",
+ "estudiantes": [
+  "https://estudiantesdelaplata.com/?s=entradas&orderby=date&order=DESC 200",
   "gnews 503"
  ],
  "gimnasia-lp": [
   "https://www.gimnasia.org.ar/?s=entradas&orderby=date&order=DESC 200",
   "gnews 503"
  ],
+ "defensa": [
+  "https://www.defensayjusticia.org.ar/?s=entradas&orderby=date&order=DESC 200",
+  "gnews 503"
+ ],
+ "barracas": [
+  "gnews 503"
+ ],
  "riestra": [
   "gnews 503"
  ],
- "belgrano": [
+ "talleres": [
+  "https://www.clubtalleres.com.ar/?s=entradas&orderby=date&order=DESC 200",
   "gnews 503"
  ],
- "estudiantes-rc": [
+ "belgrano": [
   "gnews 503"
  ],
  "instituto": [
@@ -853,112 +858,108 @@
   "https://cap.org.ar/?s=entradas&orderby=date&order=DESC 200",
   "gnews 503"
  ],
- "barracas": [
-  "gnews 503"
- ],
- "talleres": [
-  "https://www.clubtalleres.com.ar/?s=entradas&orderby=date&order=DESC 200",
+ "estudiantes-rc": [
   "gnews 503"
  ],
  "newells": [
-  "gnews 503"
- ],
- "union": [
-  "gnews 503"
- ],
- "tigre": [
-  "https://catigre.com.ar/?s=entradas&orderby=date&order=DESC 200",
   "gnews 503"
  ],
  "banfield": [
   "https://clubabanfield.org/sitemap_index.xml 200",
   "gnews 503"
  ],
- "sarmiento": [
+ "tigre": [
+  "https://catigre.com.ar/?s=entradas&orderby=date&order=DESC 200",
+  "gnews 503"
+ ],
+ "central-cordoba": [
+  "gnews 503"
+ ],
+ "union": [
   "gnews 503"
  ],
  "atletico-tucuman": [
   "gnews 503"
  ],
- "central-cordoba": [
-  "gnews 429"
- ],
  "aldosivi": [
   "gnews 503"
  ],
- "america": [
-  "gnews 429"
- ],
- "gimnasia-mza": [
-  "https://gimnasiayesgrimamza.com.ar/?s=entradas&orderby=date&order=DESC 200",
-  "gnews 503"
- ],
- "cruz-azul": [
-  "gnews 503"
- ],
- "pumas": [
-  "gnews 503"
- ],
- "chivas": [
-  "gnews 503"
- ],
- "monterrey": [
-  "https://www.rayados.com/es/noticias 200",
+ "sarmiento": [
   "gnews 503"
  ],
  "ind-rivadavia": [
   "https://csir.com.ar/noticias 200",
   "gnews 503"
  ],
+ "gimnasia-mza": [
+  "https://gimnasiayesgrimamza.com.ar/?s=entradas&orderby=date&order=DESC 200",
+  "gnews 503"
+ ],
+ "chivas": [
+  "gnews 503"
+ ],
+ "cruz-azul": [
+  "gnews 503"
+ ],
+ "america": [
+  "gnews 503"
+ ],
+ "pumas": [
+  "gnews 503"
+ ],
+ "monterrey": [
+  "https://www.rayados.com/es/noticias 200",
+  "gnews 503"
+ ],
+ "toluca": [
+  "gnews 503"
+ ],
  "tigres": [
   "https://www.tigres.com.mx/es/?s=boletos&orderby=date&order=DESC 200",
+  "gnews 503"
+ ],
+ "santos-laguna": [
+  "gnews 503"
+ ],
+ "pachuca": [
   "gnews 503"
  ],
  "rosario-central": [
   "https://rosariocentral.com/sitemap_index.xml 200",
   "gnews 503"
  ],
- "toluca": [
-  "gnews 503"
- ],
- "pachuca": [
-  "gnews 503"
- ],
- "santos-laguna": [
-  "gnews 503"
- ],
  "leon": [
+  "gnews 503"
+ ],
+ "puebla": [
+  "gnews 503"
+ ],
+ "necaxa": [
   "gnews 503"
  ],
  "atlas": [
   "https://atlasfc.com.mx/ 200",
   "gnews 503"
  ],
- "necaxa": [
-  "gnews 503"
- ],
- "queretaro": [
-  "gnews 503"
- ],
- "juarez": [
-  "gnews 503"
- ],
- "tijuana": [
-  "gnews 503"
- ],
- "puebla": [
+ "san-luis": [
   "gnews 503"
  ],
  "atlante": [
   "gnews 503"
  ],
- "amedspor": [
+ "tijuana": [
   "gnews 503"
  ],
- "san-luis": [
+ "juarez": [
   "gnews 503"
  ],
  "basaksehir": [
+  "gnews 503"
+ ],
+ "queretaro": [
+  "gnews 503"
+ ],
+ "amedspor": [
   "gnews 503"
  ],
  "corum": [
@@ -967,33 +968,34 @@
  "eyupspor": [
   "gnews 503"
  ],
- "erzurumspor": [
+ "kasimpasa": [
   "gnews 503"
  ],
  "gaziantep": [
-  "gnews 503"
- ],
- "genclerbirligi": [
   "gnews 503"
  ],
  "kocaelispor": [
   "https://kocaelispor.com.tr/ 200",
   "gnews 503"
  ],
- "rizespor": [
-  "gnews 503"
- ],
- "kasimpasa": [
+ "genclerbirligi": [
   "gnews 503"
  ],
  "goztepe": [
   "https://www.goztepe.org.tr/ 200",
   "gnews 503"
  ],
- "samsunspor": [
+ "rizespor": [
   "gnews 503"
  ],
- "academico-viseu": [
+ "alanyaspor": [
+  "https://www.alanyaspor.org.tr/ ERROR ConnectTimeout",
+  "gnews 503"
+ ],
+ "erzurumspor": [
+  "gnews 503"
+ ],
+ "samsunspor": [
   "gnews 503"
  ],
  "konyaspor": [
@@ -1005,20 +1007,19 @@
  "alverca": [
   "gnews 503"
  ],
- "arouca": [
+ "academico-viseu": [
   "gnews 503"
  ],
- "alanyaspor": [
-  "https://www.alanyaspor.org.tr/ ERROR ConnectTimeout",
+ "arouca": [
   "gnews 503"
  ],
  "braga": [
   "gnews 503"
  ],
- "estoril": [
+ "casa-pia": [
   "gnews 503"
  ],
- "casa-pia": [
+ "estoril": [
   "gnews 503"
  ],
  "estrela-amadora": [
@@ -1028,47 +1029,39 @@
   "https://gilvicentefc.pt/?s=bilhetes&orderby=date&order=DESC 200",
   "gnews 503"
  ],
- "maritimo": [
-  "https://csmaritimo.pt/ 200",
-  "gnews 503"
- ],
  "moreirense": [
   "gnews 503"
  ],
- "vitoria-guimaraes": [
-  "https://vitoriasc.pt/category/futebol/ 200",
+ "santa-clara": [
   "gnews 503"
  ],
  "nacional": [
   "https://www.cdnacional.pt/?s=bilhetes&orderby=date&order=DESC 200",
   "gnews 503"
  ],
- "santa-clara": [
+ "maritimo": [
+  "https://csmaritimo.pt/ 200",
   "gnews 503"
  ],
- "cambuur": [
-  "gnews 503"
- ],
- "az": [
+ "vitoria-guimaraes": [
+  "https://vitoriasc.pt/category/futebol/ 200",
   "gnews 503"
  ],
  "ado-den-haag": [
   "https://adodenhaag.nl/nl/?s=kaartverkoop&orderby=date&order=DESC 200",
   "gnews 503"
  ],
- "fortuna-sittard": [
+ "az": [
+  "gnews 503"
+ ],
+ "cambuur": [
   "gnews 503"
  ],
  "excelsior": [
   "https://excelsiorrotterdam.nl/?s=kaartverkoop&orderby=date&order=DESC 200",
   "gnews 503"
  ],
- "famalicao": [
-  "https://www.fcfamalicao.pt/?s=bilhetes&orderby=date&order=DESC 200",
-  "gnews 503"
- ],
- "rio-ave": [
-  "https://rioavefc.pt/?s=bilhetes&orderby=date&order=DESC 200",
+ "fortuna-sittard": [
   "gnews 503"
  ],
  "go-ahead-eagles": [
@@ -1077,21 +1070,29 @@
  "groningen": [
   "gnews 503"
  ],
- "nec": [
-  "https://www.nec-nijmegen.nl/nieuws.htm 200",
-  "gnews 503"
- ],
  "heerenveen": [
   "gnews 503"
  ],
- "pec-zwolle": [
-  "https://peczwolle.nl/ 200",
+ "rio-ave": [
+  "https://rioavefc.pt/?s=bilhetes&orderby=date&order=DESC 200",
+  "gnews 503"
+ ],
+ "famalicao": [
+  "https://www.fcfamalicao.pt/?s=bilhetes&orderby=date&order=DESC 200",
+  "gnews 503"
+ ],
+ "nec": [
+  "https://www.nec-nijmegen.nl/nieuws.htm 200",
   "gnews 503"
  ],
  "sparta-rotterdam": [
   "gnews 503"
  ],
  "twente": [
+  "gnews 503"
+ ],
+ "pec-zwolle": [
+  "https://peczwolle.nl/ 200",
   "gnews 503"
  ],
  "utrecht": [
@@ -1109,9 +1110,6 @@
   "gnews 503"
  ],
  "bournemouth": [
-  "skipped this round (time budget)"
- ],
- "hull": [
   "skipped this round (time budget)"
  ],
  "forest": [
@@ -1153,10 +1151,12 @@
  "fulham": [
   "skipped this round (time budget)"
  ],
+ "hull": [
+  "skipped this round (time budget)"
+ ],
  "_recheck": [
   "https://www.realsociedad.eus/es/noticias/detalle/reserva-tu-entrada-para-turin 200 ok=False windows=3",
   "https://www.fcporto.pt/pt/noticias/20261224-pt-taca-da-liga-bilhetes-a-venda-a-partir-de-terca-feira 200 ok=True windows=1",
-  "https://www.mancity.com/tickets/mens/everton-v-man-city-carabao-cup-ticket-information-2627 200 ok=True windows=20",
   "https://www.staderennais.com/actualites/practical-information/les-informations-billetterie-pour-sparta-prague-srfc fetch error ConnectTimeout",
   "https://www.ccfc.co.uk/news/2026/december/18/ticket-news--ipswich-town--a-/ 200 ok=True windows=11",
   "https://www.millwallfc.co.uk/news/2026/december/19/tickets---southampton-v-millwall---emirates-fa-cup-third-round/ 200 ok=True windows=2",
@@ -1175,27 +1175,27 @@
   "https://www.rovers.co.uk/news/2026/december/18/ticket-news--stoke-city-v-rovers/ 200 ok=True windows=4"
  ],
  "_health": {
-  "at": "2026-12-27T10:02:00.173004+00:00",
+  "at": "2026-12-27T10:32:00.564784+00:00",
   "overlay_at": "2026-12-27T03:51:56.651571+00:00",
   "clubs": {
    "arsenal": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 38
    },
    "aston-villa": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 58
    },
    "bournemouth": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 58
    },
    "brentford": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 49
    },
    "brighton": {
@@ -1204,17 +1204,17 @@
    },
    "chelsea": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 49
    },
    "coventry": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 24
    },
    "crystal-palace": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 82
    },
    "everton": {
@@ -1224,12 +1224,12 @@
    },
    "fulham": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 27
    },
    "hull": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 66
    },
    "ipswich": {
@@ -1238,19 +1238,17 @@
    },
    "leeds": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 76
    },
    "liverpool": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 103
    },
    "man-city": {
-    "state": "unreadable",
-    "why": "ReadTimeout",
-    "since": "2026-12-27T10:02:00.173004+00:00",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "state": "ok",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 196
    },
    "man-utd": {
@@ -1259,7 +1257,7 @@
    },
    "newcastle": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 35
    },
    "forest": {
@@ -1269,12 +1267,12 @@
    },
    "sunderland": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 129
    },
    "spurs": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 28
    },
    "psg": {
@@ -1290,17 +1288,17 @@
    "real-madrid": {
     "state": "by_hand",
     "rows": 3,
-    "overlay_h": 6,
+    "overlay_h": 7,
     "n": 11
    },
    "inter": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 42
    },
    "barcelona": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 15
    },
    "atletico": {
@@ -1309,7 +1307,7 @@
    },
    "dortmund": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 16
    },
    "roma": {
@@ -1320,17 +1318,17 @@
    },
    "betis": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 7
    },
    "lille": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 11
    },
    "napoli": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 23
    },
    "leipzig": {
@@ -1343,7 +1341,7 @@
    },
    "shakhtar": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 10
    },
    "stuttgart": {
@@ -1352,12 +1350,12 @@
    },
    "como": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 35
    },
    "lens": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 13
    },
    "benfica": {
@@ -1368,12 +1366,12 @@
    },
    "porto": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 4
    },
    "sporting": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 3
    },
    "ajax": {
@@ -1390,7 +1388,7 @@
    },
    "galatasaray": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 31
    },
    "fenerbahce": {
@@ -1403,7 +1401,7 @@
    },
    "celtic": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 7
    },
    "rangers": {
@@ -1484,7 +1482,7 @@
    },
    "alaves": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 9
    },
    "athletic": {
@@ -1493,17 +1491,17 @@
    },
    "celta": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 8
    },
    "deportivo": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 28
    },
    "elche": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 6
    },
    "espanyol": {
@@ -1526,7 +1524,7 @@
    },
    "osasuna": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 15
    },
    "racing": {
@@ -1541,7 +1539,7 @@
    },
    "real-sociedad": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 5
    },
    "sevilla": {
@@ -1550,7 +1548,7 @@
    },
    "valencia": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 9
    },
    "malaga": {
@@ -1561,12 +1559,12 @@
    },
    "atalanta": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 6
    },
    "bologna": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 6
    },
    "cagliari": {
@@ -1576,12 +1574,12 @@
    },
    "fiorentina": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 12
    },
    "frosinone": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 19
    },
    "genoa": {
@@ -1590,7 +1588,7 @@
    },
    "juventus": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 33
    },
    "angers": {
@@ -1615,7 +1613,7 @@
    },
    "lorient": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 1
    },
    "lyon": {
@@ -1638,7 +1636,7 @@
    },
    "paris-fc": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 1
    },
    "rennes": {
@@ -1664,12 +1662,12 @@
    },
    "augsburg": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 17
    },
    "union-berlin": {
     "state": "headlines",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 12
    },
    "bremen": {
@@ -1678,7 +1676,7 @@
    },
    "elversberg": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 21
    },
    "frankfurt": {
@@ -1727,17 +1725,17 @@
    },
    "lazio": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 30
    },
    "lecce": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 14
    },
    "milan": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 1
    },
    "monza": {
@@ -1748,22 +1746,22 @@
    },
    "parma": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 19
    },
    "sassuolo": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 7
    },
    "torino": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 63
    },
    "udinese": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 6
    },
    "venezia": {
@@ -1846,12 +1844,12 @@
    },
    "sabadell": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 9
    },
    "sporting-gijon": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 4
    },
    "tenerife": {
@@ -1868,7 +1866,7 @@
    },
    "blackburn": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 18
    },
    "bolton": {
@@ -1881,7 +1879,7 @@
    },
    "burnley": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 20
    },
    "cardiff": {
@@ -1908,14 +1906,14 @@
    },
    "millwall": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 31
    },
    "norwich": {
     "state": "by_hand",
     "rows": 1,
-    "overlay_h": 6,
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "overlay_h": 7,
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 32
    },
    "portsmouth": {
@@ -1948,8 +1946,8 @@
    "swansea": {
     "state": "by_hand",
     "rows": 2,
-    "overlay_h": 6,
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "overlay_h": 7,
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 16
    },
    "watford": {
@@ -1963,7 +1961,7 @@
    },
    "west-ham": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 18
    },
    "wolves": {
@@ -1972,7 +1970,7 @@
    },
    "wrexham": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 22
    },
    "inter-miami": {
@@ -1997,7 +1995,7 @@
    },
    "seattle": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 3
    },
    "atlanta-utd": {
@@ -2034,7 +2032,7 @@
    },
    "orlando": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 3
    },
    "philadelphia": {
@@ -2089,7 +2087,7 @@
    },
    "san-jose": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 3
    },
    "vancouver": {
@@ -2104,7 +2102,7 @@
    },
    "flamengo": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 40
    },
    "palmeiras": {
@@ -2117,7 +2115,7 @@
    },
    "sao-paulo": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 30
    },
    "santos": {
@@ -2130,7 +2128,7 @@
    },
    "fluminense": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 11
    },
    "gremio": {
@@ -2190,7 +2188,7 @@
    },
    "fortaleza": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 2
    },
    "botafogo": {
@@ -2225,7 +2223,7 @@
    },
    "atletico-go": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 2
    },
    "criciuma": {
@@ -2312,7 +2310,7 @@
    },
    "estudiantes": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 10
    },
    "gimnasia-lp": {
@@ -2327,7 +2325,7 @@
    },
    "banfield": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 3
    },
    "argentinos": {
@@ -2336,7 +2334,7 @@
    },
    "tigre": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 5
    },
    "defensa": {
@@ -2378,7 +2376,7 @@
    },
    "rosario-central": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 23
    },
    "newells": {
@@ -2399,7 +2397,7 @@
    },
    "ind-rivadavia": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 4
    },
    "gimnasia-mza": {
@@ -2608,7 +2606,7 @@
    },
    "rio-ave": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 6
    },
    "santa-clara": {
@@ -2660,7 +2658,7 @@
    },
    "pec-zwolle": {
     "state": "ok",
-    "last_sale": "2026-12-27T10:02:00.173004+00:00",
+    "last_sale": "2026-12-27T10:32:00.564784+00:00",
     "n": 7
    },
    "sparta-rotterdam": {
