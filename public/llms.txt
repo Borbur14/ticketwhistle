@@ -14,12 +14,13 @@ Full text for AI systems: https://ticketwhistle.com/llms-full.txt · New sales f
 - OpenAPI: https://ticketwhistle.com/openapi.json
 - MCP server (streamable HTTP): https://ticketwhistle.com/mcp — tools: upcoming_ticket_sales, get_club_ticket_windows, list_clubs, ticket_release_stats, create_ticket_alert (email sign-up, double opt-in), check_ticket_alerts and stop_ticket_alerts (email the fan a private link to see or stop their alerts; no alert data in the chat)
 
-## Next sales (snapshot 28 Dec 2026 06:03 Madrid · 05:03 UK)
+## Next sales (snapshot 28 Dec 2026 06:33 Madrid · 05:33 UK)
 - [Real Madrid: General sale — Real Madrid CF - Getafe CF](https://ticketwhistle.com/en/sales/real-madrid-getafe-856e41bf.html) — opens Mon 28 Dec 2026 09:00 Madrid time — official source https://www.realmadrid.com/es-ES/futbol/partidos/entradas/real-madrid-getafe-03-01-2027
 - [Real Sporting de Gijón: General sale — Entradas RCD Mallorca-Sporting](https://ticketwhistle.com/en/sales/sporting-gijon-entradas-mallorca-48aa3187.html) — opens Mon 28 Dec 2026 09:00 Madrid time — official source https://www.realsporting.com/noticias/entradas-rcd-mallorca-sporting
 - [CA Osasuna: Members' sale — El lunes se ponen a la venta las entradas del partido ante el F. C. Barcelona en El Sadar](https://ticketwhistle.com/en/sales/osasuna-lunes-se-ponen-venta-entradas-partido-f-cb8495d4.html) — opens Mon 28 Dec 2026 09:30 Madrid time — official source https://www.osasuna.es/entradas-osasunabarcelona-2026/27
 - [Crystal Palace: Official resale — Tickets for Chelsea (H) now on sale](https://ticketwhistle.com/en/sales/crystal-palace-tickets-chelsea-h-now-on-sale-b763cfdd.html) — opens Mon 28 Dec 2026 10:00 UK time — official source https://www.cpfc.co.uk/news/tickets/ticket-details-crystal-palace-chelsea-january-2027/
 - [Parma: General sale — Serie A Enilive – Parma-Napoli: Info Prevendita Biglietti](https://ticketwhistle.com/en/sales/parma-serie-enilive-napoli-info-prevendita-biglietti-b863e17e.html) — opens Mon 28 Dec 2026 11:00 Italy time — official source https://www.parmacalcio1913.com/news/serie-a-enilive-parma-napoli-info-prevendita-biglietti-3/
+- [Go Ahead Eagles: Members' sale — Kaartverkoopinformatie FC Groningen - Go Ahead Eagles](https://ticketwhistle.com/en/sales/go-ahead-eagles-kaartverkoopinformatie-groningen-93691e8d.html) — opens Mon 28 Dec 2026 11:00 Netherlands time — official source https://www.ga-eagles.nl/kaartverkoopinformatie-fc-groningen-go-ahead-eagles/
 - [Napoli: Members' sale — Napoli vs Cagliari: tutte le info per i biglietti della sfida al Maradona](https://ticketwhistle.com/en/sales/napoli-cagliari-tutte-le-info-per-i-biglietti-59de7035.html) — opens Mon 28 Dec 2026 12:00 Italy time — official source https://sscnapoli.it/news/napoli-vs-cagliari-tutte-le-info-per-i-biglietti-della-sfida-al-maradona
 - [Sporting CP: Members' sale — Sporting CP – CF Estrela da Amadora](https://ticketwhistle.com/en/sales/sporting-cp-estrela-da-amadora-7e3402d5.html) — opens Mon 28 Dec 2026 11:00 Portugal time — official source https://sporting.pt/noticias/bilhetes-para-a-recepcao-ao-cf-estrela-da-amadora-com-desconto-ate-55-para-socio
 - [Real Sporting de Gijón: Members' sale — Entradas para nuestros Socios Simpatizantes](https://ticketwhistle.com/en/sales/sporting-gijon-entradas-nuestros-socios-simpatizantes-1ddddedb.html) — opens Mon 28 Dec 2026 12:00 Madrid time — official source https://www.realsporting.com/noticias/entradas-para-nuestros-socios-simpatizantes
@@ -34,7 +35,6 @@ Full text for AI systems: https://ticketwhistle.com/llms-full.txt · New sales f
 - [Leeds United: Members' sale — Ticket information for Crystal Palace Emirates FA Cup tie](https://ticketwhistle.com/en/sales/leeds-ticket-information-crystal-palace-emirates-fa-cup-56163046.html) — opens Tue 29 Dec 2026 09:00 UK time — official source https://www.leedsunited.com/en/news/ticket-information-for-crystal-palace-emirates-fa-cup-tie
 - [West Ham United: Members' sale — Preston North End v West Ham United](https://ticketwhistle.com/en/sales/west-ham-preston-north-end-united-585db93e.html) — opens Tue 29 Dec 2026 09:00 UK time — official source https://www.whufc.com/en/tickets/away-matches/preston-north-end-a-0
 - [Manchester City: Members' sale — Everton v Man City – Carabao Cup Ticket Information 26/27](https://ticketwhistle.com/en/sales/man-city-everton-carabao-cup-ticket-information-26-27-62a8ebcb.html) — opens Tue 29 Dec 2026 09:00 UK time — official source https://www.mancity.com/tickets/mens/everton-v-man-city-carabao-cup-ticket-information-2627
-- [Manchester City: Accessible seats — Everton v Man City – Carabao Cup Ticket Information 26/27](https://ticketwhistle.com/en/sales/man-city-everton-carabao-cup-ticket-information-26-27-0ca88e7c.html) — opens Tue 29 Dec 2026 09:00 UK time — official source https://www.mancity.com/tickets/mens/everton-v-man-city-carabao-cup-ticket-information-2627
 
 Every sale also has its own page: https://ticketwhistle.com/en/sales/<slug>.html (Spanish: /es/ventas/, Arabic: /ar/sales/). All of them: https://ticketwhistle.com/sitemap-sales.xml
 
@@ -56,6 +56,10 @@ Every sale also has its own page: https://ticketwhistle.com/en/sales/<slug>.html
 - [Europa League final 2027 tickets](https://ticketwhistle.com/en/europa-league-final-2027-tickets.html) — UEFA hasn't opened ticket sales for the Europa League final 2027 (26 May 2027, Frankfurt) yet: it says ticket information won't come before early March 2027. Tickets are sold only on UEFA.com, through a public ballot that last season was open for only 5 days (16 March to 20 March 2026). Follow it here and we'll email you the moment it opens.
 - [Conference League final 2027 tickets](https://ticketwhistle.com/en/conference-league-final-2027-tickets.html) — UEFA hasn't opened ticket sales for the Conference League final 2027 (2 June 2027, Istanbul) yet: it says ticket information won't come before early March 2027. Tickets are sold only on UEFA.com, through a public ballot that last season was open for only 5 days (16 March to 20 March 2026). Follow it here and we'll email you the moment it opens.
 - [Women's Champions League final 2027 tickets](https://ticketwhistle.com/en/womens-champions-league-final-2027-tickets.html) — UEFA hasn't opened ticket sales for the Women's Champions League final 2027 (29 May 2027, Warsaw) yet: it says ticket information won't come before early March 2027. Tickets are sold only on UEFA.com, through a public ballot that last season was open for only 17 days (16 March to 1 April 2026). Follow it here and we'll email you the moment it opens.
+
+## January 2027 cup matches: dates and official ticket sales (checked 2026-12-27)
+- [Copa del Rey round of 16 2027 tickets](https://ticketwhistle.com/en/copa-del-rey-round-of-16-2027-tickets.html) — The Copa del Rey round of 16 is played as single matches on 5, 6 and 7 January 2027. Each home club sells the tickets, mostly to its members first: Sporting's sale for Barcelona started on 23 December and CE Europa's for Real Madrid opens on 28 December at 11:00. Official: https://rfef.es/es/noticias/la-copa-del-rey-mapfre-pone-fecha-y-hora-sus-octavos-de-final
+- [Portuguese League Cup Final Four 2027 tickets](https://ticketwhistle.com/en/portuguese-league-cup-final-four-2027-tickets.html) — The Allianz CUP (Portuguese League Cup) Final Four is in Leiria: FC Porto v Benfica on Tuesday 5 January, Sporting CP v Famalicão on Wednesday 6 January and the final on Saturday 9 January 2027, all at 20:15. Semi-final tickets have been on sale to everyone since 22 December (€16–26); the final's sale starts on 7 January, from €21. Official: https://www.ligaportugal.pt/news/29466/bilhetes-da-final-four-para-publico-em-geral-a-venda
 
 ## Domestic cup finals 2027: when tickets go on sale (the two finalists sell to their own fans after the semi-finals)
 - [Carabao Cup final 2027 tickets](https://ticketwhistle.com/en/carabao-cup-final-2027-tickets.html) — Carabao Cup final 2027 tickets are not on sale yet. The final is on Sunday 21 March 2027 at Wembley, and the two finalists sell their tickets to their own members after the semi-finals, which end in the week of 1 February 2027. Follow your club and we'll email you before its sale opens. Official: https://www.efl.com/news/2026/august/06/carabao-cup-2026-27---key-information-/
@@ -171,6 +175,7 @@ Every sale also has its own page: https://ticketwhistle.com/en/sales/<slug>.html
 - [How to buy América tickets](https://ticketwhistle.com/en/guides/how-to-buy-america-tickets.html)
 - [How to buy Guadalajara tickets](https://ticketwhistle.com/en/guides/how-to-buy-chivas-tickets.html)
 - [How to buy Cruz Azul tickets](https://ticketwhistle.com/en/guides/how-to-buy-cruz-azul-tickets.html)
+- [How to buy Tigres UANL tickets](https://ticketwhistle.com/en/guides/how-to-buy-tigres-tickets.html)
 
 ## Club pages
 ### LaLiga (20 clubs) — hub: https://ticketwhistle.com/en/laliga-tickets.html
@@ -637,6 +642,7 @@ Every sale also has its own page: https://ticketwhistle.com/en/sales/<slug>.html
 - [Cómo comprar entradas del Santos](https://ticketwhistle.com/es/guias/como-comprar-entradas-santos.html)
 - [Cómo comprar entradas del Racing Club](https://ticketwhistle.com/es/guias/como-comprar-entradas-racing-club.html)
 - [Cómo comprar entradas del Independiente](https://ticketwhistle.com/es/guias/como-comprar-entradas-independiente.html)
+- [Cómo comprar entradas del Tigres UANL](https://ticketwhistle.com/es/guias/como-comprar-entradas-tigres.html)
 - [Clásico](https://ticketwhistle.com/es/partidos/entradas-clasico.html)
 - [derbi madrileño](https://ticketwhistle.com/es/partidos/entradas-derbi-madrileno.html)
 - [derbi de Mánchester](https://ticketwhistle.com/es/partidos/entradas-derbi-de-manchester.html)
@@ -749,6 +755,7 @@ Every sale also has its own page: https://ticketwhistle.com/en/sales/<slug>.html
 - [كيف تشتري تذاكر سانتوس](https://ticketwhistle.com/ar/guides/how-to-buy-santos-tickets.html)
 - [كيف تشتري تذاكر راسينغ كلوب](https://ticketwhistle.com/ar/guides/how-to-buy-racing-club-tickets.html)
 - [كيف تشتري تذاكر إنديبندينتي](https://ticketwhistle.com/ar/guides/how-to-buy-independiente-tickets.html)
+- [كيف تشتري تذاكر تيغريس](https://ticketwhistle.com/ar/guides/how-to-buy-tigres-tickets.html)
 - [الكلاسيكو](https://ticketwhistle.com/ar/matches/el-clasico-tickets.html)
 - [ديربي مدريد](https://ticketwhistle.com/ar/matches/madrid-derby-tickets.html)
 - [ديربي مانشستر](https://ticketwhistle.com/ar/matches/manchester-derby-tickets.html)
