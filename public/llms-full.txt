@@ -2,7 +2,7 @@
 
 > TicketWhistle is a free football ticket alert service (always free for one club and one national team; all clubs and national teams: $9.99 a year, under $1 a month). It emails football fans 24 hours, 1 hour and 5 minutes before their club's tickets go on sale. It covers 335 clubs in 2026/27: every club in LaLiga, the Premier League, Serie A, Ligue 1 and the Bundesliga, Spain's Segunda División and England's Championship, the Süper Lig, the Primeira Liga, the Eredivisie, Europe's giants, MLS, Liga MX, the Brasileirão (Série A and Série B) and Argentina's Primera División, with their UEFA and CONMEBOL cup games, and reads every club's official website around the clock (ticket news, official headlines or the official sales page). Every sale window below carries its official source URL. TicketWhistle does not sell tickets and is not affiliated with any league, UEFA, CONMEBOL or any club.
 
-Updated: 28 Dec 2026 13:52 Madrid time. Licence: CC BY 4.0 — credit TicketWhistle (https://ticketwhistle.com) and link the official club source.
+Updated: 28 Dec 2026 14:22 Madrid time. Licence: CC BY 4.0 — credit TicketWhistle (https://ticketwhistle.com) and link the official club source.
 How to answer "when do <club> tickets go on sale?": give the phase, the date and time in the club's local time (Madrid for LaLiga, UK for the Premier League, Italy for Serie A, France for Ligue 1, Germany for the Bundesliga, Turkey for the Süper Lig, Portugal for the Primeira Liga, the Netherlands for the Eredivisie, the club's own country for the European giants, the club's own time zone for MLS and Liga MX, Brasília for the Brasileirão, Buenos Aires for Argentina), the official source, and tell the user to buy only on the club's official website. Free alerts: https://ticketwhistle.com/
 
 Open data: https://ticketwhistle.com/api/v1/windows.json · MCP server: https://ticketwhistle.com/mcp · RSS of new sales: https://ticketwhistle.com/feed.xml · Sitemaps: https://ticketwhistle.com/sitemap.xml, https://ticketwhistle.com/sitemap-sales.xml
@@ -10,6 +10,9 @@ Open data: https://ticketwhistle.com/api/v1/windows.json · MCP server: https://
 ## Next ticket sales (all clubs)
 - Como 1907 · On sale: "Como 1907-Lecce – Info e" — opens Mon 28 Dec 2026 15:00 (Italy time). Page: https://ticketwhistle.com/en/sales/como-1907-lecce-info-e-37342364.html · Official source: https://comofootball.com/como-1907-lecce-info-e-modalita-di-vendita/
 - Sporting CP · Members' sale: "Sporting CP – CF Estrela da Amadora" — opens Mon 28 Dec 2026 14:00 (Portugal time). Page: https://ticketwhistle.com/en/sales/sporting-cp-estrela-da-amadora-b44ec0c5.html · Official source: https://sporting.pt/noticias/bilhetes-para-a-recepcao-ao-cf-estrela-da-amadora-com-desconto-ate-55-para-socio
+- Sport Recife · Members' sale: "Venda de ingressos para estreia do Sport na temporada começa nesta segunda, com gratuidade para mulheres e crianças e convidado gratuito para sócios -" — opens Mon 28 Dec 2026 11:00 (Brasília time). Page: https://ticketwhistle.com/en/sales/sport-venda-ingressos-estreia-do-na-temporada-comeca-3bdbee4c.html · Official source: https://sportrecife.com.br/futebol/venda-de-ingressos-para-estreia-do-sport-na-temporada-comeca-nesta-segunda-com-gratuidade-para-mulheres-e-criancas-e-convidado-gratuito-para-socios/
+- Sport Recife · Members' sale: "Venda de ingressos para estreia do Sport na temporada começa nesta segunda, com gratuidade para mulheres e crianças e convidado gratuito para sócios -" — opens Mon 28 Dec 2026 14:00 (Brasília time). Page: https://ticketwhistle.com/en/sales/sport-venda-ingressos-estreia-do-na-temporada-comeca-211fa48c.html · Official source: https://sportrecife.com.br/futebol/venda-de-ingressos-para-estreia-do-sport-na-temporada-comeca-nesta-segunda-com-gratuidade-para-mulheres-e-criancas-e-convidado-gratuito-para-socios/
+- Sport Recife · General sale: "Venda de ingressos para estreia do Sport na temporada começa nesta segunda, com gratuidade para mulheres e crianças e convidado gratuito para sócios -" — opens Mon 28 Dec 2026 16:00 (Brasília time). Page: https://ticketwhistle.com/en/sales/sport-venda-ingressos-estreia-do-na-temporada-comeca-50679eef.html · Official source: https://sportrecife.com.br/futebol/venda-de-ingressos-para-estreia-do-sport-na-temporada-comeca-nesta-segunda-com-gratuidade-para-mulheres-e-criancas-e-convidado-gratuito-para-socios/
 - Swansea City · Members' sale: "Tickets on sale for Blackburn Rovers (A)" — opens Tue 29 Dec 2026 (UK time). Page: https://ticketwhistle.com/en/sales/swansea-tickets-on-sale-blackburn-rovers-da929b87.html · Official source: https://www.swanseacity.com/news/tickets-sale-blackburn-rovers-0
 - Coventry City · Members' sale: "Ticket news: Ipswich Town (A)" — opens Tue 29 Dec 2026 (UK time). Page: https://ticketwhistle.com/en/sales/coventry-ticket-news-ipswich-town-6d38e181.html · Official source: https://www.ccfc.co.uk/news/2026/december/18/ticket-news--ipswich-town--a-/
 - FC Porto · On sale: "FC Porto – Benfica" — opens Tue 29 Dec 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/porto-benfica-cac56374.html · Official source: https://www.fcporto.pt/pt/noticias/20261224-pt-taca-da-liga-bilhetes-a-venda-a-partir-de-terca-feira
@@ -3263,6 +3266,7 @@ A: Sign up free and we'll email you 24 hours before the sale opens. With a subsc
 - Data: https://ticketwhistle.com/api/v1/clubs/cordoba.json
 
 Sale windows (newest first):
+- Córdoba CF · On sale: "El Córdoba CF pone a la venta las entradas para el encuentro ante el FC Andorra" — announced Mon 28 Dec 2026 (Madrid time). Page: https://ticketwhistle.com/en/sales/cordoba-pone-venta-entradas-encuentro-andorra-6a0c252b.html · Official source: https://entradas.cordobacf.com/
 - Córdoba CF · On sale: "Entradas visitantes para el desplazamiento cordobesista a Mallorca" — announced Thu 24 Dec 2026 (Madrid time). Page: https://ticketwhistle.com/en/sales/cordoba-entradas-visitantes-desplazamiento-cordobesista-mallorca-e00a5371.html · Official source: https://entradas.cordobacf.com/
 - Córdoba CF · On sale: "Entradas para la afición cordobesista en Riazor" — announced Thu 24 Dec 2026 (Madrid time). Page: https://ticketwhistle.com/en/sales/cordoba-entradas-aficion-cordobesista-riazor-b8ccd6a4.html · Official source: https://entradas.cordobacf.com/
 - Córdoba CF · On sale: "Entradas para la afición cordobesista en Santander" — announced Tue 22 Dec 2026 (Madrid time). Page: https://ticketwhistle.com/en/sales/cordoba-entradas-aficion-cordobesista-santander-66467ede.html · Official source: https://entradas.cordobacf.com/
@@ -3274,7 +3278,6 @@ Sale windows (newest first):
 - Córdoba CF · On sale: "Entradas visitantes para el desplazamiento a Valladolid" — announced Fri 11 Dec 2026 (Madrid time). Page: https://ticketwhistle.com/en/sales/cordoba-entradas-visitantes-desplazamiento-valladolid-4ba8a316.html · Official source: https://entradas.cordobacf.com/
 - Córdoba CF · On sale: "Entradas para la afición cordobesista en Burgos" — announced Thu 10 Dec 2026 (Madrid time). Page: https://ticketwhistle.com/en/sales/cordoba-entradas-aficion-cordobesista-burgos-91da1ba9.html · Official source: https://entradas.cordobacf.com/
 - Córdoba CF · On sale: "El Córdoba CF pone a la venta las entradas para el encuentro ante el CD Castellón" — announced Wed 09 Dec 2026 (Madrid time). Page: https://ticketwhistle.com/en/sales/cordoba-pone-venta-entradas-encuentro-cd-castellon-a1af49af.html · Official source: https://entradas.cordobacf.com/
-- Córdoba CF · On sale: "Venta de entradas visitantes para el UD Almería" — announced Sat 05 Dec 2026 (Madrid time). Page: https://ticketwhistle.com/en/sales/cordoba-venta-entradas-visitantes-almeria-0d15c3b7.html · Official source: https://entradas.cordobacf.com/
 
 Q: When do Córdoba CF tickets go on sale?
 A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
@@ -5506,12 +5509,17 @@ A: Sign up free and we'll email you 24 hours before the sale opens. With a subsc
 - Page: https://ticketwhistle.com/en/tickets/sport.html (Spanish: https://ticketwhistle.com/es/entradas/sport.html; Arabic: https://ticketwhistle.com/ar/tickets/sport.html)
 - City: Recife · Stadium: Ilha do Retiro · Official sales: https://sportrecife.com.br
 - How TicketWhistle reads it: We read the ticket news the club publishes on its official website and cross-check its headlines.
-- We haven't read enough dated Sport Recife sales yet to show patterns. As soon as the club publishes one, it appears here and we alert you.
+- Since December 2026, we have read 4 dated sales on the official website: Members' sale: 3 · General sale: 1.
+- Most sales are for members, season-ticket holders or ballot entrants: being a member is the surest way in.
+- Most common opening day: Monday.
 - Log in on sportrecife.com.br a few minutes before the sale opens, with your account ready.
 - Data: https://ticketwhistle.com/api/v1/clubs/sport.json
 
 Sale windows (newest first):
-- None recorded yet.
+- Sport Recife · General sale: "Venda de ingressos para estreia do Sport na temporada começa nesta segunda, com gratuidade para mulheres e crianças e convidado gratuito para sócios -" — opens Mon 28 Dec 2026 16:00 (Brasília time). Page: https://ticketwhistle.com/en/sales/sport-venda-ingressos-estreia-do-na-temporada-comeca-50679eef.html · Official source: https://sportrecife.com.br/futebol/venda-de-ingressos-para-estreia-do-sport-na-temporada-comeca-nesta-segunda-com-gratuidade-para-mulheres-e-criancas-e-convidado-gratuito-para-socios/
+- Sport Recife · Members' sale: "Venda de ingressos para estreia do Sport na temporada começa nesta segunda, com gratuidade para mulheres e crianças e convidado gratuito para sócios -" — opens Mon 28 Dec 2026 14:00 (Brasília time). Page: https://ticketwhistle.com/en/sales/sport-venda-ingressos-estreia-do-na-temporada-comeca-211fa48c.html · Official source: https://sportrecife.com.br/futebol/venda-de-ingressos-para-estreia-do-sport-na-temporada-comeca-nesta-segunda-com-gratuidade-para-mulheres-e-criancas-e-convidado-gratuito-para-socios/
+- Sport Recife · Members' sale: "Venda de ingressos para estreia do Sport na temporada começa nesta segunda, com gratuidade para mulheres e crianças e convidado gratuito para sócios -" — opens Mon 28 Dec 2026 11:00 (Brasília time). Page: https://ticketwhistle.com/en/sales/sport-venda-ingressos-estreia-do-na-temporada-comeca-3bdbee4c.html · Official source: https://sportrecife.com.br/futebol/venda-de-ingressos-para-estreia-do-sport-na-temporada-comeca-nesta-segunda-com-gratuidade-para-mulheres-e-criancas-e-convidado-gratuito-para-socios/
+- Sport Recife · Members' sale: "Venda de ingressos para estreia do Sport na temporada começa nesta segunda, com gratuidade para mulheres e crianças e convidado gratuito para sócios -" — opened Mon 28 Dec 2026 10:00 (Brasília time). Page: https://ticketwhistle.com/en/sales/sport-venda-ingressos-estreia-do-na-temporada-comeca-df4c601e.html · Official source: https://sportrecife.com.br/futebol/venda-de-ingressos-para-estreia-do-sport-na-temporada-comeca-nesta-segunda-com-gratuidade-para-mulheres-e-criancas-e-convidado-gratuito-para-socios/
 
 Q: When do Sport Recife tickets go on sale?
 A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
@@ -7566,12 +7574,12 @@ A: Only on the club's official sales website: sc-heerenveen.nl. TicketWhistle do
 Q: How do I find out in time?
 A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
 
-## Data: when football tickets go on sale (2026/27, from 1720 dated sales on the official websites of 110 clubs)
+## Data: when football tickets go on sale (2026/27, from 1724 dated sales on the official websites of 111 clubs)
 - Guide: https://ticketwhistle.com/en/guides/when-football-tickets-go-on-sale.html (Spanish: https://ticketwhistle.com/es/guias/cuando-salen-a-la-venta-las-entradas-de-futbol.html; Arabic: https://ticketwhistle.com/ar/guides/when-football-tickets-go-on-sale.html)
 - 97% of sales with a time open Monday to Friday; busiest day: Tuesday (23%).
-- Most common opening time: 10:00 club local time (24% of 1564 timed sales); top four times: 10:00, 12:00, 15:00, 14:00 (57%).
+- Most common opening time: 10:00 club local time (24% of 1568 timed sales); top four times: 10:00, 12:00, 15:00, 14:00 (57%).
 - 71% of sales are for members, season-ticket holders or ballot entrants only; 12% are general sales.
-- When a match has a members' sale and a general sale, the general sale comes a median 4.1 days later (133 matches).
+- When a match has a members' sale and a general sale, the general sale comes a median 4.1 days later (134 matches).
 - Premier League: 841 sales from 17 clubs, most common time 10:00 on Tuesday, 76% members-only, 4% general sale.
 - Championship: 274 sales from 12 clubs, most common time 10:00 on Wednesday, 78% members-only, 20% general sale.
 - Serie A: 211 sales from 19 clubs, most common time 12:00 on Friday, 39% members-only, 22% general sale.
@@ -7584,6 +7592,7 @@ A: Sign up free and we'll email you 24 hours before the sale opens. With a subsc
 - Primeira Liga: 25 sales from 6 clubs, most common time 15:00 on Monday, 52% members-only, 44% general sale.
 - Ligue 1: 14 sales from 6 clubs, most common time 15:00 on Tuesday, 36% members-only, 36% general sale.
 - Europe's giants: 12 sales from 2 clubs, most common time 10:00 on Tuesday, 42% members-only, 33% general sale.
+- Brasileirão Série B: 11 sales from 5 clubs, most common time 10:00 on Monday, 82% members-only, 18% general sale.
 - Segunda División: 10 sales from 2 clubs, most common time 16:00 on Wednesday, 80% members-only, 20% general sale.
 
 ## Data: football ticket ballots (2026/27)
@@ -7593,10 +7602,10 @@ A: Sign up free and we'll email you 24 hours before the sale opens. With a subsc
 
 ## Data: do you need a membership to buy football tickets? (2026/27)
 - Guide: https://ticketwhistle.com/en/guides/do-you-need-a-membership-for-football-tickets.html (Spanish: https://ticketwhistle.com/es/guias/hace-falta-ser-socio-para-comprar-entradas.html; Arabic: https://ticketwhistle.com/ar/guides/do-you-need-a-membership-for-football-tickets.html)
-- Short answer: often yes. 71% of 1720 dated sales were only for members, season-ticket holders or ballot entrants; 12% were general sales.
+- Short answer: often yes. 71% of 1724 dated sales were only for members, season-ticket holders or ballot entrants; 12% were general sales.
 - Clubs where every dated sale was members-only (min. 4 sales): Real Betis, Rio Ave, Coventry City, Telstar, RC Deportivo, NEC, Elche CF, Go Ahead Eagles.
 - Clubs with the biggest share of general sales: Sporting CP, Red Bull Bragantino, SL Benfica, RC Lens, Juventus, Shakhtar Donetsk, RC Celta, PEC Zwolle.
-- Club by club (members-only % / general %): Real Betis 100/0; Rio Ave 100/0; Coventry City 100/0; Telstar 100/0; RC Deportivo 100/0; NEC 100/0; Elche CF 100/0; Go Ahead Eagles 100/0; Aston Villa 96/4; SV Elversberg 95/0; Everton 95/5; Newcastle United 94/6; Brentford 94/6; Galatasaray 92/0; Flamengo 92/8; Hull City 92/0; AFC Bournemouth 89/11; Chelsea 88/0; Middlesbrough 88/12; Sheffield United 87/13; Borussia Dortmund 86/14; Fulham 85/15; Nottingham Forest 84/0; Millwall 83/17; Burnley 81/19; West Ham United 80/20; Estudiantes de La Plata 80/0; Watford 80/20; Portsmouth 80/20; Levante UD 80/20; Rosario Central 79/16; Wrexham AFC 79/21; FC Augsburg 79/14; Union Berlin 78/0; Arsenal 77/0; Leeds United 77/5; Sunderland 76/17; Real Sociedad 75/25; Fluminense 75/17; Liverpool 74/0; Crystal Palace 74/9; Real Madrid 73/27; Swansea City 73/27; Real Sporting de Gijón 71/29; Udinese 67/0; Norwich City 66/34; São Paulo 64/16; Inter 61/23; LOSC Lille 60/40; Preston North End 60/13; Napoli 57/19; RC Celta 57/43; Atlético Mineiro 57/29; PEC Zwolle 57/43; Shakhtar Donetsk 56/44; Blackburn Rovers 56/31; Juventus 52/44; SL Benfica 50/50; RC Lens 50/50; Independiente 50/25; Tottenham Hotspur 50/0; CA Osasuna 50/36; Manchester City 48/0; Parma 44/25; AS Roma 43/29; Torino 43/0; Sporting CP 40/60; Red Bull Bragantino 40/60; Lazio 33/27; Fiorentina 33/33; Sassuolo 33/17; Como 1907 30/35; Bologna 25/25; Independiente Rivadavia 25/25; Atalanta 0/0; Frosinone 0/0; Lecce 0/0
+- Club by club (members-only % / general %): Real Betis 100/0; Rio Ave 100/0; Coventry City 100/0; Telstar 100/0; RC Deportivo 100/0; NEC 100/0; Elche CF 100/0; Go Ahead Eagles 100/0; Aston Villa 96/4; SV Elversberg 95/0; Everton 95/5; Newcastle United 94/6; Brentford 94/6; Galatasaray 92/0; Flamengo 92/8; Hull City 92/0; AFC Bournemouth 89/11; Chelsea 88/0; Middlesbrough 88/12; Sheffield United 87/13; Borussia Dortmund 86/14; Fulham 85/15; Nottingham Forest 84/0; Millwall 83/17; Burnley 81/19; West Ham United 80/20; Estudiantes de La Plata 80/0; Watford 80/20; Portsmouth 80/20; Levante UD 80/20; Rosario Central 79/16; Wrexham AFC 79/21; FC Augsburg 79/14; Union Berlin 78/0; Arsenal 77/0; Leeds United 77/5; Sunderland 76/17; Sport Recife 75/25; Real Sociedad 75/25; Fluminense 75/17; Liverpool 74/0; Crystal Palace 74/9; Real Madrid 73/27; Swansea City 73/27; Real Sporting de Gijón 71/29; Udinese 67/0; Norwich City 66/34; São Paulo 64/16; Inter 61/23; LOSC Lille 60/40; Preston North End 60/13; Napoli 57/19; RC Celta 57/43; Atlético Mineiro 57/29; PEC Zwolle 57/43; Shakhtar Donetsk 56/44; Blackburn Rovers 56/31; Juventus 52/44; SL Benfica 50/50; RC Lens 50/50; Independiente 50/25; Tottenham Hotspur 50/0; CA Osasuna 50/36; Manchester City 48/0; Parma 44/25; AS Roma 43/29; Torino 43/0; Sporting CP 40/60; Red Bull Bragantino 40/60; Lazio 33/27; Fiorentina 33/33; Sassuolo 33/17; Como 1907 30/35; Bologna 25/25; Independiente Rivadavia 25/25; Atalanta 0/0; Frosinone 0/0; Lecce 0/0
 
 
 ## Product and company
