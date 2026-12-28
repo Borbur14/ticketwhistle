@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-12-28T16:12:05.601007+00:00",
- "last_scan": "2026-12-28T15:53:53.990683+00:00",
+ "generated_at": "2026-12-28T16:42:49.324888+00:00",
+ "last_scan": "2026-12-28T16:23:53.323606+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "club": {
   "id": "ceuta",
@@ -42,6 +42,42 @@
   "popularity_rank": 143
  },
  "windows": [
+  {
+   "id": "c8be19f54f66ae4f",
+   "club_id": "ceuta",
+   "club": "AD Ceuta FC",
+   "title": "Información entradas j20 cd eldense vs ad ceuta fc",
+   "match_name": null,
+   "phase": "on_sale",
+   "phase_label_en": "On sale",
+   "opens_at": null,
+   "announced_at": "2026-12-28T16:02:46+00:00",
+   "has_time": false,
+   "timezone": "Europe/Madrid",
+   "league": "Segunda División",
+   "competition": null,
+   "status": "on_sale_or_announced",
+   "source_url": "https://adceutafc.compralaentrada.com/",
+   "source_kind": "headline",
+   "two_sources": false,
+   "match_at": null,
+   "match_verified": false,
+   "first_seen": "2026-12-28T16:23:53.323606+00:00",
+   "last_checked": "2026-12-28T16:23:53.323606+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/ceuta.html",
+   "official_tickets": "https://adceutafc.compralaentrada.com/",
+   "slug": "ceuta-informacion-entradas-j20-cd-eldense-ad-c8be19f5",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/ceuta-informacion-entradas-j20-cd-eldense-ad-c8be19f5.html",
+    "en": "https://ticketwhistle.com/en/sales/ceuta-informacion-entradas-j20-cd-eldense-ad-c8be19f5.html",
+    "ar": "https://ticketwhistle.com/ar/sales/ceuta-informacion-entradas-j20-cd-eldense-ad-c8be19f5.html",
+    "it": "https://ticketwhistle.com/it/vendite/ceuta-informacion-entradas-j20-cd-eldense-ad-c8be19f5.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/ceuta-informacion-entradas-j20-cd-eldense-ad-c8be19f5.html",
+    "de": "https://ticketwhistle.com/de/verkauf/ceuta-informacion-entradas-j20-cd-eldense-ad-c8be19f5.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/ceuta-informacion-entradas-j20-cd-eldense-ad-c8be19f5.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/ceuta-informacion-entradas-j20-cd-eldense-ad-c8be19f5.html"
+   }
+  },
   {
    "id": "641c0da40ad0c1ef",
    "club_id": "ceuta",
