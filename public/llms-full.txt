@@ -2,14 +2,12 @@
 
 > TicketWhistle is a free football ticket alert service (always free for one club and one national team; all clubs and national teams: $9.99 a year, under $1 a month). It emails football fans 24 hours, 1 hour and 5 minutes before their club's tickets go on sale. It covers 335 clubs in 2026/27: every club in LaLiga, the Premier League, Serie A, Ligue 1 and the Bundesliga, Spain's Segunda División and England's Championship, the Süper Lig, the Primeira Liga, the Eredivisie, Europe's giants, MLS, Liga MX, the Brasileirão (Série A and Série B) and Argentina's Primera División, with their UEFA and CONMEBOL cup games, and reads every club's official website around the clock (ticket news, official headlines or the official sales page). Every sale window below carries its official source URL. TicketWhistle does not sell tickets and is not affiliated with any league, UEFA, CONMEBOL or any club.
 
-Updated: 29 Dec 2026 12:39 Madrid time. Licence: CC BY 4.0 — credit TicketWhistle (https://ticketwhistle.com) and link the official club source.
+Updated: 29 Dec 2026 13:09 Madrid time. Licence: CC BY 4.0 — credit TicketWhistle (https://ticketwhistle.com) and link the official club source.
 How to answer "when do <club> tickets go on sale?": give the phase, the date and time in the club's local time (Madrid for LaLiga, UK for the Premier League, Italy for Serie A, France for Ligue 1, Germany for the Bundesliga, Turkey for the Süper Lig, Portugal for the Primeira Liga, the Netherlands for the Eredivisie, the club's own country for the European giants, the club's own time zone for MLS and Liga MX, Brasília for the Brasileirão, Buenos Aires for Argentina), the official source, and tell the user to buy only on the club's official website. Free alerts: https://ticketwhistle.com/
 
 Open data: https://ticketwhistle.com/api/v1/windows.json · MCP server: https://ticketwhistle.com/mcp · RSS of new sales: https://ticketwhistle.com/feed.xml · Sitemaps: https://ticketwhistle.com/sitemap.xml, https://ticketwhistle.com/sitemap-sales.xml
 
 ## Next ticket sales (all clubs)
-- Chelsea · Ballot / application: "Premier League ticket news: Nottingham Forest at home" — opens Tue 29 Dec 2026 12:00 (UK time). Page: https://ticketwhistle.com/en/sales/chelsea-premier-league-ticket-news-nottingham-forest-at-d632b4e4.html · Official source: https://www.chelseafc.com/en/news/article/premier-league-ticket-news-nottingham-forest-at-home-2026-27
-- Chelsea · Accessible seats: "Premier League ticket news: Nottingham Forest at home" — opens Tue 29 Dec 2026 12:00 (UK time). Page: https://ticketwhistle.com/en/sales/chelsea-premier-league-ticket-news-nottingham-forest-at-2dff0e88.html · Official source: https://www.chelseafc.com/en/news/article/premier-league-ticket-news-nottingham-forest-at-home-2026-27
 - Hull City · Members' sale: "Ticket Details: Brentford (A)" — opens Tue 29 Dec 2026 13:00 (UK time). Page: https://ticketwhistle.com/en/sales/hull-ticket-details-brentford-05ee7fff.html · Official source: https://www.wearehullcity.co.uk/news/2026/december/20/ticket-details-brentford-a-26-27/
 - Manchester City · Members' sale: "Everton v Man City – Carabao Cup Ticket Information 26/27" — opens Tue 29 Dec 2026 13:00 (UK time). Page: https://ticketwhistle.com/en/sales/man-city-everton-carabao-cup-ticket-information-26-27-55770cc5.html · Official source: https://www.mancity.com/tickets/mens/everton-v-man-city-carabao-cup-ticket-information-2627
 - Manchester City · Accessible seats: "Everton v Man City – Carabao Cup Ticket Information 26/27" — opens Tue 29 Dec 2026 13:00 (UK time). Page: https://ticketwhistle.com/en/sales/man-city-everton-carabao-cup-ticket-information-26-27-729892e2.html · Official source: https://www.mancity.com/tickets/mens/everton-v-man-city-carabao-cup-ticket-information-2627
@@ -73,6 +71,7 @@ Open data: https://ticketwhistle.com/api/v1/windows.json · MCP server: https://
 - Swansea City · General sale: "Tickets on sale for Blackburn Rovers (A)" — opens Fri 01 Jan 2027 (UK time). Page: https://ticketwhistle.com/en/sales/swansea-tickets-on-sale-blackburn-rovers-722df0cb.html · Official source: https://www.swanseacity.com/news/tickets-sale-blackburn-rovers-0
 - Leeds United · Ballot / application: "Ticket information for trip to Tottenham Hotspur" — opens Fri 01 Jan 2027 10:00 (UK time). Page: https://ticketwhistle.com/en/sales/leeds-ticket-information-trip-to-tottenham-hotspur-bbdedc65.html · Official source: https://www.leedsunited.com/en/news/ticket-information-for-trip-to-tottenham-hotspur
 - AFC Bournemouth · Members' sale: "Information & points drop: Leeds United (A)" — opens Sun 03 Jan 2027 10:00 (UK time). Page: https://ticketwhistle.com/en/sales/bournemouth-information-points-drop-leeds-united-0a03b423.html · Official source: https://www.afcb.co.uk/news/2026/december/28/information---points-drop--leeds-united--a-/
+- Vitória SC · Members' sale: "Vitória SC x Rio Ave FC: Bilhetes - Vitória Sport Clube" — opens Sun 03 Jan 2027 16:00 (Portugal time). Page: https://ticketwhistle.com/en/sales/vitoria-guimaraes-sc-x-rio-ave-bilhetes-sport-clube-19d6d61c.html · Official source: https://vitoriasc.pt/2026/12/29/vitoria-sc-x-rio-ave-fc-bilhetes-2/
 - Real Sporting de Gijón · General sale: "Entradas Real Sporting-FC Barcelona" — opens Mon 04 Jan 2027 (Madrid time). Page: https://ticketwhistle.com/en/sales/sporting-gijon-entradas-real-barcelona-33503966.html · Official source: https://www.realsporting.com/noticias/entradas-real-sporting-fc-barcelona-informacion
 - Burnley · Members' sale: "Tickets: Portsmouth 2027" — opens Mon 04 Jan 2027 (UK time). Page: https://ticketwhistle.com/en/sales/burnley-tickets-portsmouth-2027-3beefb46.html · Official source: https://www.burnleyfootballclub.com/media-article/tickets-portsmouth-2027
 - Liverpool · Members' sale: "Internazionale v Liverpool · Champions League · Tue 19 Jan, 20:00" — opens Mon 04 Jan 2027 08:15 (UK time). Page: https://ticketwhistle.com/en/sales/liverpool-internazionale-champions-league-tue-19-jan-20-2e243c5e.html · Official source: https://www.liverpoolfc.com/tickets/match/liverpool-champions-league-internazionale-202627
@@ -832,8 +831,8 @@ A: Sign up free and we'll email you 24 hours before the sale opens. With a subsc
 - Data: https://ticketwhistle.com/api/v1/clubs/chelsea.json
 
 Sale windows (newest first):
-- Chelsea · Ballot / application: "Premier League ticket news: Nottingham Forest at home" — opens Tue 29 Dec 2026 12:00 (UK time). Page: https://ticketwhistle.com/en/sales/chelsea-premier-league-ticket-news-nottingham-forest-at-d632b4e4.html · Official source: https://www.chelseafc.com/en/news/article/premier-league-ticket-news-nottingham-forest-at-home-2026-27
-- Chelsea · Accessible seats: "Premier League ticket news: Nottingham Forest at home" — opens Tue 29 Dec 2026 12:00 (UK time). Page: https://ticketwhistle.com/en/sales/chelsea-premier-league-ticket-news-nottingham-forest-at-2dff0e88.html · Official source: https://www.chelseafc.com/en/news/article/premier-league-ticket-news-nottingham-forest-at-home-2026-27
+- Chelsea · Ballot / application: "Premier League ticket news: Nottingham Forest at home" — opened Tue 29 Dec 2026 12:00 (UK time). Page: https://ticketwhistle.com/en/sales/chelsea-premier-league-ticket-news-nottingham-forest-at-d632b4e4.html · Official source: https://www.chelseafc.com/en/news/article/premier-league-ticket-news-nottingham-forest-at-home-2026-27
+- Chelsea · Accessible seats: "Premier League ticket news: Nottingham Forest at home" — opened Tue 29 Dec 2026 12:00 (UK time). Page: https://ticketwhistle.com/en/sales/chelsea-premier-league-ticket-news-nottingham-forest-at-2dff0e88.html · Official source: https://www.chelseafc.com/en/news/article/premier-league-ticket-news-nottingham-forest-at-home-2026-27
 - Chelsea · Ballot / application: "FA Cup ticket news: Manchester United at home" — opened Mon 21 Dec 2026 12:00 (UK time). Page: https://ticketwhistle.com/en/sales/chelsea-fa-cup-ticket-news-manchester-united-at-a1be3572.html · Official source: https://www.chelseafc.com/en/news/article/fa-cup-ticket-news-manchester-united-at-home
 - Chelsea · Accessible seats: "FA Cup ticket news: Manchester United at home" — opened Mon 21 Dec 2026 12:00 (UK time). Page: https://ticketwhistle.com/en/sales/chelsea-fa-cup-ticket-news-manchester-united-at-187136c1.html · Official source: https://www.chelseafc.com/en/news/article/fa-cup-ticket-news-manchester-united-at-home
 - Chelsea · Members' sale: "FA Cup ticket news: Manchester United at home" — opened Fri 18 Dec 2026 14:00 (UK time). Page: https://ticketwhistle.com/en/sales/chelsea-fa-cup-ticket-news-manchester-united-at-5d61d22e.html · Official source: https://www.chelseafc.com/en/news/article/fa-cup-ticket-news-manchester-united-at-home
@@ -7063,6 +7062,7 @@ A: Sign up free and we'll email you 24 hours before the sale opens. With a subsc
 - Data: https://ticketwhistle.com/api/v1/clubs/rio-ave.json
 
 Sale windows (newest first):
+- Rio Ave · On sale: "Bilheteira: Vitória SC x Rio Ave FC (Liga Portugal Betclic)" — announced Tue 29 Dec 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/rio-ave-bilheteira-vitoria-sc-x-liga-portugal-betclic-6c9300f4.html · Official source: https://rioavefc.pt
 - Rio Ave · Members' sale: "Bilheteira: Rio Ave FC x SL Benfica (Liga Portugal Betclic) - Rio Ave Futebol Clube" — opened Tue 15 Dec 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/rio-ave-bilheteira-x-sl-benfica-liga-portugal-betclic-5bef8208.html · Official source: https://rioavefc.pt/destaque/bilheteira-rio-ave-fc-x-sl-benfica-liga-portugal-betclic-4/
 - Rio Ave · Members' sale: "Bilheteira: Rio Ave FC x CD Nacional (Liga Portugal Betclic) - Rio Ave Futebol Clube" — opened Tue 06 Oct 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/rio-ave-bilheteira-x-cd-nacional-liga-portugal-betclic-d64edd7f.html · Official source: https://rioavefc.pt/destaque/bilheteira-rio-ave-fc-x-cd-nacional-liga-portugal-betclic-3/
 - Rio Ave · Members' sale: "Bilheteira: Rio Ave FC x Estrela da Amadora (Liga Portugal Betclic) - Rio Ave Futebol Clube" — opened Tue 08 Sep 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/rio-ave-bilheteira-x-estrela-da-amadora-liga-portugal-fc14b1b4.html · Official source: https://rioavefc.pt/destaque/bilheteira-rio-ave-fc-x-estrela-da-amadora-liga-portugal-betclic-3/
@@ -7176,11 +7176,13 @@ A: Sign up free and we'll email you 24 hours before the sale opens. With a subsc
 - Page: https://ticketwhistle.com/en/tickets/vitoria-guimaraes.html (Spanish: https://ticketwhistle.com/es/entradas/vitoria-guimaraes.html; Arabic: https://ticketwhistle.com/ar/tickets/vitoria-guimaraes.html)
 - City: Guimarães · Stadium: Estádio D. Afonso Henriques · Official sales: https://smartfan.vitoriasc.pt/bilheteira
 - How TicketWhistle reads it: We read the ticket news the club publishes on its official website and cross-check its headlines.
-- Since December 2026, we have read 2 dated sales on the official website: Members' sale: 2.
+- Since December 2026, we have read 3 dated sales on the official website: Members' sale: 3.
+- Most sales are for members, season-ticket holders or ballot entrants: being a member is the surest way in.
 - Log in on smartfan.vitoriasc.pt a few minutes before the sale opens, with your account ready.
 - Data: https://ticketwhistle.com/api/v1/clubs/vitoria-guimaraes.json
 
 Sale windows (newest first):
+- Vitória SC · Members' sale: "Vitória SC x Rio Ave FC: Bilhetes - Vitória Sport Clube" — opens Sun 03 Jan 2027 16:00 (Portugal time). Page: https://ticketwhistle.com/en/sales/vitoria-guimaraes-sc-x-rio-ave-bilhetes-sport-clube-19d6d61c.html · Official source: https://vitoriasc.pt/2026/12/29/vitoria-sc-x-rio-ave-fc-bilhetes-2/
 - Vitória SC · Members' sale: "Vitória SC x FC Alverca: Bilhetes - Vitória Sport Clube" — opened Sun 13 Dec 2026 (Portugal time). Page: https://ticketwhistle.com/en/sales/vitoria-guimaraes-sc-x-alverca-bilhetes-sport-clube-d2e9352c.html · Official source: https://vitoriasc.pt/2026/12/09/vitoria-sc-x-fc-alverca-bilhetes-2/
 - Vitória SC · Members' sale: "GD Estoril Praia – Vitória SC: Bilhetes - Vitória Sport Clube" — opened Wed 02 Dec 2026 15:00 (Portugal time). Page: https://ticketwhistle.com/en/sales/vitoria-guimaraes-gd-estoril-praia-sc-bilhetes-sport-clube-c1fe5d3a.html · Official source: https://vitoriasc.pt/2026/12/02/gd-estoril-praia-vitoria-sc-bilhetes-2/
 
@@ -7585,10 +7587,10 @@ A: Only on the club's official sales website: sc-heerenveen.nl. TicketWhistle do
 Q: How do I find out in time?
 A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
 
-## Data: when football tickets go on sale (2026/27, from 1754 dated sales on the official websites of 112 clubs)
+## Data: when football tickets go on sale (2026/27, from 1755 dated sales on the official websites of 112 clubs)
 - Guide: https://ticketwhistle.com/en/guides/when-football-tickets-go-on-sale.html (Spanish: https://ticketwhistle.com/es/guias/cuando-salen-a-la-venta-las-entradas-de-futbol.html; Arabic: https://ticketwhistle.com/ar/guides/when-football-tickets-go-on-sale.html)
 - 97% of sales with a time open Monday to Friday; busiest day: Tuesday (23%).
-- Most common opening time: 10:00 club local time (25% of 1598 timed sales); top four times: 10:00, 12:00, 15:00, 14:00 (58%).
+- Most common opening time: 10:00 club local time (25% of 1599 timed sales); top four times: 10:00, 12:00, 15:00, 14:00 (58%).
 - 71% of sales are for members, season-ticket holders or ballot entrants only; 12% are general sales.
 - When a match has a members' sale and a general sale, the general sale comes a median 4.3 days later (138 matches).
 - Premier League: 850 sales from 17 clubs, most common time 10:00 on Tuesday, 76% members-only, 4% general sale.
@@ -7599,8 +7601,8 @@ A: Sign up free and we'll email you 24 hours before the sale opens. With a subsc
 - Bundesliga: 60 sales from 6 clubs, most common time 12:00 on Tuesday, 87% members-only, 7% general sale.
 - Argentine Primera División: 44 sales from 8 clubs, most common time 13:00 on Monday, 61% members-only, 11% general sale.
 - Eredivisie: 28 sales from 4 clubs, most common time 12:00 on Tuesday, 89% members-only, 11% general sale.
+- Primeira Liga: 28 sales from 6 clubs, most common time 15:00 on Monday, 57% members-only, 39% general sale.
 - Süper Lig: 27 sales from 2 clubs, most common time 11:00 on Friday, 85% members-only, 0% general sale.
-- Primeira Liga: 27 sales from 6 clubs, most common time 15:00 on Monday, 56% members-only, 41% general sale.
 - Ligue 1: 14 sales from 6 clubs, most common time 15:00 on Tuesday, 36% members-only, 36% general sale.
 - Europe's giants: 12 sales from 2 clubs, most common time 10:00 on Tuesday, 42% members-only, 33% general sale.
 - Brasileirão Série B: 11 sales from 5 clubs, most common time 10:00 on Monday, 82% members-only, 18% general sale.
@@ -7612,7 +7614,7 @@ A: Sign up free and we'll email you 24 hours before the sale opens. With a subsc
 
 ## Data: do you need a membership to buy football tickets? (2026/27)
 - Guide: https://ticketwhistle.com/en/guides/do-you-need-a-membership-for-football-tickets.html (Spanish: https://ticketwhistle.com/es/guias/hace-falta-ser-socio-para-comprar-entradas.html; Arabic: https://ticketwhistle.com/ar/guides/do-you-need-a-membership-for-football-tickets.html)
-- Short answer: often yes. 71% of 1754 dated sales were only for members, season-ticket holders or ballot entrants; 12% were general sales.
+- Short answer: often yes. 71% of 1755 dated sales were only for members, season-ticket holders or ballot entrants; 12% were general sales.
 - Clubs where every dated sale was members-only (min. 4 sales): Real Betis, Rio Ave, Coventry City, Telstar, RC Deportivo, NEC, Elche CF, Go Ahead Eagles.
 - Clubs with the biggest share of general sales: Sporting CP, Red Bull Bragantino, SL Benfica, RC Celta, RC Lens, Juventus, Shakhtar Donetsk, PEC Zwolle.
 - Club by club (members-only % / general %): Real Betis 100/0; Rio Ave 100/0; Coventry City 100/0; Telstar 100/0; RC Deportivo 100/0; NEC 100/0; Elche CF 100/0; Go Ahead Eagles 100/0; Aston Villa 96/4; Newcastle United 95/5; SV Elversberg 95/0; Everton 95/5; Brentford 94/6; Galatasaray 92/0; Hull City 92/0; Flamengo 90/10; Chelsea 88/0; Middlesbrough 88/12; AFC Bournemouth 88/12; Sheffield United 87/13; Borussia Dortmund 86/14; Fulham 85/15; Nottingham Forest 84/0; Millwall 83/17; Burnley 81/19; West Ham United 80/20; Estudiantes de La Plata 80/0; Watford 80/20; Portsmouth 80/20; Rosario Central 79/16; Wrexham AFC 79/21; FC Augsburg 79/14; Union Berlin 78/0; Leeds United 77/5; Sunderland 76/17; Arsenal 75/0; Sport Recife 75/25; Real Sociedad 75/25; Fluminense 75/17; Levante UD 75/25; Liverpool 74/0; Crystal Palace 74/9; Real Madrid 73/27; Swansea City 73/27; Udinese 67/0; Norwich City 66/34; São Paulo 64/16; Inter 61/23; LOSC Lille 60/40; Real Sporting de Gijón 60/40; Preston North End 60/13; Napoli 57/19; PEC Zwolle 57/43; Shakhtar Donetsk 56/44; Blackburn Rovers 56/31; Atlético Mineiro 55/27; Juventus 52/44; SL Benfica 50/50; RC Lens 50/50; Independiente 50/25; Tottenham Hotspur 50/0; CA Osasuna 50/36; RC Celta 50/50; Manchester City 48/0; Parma 44/25; Torino 44/0; AS Roma 43/29; Sassuolo 43/14; FC Porto 40/40; Sporting CP 40/60; Red Bull Bragantino 40/60; Lazio 33/27; Fiorentina 33/33; Como 1907 30/35; Bologna 25/25; Independiente Rivadavia 25/25; Atalanta 0/0; Frosinone 0/0; Lecce 0/0
