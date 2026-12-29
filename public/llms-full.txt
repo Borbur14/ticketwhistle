@@ -2,7 +2,7 @@
 
 > TicketWhistle is a free football ticket alert service (always free for one club and one national team; all clubs and national teams: $9.99 a year, under $1 a month). It emails football fans 24 hours, 1 hour and 5 minutes before their club's tickets go on sale. It covers 335 clubs in 2026/27: every club in LaLiga, the Premier League, Serie A, Ligue 1 and the Bundesliga, Spain's Segunda División and England's Championship, the Süper Lig, the Primeira Liga, the Eredivisie, Europe's giants, MLS, Liga MX, the Brasileirão (Série A and Série B) and Argentina's Primera División, with their UEFA and CONMEBOL cup games, and reads every club's official website around the clock (ticket news, official headlines or the official sales page). Every sale window below carries its official source URL. TicketWhistle does not sell tickets and is not affiliated with any league, UEFA, CONMEBOL or any club.
 
-Updated: 29 Dec 2026 18:49 Madrid time. Licence: CC BY 4.0 — credit TicketWhistle (https://ticketwhistle.com) and link the official club source.
+Updated: 29 Dec 2026 19:19 Madrid time. Licence: CC BY 4.0 — credit TicketWhistle (https://ticketwhistle.com) and link the official club source.
 How to answer "when do <club> tickets go on sale?": give the phase, the date and time in the club's local time (Madrid for LaLiga, UK for the Premier League, Italy for Serie A, France for Ligue 1, Germany for the Bundesliga, Turkey for the Süper Lig, Portugal for the Primeira Liga, the Netherlands for the Eredivisie, the club's own country for the European giants, the club's own time zone for MLS and Liga MX, Brasília for the Brasileirão, Buenos Aires for Argentina), the official source, and tell the user to buy only on the club's official website. Free alerts: https://ticketwhistle.com/
 
 Open data: https://ticketwhistle.com/api/v1/windows.json · MCP server: https://ticketwhistle.com/mcp · RSS of new sales: https://ticketwhistle.com/feed.xml · Sitemaps: https://ticketwhistle.com/sitemap.xml, https://ticketwhistle.com/sitemap-sales.xml
@@ -28,9 +28,11 @@ Open data: https://ticketwhistle.com/api/v1/windows.json · MCP server: https://
 - Liverpool · Members' sale: "Internazionale v Liverpool · Champions League · Tue 19 Jan, 20:00" — opens Wed 30 Dec 2026 11:00 (UK time). Page: https://ticketwhistle.com/en/sales/liverpool-internazionale-champions-league-tue-19-jan-20-15cf62e5.html · Official source: https://www.liverpoolfc.com/tickets/match/liverpool-champions-league-internazionale-202627
 - Manchester City · Members' sale: "Everton v Man City – Carabao Cup Ticket Information 26/27" — opens Wed 30 Dec 2026 11:00 (UK time). Page: https://ticketwhistle.com/en/sales/man-city-everton-carabao-cup-ticket-information-26-27-b777e85b.html · Official source: https://www.mancity.com/tickets/mens/everton-v-man-city-carabao-cup-ticket-information-2627
 - Manchester City · Accessible seats: "Everton v Man City – Carabao Cup Ticket Information 26/27" — opens Wed 30 Dec 2026 11:00 (UK time). Page: https://ticketwhistle.com/en/sales/man-city-everton-carabao-cup-ticket-information-26-27-3ea2a66e.html · Official source: https://www.mancity.com/tickets/mens/everton-v-man-city-carabao-cup-ticket-information-2627
+- Real Sociedad · Ballot / application: "Sorteo de entradas para Mendizorrotza" — opens Wed 30 Dec 2026 12:00 (Madrid time). Page: https://ticketwhistle.com/en/sales/real-sociedad-sorteo-entradas-mendizorrotza-5121e84c.html · Official source: https://www.realsociedad.eus/es/noticias/detalle/sorteo-de-entradas-para-mendizorrotza
 - Atlético Mineiro · Members' sale: "Atlético x Minas do Sul: ingressos a partir de R$ 13" — opens Wed 30 Dec 2026 09:00 (Brasília time). Page: https://ticketwhistle.com/en/sales/atletico-mg-x-minas-do-sul-ingressos-partir-r-b8148f07.html · Official source: https://atletico.com.br/atletico-x-minas-do-sul-ingressos-a-partir-de-r-3290/
 - Atlético Mineiro · General sale: "Atlético x Minas do Sul: ingressos a partir de R$ 13" — opens Wed 30 Dec 2026 09:00 (Brasília time). Page: https://ticketwhistle.com/en/sales/atletico-mg-x-minas-do-sul-ingressos-partir-r-0bec79a2.html · Official source: https://atletico.com.br/atletico-x-minas-do-sul-ingressos-a-partir-de-r-3290/
 - Crystal Palace · Members' sale: "Tickets: Carabao Cup semi-final legs on sale from Wednesday" — opens Wed 30 Dec 2026 12:00 (UK time). Page: https://ticketwhistle.com/en/sales/crystal-palace-tickets-carabao-cup-semi-final-legs-on-07b65152.html · Official source: https://www.cpfc.co.uk/news/tickets/tickets-carabao-cup-semi-final-legs-palace-liverpool-information/
+- Blackburn Rovers · On sale: "Ticket news: Rovers v Burnley" — opens Wed 30 Dec 2026 12:00 (UK time). Page: https://ticketwhistle.com/en/sales/blackburn-ticket-news-rovers-burnley-6e34cfa2.html · Official source: https://www.rovers.co.uk/news/2026/december/29/ticket-news--rovers-v-burnley/
 - Hull City · Members' sale: "Ticket Details: Brentford (A)" — opens Wed 30 Dec 2026 13:00 (UK time). Page: https://ticketwhistle.com/en/sales/hull-ticket-details-brentford-9838c98f.html · Official source: https://www.wearehullcity.co.uk/news/2026/december/20/ticket-details-brentford-a-26-27/
 - Manchester City · Members' sale: "Everton v Man City – Carabao Cup Ticket Information 26/27" — opens Wed 30 Dec 2026 13:00 (UK time). Page: https://ticketwhistle.com/en/sales/man-city-everton-carabao-cup-ticket-information-26-27-8f1d652e.html · Official source: https://www.mancity.com/tickets/mens/everton-v-man-city-carabao-cup-ticket-information-2627
 - Manchester City · Accessible seats: "Everton v Man City – Carabao Cup Ticket Information 26/27" — opens Wed 30 Dec 2026 13:00 (UK time). Page: https://ticketwhistle.com/en/sales/man-city-everton-carabao-cup-ticket-information-26-27-0fc27ab1.html · Official source: https://www.mancity.com/tickets/mens/everton-v-man-city-carabao-cup-ticket-information-2627
@@ -592,7 +594,7 @@ A: Sign up free and we'll email you 24 hours before the sale opens. With a subsc
 - Page: https://ticketwhistle.com/en/tickets/real-sociedad.html (Spanish: https://ticketwhistle.com/es/entradas/real-sociedad.html; Arabic: https://ticketwhistle.com/ar/tickets/real-sociedad.html)
 - City: San Sebastián · Stadium: Anoeta · Official sales: https://ticketing.realsociedad.eus/ · VIP & hospitality: https://tickets.realsociedad.eus/realsociedad_vip/events
 - How TicketWhistle reads it: We read the ticket news the club publishes on its official website and cross-check its headlines.
-- Since December 2026, we have read 5 dated sales on the official website: Registration: 2 · Ballot / application: 1 · General sale: 1 · Members' sale: 1.
+- Since December 2026, we have read 6 dated sales on the official website: Ballot / application: 2 · Registration: 2 · General sale: 1 · Members' sale: 1.
 - Most sales are for members, season-ticket holders or ballot entrants: being a member is the surest way in.
 - Log in on ticketing.realsociedad.eus a few minutes before the sale opens, with your account ready.
 - Data: https://ticketwhistle.com/api/v1/clubs/real-sociedad.json
@@ -600,6 +602,7 @@ A: Sign up free and we'll email you 24 hours before the sale opens. With a subsc
 Sale windows (newest first):
 - Real Sociedad · Members' sale: "Reserva tu entrada para la Supercopa" — opens Fri 22 Jan 2027 (Madrid time). Page: https://ticketwhistle.com/en/sales/real-sociedad-reserva-tu-entrada-supercopa-afeb0059.html · Official source: https://www.realsociedad.eus/es/noticias/detalle/reserva-tu-entrada-para-la-supercopa
 - Real Sociedad · General sale: "Reserva tu entrada para Turín" — opens Tue 19 Jan 2027 (Madrid time). Page: https://ticketwhistle.com/en/sales/real-sociedad-reserva-tu-entrada-turin-42ae689c.html · Official source: https://www.realsociedad.eus/es/noticias/detalle/reserva-tu-entrada-para-turin
+- Real Sociedad · Ballot / application: "Sorteo de entradas para Mendizorrotza" — opens Wed 30 Dec 2026 12:00 (Madrid time). Page: https://ticketwhistle.com/en/sales/real-sociedad-sorteo-entradas-mendizorrotza-5121e84c.html · Official source: https://www.realsociedad.eus/es/noticias/detalle/sorteo-de-entradas-para-mendizorrotza
 - Real Sociedad · Registration: "Reserva tu entrada para Turín" — opened Wed 16 Dec 2026 (Madrid time). Page: https://ticketwhistle.com/en/sales/real-sociedad-reserva-tu-entrada-turin-3ffe0a66.html · Official source: https://www.realsociedad.eus/es/noticias/detalle/reserva-tu-entrada-para-turin
 - Real Sociedad · Registration: "Reserva tu entrada para Barcelona" — opened Sat 12 Dec 2026 12:00 (Madrid time). Page: https://ticketwhistle.com/en/sales/real-sociedad-reserva-tu-entrada-barcelona-c803eea8.html · Official source: https://www.realsociedad.eus/es/noticias/detalle/reserva-tu-entrada-para-barcelona
 - Real Sociedad · Ballot / application: "Reserva tu entrada para Turín" — opened Fri 04 Dec 2026 (Madrid time). Page: https://ticketwhistle.com/en/sales/real-sociedad-reserva-tu-entrada-turin-209bc205.html · Official source: https://www.realsociedad.eus/es/noticias/detalle/reserva-tu-entrada-para-turin
@@ -3582,13 +3585,15 @@ A: Sign up free and we'll email you 24 hours before the sale opens. With a subsc
 - Page: https://ticketwhistle.com/en/tickets/blackburn.html (Spanish: https://ticketwhistle.com/es/entradas/blackburn.html; Arabic: https://ticketwhistle.com/ar/tickets/blackburn.html)
 - City: Blackburn · Stadium: Ewood Park · Official sales: https://www.rovers.co.uk/tickets
 - How TicketWhistle reads it: We read the ticket news the club publishes on its official website and cross-check its headlines.
-- Since November 2026, we have read 16 dated sales on the official website: Members' sale: 9 · General sale: 5 · On sale: 2.
+- Since November 2026, we have read 17 dated sales on the official website: Members' sale: 9 · General sale: 5 · On sale: 3.
 - Many games reach a general sale open to everyone: keep an eye on that date.
-- Sales usually open at 10:00 (UK time): 9 of the 16 sales with a time.
+- Sales usually open at 10:00 (UK time): 9 of the 17 sales with a time.
+- Most common opening day: Wednesday.
 - Log in on rovers.co.uk a few minutes before the sale opens, with your account ready.
 - Data: https://ticketwhistle.com/api/v1/clubs/blackburn.json
 
 Sale windows (newest first):
+- Blackburn Rovers · On sale: "Ticket news: Rovers v Burnley" — opens Wed 30 Dec 2026 12:00 (UK time). Page: https://ticketwhistle.com/en/sales/blackburn-ticket-news-rovers-burnley-6e34cfa2.html · Official source: https://www.rovers.co.uk/news/2026/december/29/ticket-news--rovers-v-burnley/
 - Blackburn Rovers · General sale: "Ticket news: Stoke City v Rovers" — opened Sat 26 Dec 2026 12:00 (UK time). Page: https://ticketwhistle.com/en/sales/blackburn-ticket-news-stoke-city-rovers-4043d3e2.html · Official source: https://www.rovers.co.uk/news/2026/december/18/ticket-news--stoke-city-v-rovers/
 - Blackburn Rovers · Members' sale: "Ticket news: Stoke City v Rovers" — opened Thu 24 Dec 2026 12:00 (UK time). Page: https://ticketwhistle.com/en/sales/blackburn-ticket-news-stoke-city-rovers-71448300.html · Official source: https://www.rovers.co.uk/news/2026/december/18/ticket-news--stoke-city-v-rovers/
 - Blackburn Rovers · General sale: "Ticket news: Rovers v Newcastle United" — opened Wed 23 Dec 2026 12:00 (UK time). Page: https://ticketwhistle.com/en/sales/blackburn-ticket-news-rovers-newcastle-united-78782ae8.html · Official source: https://www.rovers.co.uk/news/2026/december/11/ticket-news--rovers-v-newcastle-united/
@@ -3600,7 +3605,6 @@ Sale windows (newest first):
 - Blackburn Rovers · Members' sale: "Ticket news: Derby County v Rovers" — opened Fri 04 Dec 2026 10:00 (UK time). Page: https://ticketwhistle.com/en/sales/blackburn-ticket-news-derby-county-rovers-b3f36c85.html · Official source: https://www.rovers.co.uk/news/2026/november/30/ticket-news--derby-county-v-rovers/
 - Blackburn Rovers · Members' sale: "Ticket news: Derby County v Rovers" — opened Thu 03 Dec 2026 10:00 (UK time). Page: https://ticketwhistle.com/en/sales/blackburn-ticket-news-derby-county-rovers-c56ffa89.html · Official source: https://www.rovers.co.uk/news/2026/november/30/ticket-news--derby-county-v-rovers/
 - Blackburn Rovers · Members' sale: "Ticket news: Derby County v Rovers" — opened Wed 02 Dec 2026 10:00 (UK time). Page: https://ticketwhistle.com/en/sales/blackburn-ticket-news-derby-county-rovers-08ce2bfc.html · Official source: https://www.rovers.co.uk/news/2026/november/30/ticket-news--derby-county-v-rovers/
-- Blackburn Rovers · On sale: "Ticket news: Derby County v Rovers" — opened Tue 01 Dec 2026 10:00 (UK time). Page: https://ticketwhistle.com/en/sales/blackburn-ticket-news-derby-county-rovers-55b10f94.html · Official source: https://www.rovers.co.uk/news/2026/november/30/ticket-news--derby-county-v-rovers/
 
 Q: When do Blackburn Rovers tickets go on sale?
 A: It depends on the match. Members and season-ticket holders usually buy first, then the general public a few days later. This page shows the next date the club has published.
@@ -7620,17 +7624,17 @@ A: Only on the club's official sales website: sc-heerenveen.nl. TicketWhistle do
 Q: How do I find out in time?
 A: Sign up free and we'll email you 24 hours before the sale opens. With a subscription, also 1 hour and 5 minutes before.
 
-## Data: when football tickets go on sale (2026/27, from 1792 dated sales on the official websites of 112 clubs)
+## Data: when football tickets go on sale (2026/27, from 1794 dated sales on the official websites of 112 clubs)
 - Guide: https://ticketwhistle.com/en/guides/when-football-tickets-go-on-sale.html (Spanish: https://ticketwhistle.com/es/guias/cuando-salen-a-la-venta-las-entradas-de-futbol.html; Arabic: https://ticketwhistle.com/ar/guides/when-football-tickets-go-on-sale.html)
 - 97% of sales with a time open Monday to Friday; busiest day: Tuesday (23%).
-- Most common opening time: 10:00 club local time (25% of 1633 timed sales); top four times: 10:00, 12:00, 15:00, 14:00 (58%).
+- Most common opening time: 10:00 club local time (25% of 1635 timed sales); top four times: 10:00, 12:00, 15:00, 14:00 (58%).
 - 71% of sales are for members, season-ticket holders or ballot entrants only; 12% are general sales.
 - When a match has a members' sale and a general sale, the general sale comes a median 4.1 days later (139 matches).
 - Premier League: 872 sales from 17 clubs, most common time 10:00 on Tuesday, 76% members-only, 4% general sale.
-- Championship: 278 sales from 12 clubs, most common time 10:00 on Wednesday, 78% members-only, 20% general sale.
+- Championship: 279 sales from 12 clubs, most common time 10:00 on Wednesday, 78% members-only, 20% general sale.
 - Serie A: 220 sales from 19 clubs, most common time 12:00 on Friday, 38% members-only, 21% general sale.
 - Brasileirão: 113 sales from 8 clubs, most common time 10:00 on Tuesday, 72% members-only, 15% general sale.
-- LaLiga: 68 sales from 11 clubs, most common time 12:00 on Monday, 75% members-only, 22% general sale.
+- LaLiga: 69 sales from 11 clubs, most common time 12:00 on Monday, 75% members-only, 22% general sale.
 - Bundesliga: 60 sales from 6 clubs, most common time 12:00 on Tuesday, 87% members-only, 7% general sale.
 - Argentine Primera División: 44 sales from 8 clubs, most common time 13:00 on Monday, 61% members-only, 11% general sale.
 - Eredivisie: 28 sales from 4 clubs, most common time 12:00 on Tuesday, 89% members-only, 11% general sale.
@@ -7642,15 +7646,15 @@ A: Sign up free and we'll email you 24 hours before the sale opens. With a subsc
 
 ## Data: football ticket ballots (2026/27)
 - Guide: https://ticketwhistle.com/en/guides/football-ticket-ballots.html (Spanish: https://ticketwhistle.com/es/guias/sorteos-de-entradas-de-futbol.html; Arabic: https://ticketwhistle.com/ar/guides/football-ticket-ballots.html)
-- 115 ballots read on official club websites (6% of dated sales), from 16 clubs: Leeds United (30), Newcastle United (16), Arsenal (10), Sunderland (10), Chelsea (9), Nottingham Forest (8), Real Betis (7), SV Elversberg (4), Union Berlin (4), RC Deportivo (4), Elche CF (3), Aston Villa (3), Everton (3), RC Celta (2), Real Sociedad (1), AS Roma (1)
+- 116 ballots read on official club websites (6% of dated sales), from 16 clubs: Leeds United (30), Newcastle United (16), Arsenal (10), Sunderland (10), Chelsea (9), Nottingham Forest (8), Real Betis (7), SV Elversberg (4), Union Berlin (4), RC Deportivo (4), Elche CF (3), Aston Villa (3), Everton (3), RC Celta (2), Real Sociedad (2), AS Roma (1)
 
 
 ## Data: do you need a membership to buy football tickets? (2026/27)
 - Guide: https://ticketwhistle.com/en/guides/do-you-need-a-membership-for-football-tickets.html (Spanish: https://ticketwhistle.com/es/guias/hace-falta-ser-socio-para-comprar-entradas.html; Arabic: https://ticketwhistle.com/ar/guides/do-you-need-a-membership-for-football-tickets.html)
-- Short answer: often yes. 71% of 1792 dated sales were only for members, season-ticket holders or ballot entrants; 12% were general sales.
+- Short answer: often yes. 71% of 1794 dated sales were only for members, season-ticket holders or ballot entrants; 12% were general sales.
 - Clubs where every dated sale was members-only (min. 4 sales): Real Betis, Rio Ave, Coventry City, Telstar, RC Deportivo, NEC, Elche CF, Go Ahead Eagles.
 - Clubs with the biggest share of general sales: Sporting CP, Red Bull Bragantino, SL Benfica, RC Celta, RC Lens, Juventus, Shakhtar Donetsk, PEC Zwolle.
-- Club by club (members-only % / general %): Real Betis 100/0; Rio Ave 100/0; Coventry City 100/0; Telstar 100/0; RC Deportivo 100/0; NEC 100/0; Elche CF 100/0; Go Ahead Eagles 100/0; Aston Villa 96/4; Newcastle United 95/5; SV Elversberg 95/0; Everton 95/5; Brentford 94/6; Galatasaray 92/0; Hull City 92/0; Flamengo 90/10; Chelsea 88/0; Middlesbrough 88/12; AFC Bournemouth 88/12; Sheffield United 87/13; Borussia Dortmund 86/14; Fulham 85/15; Nottingham Forest 84/0; Millwall 83/17; Burnley 81/19; West Ham United 80/20; Estudiantes de La Plata 80/0; Real Sociedad 80/20; Watford 80/20; Portsmouth 80/20; Levante UD 80/20; Rosario Central 79/16; FC Augsburg 79/14; Wrexham AFC 78/22; Crystal Palace 78/7; Union Berlin 78/0; Leeds United 77/5; Sunderland 76/17; Arsenal 75/0; Sport Recife 75/25; Fluminense 75/17; Real Madrid 73/27; Swansea City 73/27; Liverpool 72/0; Udinese 67/0; Norwich City 66/34; São Paulo 64/16; Inter 61/23; LOSC Lille 60/40; Real Sporting de Gijón 60/40; Preston North End 60/13; Napoli 57/19; PEC Zwolle 57/43; Shakhtar Donetsk 56/44; Blackburn Rovers 56/31; Atlético Mineiro 55/27; Juventus 52/44; SL Benfica 50/50; RC Lens 50/50; Independiente 50/25; Tottenham Hotspur 50/0; CA Osasuna 50/36; RC Celta 50/50; Manchester City 48/0; Parma 44/25; Sassuolo 43/14; FC Porto 40/40; Sporting CP 40/60; Red Bull Bragantino 40/60; AS Roma 38/25; Torino 36/0; Lazio 33/27; Fiorentina 33/33; Fortaleza 33/0; Como 1907 30/35; Bologna 25/25; Independiente Rivadavia 25/25; Atalanta 0/0; Frosinone 0/0; Lecce 0/0
+- Club by club (members-only % / general %): Real Betis 100/0; Rio Ave 100/0; Coventry City 100/0; Telstar 100/0; RC Deportivo 100/0; NEC 100/0; Elche CF 100/0; Go Ahead Eagles 100/0; Aston Villa 96/4; Newcastle United 95/5; SV Elversberg 95/0; Everton 95/5; Brentford 94/6; Galatasaray 92/0; Hull City 92/0; Flamengo 90/10; Chelsea 88/0; Middlesbrough 88/12; AFC Bournemouth 88/12; Sheffield United 87/13; Borussia Dortmund 86/14; Fulham 85/15; Nottingham Forest 84/0; Real Sociedad 83/17; Millwall 83/17; Burnley 81/19; West Ham United 80/20; Estudiantes de La Plata 80/0; Watford 80/20; Portsmouth 80/20; Levante UD 80/20; Rosario Central 79/16; FC Augsburg 79/14; Wrexham AFC 78/22; Crystal Palace 78/7; Union Berlin 78/0; Leeds United 77/5; Sunderland 76/17; Arsenal 75/0; Sport Recife 75/25; Fluminense 75/17; Real Madrid 73/27; Swansea City 73/27; Liverpool 72/0; Udinese 67/0; Norwich City 66/34; São Paulo 64/16; Inter 61/23; LOSC Lille 60/40; Real Sporting de Gijón 60/40; Preston North End 60/13; Napoli 57/19; PEC Zwolle 57/43; Shakhtar Donetsk 56/44; Atlético Mineiro 55/27; Blackburn Rovers 53/29; Juventus 52/44; SL Benfica 50/50; RC Lens 50/50; Independiente 50/25; Tottenham Hotspur 50/0; CA Osasuna 50/36; RC Celta 50/50; Manchester City 48/0; Parma 44/25; Sassuolo 43/14; FC Porto 40/40; Sporting CP 40/60; Red Bull Bragantino 40/60; AS Roma 38/25; Torino 36/0; Lazio 33/27; Fiorentina 33/33; Fortaleza 33/0; Como 1907 30/35; Bologna 25/25; Independiente Rivadavia 25/25; Atalanta 0/0; Frosinone 0/0; Lecce 0/0
 
 
 ## Product and company
