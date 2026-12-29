@@ -1,19 +1,6 @@
 {
- "generated_at": "2026-12-29T04:00:00.000Z",
+ "generated_at": "2026-12-30T04:00:00.000Z",
  "clips": [
-  {
-   "id": "a3fa152bd8290a03",
-   "file": "/assets/v/parma-v-inter-a3fa152bd8290a03.mp4",
-   "text": "⏰ Opens Thursday: Parma v Inter\nMembers' sale opens Thu 31 Dec, 11:00 (Italy time)\n\nFree email alerts before it opens: link in bio\n#Parma #Inter",
-   "text_social": "⏰ Opens Thursday: Parma v Inter\nMembers' sale opens Thu 31 Dec, 11:00 (Italy time)\n\nFree email alerts before it opens: link in bio\n#Parma #Inter #SerieA",
-   "opens_at": "2026-12-31T11:00:00+01:00",
-   "post_after": "2026-12-28T04:00:00.000Z",
-   "source": "https://www.parmacalcio1913.com/news/serie-a-enilive-parma-inter-info-prevendita-biglietti-2/",
-   "match_at": null,
-   "match_line": "Parma v Inter",
-   "tier": 3,
-   "phase": "member_sale"
-  },
   {
    "id": "cc4e354d44d19540",
    "file": "/assets/v/fulham-v-aston-villa-cc4e354d44d19540.mp4",
@@ -26,9 +13,28 @@
    "match_line": "Fulham v Aston Villa",
    "tier": 3,
    "phase": "member_sale"
+  },
+  {
+   "id": "5106afd024d12bf7",
+   "file": "/assets/v/aek-athens-v-roma-5106afd024d12bf7.mp4",
+   "text": "⏰ Opens Wednesday: AEK Athens v Roma\nGeneral sale opens Wed 30 Dec, 15:00 (Italy time)\n\nFree email alerts before it opens: link in bio\n#AEKAthens #Roma",
+   "text_social": "⏰ Opens Wednesday: AEK Athens v Roma\nGeneral sale opens Wed 30 Dec, 15:00 (Italy time)\n\nFree email alerts before it opens: link in bio\n#AEKAthens #Roma #ChampionsLeague",
+   "opens_at": "2026-12-30T15:00:00+01:00",
+   "post_after": "2026-12-30T04:00:00.000Z",
+   "source": "https://www.asroma.com/it/notizie/76420/aek-atene-roma-le-info-sui-biglietti-dedicati-ai-tifosi-giallorossi",
+   "match_at": null,
+   "match_line": "AEK Athens v Roma",
+   "tier": 1,
+   "phase": "general_sale"
   }
  ],
  "history": [
+  {
+   "match_line": "AEK Athens v Roma",
+   "phase": "general_sale",
+   "id": "5106afd024d12bf7",
+   "at": "2026-12-30T04:00:00.000Z"
+  },
   {
    "match_line": "Fulham v Aston Villa",
    "phase": "member_sale",
@@ -64,12 +70,6 @@
    "phase": "registration",
    "id": "6acc5d131304767f",
    "at": "2026-12-24T04:00:00.000Z"
-  },
-  {
-   "match_line": "Internazionale v Liverpool",
-   "phase": "member_sale",
-   "id": "eec1eb5aa1354984",
-   "at": "2026-12-23T04:00:00.000Z"
   }
  ]
 }
