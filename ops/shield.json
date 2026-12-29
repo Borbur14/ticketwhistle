@@ -1,24 +1,10 @@
 {
   "about": "Live block list for ticketwhistle.com's bouncer (netlify/lib/shield.mjs). Read every ~10 min by the site, no deploy needed. Only browser-looking user agents are ever blocked; declared bots (Googlebot, GPTBot, ClaudeBot...) never. Rules: {cidr} or {ua} (exact substring) or both (both must match) = block; {allow: cidr} = never block. Every block rule must have why, added and expires (max 30 days). Built-in (no rule needed): Alibaba, Tencent and Huawei Cloud networks. Kept by the daily TicketWhistle bot watchdog task.",
-  "updated": "2026-12-28T02:50:00Z",
+  "updated": "2026-12-29T02:50:00Z",
   "rules": [
     {
       "allow": "57.141.0.0/16",
       "why": "Meta's unlabelled page fetcher uses the plain Linux Chrome 156 string; keep it out of the 26 Dec challenge rule (GEO/link previews). Added 26 Dec 2026 by the bot watchdog."
-    },
-    {
-      "cidr": "35.208.227.176/32",
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-      "why": "Google Cloud scraper: one address, fake old Chrome 131, ~7,000 reads in 3 h (rising, ~3,100 calendar-file function calls), every club/sale page in all languages, 0 /api/hit. Started 14 Dec evening.",
-      "added": "2026-12-15",
-      "expires": "2026-12-29"
-    },
-    {
-      "cidr": "35.208.0.0/12",
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-      "why": "Backstop for the 15 Dec Google Cloud scraper (35.208.227.176): same exact old Chrome 131 UA from any machine in this Google Cloud block, in case it moves to a new address. Borja confirmed 15 Dec it is not ours and asked for all necessary measures.",
-      "added": "2026-12-15",
-      "expires": "2026-12-29"
     },
     {
       "ua": [
