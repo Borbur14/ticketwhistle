@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2026-12-29T15:29:21.287838+00:00",
- "last_scan": "2026-12-29T15:10:39.344213+00:00",
+ "generated_at": "2026-12-29T15:59:53.282182+00:00",
+ "last_scan": "2026-12-29T15:40:39.407834+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "club": {
   "id": "rennes",
@@ -37,15 +37,52 @@
   },
   "official_alternatives": [],
   "sale_patterns": {
-   "sales": 2,
+   "sales": 3,
    "since": "2026-12",
    "phases": {
-    "on_sale": 2
-   }
+    "on_sale": 3
+   },
+   "mostly": "general"
   },
   "popularity_rank": 124
  },
  "windows": [
+  {
+   "id": "30b96d3573605404",
+   "club_id": "rennes",
+   "club": "Stade Rennais",
+   "title": "SB29/SRFC, les infos pratiques du prochain tour de Coupe de France",
+   "match_name": null,
+   "phase": "on_sale",
+   "phase_label_en": "On sale",
+   "opens_at": "2027-01-06T12:00:00+01:00",
+   "announced_at": null,
+   "has_time": true,
+   "timezone": "Europe/Paris",
+   "league": "Ligue 1",
+   "competition": null,
+   "status": "upcoming",
+   "source_url": "https://www.staderennais.com/actualites/practical-information/sb29srfc-les-infos-pratiques-du-prochain-tour-de-coupe-de-france",
+   "source_kind": "article",
+   "two_sources": false,
+   "match_at": null,
+   "match_verified": false,
+   "first_seen": "2026-12-29T15:40:39.407834+00:00",
+   "last_checked": "2026-12-29T15:40:39.407834+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/rennes.html",
+   "official_tickets": "https://billetterie.staderennais.com/",
+   "slug": "rennes-sb29-srfc-les-infos-pratiques-du-prochain-30b96d35",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/rennes-sb29-srfc-les-infos-pratiques-du-prochain-30b96d35.html",
+    "en": "https://ticketwhistle.com/en/sales/rennes-sb29-srfc-les-infos-pratiques-du-prochain-30b96d35.html",
+    "ar": "https://ticketwhistle.com/ar/sales/rennes-sb29-srfc-les-infos-pratiques-du-prochain-30b96d35.html",
+    "it": "https://ticketwhistle.com/it/vendite/rennes-sb29-srfc-les-infos-pratiques-du-prochain-30b96d35.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/rennes-sb29-srfc-les-infos-pratiques-du-prochain-30b96d35.html",
+    "de": "https://ticketwhistle.com/de/verkauf/rennes-sb29-srfc-les-infos-pratiques-du-prochain-30b96d35.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/rennes-sb29-srfc-les-infos-pratiques-du-prochain-30b96d35.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/rennes-sb29-srfc-les-infos-pratiques-du-prochain-30b96d35.html"
+   }
+  },
   {
    "id": "a3c26a51da85221d",
    "club_id": "rennes",
@@ -67,7 +104,7 @@
    "match_at": "2027-01-28T00:00:00+01:00",
    "match_verified": false,
    "first_seen": "2026-12-18T16:34:43.314189+00:00",
-   "last_checked": "2026-12-29T15:10:39.344213+00:00",
+   "last_checked": "2026-12-29T15:40:39.407834+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/rennes.html",
    "official_tickets": "https://billetterie.staderennais.com/",
    "slug": "rennes-les-informations-billetterie-pour-sparta-prague-srfc-a3c26a51",
@@ -103,7 +140,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-18T16:34:43.314189+00:00",
-   "last_checked": "2026-12-29T15:10:39.344213+00:00",
+   "last_checked": "2026-12-29T15:40:39.407834+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/rennes.html",
    "official_tickets": "https://billetterie.staderennais.com/",
    "slug": "rennes-les-informations-billetterie-pour-sparta-prague-srfc-1057f0c0",
