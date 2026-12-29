@@ -1,144 +1,23 @@
 {
- "run_at": "2026-12-28T03:22:42.721186+00:00",
+ "run_at": "2026-12-29T05:02:42.786338+00:00",
  "model": "claude-haiku-5-5",
  "window_days": 14,
- "pages": 39,
- "sales_checked": 104,
+ "pages": 53,
+ "sales_checked": 164,
  "counts": {
-  "NOT_ON_PAGE": 8,
-  "VERIFIED": 88,
-  "CHECK": 5,
-  "UNVERIFIABLE": 3
+  "VERIFIED": 142,
+  "NOT_ON_PAGE": 14,
+  "UNVERIFIABLE": 3,
+  "CHECK": 5
  },
- "accuracy_pct": 87.1,
+ "accuracy_pct": 88.2,
  "usage": {
-  "input_tokens": 98581,
-  "output_tokens": 24433,
-  "cache_read_input_tokens": 26172,
+  "input_tokens": 144359,
+  "output_tokens": 32068,
+  "cache_read_input_tokens": 36350,
   "cache_creation_input_tokens": 727
  },
  "problems": [
-  {
-   "id": "856e41bf99ee9565",
-   "club": "Real Madrid",
-   "title": "Real Madrid CF - Getafe CF",
-   "phase": "general_sale",
-   "opens_at": "2026-12-28T09:00:00+01:00",
-   "source_url": "https://www.realmadrid.com/es-ES/futbol/partidos/entradas/real-madrid-getafe-03-01-2027",
-   "verdict": "NOT_ON_PAGE",
-   "detail": "page shows no dated sale",
-   "quote": null,
-   "page_windows": [],
-   "severity": "CRITICAL"
-  },
-  {
-   "id": "b763cfddb8c05aca",
-   "club": "Crystal Palace",
-   "title": "Tickets for Chelsea (H) now on sale",
-   "phase": "resale",
-   "opens_at": "2026-12-28T10:00:00+00:00",
-   "source_url": "https://www.cpfc.co.uk/news/tickets/ticket-details-crystal-palace-chelsea-january-2027/",
-   "verdict": "CHECK",
-   "detail": "our date 2026-12-28 not on page; page dates (MM-DD): 11-30, 12-03, 12-08",
-   "quote": null,
-   "page_windows": [
-    {
-     "date": "2026-11-30",
-     "match": "Crystal Palace v Chelsea",
-     "phase": "Gold Members, Junior Gold Members and Season Ticket+ Holders",
-     "quote": "Monday, 30th November – Gold Members, Junior Gold Members and Season Ticket+ Holders. 1 ticket purchasable per Member/Season Ticket+ Holder.",
-     "status": null,
-     "time": "10:00"
-    },
-    {
-     "date": "2026-12-03",
-     "match": "Crystal Palace v Chelsea",
-     "phase": "Adult Members, Junior Members and International Members",
-     "quote": "Thursday, 3rd December – Adult Members, Junior Members and International Members. 1 ticket purchasable per Member.",
-     "status": null,
-     "time": "10:00"
-    },
-    {
-     "date": "2026-12-08",
-     "match": "Crystal Palace v Chelsea",
-     "phase": "Guest Ticket(s) for Season Ticket+ Holders, Season Ticket Holders and Members",
-     "quote": "Tuesday, 8th December – Guest Ticket(s) available to purchase for all Season Ticket+ Holders, Season Ticket Holders and Members.",
-     "status": null,
-     "time": "10:00"
-    }
-   ],
-   "severity": "CRITICAL"
-  },
-  {
-   "id": "7e3402d51027c727",
-   "club": "Sporting CP",
-   "title": "Sporting CP – CF Estrela da Amadora",
-   "phase": "member_sale",
-   "opens_at": "2026-12-28T11:00:00+00:00",
-   "source_url": "https://sporting.pt/noticias/bilhetes-para-a-recepcao-ao-cf-estrela-da-amadora-com-desconto-ate-55-para-socio",
-   "verdict": "CHECK",
-   "detail": "our date 2026-12-28 not on page; page dates (MM-DD): 01-02",
-   "quote": null,
-   "page_windows": [
-    {
-     "date": "2027-01-02",
-     "match": "Sporting CP vs CD Santa Clara",
-     "phase": null,
-     "quote": "Bilhetes para a recepção ao CF Estrela da Amadora com desconto até 55% para Sócios em Early Lion - Sporting CP",
-     "status": null,
-     "time": "20:30"
-    }
-   ],
-   "severity": "CRITICAL"
-  },
-  {
-   "id": "766ed3ef00c5aae4",
-   "club": "Real Madrid",
-   "title": "Real Madrid CF - LASK",
-   "phase": "member_sale",
-   "opens_at": "2026-12-28T13:00:00+01:00",
-   "source_url": "https://www.realmadrid.com/es-ES/futbol/partidos/entradas/real-madrid-lask-19-01-2027",
-   "verdict": "NOT_ON_PAGE",
-   "detail": "page shows no dated sale",
-   "quote": null,
-   "page_windows": [],
-   "severity": "CRITICAL"
-  },
-  {
-   "id": "b44ec0c5be4328b5",
-   "club": "Sporting CP",
-   "title": "Sporting CP – CF Estrela da Amadora",
-   "phase": "member_sale",
-   "opens_at": "2026-12-28T14:00:00+00:00",
-   "source_url": "https://sporting.pt/noticias/bilhetes-para-a-recepcao-ao-cf-estrela-da-amadora-com-desconto-ate-55-para-socio",
-   "verdict": "CHECK",
-   "detail": "our date 2026-12-28 not on page; page dates (MM-DD): 01-02",
-   "quote": null,
-   "page_windows": [
-    {
-     "date": "2027-01-02",
-     "match": "Sporting CP vs CD Santa Clara",
-     "phase": null,
-     "quote": "Bilhetes para a recepção ao CF Estrela da Amadora com desconto até 55% para Sócios em Early Lion - Sporting CP",
-     "status": null,
-     "time": "20:30"
-    }
-   ],
-   "severity": "CRITICAL"
-  },
-  {
-   "id": "6d38e1818ad2df13",
-   "club": "Coventry City",
-   "title": "Ticket news: Ipswich Town (A)",
-   "phase": "member_sale",
-   "opens_at": "2026-12-29T00:00:00+00:00",
-   "source_url": "https://www.ccfc.co.uk/news/2026/december/18/ticket-news--ipswich-town--a-/",
-   "verdict": "NOT_ON_PAGE",
-   "detail": "page shows no dated sale",
-   "quote": null,
-   "page_windows": [],
-   "severity": "CRITICAL"
-  },
   {
    "id": "249b0487b4696ab8",
    "club": "Real Madrid",
@@ -182,32 +61,10 @@
     {
      "date": "2026-12-08",
      "match": "Crystal Palace v Chelsea",
-     "phase": "Guest Ticket(s) for Season Ticket+ Holders, Season Ticket Holders and Members",
+     "phase": "Guest Tickets for Season Ticket+ Holders, Season Ticket Holders and Members",
      "quote": "Tuesday, 8th December – Guest Ticket(s) available to purchase for all Season Ticket+ Holders, Season Ticket Holders and Members.",
      "status": null,
      "time": "10:00"
-    }
-   ],
-   "severity": "CRITICAL"
-  },
-  {
-   "id": "ab0def0d6cbfa6ee",
-   "club": "Sporting CP",
-   "title": "Sporting CP – CF Estrela da Amadora",
-   "phase": "general_sale",
-   "opens_at": "2026-12-29T11:00:00+00:00",
-   "source_url": "https://sporting.pt/noticias/bilhetes-para-a-recepcao-ao-cf-estrela-da-amadora-com-desconto-ate-55-para-socio",
-   "verdict": "CHECK",
-   "detail": "our date 2026-12-29 not on page; page dates (MM-DD): 01-02",
-   "quote": null,
-   "page_windows": [
-    {
-     "date": "2027-01-02",
-     "match": "Sporting CP vs CD Santa Clara",
-     "phase": null,
-     "quote": "Bilhetes para a recepção ao CF Estrela da Amadora com desconto até 55% para Sócios em Early Lion - Sporting CP",
-     "status": null,
-     "time": "20:30"
     }
    ],
    "severity": "CRITICAL"
@@ -226,6 +83,42 @@
    "severity": "CRITICAL"
   },
   {
+   "id": "ab0def0d6cbfa6ee",
+   "club": "Sporting CP",
+   "title": "Sporting CP – CF Estrela da Amadora",
+   "phase": "general_sale",
+   "opens_at": "2026-12-29T11:00:00+00:00",
+   "source_url": "https://sporting.pt/noticias/bilhetes-para-a-recepcao-ao-cf-estrela-da-amadora-com-desconto-ate-55-para-socio",
+   "verdict": "NOT_ON_PAGE",
+   "detail": "page shows no dated sale",
+   "quote": null,
+   "page_windows": [],
+   "severity": "CRITICAL"
+  },
+  {
+   "id": "f0c3499be4085b07",
+   "club": "Frosinone",
+   "title": "Frosinone-Bologna, La Biglietteria",
+   "phase": "on_sale",
+   "opens_at": "2026-12-29T11:00:00+01:00",
+   "source_url": "https://www.frosinonecalcio.com/frosinone-bologna-la-biglietteria/",
+   "verdict": "CHECK",
+   "detail": "our date 2026-12-29 not on page; page dates (MM-DD): 01-06",
+   "quote": null,
+   "page_windows": [
+    {
+     "date": "2027-01-06",
+     "match": "Frosinone-Bologna",
+     "phase": "general sale (local sectors, via Vivaticket)",
+     "quote": "I tagliandi per i settori locali saranno in vendita da martedì 29 dicembre dalle ore 11:00 e si potranno acquistare ESCLUSIVAMENTE presso i punti vendita autorizzati vivaticket, online su www.vivaticket.com.",
+     "status": null,
+     "time": "11:00",
+     "date_note": "sale opens Tuesday 29 December; date recorded here is the match date"
+    }
+   ],
+   "severity": "CRITICAL"
+  },
+  {
    "id": "b45aedd49ee8a284",
    "club": "Sunderland",
    "title": "Ticketing In December: The Key Dates",
@@ -239,12 +132,181 @@
    "severity": "CRITICAL"
   },
   {
+   "id": "0d5cda71c676d9fc",
+   "club": "Frosinone",
+   "title": "Frosinone-Bologna, La Biglietteria",
+   "phase": "accessibility",
+   "opens_at": "2026-12-30T11:00:00+01:00",
+   "source_url": "https://www.frosinonecalcio.com/frosinone-bologna-la-biglietteria/",
+   "verdict": "CHECK",
+   "detail": "our date 2026-12-30 not on page; page dates (MM-DD): 01-06",
+   "quote": null,
+   "page_windows": [
+    {
+     "date": "2027-01-06",
+     "match": "Frosinone-Bologna",
+     "phase": "general sale (local sectors, via Vivaticket)",
+     "quote": "I tagliandi per i settori locali saranno in vendita da martedì 29 dicembre dalle ore 11:00 e si potranno acquistare ESCLUSIVAMENTE presso i punti vendita autorizzati vivaticket, online su www.vivaticket.com.",
+     "status": null,
+     "time": "11:00",
+     "date_note": "sale opens Tuesday 29 December; date recorded here is the match date"
+    }
+   ],
+   "severity": "CRITICAL"
+  },
+  {
    "id": "0ecd96a7aecbf49e",
    "club": "Sunderland",
    "title": "Ticketing In December: The Key Dates",
    "phase": "member_sale",
    "opens_at": "2027-01-04T12:00:00+00:00",
    "source_url": "https://www.safc.com/news/2026/november/30/ticketing-in-december-the-key-dates/",
+   "verdict": "NOT_ON_PAGE",
+   "detail": "page shows no dated sale",
+   "quote": null,
+   "page_windows": [],
+   "severity": "HIGH"
+  },
+  {
+   "id": "65a35e07fee387a0",
+   "club": "Atlético Mineiro",
+   "title": "Atlético x Minas do Sul: ingressos a partir de R$ 13",
+   "phase": "on_sale",
+   "opens_at": "2027-01-06T00:00:00-03:00",
+   "source_url": "https://atletico.com.br/atletico-x-minas-do-sul-ingressos-a-partir-de-r-3290/",
+   "verdict": "CHECK",
+   "detail": "our date 2027-01-06 not on page; page dates (MM-DD): 12-29, 12-30",
+   "quote": null,
+   "page_windows": [
+    {
+     "date": "2026-12-29",
+     "match": "Atlético x Minas do Sul",
+     "phase": "GNV Black e GNV Premium (resgates)",
+     "quote": "10h: GNV Black e GNV Premium (resgates)",
+     "status": null,
+     "time": "10:00"
+    },
+    {
+     "date": "2026-12-29",
+     "match": "Atlético x Minas do Sul",
+     "phase": "GNV Forte e Vingador / GNV Arena",
+     "quote": "10h: GNV Forte e Vingador / GNV Arena",
+     "status": null,
+     "time": "10:00"
+    },
+    {
+     "date": "2026-12-29",
+     "match": "Atlético x Minas do Sul",
+     "phase": "GNV Instituto Galo",
+     "quote": "10h: GNV Instituto Galo",
+     "status": null,
+     "time": "10:00"
+    },
+    {
+     "date": "2026-12-29",
+     "match": "Atlético x Minas do Sul",
+     "phase": "GNV Alvinegro / Internacional",
+     "quote": "14h: GNV Alvinegro / Internacional",
+     "status": null,
+     "time": "14:00"
+    },
+    {
+     "date": "2026-12-29",
+     "match": "Atlético x Minas do Sul",
+     "phase": "GNV Branco / Clubes",
+     "quote": "17h: GNV Branco / Clubes",
+     "status": null,
+     "time": "17:00"
+    },
+    {
+     "date": "2026-12-29",
+     "match": "Atlético x Minas do Sul",
+     "phase": "GNV da Massa / Cessionários Arena MRV",
+     "quote": "18h: GNV da Massa / Cessionários Arena MRV",
+     "status": null,
+     "time": "18:00"
+    },
+    {
+     "date": "2026-12-30",
+     "match": "Atlético x Minas do Sul",
+     "phase": "Ingressos adicionais das modalidades elegíveis",
+     "quote": "9h: Ingressos adicionais das modalidades elegíveis",
+     "status": null,
+     "time": "09:00"
+    },
+    {
+     "date": "2026-12-30",
+     "match": "Atlético x Minas do Sul",
+     "phase": "Público geral",
+     "quote": "9h: Público geral",
+     "status": null,
+     "time": "09:00"
+    },
+    {
+     "date": "2026-12-30",
+     "match": "Atlético x Minas do Sul",
+     "phase": "Venda específica do setor Inter Norte",
+     "quote": "9h: Início das vendas específicas do setor Inter Norte",
+     "status": null,
+     "time": "09:00"
+    },
+    {
+     "date": "2026-12-30",
+     "match": "Atlético x Minas do Sul",
+     "phase": "Torcida visitante",
+     "quote": "12h: Torcida visitante",
+     "status": null,
+     "time": "12:00"
+    }
+   ],
+   "severity": "HIGH"
+  },
+  {
+   "id": "78df4ffb148288db",
+   "club": "FC Porto",
+   "title": "Allianz CUP, final (Leiria) · se FC Porto se apurar",
+   "phase": "general_sale",
+   "opens_at": "2027-01-07T00:00:00+00:00",
+   "source_url": "https://www.ligaportugal.pt/news/29466/bilhetes-da-final-four-para-publico-em-geral-a-venda",
+   "verdict": "NOT_ON_PAGE",
+   "detail": "page shows no dated sale",
+   "quote": null,
+   "page_windows": [],
+   "severity": "HIGH"
+  },
+  {
+   "id": "9b7393ccddd20ac4",
+   "club": "SL Benfica",
+   "title": "Allianz CUP, final (Leiria) · se SL Benfica se apurar",
+   "phase": "general_sale",
+   "opens_at": "2027-01-07T00:00:00+00:00",
+   "source_url": "https://www.ligaportugal.pt/news/29466/bilhetes-da-final-four-para-publico-em-geral-a-venda",
+   "verdict": "NOT_ON_PAGE",
+   "detail": "page shows no dated sale",
+   "quote": null,
+   "page_windows": [],
+   "severity": "HIGH"
+  },
+  {
+   "id": "5cafa41d890147a1",
+   "club": "FC Famalicão",
+   "title": "Allianz CUP, final (Leiria) · se FC Famalicão se apurar",
+   "phase": "general_sale",
+   "opens_at": "2027-01-07T00:00:00+00:00",
+   "source_url": "https://www.ligaportugal.pt/news/29466/bilhetes-da-final-four-para-publico-em-geral-a-venda",
+   "verdict": "NOT_ON_PAGE",
+   "detail": "page shows no dated sale",
+   "quote": null,
+   "page_windows": [],
+   "severity": "HIGH"
+  },
+  {
+   "id": "46bad28225d4d74a",
+   "club": "Sporting CP",
+   "title": "Allianz CUP, final (Leiria) · se Sporting CP se apurar",
+   "phase": "general_sale",
+   "opens_at": "2027-01-07T00:00:00+00:00",
+   "source_url": "https://www.ligaportugal.pt/news/29466/bilhetes-da-final-four-para-publico-em-geral-a-venda",
    "verdict": "NOT_ON_PAGE",
    "detail": "page shows no dated sale",
    "quote": null,
@@ -266,338 +328,6 @@
   }
  ],
  "all": [
-  {
-   "id": "856e41bf99ee9565",
-   "club": "Real Madrid",
-   "title": "Real Madrid CF - Getafe CF",
-   "phase": "general_sale",
-   "opens_at": "2026-12-28T09:00:00+01:00",
-   "source_url": "https://www.realmadrid.com/es-ES/futbol/partidos/entradas/real-madrid-getafe-03-01-2027",
-   "verdict": "NOT_ON_PAGE",
-   "detail": "page shows no dated sale",
-   "quote": null,
-   "page_windows": [],
-   "severity": "CRITICAL"
-  },
-  {
-   "id": "48aa3187d749a07d",
-   "club": "Real Sporting de Gijón",
-   "title": "Entradas RCD Mallorca-Sporting",
-   "phase": "general_sale",
-   "opens_at": "2026-12-28T09:00:00+01:00",
-   "source_url": "https://www.realsporting.com/noticias/entradas-rcd-mallorca-sporting",
-   "verdict": "VERIFIED",
-   "detail": null,
-   "quote": "se atenderán las peticiones del público en general a partir del lunes 28 de diciembre a las 09:00 horas hasta el martes 29 a esa misma hora.",
-   "page_windows": null
-  },
-  {
-   "id": "cb8495d4b3434cfb",
-   "club": "CA Osasuna",
-   "title": "El lunes se ponen a la venta las entradas del partido ante el F. C. Barcelona en El Sadar",
-   "phase": "member_sale",
-   "opens_at": "2026-12-28T09:30:00+01:00",
-   "source_url": "https://www.osasuna.es/entradas-osasunabarcelona-2026/27",
-   "verdict": "VERIFIED",
-   "detail": null,
-   "quote": "El lunes 28 de diciembre, a las 9:30 horas, se pondrán a la venta las entradas para el partido de LaLiga EA Sports",
-   "page_windows": null
-  },
-  {
-   "id": "8587271c5c746548",
-   "club": "CA Osasuna",
-   "title": "El lunes se ponen a la venta las entradas del partido ante el F. C. Barcelona en El Sadar",
-   "phase": "general_sale",
-   "opens_at": "2026-12-31T09:30:00+01:00",
-   "source_url": "https://www.osasuna.es/entradas-osasunabarcelona-2026/27",
-   "verdict": "VERIFIED",
-   "detail": null,
-   "quote": "A partir del jueves 31 de diciembre las 9:30 horas y hasta la hora de inicio del encuentro la venta se habilitará al público general.",
-   "page_windows": null
-  },
-  {
-   "id": "b763cfddb8c05aca",
-   "club": "Crystal Palace",
-   "title": "Tickets for Chelsea (H) now on sale",
-   "phase": "resale",
-   "opens_at": "2026-12-28T10:00:00+00:00",
-   "source_url": "https://www.cpfc.co.uk/news/tickets/ticket-details-crystal-palace-chelsea-january-2027/",
-   "verdict": "CHECK",
-   "detail": "our date 2026-12-28 not on page; page dates (MM-DD): 11-30, 12-03, 12-08",
-   "quote": null,
-   "page_windows": [
-    {
-     "date": "2026-11-30",
-     "match": "Crystal Palace v Chelsea",
-     "phase": "Gold Members, Junior Gold Members and Season Ticket+ Holders",
-     "quote": "Monday, 30th November – Gold Members, Junior Gold Members and Season Ticket+ Holders. 1 ticket purchasable per Member/Season Ticket+ Holder.",
-     "status": null,
-     "time": "10:00"
-    },
-    {
-     "date": "2026-12-03",
-     "match": "Crystal Palace v Chelsea",
-     "phase": "Adult Members, Junior Members and International Members",
-     "quote": "Thursday, 3rd December – Adult Members, Junior Members and International Members. 1 ticket purchasable per Member.",
-     "status": null,
-     "time": "10:00"
-    },
-    {
-     "date": "2026-12-08",
-     "match": "Crystal Palace v Chelsea",
-     "phase": "Guest Ticket(s) for Season Ticket+ Holders, Season Ticket Holders and Members",
-     "quote": "Tuesday, 8th December – Guest Ticket(s) available to purchase for all Season Ticket+ Holders, Season Ticket Holders and Members.",
-     "status": null,
-     "time": "10:00"
-    }
-   ],
-   "severity": "CRITICAL"
-  },
-  {
-   "id": "c87b9e10a10bf6f0",
-   "club": "Crystal Palace",
-   "title": "Tickets for Chelsea (H) now on sale",
-   "phase": "resale",
-   "opens_at": "2026-12-29T10:00:00+00:00",
-   "source_url": "https://www.cpfc.co.uk/news/tickets/ticket-details-crystal-palace-chelsea-january-2027/",
-   "verdict": "CHECK",
-   "detail": "our date 2026-12-29 not on page; page dates (MM-DD): 11-30, 12-03, 12-08",
-   "quote": null,
-   "page_windows": [
-    {
-     "date": "2026-11-30",
-     "match": "Crystal Palace v Chelsea",
-     "phase": "Gold Members, Junior Gold Members and Season Ticket+ Holders",
-     "quote": "Monday, 30th November – Gold Members, Junior Gold Members and Season Ticket+ Holders. 1 ticket purchasable per Member/Season Ticket+ Holder.",
-     "status": null,
-     "time": "10:00"
-    },
-    {
-     "date": "2026-12-03",
-     "match": "Crystal Palace v Chelsea",
-     "phase": "Adult Members, Junior Members and International Members",
-     "quote": "Thursday, 3rd December – Adult Members, Junior Members and International Members. 1 ticket purchasable per Member.",
-     "status": null,
-     "time": "10:00"
-    },
-    {
-     "date": "2026-12-08",
-     "match": "Crystal Palace v Chelsea",
-     "phase": "Guest Ticket(s) for Season Ticket+ Holders, Season Ticket Holders and Members",
-     "quote": "Tuesday, 8th December – Guest Ticket(s) available to purchase for all Season Ticket+ Holders, Season Ticket Holders and Members.",
-     "status": null,
-     "time": "10:00"
-    }
-   ],
-   "severity": "CRITICAL"
-  },
-  {
-   "id": "7e3402d51027c727",
-   "club": "Sporting CP",
-   "title": "Sporting CP – CF Estrela da Amadora",
-   "phase": "member_sale",
-   "opens_at": "2026-12-28T11:00:00+00:00",
-   "source_url": "https://sporting.pt/noticias/bilhetes-para-a-recepcao-ao-cf-estrela-da-amadora-com-desconto-ate-55-para-socio",
-   "verdict": "CHECK",
-   "detail": "our date 2026-12-28 not on page; page dates (MM-DD): 01-02",
-   "quote": null,
-   "page_windows": [
-    {
-     "date": "2027-01-02",
-     "match": "Sporting CP vs CD Santa Clara",
-     "phase": null,
-     "quote": "Bilhetes para a recepção ao CF Estrela da Amadora com desconto até 55% para Sócios em Early Lion - Sporting CP",
-     "status": null,
-     "time": "20:30"
-    }
-   ],
-   "severity": "CRITICAL"
-  },
-  {
-   "id": "b44ec0c5be4328b5",
-   "club": "Sporting CP",
-   "title": "Sporting CP – CF Estrela da Amadora",
-   "phase": "member_sale",
-   "opens_at": "2026-12-28T14:00:00+00:00",
-   "source_url": "https://sporting.pt/noticias/bilhetes-para-a-recepcao-ao-cf-estrela-da-amadora-com-desconto-ate-55-para-socio",
-   "verdict": "CHECK",
-   "detail": "our date 2026-12-28 not on page; page dates (MM-DD): 01-02",
-   "quote": null,
-   "page_windows": [
-    {
-     "date": "2027-01-02",
-     "match": "Sporting CP vs CD Santa Clara",
-     "phase": null,
-     "quote": "Bilhetes para a recepção ao CF Estrela da Amadora com desconto até 55% para Sócios em Early Lion - Sporting CP",
-     "status": null,
-     "time": "20:30"
-    }
-   ],
-   "severity": "CRITICAL"
-  },
-  {
-   "id": "ab0def0d6cbfa6ee",
-   "club": "Sporting CP",
-   "title": "Sporting CP – CF Estrela da Amadora",
-   "phase": "general_sale",
-   "opens_at": "2026-12-29T11:00:00+00:00",
-   "source_url": "https://sporting.pt/noticias/bilhetes-para-a-recepcao-ao-cf-estrela-da-amadora-com-desconto-ate-55-para-socio",
-   "verdict": "CHECK",
-   "detail": "our date 2026-12-29 not on page; page dates (MM-DD): 01-02",
-   "quote": null,
-   "page_windows": [
-    {
-     "date": "2027-01-02",
-     "match": "Sporting CP vs CD Santa Clara",
-     "phase": null,
-     "quote": "Bilhetes para a recepção ao CF Estrela da Amadora com desconto até 55% para Sócios em Early Lion - Sporting CP",
-     "status": null,
-     "time": "20:30"
-    }
-   ],
-   "severity": "CRITICAL"
-  },
-  {
-   "id": "b863e17e11541520",
-   "club": "Parma",
-   "title": "Serie A Enilive – Parma-Napoli: Info Prevendita Biglietti",
-   "phase": "general_sale",
-   "opens_at": "2026-12-28T11:00:00+01:00",
-   "source_url": "https://www.parmacalcio1913.com/news/serie-a-enilive-parma-napoli-info-prevendita-biglietti-3/",
-   "verdict": "VERIFIED",
-   "detail": null,
-   "quote": "Fase attiva dalle ore 11:00 di lunedì 28 dicembre, come da determinazione ONMS l'acquisto è vietato alle persone residenti a Napoli e provincia.",
-   "page_windows": null
-  },
-  {
-   "id": "59de7035420e6423",
-   "club": "Napoli",
-   "title": "Napoli vs Cagliari: tutte le info per i biglietti della sfida al Maradona",
-   "phase": "member_sale",
-   "opens_at": "2026-12-28T12:00:00+01:00",
-   "source_url": "https://sscnapoli.it/news/napoli-vs-cagliari-tutte-le-info-per-i-biglietti-della-sfida-al-maradona",
-   "verdict": "VERIFIED",
-   "detail": null,
-   "quote": "Dalle ore 12:00 di lunedì 28 dicembre 2026 e fino alle ore 23:59 di lunedì 28 dicembre",
-   "page_windows": null
-  },
-  {
-   "id": "77437646f224f132",
-   "club": "Napoli",
-   "title": "Napoli vs Cagliari: tutte le info per i biglietti della sfida al Maradona",
-   "phase": "accessibility",
-   "opens_at": "2026-12-29T12:00:00+01:00",
-   "source_url": "https://sscnapoli.it/news/napoli-vs-cagliari-tutte-le-info-per-i-biglietti-della-sfida-al-maradona",
-   "verdict": "VERIFIED",
-   "detail": null,
-   "quote": "la fase di vendita libera avrà inizio alle ore 12:00 di martedì 29 dicembre 2026",
-   "page_windows": null
-  },
-  {
-   "id": "86465f65484ff4be",
-   "club": "Napoli",
-   "title": "Napoli vs Cagliari: tutte le info per i biglietti della sfida al Maradona",
-   "phase": "general_sale",
-   "opens_at": "2026-12-29T12:00:00+01:00",
-   "source_url": "https://sscnapoli.it/news/napoli-vs-cagliari-tutte-le-info-per-i-biglietti-della-sfida-al-maradona",
-   "verdict": "VERIFIED",
-   "detail": null,
-   "quote": "la fase di vendita libera avrà inizio alle ore 12:00 di martedì 29 dicembre 2026",
-   "page_windows": null
-  },
-  {
-   "id": "1ddddedb6a842ef4",
-   "club": "Real Sporting de Gijón",
-   "title": "Entradas para nuestros Socios Simpatizantes",
-   "phase": "member_sale",
-   "opens_at": "2026-12-28T12:00:00+01:00",
-   "source_url": "https://www.realsporting.com/noticias/entradas-para-nuestros-socios-simpatizantes",
-   "verdict": "VERIFIED",
-   "detail": null,
-   "quote": "Desde las 12:00 horas del lunes 28 hasta el martes a las 23:59 horas, la venta de entradas estará disponible solo para los aficionados que tengan el Carné Sportinguista",
-   "page_windows": null
-  },
-  {
-   "id": "766ed3ef00c5aae4",
-   "club": "Real Madrid",
-   "title": "Real Madrid CF - LASK",
-   "phase": "member_sale",
-   "opens_at": "2026-12-28T13:00:00+01:00",
-   "source_url": "https://www.realmadrid.com/es-ES/futbol/partidos/entradas/real-madrid-lask-19-01-2027",
-   "verdict": "NOT_ON_PAGE",
-   "detail": "page shows no dated sale",
-   "quote": null,
-   "page_windows": [],
-   "severity": "CRITICAL"
-  },
-  {
-   "id": "249b0487b4696ab8",
-   "club": "Real Madrid",
-   "title": "Real Madrid CF - LASK",
-   "phase": "general_sale",
-   "opens_at": "2026-12-29T09:00:00+01:00",
-   "source_url": "https://www.realmadrid.com/es-ES/futbol/partidos/entradas/real-madrid-lask-19-01-2027",
-   "verdict": "NOT_ON_PAGE",
-   "detail": "page shows no dated sale",
-   "quote": null,
-   "page_windows": [],
-   "severity": "CRITICAL"
-  },
-  {
-   "id": "373423643189e4b4",
-   "club": "Como 1907",
-   "title": "Como 1907-Lecce – Info e",
-   "phase": "on_sale",
-   "opens_at": "2026-12-28T15:00:00+01:00",
-   "source_url": "https://comofootball.com/como-1907-lecce-info-e-modalita-di-vendita/",
-   "verdict": "VERIFIED",
-   "detail": null,
-   "quote": "Inizio vendita: lunedì 28/12/2026 alle ore 15.",
-   "page_windows": null
-  },
-  {
-   "id": "da929b87bdfa18f1",
-   "club": "Swansea City",
-   "title": "Tickets on sale for Blackburn Rovers (A)",
-   "opens_at": "2026-12-29T00:00:00+00:00",
-   "source_url": "https://www.swanseacity.com/news/tickets-sale-blackburn-rovers-0",
-   "verdict": "UNVERIFIABLE",
-   "detail": "blocked"
-  },
-  {
-   "id": "722df0cbdb6d3558",
-   "club": "Swansea City",
-   "title": "Tickets on sale for Blackburn Rovers (A)",
-   "opens_at": "2027-01-01T00:00:00+00:00",
-   "source_url": "https://www.swanseacity.com/news/tickets-sale-blackburn-rovers-0",
-   "verdict": "UNVERIFIABLE",
-   "detail": "blocked"
-  },
-  {
-   "id": "6d38e1818ad2df13",
-   "club": "Coventry City",
-   "title": "Ticket news: Ipswich Town (A)",
-   "phase": "member_sale",
-   "opens_at": "2026-12-29T00:00:00+00:00",
-   "source_url": "https://www.ccfc.co.uk/news/2026/december/18/ticket-news--ipswich-town--a-/",
-   "verdict": "NOT_ON_PAGE",
-   "detail": "page shows no dated sale",
-   "quote": null,
-   "page_windows": [],
-   "severity": "CRITICAL"
-  },
-  {
-   "id": "cac5637472dcd248",
-   "club": "FC Porto",
-   "title": "FC Porto – Benfica",
-   "phase": "on_sale",
-   "opens_at": "2026-12-29T00:00:00+00:00",
-   "source_url": "https://www.fcporto.pt/pt/noticias/20261224-pt-taca-da-liga-bilhetes-a-venda-a-partir-de-terca-feira",
-   "verdict": "VERIFIED",
-   "detail": null,
-   "quote": "A venda de ingressos para a meia-final da Taça da Liga arranca na próxima terça-feira, dia 29 de dezembro, na plataforma bilhetes.fcporto.pt",
-   "page_windows": null
-  },
   {
    "id": "eec1eb5aa1354984",
    "club": "Liverpool",
@@ -923,6 +653,31 @@
    "page_windows": null
   },
   {
+   "id": "249b0487b4696ab8",
+   "club": "Real Madrid",
+   "title": "Real Madrid CF - LASK",
+   "phase": "general_sale",
+   "opens_at": "2026-12-29T09:00:00+01:00",
+   "source_url": "https://www.realmadrid.com/es-ES/futbol/partidos/entradas/real-madrid-lask-19-01-2027",
+   "verdict": "NOT_ON_PAGE",
+   "detail": "page shows no dated sale",
+   "quote": null,
+   "page_windows": [],
+   "severity": "CRITICAL"
+  },
+  {
+   "id": "766ed3ef00c5aae4",
+   "club": "Real Madrid",
+   "title": "Real Madrid CF - LASK",
+   "phase": "member_sale",
+   "opens_at": "2026-12-28T13:00:00+01:00",
+   "source_url": "https://www.realmadrid.com/es-ES/futbol/partidos/entradas/real-madrid-lask-19-01-2027",
+   "verdict": "NOT_ON_PAGE",
+   "detail": "page shows no dated sale",
+   "quote": null,
+   "page_windows": []
+  },
+  {
    "id": "efe24187156618fc",
    "club": "Norwich City",
    "title": "Ticket Information – Watford (A)",
@@ -1016,6 +771,81 @@
    "page_windows": null
   },
   {
+   "id": "c87b9e10a10bf6f0",
+   "club": "Crystal Palace",
+   "title": "Tickets for Chelsea (H) now on sale",
+   "phase": "resale",
+   "opens_at": "2026-12-29T10:00:00+00:00",
+   "source_url": "https://www.cpfc.co.uk/news/tickets/ticket-details-crystal-palace-chelsea-january-2027/",
+   "verdict": "CHECK",
+   "detail": "our date 2026-12-29 not on page; page dates (MM-DD): 11-30, 12-03, 12-08",
+   "quote": null,
+   "page_windows": [
+    {
+     "date": "2026-11-30",
+     "match": "Crystal Palace v Chelsea",
+     "phase": "Gold Members, Junior Gold Members and Season Ticket+ Holders",
+     "quote": "Monday, 30th November – Gold Members, Junior Gold Members and Season Ticket+ Holders. 1 ticket purchasable per Member/Season Ticket+ Holder.",
+     "status": null,
+     "time": "10:00"
+    },
+    {
+     "date": "2026-12-03",
+     "match": "Crystal Palace v Chelsea",
+     "phase": "Adult Members, Junior Members and International Members",
+     "quote": "Thursday, 3rd December – Adult Members, Junior Members and International Members. 1 ticket purchasable per Member.",
+     "status": null,
+     "time": "10:00"
+    },
+    {
+     "date": "2026-12-08",
+     "match": "Crystal Palace v Chelsea",
+     "phase": "Guest Tickets for Season Ticket+ Holders, Season Ticket Holders and Members",
+     "quote": "Tuesday, 8th December – Guest Ticket(s) available to purchase for all Season Ticket+ Holders, Season Ticket Holders and Members.",
+     "status": null,
+     "time": "10:00"
+    }
+   ],
+   "severity": "CRITICAL"
+  },
+  {
+   "id": "b763cfddb8c05aca",
+   "club": "Crystal Palace",
+   "title": "Tickets for Chelsea (H) now on sale",
+   "phase": "resale",
+   "opens_at": "2026-12-28T10:00:00+00:00",
+   "source_url": "https://www.cpfc.co.uk/news/tickets/ticket-details-crystal-palace-chelsea-january-2027/",
+   "verdict": "CHECK",
+   "detail": "our date 2026-12-28 not on page; page dates (MM-DD): 11-30, 12-03, 12-08",
+   "quote": null,
+   "page_windows": [
+    {
+     "date": "2026-11-30",
+     "match": "Crystal Palace v Chelsea",
+     "phase": "Gold Members, Junior Gold Members and Season Ticket+ Holders",
+     "quote": "Monday, 30th November – Gold Members, Junior Gold Members and Season Ticket+ Holders. 1 ticket purchasable per Member/Season Ticket+ Holder.",
+     "status": null,
+     "time": "10:00"
+    },
+    {
+     "date": "2026-12-03",
+     "match": "Crystal Palace v Chelsea",
+     "phase": "Adult Members, Junior Members and International Members",
+     "quote": "Thursday, 3rd December – Adult Members, Junior Members and International Members. 1 ticket purchasable per Member.",
+     "status": null,
+     "time": "10:00"
+    },
+    {
+     "date": "2026-12-08",
+     "match": "Crystal Palace v Chelsea",
+     "phase": "Guest Tickets for Season Ticket+ Holders, Season Ticket Holders and Members",
+     "quote": "Tuesday, 8th December – Guest Ticket(s) available to purchase for all Season Ticket+ Holders, Season Ticket Holders and Members.",
+     "status": null,
+     "time": "10:00"
+    }
+   ]
+  },
+  {
    "id": "fb3dffb9db85fb0c",
    "club": "AFC Bournemouth",
    "title": "Information & points drop: Fulham (H)",
@@ -1028,16 +858,230 @@
    "page_windows": null
   },
   {
-   "id": "53d5d206febcfdcc",
+   "id": "47ec8bd8f156a8e4",
    "club": "AFC Bournemouth",
-   "title": "Information & points drop: Fulham (H)",
+   "title": "Information & points drop: Leeds United (A)",
    "phase": "member_sale",
-   "opens_at": "2026-12-27T10:00:00+00:00",
-   "source_url": "https://www.afcb.co.uk/news/2026/december/21/information---points-drop--fulham--h-/",
+   "opens_at": "2026-12-29T10:00:00+00:00",
+   "source_url": "https://www.afcb.co.uk/news/2026/december/28/information---points-drop--leeds-united--a-/",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "Sunday 27th December\t18+ Home Points*",
+   "quote": "10+ Away Points\tTuesday 29th December 10am",
    "page_windows": null
+  },
+  {
+   "id": "974e5f20942a5cca",
+   "club": "AFC Bournemouth",
+   "title": "Information & points drop: Leeds United (A)",
+   "phase": "member_sale",
+   "opens_at": "2026-12-31T10:00:00+00:00",
+   "source_url": "https://www.afcb.co.uk/news/2026/december/28/information---points-drop--leeds-united--a-/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "7+ Away Points\tThursday 31st December 10am",
+   "page_windows": null
+  },
+  {
+   "id": "0a03b423ef941e02",
+   "club": "AFC Bournemouth",
+   "title": "Information & points drop: Leeds United (A)",
+   "phase": "member_sale",
+   "opens_at": "2027-01-03T10:00:00+00:00",
+   "source_url": "https://www.afcb.co.uk/news/2026/december/28/information---points-drop--leeds-united--a-/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "4+ Away Points\tSunday 3rd January 10am*",
+   "page_windows": null
+  },
+  {
+   "id": "5d61a6f47600ef81",
+   "club": "AFC Bournemouth",
+   "title": "Information & points drop: Leeds United (A)",
+   "phase": "member_sale",
+   "opens_at": "2027-01-05T10:00:00+00:00",
+   "source_url": "https://www.afcb.co.uk/news/2026/december/28/information---points-drop--leeds-united--a-/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "1+ Away Point\tTuesday 5th January 10am*",
+   "page_windows": null
+  },
+  {
+   "id": "90ad228182407f2f",
+   "club": "AFC Bournemouth",
+   "title": "Information & points drop: Leeds United (A)",
+   "phase": "general_sale",
+   "opens_at": "2027-01-07T10:00:00+00:00",
+   "source_url": "https://www.afcb.co.uk/news/2026/december/28/information---points-drop--leeds-united--a-/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "General Sale\tThursday 7th January 10am*",
+   "page_windows": null
+  },
+  {
+   "id": "c04f41b980fe5f7f",
+   "club": "FC Porto",
+   "title": "FC Porto – Benfica",
+   "phase": "member_sale",
+   "opens_at": "2026-12-29T10:00:00+00:00",
+   "source_url": "https://www.fcporto.pt/pt/noticias/20261228-pt-taca-da-liga-bilhetes-a-venda-para-o-fc-porto-benfica",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "a partir das 10h00 de terça-feira, a venda é exclusiva aos sócios presentes em 22 jogos",
+   "page_windows": null
+  },
+  {
+   "id": "b7f1affeb3a69b9b",
+   "club": "FC Porto",
+   "title": "FC Porto – Benfica",
+   "phase": "member_sale",
+   "opens_at": "2026-12-29T16:00:00+00:00",
+   "source_url": "https://www.fcporto.pt/pt/noticias/20261228-pt-taca-da-liga-bilhetes-a-venda-para-o-fc-porto-benfica",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "a partir das 10h00 de terça-feira, a venda é exclusiva aos sócios presentes em 22 jogos",
+   "page_windows": null
+  },
+  {
+   "id": "49a4d63be7a4b00e",
+   "club": "Atlético Mineiro",
+   "title": "Atlético x Minas do Sul: ingressos a partir de R$ 13",
+   "phase": "member_sale",
+   "opens_at": "2026-12-29T10:00:00-03:00",
+   "source_url": "https://atletico.com.br/atletico-x-minas-do-sul-ingressos-a-partir-de-r-3290/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "10h: GNV Black e GNV Premium (resgates)",
+   "page_windows": null
+  },
+  {
+   "id": "b8148f0723ca0479",
+   "club": "Atlético Mineiro",
+   "title": "Atlético x Minas do Sul: ingressos a partir de R$ 13",
+   "phase": "member_sale",
+   "opens_at": "2026-12-30T09:00:00-03:00",
+   "source_url": "https://atletico.com.br/atletico-x-minas-do-sul-ingressos-a-partir-de-r-3290/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "9h: Ingressos adicionais das modalidades elegíveis",
+   "page_windows": null
+  },
+  {
+   "id": "0bec79a20d100f54",
+   "club": "Atlético Mineiro",
+   "title": "Atlético x Minas do Sul: ingressos a partir de R$ 13",
+   "phase": "general_sale",
+   "opens_at": "2026-12-30T09:00:00-03:00",
+   "source_url": "https://atletico.com.br/atletico-x-minas-do-sul-ingressos-a-partir-de-r-3290/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "9h: Ingressos adicionais das modalidades elegíveis",
+   "page_windows": null
+  },
+  {
+   "id": "c154bb7190bba2be",
+   "club": "Atlético Mineiro",
+   "title": "Atlético x Minas do Sul: ingressos a partir de R$ 13",
+   "phase": "on_sale",
+   "opens_at": "2026-12-30T12:00:00-03:00",
+   "source_url": "https://atletico.com.br/atletico-x-minas-do-sul-ingressos-a-partir-de-r-3290/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "9h: Ingressos adicionais das modalidades elegíveis",
+   "page_windows": null
+  },
+  {
+   "id": "65a35e07fee387a0",
+   "club": "Atlético Mineiro",
+   "title": "Atlético x Minas do Sul: ingressos a partir de R$ 13",
+   "phase": "on_sale",
+   "opens_at": "2027-01-06T00:00:00-03:00",
+   "source_url": "https://atletico.com.br/atletico-x-minas-do-sul-ingressos-a-partir-de-r-3290/",
+   "verdict": "CHECK",
+   "detail": "our date 2027-01-06 not on page; page dates (MM-DD): 12-29, 12-30",
+   "quote": null,
+   "page_windows": [
+    {
+     "date": "2026-12-29",
+     "match": "Atlético x Minas do Sul",
+     "phase": "GNV Black e GNV Premium (resgates)",
+     "quote": "10h: GNV Black e GNV Premium (resgates)",
+     "status": null,
+     "time": "10:00"
+    },
+    {
+     "date": "2026-12-29",
+     "match": "Atlético x Minas do Sul",
+     "phase": "GNV Forte e Vingador / GNV Arena",
+     "quote": "10h: GNV Forte e Vingador / GNV Arena",
+     "status": null,
+     "time": "10:00"
+    },
+    {
+     "date": "2026-12-29",
+     "match": "Atlético x Minas do Sul",
+     "phase": "GNV Instituto Galo",
+     "quote": "10h: GNV Instituto Galo",
+     "status": null,
+     "time": "10:00"
+    },
+    {
+     "date": "2026-12-29",
+     "match": "Atlético x Minas do Sul",
+     "phase": "GNV Alvinegro / Internacional",
+     "quote": "14h: GNV Alvinegro / Internacional",
+     "status": null,
+     "time": "14:00"
+    },
+    {
+     "date": "2026-12-29",
+     "match": "Atlético x Minas do Sul",
+     "phase": "GNV Branco / Clubes",
+     "quote": "17h: GNV Branco / Clubes",
+     "status": null,
+     "time": "17:00"
+    },
+    {
+     "date": "2026-12-29",
+     "match": "Atlético x Minas do Sul",
+     "phase": "GNV da Massa / Cessionários Arena MRV",
+     "quote": "18h: GNV da Massa / Cessionários Arena MRV",
+     "status": null,
+     "time": "18:00"
+    },
+    {
+     "date": "2026-12-30",
+     "match": "Atlético x Minas do Sul",
+     "phase": "Ingressos adicionais das modalidades elegíveis",
+     "quote": "9h: Ingressos adicionais das modalidades elegíveis",
+     "status": null,
+     "time": "09:00"
+    },
+    {
+     "date": "2026-12-30",
+     "match": "Atlético x Minas do Sul",
+     "phase": "Público geral",
+     "quote": "9h: Público geral",
+     "status": null,
+     "time": "09:00"
+    },
+    {
+     "date": "2026-12-30",
+     "match": "Atlético x Minas do Sul",
+     "phase": "Venda específica do setor Inter Norte",
+     "quote": "9h: Início das vendas específicas do setor Inter Norte",
+     "status": null,
+     "time": "09:00"
+    },
+    {
+     "date": "2026-12-30",
+     "match": "Atlético x Minas do Sul",
+     "phase": "Torcida visitante",
+     "quote": "12h: Torcida visitante",
+     "status": null,
+     "time": "12:00"
+    }
+   ],
+   "severity": "HIGH"
   },
   {
    "id": "3076c1f85894edae",
@@ -1077,6 +1121,137 @@
    "severity": "CRITICAL"
   },
   {
+   "id": "ab0def0d6cbfa6ee",
+   "club": "Sporting CP",
+   "title": "Sporting CP – CF Estrela da Amadora",
+   "phase": "general_sale",
+   "opens_at": "2026-12-29T11:00:00+00:00",
+   "source_url": "https://sporting.pt/noticias/bilhetes-para-a-recepcao-ao-cf-estrela-da-amadora-com-desconto-ate-55-para-socio",
+   "verdict": "NOT_ON_PAGE",
+   "detail": "page shows no dated sale",
+   "quote": null,
+   "page_windows": [],
+   "severity": "CRITICAL"
+  },
+  {
+   "id": "b44ec0c5be4328b5",
+   "club": "Sporting CP",
+   "title": "Sporting CP – CF Estrela da Amadora",
+   "phase": "member_sale",
+   "opens_at": "2026-12-28T14:00:00+00:00",
+   "source_url": "https://sporting.pt/noticias/bilhetes-para-a-recepcao-ao-cf-estrela-da-amadora-com-desconto-ate-55-para-socio",
+   "verdict": "NOT_ON_PAGE",
+   "detail": "page shows no dated sale",
+   "quote": null,
+   "page_windows": []
+  },
+  {
+   "id": "7e3402d51027c727",
+   "club": "Sporting CP",
+   "title": "Sporting CP – CF Estrela da Amadora",
+   "phase": "member_sale",
+   "opens_at": "2026-12-28T11:00:00+00:00",
+   "source_url": "https://sporting.pt/noticias/bilhetes-para-a-recepcao-ao-cf-estrela-da-amadora-com-desconto-ate-55-para-socio",
+   "verdict": "NOT_ON_PAGE",
+   "detail": "page shows no dated sale",
+   "quote": null,
+   "page_windows": []
+  },
+  {
+   "id": "1f319780b94ec9d8",
+   "club": "Go Ahead Eagles",
+   "title": "Kaartverkoopinformatie FC Groningen - Go Ahead Eagles",
+   "phase": "member_sale",
+   "opens_at": "2026-12-29T11:00:00+01:00",
+   "source_url": "https://www.ga-eagles.nl/kaartverkoopinformatie-fc-groningen-go-ahead-eagles/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Dinsdag 29 december 11:00 uur | Supporters met 20 uitpunten of meer",
+   "page_windows": null
+  },
+  {
+   "id": "4be8e42065983d35",
+   "club": "Go Ahead Eagles",
+   "title": "Kaartverkoopinformatie FC Groningen - Go Ahead Eagles",
+   "phase": "member_sale",
+   "opens_at": "2026-12-30T11:00:00+01:00",
+   "source_url": "https://www.ga-eagles.nl/kaartverkoopinformatie-fc-groningen-go-ahead-eagles/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Woensdag 30 december 11:00 uur | Supporters met 10 uitpunten of meer",
+   "page_windows": null
+  },
+  {
+   "id": "8c1a671619c79762",
+   "club": "Go Ahead Eagles",
+   "title": "Kaartverkoopinformatie FC Groningen - Go Ahead Eagles",
+   "phase": "member_sale",
+   "opens_at": "2026-12-31T11:00:00+01:00",
+   "source_url": "https://www.ga-eagles.nl/kaartverkoopinformatie-fc-groningen-go-ahead-eagles/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Donderdag 31 december 11:00 uur | Supporters met een seizoenkaart of actieve (kids}clubcard met een uitregistratie",
+   "page_windows": null
+  },
+  {
+   "id": "93691e8d678116fc",
+   "club": "Go Ahead Eagles",
+   "title": "Kaartverkoopinformatie FC Groningen - Go Ahead Eagles",
+   "phase": "member_sale",
+   "opens_at": "2026-12-28T11:00:00+01:00",
+   "source_url": "https://www.ga-eagles.nl/kaartverkoopinformatie-fc-groningen-go-ahead-eagles/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Maandag 28 december 11:00 uur | Supporters met 30 uitpunten of meer",
+   "page_windows": null
+  },
+  {
+   "id": "f0c3499be4085b07",
+   "club": "Frosinone",
+   "title": "Frosinone-Bologna, La Biglietteria",
+   "phase": "on_sale",
+   "opens_at": "2026-12-29T11:00:00+01:00",
+   "source_url": "https://www.frosinonecalcio.com/frosinone-bologna-la-biglietteria/",
+   "verdict": "CHECK",
+   "detail": "our date 2026-12-29 not on page; page dates (MM-DD): 01-06",
+   "quote": null,
+   "page_windows": [
+    {
+     "date": "2027-01-06",
+     "match": "Frosinone-Bologna",
+     "phase": "general sale (local sectors, via Vivaticket)",
+     "quote": "I tagliandi per i settori locali saranno in vendita da martedì 29 dicembre dalle ore 11:00 e si potranno acquistare ESCLUSIVAMENTE presso i punti vendita autorizzati vivaticket, online su www.vivaticket.com.",
+     "status": null,
+     "time": "11:00",
+     "date_note": "sale opens Tuesday 29 December; date recorded here is the match date"
+    }
+   ],
+   "severity": "CRITICAL"
+  },
+  {
+   "id": "0d5cda71c676d9fc",
+   "club": "Frosinone",
+   "title": "Frosinone-Bologna, La Biglietteria",
+   "phase": "accessibility",
+   "opens_at": "2026-12-30T11:00:00+01:00",
+   "source_url": "https://www.frosinonecalcio.com/frosinone-bologna-la-biglietteria/",
+   "verdict": "CHECK",
+   "detail": "our date 2026-12-30 not on page; page dates (MM-DD): 01-06",
+   "quote": null,
+   "page_windows": [
+    {
+     "date": "2027-01-06",
+     "match": "Frosinone-Bologna",
+     "phase": "general sale (local sectors, via Vivaticket)",
+     "quote": "I tagliandi per i settori locali saranno in vendita da martedì 29 dicembre dalle ore 11:00 e si potranno acquistare ESCLUSIVAMENTE presso i punti vendita autorizzati vivaticket, online su www.vivaticket.com.",
+     "status": null,
+     "time": "11:00",
+     "date_note": "sale opens Tuesday 29 December; date recorded here is the match date"
+    }
+   ],
+   "severity": "CRITICAL"
+  },
+  {
    "id": "d632b4e4fa7fe737",
    "club": "Chelsea",
    "title": "Premier League ticket news: Nottingham Forest at home",
@@ -1098,6 +1273,66 @@
    "verdict": "VERIFIED",
    "detail": null,
    "quote": "Ticket application window opens – Tuesday 29 December 12:00pm",
+   "page_windows": null
+  },
+  {
+   "id": "77437646f224f132",
+   "club": "Napoli",
+   "title": "Napoli vs Cagliari: tutte le info per i biglietti della sfida al Maradona",
+   "phase": "accessibility",
+   "opens_at": "2026-12-29T12:00:00+01:00",
+   "source_url": "https://sscnapoli.it/news/napoli-vs-cagliari-tutte-le-info-per-i-biglietti-della-sfida-al-maradona",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "la fase di vendita libera avrà inizio alle ore 12:00 di martedì 29 dicembre 2026",
+   "page_windows": null
+  },
+  {
+   "id": "86465f65484ff4be",
+   "club": "Napoli",
+   "title": "Napoli vs Cagliari: tutte le info per i biglietti della sfida al Maradona",
+   "phase": "general_sale",
+   "opens_at": "2026-12-29T12:00:00+01:00",
+   "source_url": "https://sscnapoli.it/news/napoli-vs-cagliari-tutte-le-info-per-i-biglietti-della-sfida-al-maradona",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "la fase di vendita libera avrà inizio alle ore 12:00 di martedì 29 dicembre 2026",
+   "page_windows": null
+  },
+  {
+   "id": "59de7035420e6423",
+   "club": "Napoli",
+   "title": "Napoli vs Cagliari: tutte le info per i biglietti della sfida al Maradona",
+   "phase": "member_sale",
+   "opens_at": "2026-12-28T12:00:00+01:00",
+   "source_url": "https://sscnapoli.it/news/napoli-vs-cagliari-tutte-le-info-per-i-biglietti-della-sfida-al-maradona",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Dalle ore 12:00 di lunedì 28 dicembre 2026 e fino alle ore 23:59 di lunedì 28 dicembre",
+   "page_windows": null
+  },
+  {
+   "id": "717e4f6bc4d5aa52",
+   "club": "AS Roma",
+   "title": "AEK Atene-Roma: le info sui biglietti dedicati ai tifosi giallorossi",
+   "phase": "member_sale",
+   "opens_at": "2026-12-29T12:00:00+01:00",
+   "source_url": "https://www.asroma.com/it/notizie/76420/aek-atene-roma-le-info-sui-biglietti-dedicati-ai-tifosi-giallorossi",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Dalle ore 12:00 di martedì 29, alle 13.00 di mercoledì 30 dicembre 2026. Per finalizzare l'acquisto dovrà essere inserito, nell'apposito campo di login, il PNR dell'abbonamento PLUS Serie A 26/27",
+   "page_windows": null
+  },
+  {
+   "id": "5106afd024d12bf7",
+   "club": "AS Roma",
+   "title": "AEK Atene-Roma: le info sui biglietti dedicati ai tifosi giallorossi",
+   "phase": "general_sale",
+   "opens_at": "2026-12-30T15:00:00+01:00",
+   "source_url": "https://www.asroma.com/it/notizie/76420/aek-atene-roma-le-info-sui-biglietti-dedicati-ai-tifosi-giallorossi",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "EVENTUALE VENDITA LIBERA: dalle ore 15 di mercoledì 30, alle ore 13 di sabato 2 gennaio 2027.",
    "page_windows": null
   },
   {
@@ -1256,7 +1491,7 @@
    "source_url": "https://www.safc.com/news/2026/december/24/middlesbrough-fa-cup-tickets-on-sale-tuesday-29-december/",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "12 noon, Thursday 31 December",
+   "quote": "Black Cats Members’ sale window 1pm, Thursday 31 December",
    "page_windows": null
   },
   {
@@ -1268,7 +1503,19 @@
    "source_url": "https://www.safc.com/news/2026/december/24/middlesbrough-fa-cup-tickets-on-sale-tuesday-29-december/",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "3pm, Monday 4 January",
+   "quote": "General sale (if tickets remain) 3pm, Monday 4 January",
+   "page_windows": null
+  },
+  {
+   "id": "354cd473202a5de5",
+   "club": "Go Ahead Eagles",
+   "title": "Kaartverkoop bekerwedstrijd Go Ahead Eagles – NAC Breda",
+   "phase": "member_sale",
+   "opens_at": "2026-12-29T15:00:00+01:00",
+   "source_url": "https://www.ga-eagles.nl/kaartverkoop-bekerwedstrijd-go-ahead-eagles-nac-breda/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Dinsdag 29 december, 15:00 uur De verkoop van (extra) kaarten start voor seizoenkaarthouders en clubkaarthouders.",
    "page_windows": null
   },
   {
@@ -1305,18 +1552,6 @@
    "verdict": "VERIFIED",
    "detail": null,
    "quote": "a partir del 4 de enero se procedería a abrir la venta de entradas para el público en general",
-   "page_windows": null
-  },
-  {
-   "id": "137e432eed6c76ff",
-   "club": "Real Sporting de Gijón",
-   "title": "Entradas Real Sporting-FC Barcelona",
-   "phase": "member_sale",
-   "opens_at": "2026-12-28T00:00:00+01:00",
-   "source_url": "https://www.realsporting.com/noticias/entradas-real-sporting-fc-barcelona-informacion",
-   "verdict": "VERIFIED",
-   "detail": null,
-   "quote": "A partir del 28 de diciembre para los Socios Simpatizantes",
    "page_windows": null
   },
   {
@@ -1436,7 +1671,7 @@
    "source_url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-crystal-palace-english-league-cup-20270113",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "Registration: Opens 10am Wednesday 30 December until 9am Thursday 31 December.",
+   "quote": "REGISTER SOON Wed 30 Dec 2026, 10:00am Local General Sale Read more Registration: Opens 10am Wednesday 30 December until 9am Thursday 31 December.",
    "page_windows": null
   },
   {
@@ -1448,7 +1683,7 @@
    "source_url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-crystal-palace-english-league-cup-20270113",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "Buy online from 1pm until 3pm Tuesday 5 January. Guaranteed sale - one ticket per eligible supporter up to a maximum of four tickets per booking.",
+   "quote": "ON SALE SOON Tue 5 Jan 2027, 13:00pm Priority Right Holders Buy online from 1pm until 3pm Tuesday 5 January.",
    "page_windows": null
   },
   {
@@ -1460,7 +1695,7 @@
    "source_url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-crystal-palace-english-league-cup-20270113",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "Buy online from 1pm until 3pm Tuesday 5 January. Guaranteed sale - one ticket per eligible supporter up to a maximum of four tickets per booking.",
+   "quote": "ON SALE SOON Tue 5 Jan 2027, 13:00pm Priority Right Holders Buy online from 1pm until 3pm Tuesday 5 January.",
    "page_windows": null
   },
   {
@@ -1472,7 +1707,7 @@
    "source_url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-crystal-palace-english-league-cup-20270113",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "Buy online from 1pm until 3pm Tuesday 5 January. Guaranteed sale - one ticket per eligible supporter up to a maximum of four tickets per booking.",
+   "quote": "ON SALE SOON Tue 5 Jan 2027, 13:00pm Priority Right Holders Buy online from 1pm until 3pm Tuesday 5 January.",
    "page_windows": null
   },
   {
@@ -1484,7 +1719,7 @@
    "source_url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-crystal-palace-english-league-cup-20270113",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "Buy online from 8.15am Wednesday 6 January until 10.30am Thursday 7 January.",
+   "quote": "Wed 6 Jan 2027, 08:15am Season Ticket Holders and All Red Members with a League Cup Home Match Credit Balance of 1 Buy online from 8.15am Wednesday 6 January until 10.30am Thursday 7 January.",
    "page_windows": null
   },
   {
@@ -1496,7 +1731,7 @@
    "source_url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-crystal-palace-english-league-cup-20270113",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "Buy online from 8.15am Wednesday 6 January until 10.30am Thursday 7 January.",
+   "quote": "Wed 6 Jan 2027, 08:15am Season Ticket Holders and All Red Members with a League Cup Home Match Credit Balance of 1 Buy online from 8.15am Wednesday 6 January until 10.30am Thursday 7 January.",
    "page_windows": null
   },
   {
@@ -1508,7 +1743,211 @@
    "source_url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-crystal-palace-english-league-cup-20270113",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "Buy online from 11am Thursday 7 January.",
+   "quote": "Thu 7 Jan 2027, 11:00am Season Ticket Holders & All Red Members who have registered ONLY IN THE EVENT TICKETS REMAIN Buy online from 11am Thursday 7 January.",
+   "page_windows": null
+  },
+  {
+   "id": "aea634c448c5ff34",
+   "club": "Middlesbrough",
+   "title": "Ticket Info: Sunderland (A)",
+   "phase": "member_sale",
+   "opens_at": "2026-12-30T15:00:00+00:00",
+   "source_url": "https://www.mfc.co.uk/news/2026/december/28/ticket/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "180+ points: 3pm, Wednesday 30 December (2,100 Supporters)",
+   "page_windows": null
+  },
+  {
+   "id": "4bcd65ab7f0ba225",
+   "club": "Middlesbrough",
+   "title": "Ticket Info: Sunderland (A)",
+   "phase": "member_sale",
+   "opens_at": "2026-12-31T10:00:00+00:00",
+   "source_url": "https://www.mfc.co.uk/news/2026/december/28/ticket/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "170+ points: 10am, Thursday 31 December (3,400 Supporters)",
+   "page_windows": null
+  },
+  {
+   "id": "e8e618dab19a33a2",
+   "club": "Middlesbrough",
+   "title": "Ticket Info: Sunderland (A)",
+   "phase": "member_sale",
+   "opens_at": "2026-12-31T11:00:00+00:00",
+   "source_url": "https://www.mfc.co.uk/news/2026/december/28/ticket/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "170+ points: 10am, Thursday 31 December (3,400 Supporters)",
+   "page_windows": null
+  },
+  {
+   "id": "2c4718f1204fd152",
+   "club": "Middlesbrough",
+   "title": "Ticket Info: Sunderland (A)",
+   "phase": "member_sale",
+   "opens_at": "2026-12-31T12:00:00+00:00",
+   "source_url": "https://www.mfc.co.uk/news/2026/december/28/ticket/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "170+ points: 10am, Thursday 31 December (3,400 Supporters)",
+   "page_windows": null
+  },
+  {
+   "id": "a8ea74c2f54e2174",
+   "club": "Middlesbrough",
+   "title": "Ticket Info: Sunderland (A)",
+   "phase": "member_sale",
+   "opens_at": "2026-12-31T15:00:00+00:00",
+   "source_url": "https://www.mfc.co.uk/news/2026/december/28/ticket/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "170+ points: 10am, Thursday 31 December (3,400 Supporters)",
+   "page_windows": null
+  },
+  {
+   "id": "13dc04654dfb1ffa",
+   "club": "Middlesbrough",
+   "title": "Ticket Info: Sunderland (A)",
+   "phase": "member_sale",
+   "opens_at": "2027-01-04T10:00:00+00:00",
+   "source_url": "https://www.mfc.co.uk/news/2026/december/28/ticket/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "140+ points: 10am, Monday 4 January (16,500 Supporters)",
+   "page_windows": null
+  },
+  {
+   "id": "2be1591988472f5b",
+   "club": "Middlesbrough",
+   "title": "Ticket Info: Sunderland (A)",
+   "phase": "member_sale",
+   "opens_at": "2027-01-04T12:00:00+00:00",
+   "source_url": "https://www.mfc.co.uk/news/2026/december/28/ticket/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "140+ points: 10am, Monday 4 January (16,500 Supporters)",
+   "page_windows": null
+  },
+  {
+   "id": "60a43e5f71ec5d4b",
+   "club": "Middlesbrough",
+   "title": "Ticket Info: Sunderland (A)",
+   "phase": "member_sale",
+   "opens_at": "2027-01-04T15:00:00+00:00",
+   "source_url": "https://www.mfc.co.uk/news/2026/december/28/ticket/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "140+ points: 10am, Monday 4 January (16,500 Supporters)",
+   "page_windows": null
+  },
+  {
+   "id": "76bbf9fb9c80f537",
+   "club": "Middlesbrough",
+   "title": "Ticket Info: Sunderland (A)",
+   "phase": "general_sale",
+   "opens_at": "2027-01-05T10:00:00+00:00",
+   "source_url": "https://www.mfc.co.uk/news/2026/december/28/ticket/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "General Sale: 10am, Tuesday 5 January",
+   "page_windows": null
+  },
+  {
+   "id": "3cdb6921e93dfadb",
+   "club": "Middlesbrough",
+   "title": "Ticket Info: Cardiff City (A)",
+   "phase": "member_sale",
+   "opens_at": "2026-12-30T15:00:00+00:00",
+   "source_url": "https://www.mfc.co.uk/news/2026/december/28/ticket-info--cardiff-city--a-/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "180+ points: 3pm, Wednesday 30 December (2,100 supporters)",
+   "page_windows": null
+  },
+  {
+   "id": "fccbfb65c01c4315",
+   "club": "Middlesbrough",
+   "title": "Ticket Info: Cardiff City (A)",
+   "phase": "member_sale",
+   "opens_at": "2026-12-31T10:00:00+00:00",
+   "source_url": "https://www.mfc.co.uk/news/2026/december/28/ticket-info--cardiff-city--a-/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "170+ points: 10am, Thursday 31 December (3,400 supporters)",
+   "page_windows": null
+  },
+  {
+   "id": "fd63a6025ce73918",
+   "club": "Middlesbrough",
+   "title": "Ticket Info: Cardiff City (A)",
+   "phase": "member_sale",
+   "opens_at": "2026-12-31T12:00:00+00:00",
+   "source_url": "https://www.mfc.co.uk/news/2026/december/28/ticket-info--cardiff-city--a-/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "170+ points: 10am, Thursday 31 December (3,400 supporters)",
+   "page_windows": null
+  },
+  {
+   "id": "e88cf5ea8f850f5e",
+   "club": "Middlesbrough",
+   "title": "Ticket Info: Cardiff City (A)",
+   "phase": "member_sale",
+   "opens_at": "2026-12-31T15:00:00+00:00",
+   "source_url": "https://www.mfc.co.uk/news/2026/december/28/ticket-info--cardiff-city--a-/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "170+ points: 10am, Thursday 31 December (3,400 supporters)",
+   "page_windows": null
+  },
+  {
+   "id": "685039ed3b92974f",
+   "club": "Middlesbrough",
+   "title": "Ticket Info: Cardiff City (A)",
+   "phase": "member_sale",
+   "opens_at": "2027-01-04T10:00:00+00:00",
+   "source_url": "https://www.mfc.co.uk/news/2026/december/28/ticket-info--cardiff-city--a-/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "140+ points: 10am, Monday 4 January (16,500 supporters)",
+   "page_windows": null
+  },
+  {
+   "id": "230a01314d5defbc",
+   "club": "Middlesbrough",
+   "title": "Ticket Info: Cardiff City (A)",
+   "phase": "member_sale",
+   "opens_at": "2027-01-04T12:00:00+00:00",
+   "source_url": "https://www.mfc.co.uk/news/2026/december/28/ticket-info--cardiff-city--a-/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "140+ points: 10am, Monday 4 January (16,500 supporters)",
+   "page_windows": null
+  },
+  {
+   "id": "b91b0197ac401b30",
+   "club": "Middlesbrough",
+   "title": "Ticket Info: Cardiff City (A)",
+   "phase": "member_sale",
+   "opens_at": "2027-01-04T15:00:00+00:00",
+   "source_url": "https://www.mfc.co.uk/news/2026/december/28/ticket-info--cardiff-city--a-/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "140+ points: 10am, Monday 4 January (16,500 supporters)",
+   "page_windows": null
+  },
+  {
+   "id": "86a0d09cc7bbd533",
+   "club": "Middlesbrough",
+   "title": "Ticket Info: Cardiff City (A)",
+   "phase": "general_sale",
+   "opens_at": "2027-01-05T10:00:00+00:00",
+   "source_url": "https://www.mfc.co.uk/news/2026/december/28/ticket-info--cardiff-city--a-/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "General Sale: 10am, Tuesday 5 January",
    "page_windows": null
   },
   {
@@ -1521,6 +1960,102 @@
    "verdict": "VERIFIED",
    "detail": null,
    "quote": "Buy online from 8.15am Thursday 31 December.",
+   "page_windows": null
+  },
+  {
+   "id": "8587271c5c746548",
+   "club": "CA Osasuna",
+   "title": "A la venta las entradas del partido ante el F. C. Barcelona en El Sadar",
+   "phase": "general_sale",
+   "opens_at": "2026-12-31T09:30:00+01:00",
+   "source_url": "https://www.osasuna.es/entradas-osasunabarcelona-2026/27",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "A partir del jueves 31 de diciembre las 9:30 horas y hasta la hora de inicio del encuentro la venta se habilitará al público general.",
+   "page_windows": null
+  },
+  {
+   "id": "cb8495d4b3434cfb",
+   "club": "CA Osasuna",
+   "title": "A la venta las entradas del partido ante el F. C. Barcelona en El Sadar",
+   "phase": "member_sale",
+   "opens_at": "2026-12-28T09:30:00+01:00",
+   "source_url": "https://www.osasuna.es/entradas-osasunabarcelona-2026/27",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "El lunes 28 de diciembre, a las 9:30 horas, se pondrán a la venta las entradas para el partido de LaLiga EA Sports",
+   "page_windows": null
+  },
+  {
+   "id": "105ff7638b41534e",
+   "club": "Burnley",
+   "title": "Tickets: Portsmouth 2027",
+   "phase": "member_sale",
+   "opens_at": "2026-12-31T10:00:00+00:00",
+   "source_url": "https://www.burnleyfootballclub.com/media-article/tickets-portsmouth-2027",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Tickets for our away game at Portsmouth will go on sale at 10am on Thursday 31st December on a priority selling period.",
+   "page_windows": null
+  },
+  {
+   "id": "3beefb460d9d782f",
+   "club": "Burnley",
+   "title": "Tickets: Portsmouth 2027",
+   "phase": "member_sale",
+   "opens_at": "2027-01-04T00:00:00+00:00",
+   "source_url": "https://www.burnleyfootballclub.com/media-article/tickets-portsmouth-2027",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Monday 4th January: 2026/27 Season Ticket Holders with more than 2,000 loyalty points",
+   "page_windows": null
+  },
+  {
+   "id": "07a2336fa175bb47",
+   "club": "Burnley",
+   "title": "Tickets: Portsmouth 2027",
+   "phase": "member_sale",
+   "opens_at": "2027-01-05T00:00:00+00:00",
+   "source_url": "https://www.burnleyfootballclub.com/media-article/tickets-portsmouth-2027",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Tuesday 5th January: 2026/27 Season Ticket Holders with more than 1,500 loyalty points",
+   "page_windows": null
+  },
+  {
+   "id": "a6c2e52cf3e527a1",
+   "club": "Burnley",
+   "title": "Tickets: Portsmouth 2027",
+   "phase": "member_sale",
+   "opens_at": "2027-01-06T00:00:00+00:00",
+   "source_url": "https://www.burnleyfootballclub.com/media-article/tickets-portsmouth-2027",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Wednesday 6th January: 2026/27 Season Ticket Holders with more than 1,000 loyalty points",
+   "page_windows": null
+  },
+  {
+   "id": "eeb62f7a6737207d",
+   "club": "Burnley",
+   "title": "Tickets: Portsmouth 2027",
+   "phase": "member_sale",
+   "opens_at": "2027-01-07T00:00:00+00:00",
+   "source_url": "https://www.burnleyfootballclub.com/media-article/tickets-portsmouth-2027",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Thursday 7th January: Season Ticket Holders and BFC Extra & Junior Members",
+   "page_windows": null
+  },
+  {
+   "id": "f041ca6fcf49252d",
+   "club": "Burnley",
+   "title": "Tickets: Portsmouth 2027",
+   "phase": "general_sale",
+   "opens_at": "2027-01-08T00:00:00+00:00",
+   "source_url": "https://www.burnleyfootballclub.com/media-article/tickets-portsmouth-2027",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Friday 8th January: General Sale",
    "page_windows": null
   },
   {
@@ -1560,6 +2095,24 @@
    "page_windows": null
   },
   {
+   "id": "722df0cbdb6d3558",
+   "club": "Swansea City",
+   "title": "Tickets on sale for Blackburn Rovers (A)",
+   "opens_at": "2027-01-01T00:00:00+00:00",
+   "source_url": "https://www.swanseacity.com/news/tickets-sale-blackburn-rovers-0",
+   "verdict": "UNVERIFIABLE",
+   "detail": "blocked"
+  },
+  {
+   "id": "da929b87bdfa18f1",
+   "club": "Swansea City",
+   "title": "Tickets on sale for Blackburn Rovers (A)",
+   "opens_at": "2026-12-29T00:00:00+00:00",
+   "source_url": "https://www.swanseacity.com/news/tickets-sale-blackburn-rovers-0",
+   "verdict": "UNVERIFIABLE",
+   "detail": "blocked"
+  },
+  {
    "id": "54fc96ac05f82fb8",
    "club": "Aston Villa",
    "title": "Manchester United ticket details",
@@ -1580,7 +2133,115 @@
    "source_url": "https://www.wrexhamafc.co.uk/news/2026/december/15/wrexham-afc-vs-watford--fa-cup-third-round----tickets-and-hospitality-on-sale-now/",
    "verdict": "VERIFIED",
    "detail": null,
-   "quote": "any unsold seats will be released for general sale from 10am on Monday January 4",
+   "quote": "General sale* – Monday January 4, 10am",
+   "page_windows": null
+  },
+  {
+   "id": "328dfe9faf58791e",
+   "club": "Flamengo",
+   "title": "Flamengo x Palmeiras: informações sobre venda de ingressos para a Supercopa do Brasil 2027",
+   "phase": "member_sale",
+   "opens_at": "2027-01-04T10:00:00-03:00",
+   "source_url": "https://www.flamengo.com.br/noticias/ingressos/flamengo-x-palmeiras-informacoes-sobre-venda-de-ingressos-para-a-supercopa-do-brasil-2027",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "04/01 às 10h: Nação Maraca 1 (1 estrela)",
+   "page_windows": null
+  },
+  {
+   "id": "f501f38b3bd48a62",
+   "club": "Flamengo",
+   "title": "Flamengo x Palmeiras: informações sobre venda de ingressos para a Supercopa do Brasil 2027",
+   "phase": "member_sale",
+   "opens_at": "2027-01-05T10:00:00-03:00",
+   "source_url": "https://www.flamengo.com.br/noticias/ingressos/flamengo-x-palmeiras-informacoes-sobre-venda-de-ingressos-para-a-supercopa-do-brasil-2027",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "05/01 às 10h: Nação Maraca 1",
+   "page_windows": null
+  },
+  {
+   "id": "292bb8bd76a61b67",
+   "club": "Flamengo",
+   "title": "Flamengo x Palmeiras: informações sobre venda de ingressos para a Supercopa do Brasil 2027",
+   "phase": "member_sale",
+   "opens_at": "2027-01-06T10:00:00-03:00",
+   "source_url": "https://www.flamengo.com.br/noticias/ingressos/flamengo-x-palmeiras-informacoes-sobre-venda-de-ingressos-para-a-supercopa-do-brasil-2027",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "06/01 às 10h: Nação Maraca 2 (2 estrelas)",
+   "page_windows": null
+  },
+  {
+   "id": "3a775b63315a2295",
+   "club": "Flamengo",
+   "title": "Flamengo x Palmeiras: informações sobre venda de ingressos para a Supercopa do Brasil 2027",
+   "phase": "member_sale",
+   "opens_at": "2027-01-06T16:00:00-03:00",
+   "source_url": "https://www.flamengo.com.br/noticias/ingressos/flamengo-x-palmeiras-informacoes-sobre-venda-de-ingressos-para-a-supercopa-do-brasil-2027",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "06/01 às 10h: Nação Maraca 2 (2 estrelas)",
+   "page_windows": null
+  },
+  {
+   "id": "4f028d86a9d36f32",
+   "club": "Flamengo",
+   "title": "Flamengo x Palmeiras: informações sobre venda de ingressos para a Supercopa do Brasil 2027",
+   "phase": "member_sale",
+   "opens_at": "2027-01-07T10:00:00-03:00",
+   "source_url": "https://www.flamengo.com.br/noticias/ingressos/flamengo-x-palmeiras-informacoes-sobre-venda-de-ingressos-para-a-supercopa-do-brasil-2027",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "07/01 às 10h: Nação Maraca 2 / Nação Maraca 3 (1 estrela)",
+   "page_windows": null
+  },
+  {
+   "id": "36cb6113056cef5e",
+   "club": "Flamengo",
+   "title": "Flamengo x Palmeiras: informações sobre venda de ingressos para a Supercopa do Brasil 2027",
+   "phase": "member_sale",
+   "opens_at": "2027-01-07T16:00:00-03:00",
+   "source_url": "https://www.flamengo.com.br/noticias/ingressos/flamengo-x-palmeiras-informacoes-sobre-venda-de-ingressos-para-a-supercopa-do-brasil-2027",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "07/01 às 10h: Nação Maraca 2 / Nação Maraca 3 (1 estrela)",
+   "page_windows": null
+  },
+  {
+   "id": "c7bcc17602ebe752",
+   "club": "Flamengo",
+   "title": "Flamengo x Palmeiras: informações sobre venda de ingressos para a Supercopa do Brasil 2027",
+   "phase": "member_sale",
+   "opens_at": "2027-01-08T10:00:00-03:00",
+   "source_url": "https://www.flamengo.com.br/noticias/ingressos/flamengo-x-palmeiras-informacoes-sobre-venda-de-ingressos-para-a-supercopa-do-brasil-2027",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "08/01 às 10h: Nação Sem Fronteiras  (1 estrela)",
+   "page_windows": null
+  },
+  {
+   "id": "a3542fa7dc21b6b4",
+   "club": "Flamengo",
+   "title": "Flamengo x Palmeiras: informações sobre venda de ingressos para a Supercopa do Brasil 2027",
+   "phase": "member_sale",
+   "opens_at": "2027-01-08T12:00:00-03:00",
+   "source_url": "https://www.flamengo.com.br/noticias/ingressos/flamengo-x-palmeiras-informacoes-sobre-venda-de-ingressos-para-a-supercopa-do-brasil-2027",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "08/01 às 10h: Nação Sem Fronteiras  (1 estrela)",
+   "page_windows": null
+  },
+  {
+   "id": "ac817fbd5b753474",
+   "club": "Flamengo",
+   "title": "Flamengo x Palmeiras: informações sobre venda de ingressos para a Supercopa do Brasil 2027",
+   "phase": "general_sale",
+   "opens_at": "2026-12-28T14:00:00-03:00",
+   "source_url": "https://www.flamengo.com.br/noticias/ingressos/flamengo-x-palmeiras-informacoes-sobre-venda-de-ingressos-para-a-supercopa-do-brasil-2027",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "28/12 às 14h: Público geral",
    "page_windows": null
   },
   {
@@ -1593,6 +2254,202 @@
    "verdict": "VERIFIED",
    "detail": null,
    "quote": "Date de mise en vente des contremarques : Mardi 5 janvier à 13h00 sur notre billetterie en ligne",
+   "page_windows": null
+  },
+  {
+   "id": "78df4ffb148288db",
+   "club": "FC Porto",
+   "title": "Allianz CUP, final (Leiria) · se FC Porto se apurar",
+   "phase": "general_sale",
+   "opens_at": "2027-01-07T00:00:00+00:00",
+   "source_url": "https://www.ligaportugal.pt/news/29466/bilhetes-da-final-four-para-publico-em-geral-a-venda",
+   "verdict": "NOT_ON_PAGE",
+   "detail": "page shows no dated sale",
+   "quote": null,
+   "page_windows": [],
+   "severity": "HIGH"
+  },
+  {
+   "id": "9b7393ccddd20ac4",
+   "club": "SL Benfica",
+   "title": "Allianz CUP, final (Leiria) · se SL Benfica se apurar",
+   "phase": "general_sale",
+   "opens_at": "2027-01-07T00:00:00+00:00",
+   "source_url": "https://www.ligaportugal.pt/news/29466/bilhetes-da-final-four-para-publico-em-geral-a-venda",
+   "verdict": "NOT_ON_PAGE",
+   "detail": "page shows no dated sale",
+   "quote": null,
+   "page_windows": [],
+   "severity": "HIGH"
+  },
+  {
+   "id": "5cafa41d890147a1",
+   "club": "FC Famalicão",
+   "title": "Allianz CUP, final (Leiria) · se FC Famalicão se apurar",
+   "phase": "general_sale",
+   "opens_at": "2027-01-07T00:00:00+00:00",
+   "source_url": "https://www.ligaportugal.pt/news/29466/bilhetes-da-final-four-para-publico-em-geral-a-venda",
+   "verdict": "NOT_ON_PAGE",
+   "detail": "page shows no dated sale",
+   "quote": null,
+   "page_windows": [],
+   "severity": "HIGH"
+  },
+  {
+   "id": "46bad28225d4d74a",
+   "club": "Sporting CP",
+   "title": "Allianz CUP, final (Leiria) · se Sporting CP se apurar",
+   "phase": "general_sale",
+   "opens_at": "2027-01-07T00:00:00+00:00",
+   "source_url": "https://www.ligaportugal.pt/news/29466/bilhetes-da-final-four-para-publico-em-geral-a-venda",
+   "verdict": "NOT_ON_PAGE",
+   "detail": "page shows no dated sale",
+   "quote": null,
+   "page_windows": [],
+   "severity": "HIGH"
+  },
+  {
+   "id": "6d38e1818ad2df13",
+   "club": "Coventry City",
+   "title": "Ticket news: Ipswich Town (A)",
+   "phase": "member_sale",
+   "opens_at": "2026-12-29T00:00:00+00:00",
+   "source_url": "https://www.ccfc.co.uk/news/2026/december/18/ticket-news--ipswich-town--a-/",
+   "verdict": "NOT_ON_PAGE",
+   "detail": "page shows no dated sale",
+   "quote": null,
+   "page_windows": []
+  },
+  {
+   "id": "cac5637472dcd248",
+   "club": "FC Porto",
+   "title": "FC Porto – Benfica",
+   "phase": "on_sale",
+   "opens_at": "2026-12-29T00:00:00+00:00",
+   "source_url": "https://www.fcporto.pt/pt/noticias/20261224-pt-taca-da-liga-bilhetes-a-venda-a-partir-de-terca-feira",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "A venda de ingressos para a meia-final da Taça da Liga arranca na próxima terça-feira, dia 29 de dezembro, na plataforma bilhetes.fcporto.pt",
+   "page_windows": null
+  },
+  {
+   "id": "50679eeff6cc4f16",
+   "club": "Sport Recife",
+   "title": "Venda de ingressos para estreia do Sport na temporada começa nesta segunda, com gratuidade para mulheres e crianças e convidado gratuito para sócios -",
+   "phase": "general_sale",
+   "opens_at": "2026-12-28T16:00:00-03:00",
+   "source_url": "https://sportrecife.com.br/futebol/venda-de-ingressos-para-estreia-do-sport-na-temporada-comeca-nesta-segunda-com-gratuidade-para-mulheres-e-criancas-e-convidado-gratuito-para-socios/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Campeão de 87 (Sócio 87): 28/12, às 10h",
+   "page_windows": null
+  },
+  {
+   "id": "211fa48cd35c9385",
+   "club": "Sport Recife",
+   "title": "Venda de ingressos para estreia do Sport na temporada começa nesta segunda, com gratuidade para mulheres e crianças e convidado gratuito para sócios -",
+   "phase": "member_sale",
+   "opens_at": "2026-12-28T14:00:00-03:00",
+   "source_url": "https://sportrecife.com.br/futebol/venda-de-ingressos-para-estreia-do-sport-na-temporada-comeca-nesta-segunda-com-gratuidade-para-mulheres-e-criancas-e-convidado-gratuito-para-socios/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Campeão de 87 (Sócio 87): 28/12, às 10h",
+   "page_windows": null
+  },
+  {
+   "id": "3bdbee4c8e75c27e",
+   "club": "Sport Recife",
+   "title": "Venda de ingressos para estreia do Sport na temporada começa nesta segunda, com gratuidade para mulheres e crianças e convidado gratuito para sócios -",
+   "phase": "member_sale",
+   "opens_at": "2026-12-28T11:00:00-03:00",
+   "source_url": "https://sportrecife.com.br/futebol/venda-de-ingressos-para-estreia-do-sport-na-temporada-comeca-nesta-segunda-com-gratuidade-para-mulheres-e-criancas-e-convidado-gratuito-para-socios/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Campeão de 87 (Sócio 87): 28/12, às 10h",
+   "page_windows": null
+  },
+  {
+   "id": "df4c601e34db7837",
+   "club": "Sport Recife",
+   "title": "Venda de ingressos para estreia do Sport na temporada começa nesta segunda, com gratuidade para mulheres e crianças e convidado gratuito para sócios -",
+   "phase": "member_sale",
+   "opens_at": "2026-12-28T10:00:00-03:00",
+   "source_url": "https://sportrecife.com.br/futebol/venda-de-ingressos-para-estreia-do-sport-na-temporada-comeca-nesta-segunda-com-gratuidade-para-mulheres-e-criancas-e-convidado-gratuito-para-socios/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Campeão de 87 (Sócio 87): 28/12, às 10h",
+   "page_windows": null
+  },
+  {
+   "id": "373423643189e4b4",
+   "club": "Como 1907",
+   "title": "Como 1907-Lecce – Info e",
+   "phase": "on_sale",
+   "opens_at": "2026-12-28T15:00:00+01:00",
+   "source_url": "https://comofootball.com/como-1907-lecce-info-e-modalita-di-vendita/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Inizio vendita: lunedì 28/12/2026 alle ore 15. Chiusura: alle ore 19.00 del 02/01/2027 o ad esaurimento dei posti disponibili.",
+   "page_windows": null
+  },
+  {
+   "id": "1ddddedb6a842ef4",
+   "club": "Real Sporting de Gijón",
+   "title": "Entradas para nuestros Socios Simpatizantes",
+   "phase": "member_sale",
+   "opens_at": "2026-12-28T12:00:00+01:00",
+   "source_url": "https://www.realsporting.com/noticias/entradas-para-nuestros-socios-simpatizantes",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Desde las 12:00 horas del lunes 28 hasta el martes a las 23:59 horas, la venta de entradas estará disponible solo para los aficionados que tengan el Carné Sportinguista",
+   "page_windows": null
+  },
+  {
+   "id": "b863e17e11541520",
+   "club": "Parma",
+   "title": "Serie A Enilive – Parma-Napoli: Info Prevendita Biglietti",
+   "phase": "general_sale",
+   "opens_at": "2026-12-28T11:00:00+01:00",
+   "source_url": "https://www.parmacalcio1913.com/news/serie-a-enilive-parma-napoli-info-prevendita-biglietti-3/",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Fase attiva dalle ore 11:00 di lunedì 28 dicembre, come da determinazione ONMS l'acquisto è vietato alle persone residenti a Napoli e provincia.",
+   "page_windows": null
+  },
+  {
+   "id": "1c59b2ec0f6a2edc",
+   "club": "RC Deportivo",
+   "title": "Abierto el plazo de solicitud de entradas para el partido de Copa del Rey contra el Athletic Club del miércoles 6 de enero, a las 18:45 horas, en San ",
+   "phase": "ballot",
+   "opens_at": "2026-12-28T11:00:00+01:00",
+   "source_url": "https://www.rcdeportivo.es/es/noticias/abierto-el-plazo-de-solicitud-de-entradas-para-el-partido-de-copa-del-rey-contra-el-athletic-clu",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Las personas abonadas interesadas podrán realizar su solicitud desde este lunes 28 de diciembre, a las 11:00 horas, hasta el miércoles 30, a las 18:00 horas",
+   "page_windows": null
+  },
+  {
+   "id": "856e41bf99ee9565",
+   "club": "Real Madrid",
+   "title": "Real Madrid CF - Getafe CF",
+   "phase": "general_sale",
+   "opens_at": "2026-12-28T09:00:00+01:00",
+   "source_url": "https://www.realmadrid.com/es-ES/futbol/partidos/entradas/real-madrid-getafe-03-01-2027",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "Socios no abonados Lun, 28 dic - 9h",
+   "page_windows": null
+  },
+  {
+   "id": "48aa3187d749a07d",
+   "club": "Real Sporting de Gijón",
+   "title": "Entradas RCD Mallorca-Sporting",
+   "phase": "general_sale",
+   "opens_at": "2026-12-28T09:00:00+01:00",
+   "source_url": "https://www.realsporting.com/noticias/entradas-rcd-mallorca-sporting",
+   "verdict": "VERIFIED",
+   "detail": null,
+   "quote": "se atenderán las peticiones del público en general a partir del lunes 28 de diciembre a las 09:00 horas hasta el martes 29 a esa misma hora.",
    "page_windows": null
   }
  ],
