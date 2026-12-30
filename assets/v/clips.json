@@ -1,19 +1,6 @@
 {
- "generated_at": "2026-12-30T04:00:00.000Z",
+ "generated_at": "2026-12-31T04:00:00.000Z",
  "clips": [
-  {
-   "id": "cc4e354d44d19540",
-   "file": "/assets/v/fulham-v-aston-villa-cc4e354d44d19540.mp4",
-   "text": "⏰ Tomorrow: Fulham v Aston Villa\nMembers' sale opens Wed 30 Dec, 09:30 (UK time)\n\nFree email alerts before it opens: link in bio\n#Fulham #AstonVilla",
-   "text_social": "⏰ Tomorrow: Fulham v Aston Villa\nMembers' sale opens Wed 30 Dec, 09:30 (UK time)\n\nFree email alerts before it opens: link in bio\n#Fulham #AstonVilla #PremierLeague",
-   "opens_at": "2026-12-30T09:30:00+00:00",
-   "post_after": "2026-12-29T04:00:00.000Z",
-   "source": "https://www.fulhamfc.com/news/2026/december/22/aston-villa-tickets/",
-   "match_at": null,
-   "match_line": "Fulham v Aston Villa",
-   "tier": 3,
-   "phase": "member_sale"
-  },
   {
    "id": "5106afd024d12bf7",
    "file": "/assets/v/aek-athens-v-roma-5106afd024d12bf7.mp4",
@@ -26,9 +13,28 @@
    "match_line": "AEK Athens v Roma",
    "tier": 1,
    "phase": "general_sale"
+  },
+  {
+   "id": "2e243c5e6a89be7b",
+   "file": "/assets/v/inter-v-liverpool-2e243c5e6a89be7b.mp4",
+   "text": "⏰ Opens Monday: Inter v Liverpool\n🏟️ Match day: Tue 19 Jan\nMembers' sale opens Mon 4 Jan, 08:15 (UK time)\n\nFree email alerts before it opens: link in bio\n#Inter #Liverpool",
+   "text_social": "⏰ Opens Monday: Inter v Liverpool\n🏟️ Match day: Tue 19 Jan\nMembers' sale opens Mon 4 Jan, 08:15 (UK time)\n\nFree email alerts before it opens: link in bio\n#Inter #Liverpool #ChampionsLeague",
+   "opens_at": "2027-01-04T08:15:00+00:00",
+   "post_after": "2026-12-31T04:00:00.000Z",
+   "source": "https://www.liverpoolfc.com/tickets/match/liverpool-champions-league-internazionale-202627",
+   "match_at": "2027-01-19T20:00:00+00:00",
+   "match_line": "Inter v Liverpool",
+   "tier": 2,
+   "phase": "member_sale"
   }
  ],
  "history": [
+  {
+   "match_line": "Inter v Liverpool",
+   "phase": "member_sale",
+   "id": "2e243c5e6a89be7b",
+   "at": "2026-12-31T04:00:00.000Z"
+  },
   {
    "match_line": "AEK Athens v Roma",
    "phase": "general_sale",
@@ -64,12 +70,6 @@
    "phase": "member_sale",
    "id": "812ecfdf45282c69",
    "at": "2026-12-25T04:00:00.000Z"
-  },
-  {
-   "match_line": "Liverpool v Crystal Palace",
-   "phase": "registration",
-   "id": "6acc5d131304767f",
-   "at": "2026-12-24T04:00:00.000Z"
   }
  ]
 }
