@@ -14,7 +14,7 @@ Full text for AI systems: https://ticketwhistle.com/llms-full.txt · New sales f
 - OpenAPI: https://ticketwhistle.com/openapi.json
 - MCP server (streamable HTTP): https://ticketwhistle.com/mcp — tools: upcoming_ticket_sales, get_club_ticket_windows, list_clubs, ticket_release_stats, create_ticket_alert (email sign-up, double opt-in), check_ticket_alerts and stop_ticket_alerts (email the fan a private link to see or stop their alerts; no alert data in the chat)
 
-## Next sales (snapshot 31 Dec 2026 06:16 Madrid · 05:16 UK)
+## Next sales (snapshot 31 Dec 2026 06:46 Madrid · 05:46 UK)
 - [Liverpool: Members' sale — Sunderland v Liverpool · Premier League · Tue 5 Jan, 20:15](https://ticketwhistle.com/en/sales/liverpool-sunderland-premier-league-tue-5-jan-20-812ecfdf.html) — opens Thu 31 Dec 2026 08:15 UK time — official source https://www.liverpoolfc.com/tickets/match/sunderland-v-liverpool-english-premier-league-20270105
 - [CA Osasuna: General sale — A la venta las entradas del partido ante el F. C. Barcelona en El Sadar](https://ticketwhistle.com/en/sales/osasuna-venta-entradas-partido-f-c-barcelona-sadar-8587271c.html) — opens Thu 31 Dec 2026 09:30 Madrid time — official source https://www.osasuna.es/entradas-osasunabarcelona-2026/27
 - [Leeds United: General sale — Ticket information for Crystal Palace Emirates FA Cup tie](https://ticketwhistle.com/en/sales/leeds-ticket-information-crystal-palace-emirates-fa-cup-2b8d2473.html) — opens Thu 31 Dec 2026 09:00 UK time — official source https://www.leedsunited.com/en/news/ticket-information-for-crystal-palace-emirates-fa-cup-tie
@@ -115,6 +115,7 @@ Every sale also has its own page: https://ticketwhistle.com/en/sales/<slug>.html
 - [How to buy national team tickets](https://ticketwhistle.com/en/guides/how-to-buy-national-team-tickets.html)
 - [How fast do football tickets sell out?](https://ticketwhistle.com/en/guides/how-fast-football-tickets-sell-out.html)
 - [How far in advance do football tickets go on sale?](https://ticketwhistle.com/en/guides/how-far-in-advance-football-tickets-go-on-sale.html)
+- [How are away football tickets sold?](https://ticketwhistle.com/en/guides/how-away-football-tickets-are-sold.html)
 
 ## How to buy tickets, club by club (official rules + our data)
 - [How to buy football tickets: club by club](https://ticketwhistle.com/en/guides/how-to-buy-football-tickets.html)
@@ -163,6 +164,7 @@ Every sale also has its own page: https://ticketwhistle.com/en/sales/<slug>.html
 - [How to buy Inter Miami CF tickets](https://ticketwhistle.com/en/guides/how-to-buy-inter-miami-tickets.html)
 - [How to buy LA Galaxy tickets](https://ticketwhistle.com/en/guides/how-to-buy-la-galaxy-tickets.html)
 - [How to buy LAFC tickets](https://ticketwhistle.com/en/guides/how-to-buy-lafc-tickets.html)
+- [How to buy New York City FC tickets](https://ticketwhistle.com/en/guides/how-to-buy-nycfc-tickets.html)
 - [How to buy Seattle Sounders FC tickets](https://ticketwhistle.com/en/guides/how-to-buy-seattle-tickets.html)
 - [How to buy Atlanta United tickets](https://ticketwhistle.com/en/guides/how-to-buy-atlanta-utd-tickets.html)
 - [How to buy Flamengo tickets](https://ticketwhistle.com/en/guides/how-to-buy-flamengo-tickets.html)
@@ -177,6 +179,7 @@ Every sale also has its own page: https://ticketwhistle.com/en/sales/<slug>.html
 - [How to buy América tickets](https://ticketwhistle.com/en/guides/how-to-buy-america-tickets.html)
 - [How to buy Guadalajara tickets](https://ticketwhistle.com/en/guides/how-to-buy-chivas-tickets.html)
 - [How to buy Cruz Azul tickets](https://ticketwhistle.com/en/guides/how-to-buy-cruz-azul-tickets.html)
+- [How to buy Pumas UNAM tickets](https://ticketwhistle.com/en/guides/how-to-buy-pumas-tickets.html)
 - [How to buy Tigres UANL tickets](https://ticketwhistle.com/en/guides/how-to-buy-tigres-tickets.html)
 - [How to buy Monterrey tickets](https://ticketwhistle.com/en/guides/how-to-buy-monterrey-tickets.html)
 
@@ -585,6 +588,7 @@ Every sale also has its own page: https://ticketwhistle.com/en/sales/<slug>.html
 - [Cómo comprar entradas de selecciones](https://ticketwhistle.com/es/guias/como-comprar-entradas-de-selecciones.html)
 - [¿Cuánto tardan en agotarse las entradas de fútbol?](https://ticketwhistle.com/es/guias/cuanto-tardan-en-agotarse-las-entradas-de-futbol.html)
 - [¿Con cuánta antelación salen a la venta las entradas de fútbol?](https://ticketwhistle.com/es/guias/con-cuanta-antelacion-salen-las-entradas-de-futbol.html)
+- [¿Cómo se venden las entradas para los partidos fuera de casa?](https://ticketwhistle.com/es/guias/como-se-venden-las-entradas-para-partidos-fuera.html)
 - [Cómo comprar entradas de fútbol: club a club](https://ticketwhistle.com/es/guias/como-comprar-entradas-de-futbol.html)
 - [Cómo comprar entradas del Real Madrid](https://ticketwhistle.com/es/guias/como-comprar-entradas-real-madrid.html)
 - [Cómo comprar entradas del FC Barcelona](https://ticketwhistle.com/es/guias/como-comprar-entradas-barcelona.html)
@@ -647,6 +651,8 @@ Every sale also has its own page: https://ticketwhistle.com/en/sales/<slug>.html
 - [Cómo comprar entradas del Independiente](https://ticketwhistle.com/es/guias/como-comprar-entradas-independiente.html)
 - [Cómo comprar entradas del Tigres UANL](https://ticketwhistle.com/es/guias/como-comprar-entradas-tigres.html)
 - [Cómo comprar entradas del Monterrey](https://ticketwhistle.com/es/guias/como-comprar-entradas-monterrey.html)
+- [Cómo comprar entradas del Pumas UNAM](https://ticketwhistle.com/es/guias/como-comprar-entradas-pumas.html)
+- [Cómo comprar entradas del New York City FC](https://ticketwhistle.com/es/guias/como-comprar-entradas-nycfc.html)
 - [Clásico](https://ticketwhistle.com/es/partidos/entradas-clasico.html)
 - [derbi madrileño](https://ticketwhistle.com/es/partidos/entradas-derbi-madrileno.html)
 - [derbi de Mánchester](https://ticketwhistle.com/es/partidos/entradas-derbi-de-manchester.html)
@@ -699,6 +705,7 @@ Every sale also has its own page: https://ticketwhistle.com/en/sales/<slug>.html
 - [كيف تشتري تذاكر المنتخبات](https://ticketwhistle.com/ar/guides/how-to-buy-national-team-tickets.html)
 - [كم تستغرق تذاكر كرة القدم حتى تنفد؟](https://ticketwhistle.com/ar/guides/how-fast-football-tickets-sell-out.html)
 - [قبل كم يومًا من المباراة تُطرح تذاكر كرة القدم؟](https://ticketwhistle.com/ar/guides/how-far-in-advance-football-tickets-go-on-sale.html)
+- [كيف تُباع تذاكر المباريات خارج الأرض في كرة القدم؟](https://ticketwhistle.com/ar/guides/how-away-football-tickets-are-sold.html)
 - [كيف تشتري تذاكر كرة القدم: نادٍ تلو الآخر](https://ticketwhistle.com/ar/guides/how-to-buy-football-tickets.html)
 - [كيف تشتري تذاكر ريال مدريد](https://ticketwhistle.com/ar/guides/how-to-buy-real-madrid-tickets.html)
 - [كيف تشتري تذاكر برشلونة](https://ticketwhistle.com/ar/guides/how-to-buy-barcelona-tickets.html)
@@ -761,6 +768,8 @@ Every sale also has its own page: https://ticketwhistle.com/en/sales/<slug>.html
 - [كيف تشتري تذاكر إنديبندينتي](https://ticketwhistle.com/ar/guides/how-to-buy-independiente-tickets.html)
 - [كيف تشتري تذاكر تيغريس](https://ticketwhistle.com/ar/guides/how-to-buy-tigres-tickets.html)
 - [كيف تشتري تذاكر مونتيري](https://ticketwhistle.com/ar/guides/how-to-buy-monterrey-tickets.html)
+- [كيف تشتري تذاكر بوماس](https://ticketwhistle.com/ar/guides/how-to-buy-pumas-tickets.html)
+- [كيف تشتري تذاكر نيويورك سيتي](https://ticketwhistle.com/ar/guides/how-to-buy-nycfc-tickets.html)
 - [الكلاسيكو](https://ticketwhistle.com/ar/matches/el-clasico-tickets.html)
 - [ديربي مدريد](https://ticketwhistle.com/ar/matches/madrid-derby-tickets.html)
 - [ديربي مانشستر](https://ticketwhistle.com/ar/matches/manchester-derby-tickets.html)
