@@ -1,19 +1,6 @@
 {
- "generated_at": "2026-12-31T04:00:00.000Z",
+ "generated_at": "2027-01-01T04:00:00.000Z",
  "clips": [
-  {
-   "id": "5106afd024d12bf7",
-   "file": "/assets/v/aek-athens-v-roma-5106afd024d12bf7.mp4",
-   "text": "⏰ Opens Wednesday: AEK Athens v Roma\nGeneral sale opens Wed 30 Dec, 15:00 (Italy time)\n\nFree email alerts before it opens: link in bio\n#AEKAthens #Roma",
-   "text_social": "⏰ Opens Wednesday: AEK Athens v Roma\nGeneral sale opens Wed 30 Dec, 15:00 (Italy time)\n\nFree email alerts before it opens: link in bio\n#AEKAthens #Roma #ChampionsLeague",
-   "opens_at": "2026-12-30T15:00:00+01:00",
-   "post_after": "2026-12-30T04:00:00.000Z",
-   "source": "https://www.asroma.com/it/notizie/76420/aek-atene-roma-le-info-sui-biglietti-dedicati-ai-tifosi-giallorossi",
-   "match_at": null,
-   "match_line": "AEK Athens v Roma",
-   "tier": 1,
-   "phase": "general_sale"
-  },
   {
    "id": "2e243c5e6a89be7b",
    "file": "/assets/v/inter-v-liverpool-2e243c5e6a89be7b.mp4",
@@ -26,9 +13,28 @@
    "match_line": "Inter v Liverpool",
    "tier": 2,
    "phase": "member_sale"
+  },
+  {
+   "id": "86fb5df8d399624c",
+   "file": "/assets/v/manchester-united-v-liverpool-86fb5df8d399624c.mp4",
+   "text": "⏰ Opens Tuesday: Manchester United v Liverpool\n🏟️ Match day: Sun 24 Jan\nMembers' sale opens Tue 5 Jan, 08:15 (UK time)\n\nFree email alerts before it opens: link in bio\n#ManchesterUnited #Liverpool",
+   "text_social": "⏰ Opens Tuesday: Manchester United v Liverpool\n🏟️ Match day: Sun 24 Jan\nMembers' sale opens Tue 5 Jan, 08:15 (UK time)\n\nFree email alerts before it opens: link in bio\n#ManchesterUnited #Liverpool #PremierLeague",
+   "opens_at": "2027-01-05T08:15:00+00:00",
+   "post_after": "2027-01-01T04:00:00.000Z",
+   "source": "https://www.liverpoolfc.com/tickets/match/manchester-united-v-liverpool-english-premier-league-20270124",
+   "match_at": "2027-01-24T16:30:00+00:00",
+   "match_line": "Manchester United v Liverpool",
+   "tier": 2,
+   "phase": "member_sale"
   }
  ],
  "history": [
+  {
+   "match_line": "Manchester United v Liverpool",
+   "phase": "member_sale",
+   "id": "86fb5df8d399624c",
+   "at": "2027-01-01T04:00:00.000Z"
+  },
   {
    "match_line": "Inter v Liverpool",
    "phase": "member_sale",
@@ -64,12 +70,6 @@
    "phase": "member_sale",
    "id": "62a8ebcb07636da2",
    "at": "2026-12-26T04:00:00.000Z"
-  },
-  {
-   "match_line": "Sunderland v Liverpool",
-   "phase": "member_sale",
-   "id": "812ecfdf45282c69",
-   "at": "2026-12-25T04:00:00.000Z"
   }
  ]
 }
