@@ -1,6 +1,6 @@
 {
   "about": "Live block list for ticketwhistle.com's bouncer (netlify/lib/shield.mjs). Read every ~10 min by the site, no deploy needed. Only browser-looking user agents are ever blocked; declared bots (Googlebot, GPTBot, ClaudeBot...) never. Rules: {cidr} or {ua} (exact substring) or both (both must match) = block; {allow: cidr} = never block. Every block rule must have why, added and expires (max 30 days). Built-in (no rule needed): Alibaba, Tencent and Huawei Cloud networks. Kept by the daily TicketWhistle bot watchdog task.",
-  "updated": "2026-12-29T02:50:00Z",
+  "updated": "2026-12-31T02:55:00Z",
   "rules": [
     {
       "allow": "57.141.0.0/16",
@@ -88,9 +88,9 @@
         "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
       ],
       "action": "challenge",
-      "why": "Copier pool's Linux Chrome 159 disguise, still arriving from home lines (BR 189.81/189.104, Pilot Fiber NY) after the 18 Dec hosting block: ~50 reads/h, fires /api/hit. Challenge = real Linux Chrome users pass the 1-second check by themselves; mainly so /api/hit (12-17d) stops counting this string. Added for Borja's 'honest visitor count' (18 Dec).",
+      "why": "Copier pool's Linux Chrome 159 disguise, still arriving from home lines (BR 189.81/189.104, Pilot Fiber NY) after the 18 Dec hosting block: ~50 reads/h, fires /api/hit. Challenge = real Linux Chrome users pass the 1-second check by themselves; mainly so /api/hit (12-17d) stops counting this string. Added for Borja's 'honest visitor count' (18 Dec). | Renewed 31 Dec: surged to 8.6k requests/24 h (1,676 /api/hit ignored), RCN/Sky/ISP-proxy pool, still 2-12 reads per address.",
       "added": "2026-12-18",
-      "expires": "2027-01-01"
+      "expires": "2027-01-15"
     },
     {
       "cidr": "35.206.92.205/32",
