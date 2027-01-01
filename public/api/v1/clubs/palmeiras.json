@@ -2,8 +2,8 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2027-01-01T18:31:07.594711+00:00",
- "last_scan": "2027-01-01T18:12:57.543534+00:00",
+ "generated_at": "2027-01-01T19:01:34.918789+00:00",
+ "last_scan": "2027-01-01T18:42:57.598194+00:00",
  "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
  "club": {
   "id": "palmeiras",
@@ -42,6 +42,42 @@
   "popularity_rank": 37
  },
  "windows": [
+  {
+   "id": "b8402fb69e69b4da",
+   "club_id": "palmeiras",
+   "club": "Palmeiras",
+   "title": "Gabriel aprova função de lateral e projeta arena lotada: ‘Torcida diferenciada’",
+   "match_name": null,
+   "phase": "sold_out",
+   "phase_label_en": "Sold out",
+   "opens_at": null,
+   "announced_at": "2027-01-01T03:22:52+00:00",
+   "has_time": false,
+   "timezone": "America/Sao_Paulo",
+   "league": "Brasileirão",
+   "competition": null,
+   "status": "sold_out",
+   "source_url": "https://palmeiras.com.br",
+   "source_kind": "headline",
+   "two_sources": false,
+   "match_at": null,
+   "match_verified": false,
+   "first_seen": "2027-01-01T18:42:57.598194+00:00",
+   "last_checked": "2027-01-01T18:42:57.598194+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/palmeiras.html",
+   "official_tickets": "https://palmeiras.com.br",
+   "slug": "palmeiras-gabriel-aprova-funcao-lateral-e-projeta-arena-b8402fb6",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/palmeiras-gabriel-aprova-funcao-lateral-e-projeta-arena-b8402fb6.html",
+    "en": "https://ticketwhistle.com/en/sales/palmeiras-gabriel-aprova-funcao-lateral-e-projeta-arena-b8402fb6.html",
+    "ar": "https://ticketwhistle.com/ar/sales/palmeiras-gabriel-aprova-funcao-lateral-e-projeta-arena-b8402fb6.html",
+    "it": "https://ticketwhistle.com/it/vendite/palmeiras-gabriel-aprova-funcao-lateral-e-projeta-arena-b8402fb6.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/palmeiras-gabriel-aprova-funcao-lateral-e-projeta-arena-b8402fb6.html",
+    "de": "https://ticketwhistle.com/de/verkauf/palmeiras-gabriel-aprova-funcao-lateral-e-projeta-arena-b8402fb6.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/palmeiras-gabriel-aprova-funcao-lateral-e-projeta-arena-b8402fb6.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/palmeiras-gabriel-aprova-funcao-lateral-e-projeta-arena-b8402fb6.html"
+   }
+  },
   {
    "id": "13bdbdb259911dff",
    "club_id": "palmeiras",
