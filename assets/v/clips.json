@@ -1,19 +1,6 @@
 {
- "generated_at": "2027-01-01T04:00:00.000Z",
+ "generated_at": "2027-01-02T04:00:00.000Z",
  "clips": [
-  {
-   "id": "2e243c5e6a89be7b",
-   "file": "/assets/v/inter-v-liverpool-2e243c5e6a89be7b.mp4",
-   "text": "⏰ Opens Monday: Inter v Liverpool\n🏟️ Match day: Tue 19 Jan\nMembers' sale opens Mon 4 Jan, 08:15 (UK time)\n\nFree email alerts before it opens: link in bio\n#Inter #Liverpool",
-   "text_social": "⏰ Opens Monday: Inter v Liverpool\n🏟️ Match day: Tue 19 Jan\nMembers' sale opens Mon 4 Jan, 08:15 (UK time)\n\nFree email alerts before it opens: link in bio\n#Inter #Liverpool #ChampionsLeague",
-   "opens_at": "2027-01-04T08:15:00+00:00",
-   "post_after": "2026-12-31T04:00:00.000Z",
-   "source": "https://www.liverpoolfc.com/tickets/match/liverpool-champions-league-internazionale-202627",
-   "match_at": "2027-01-19T20:00:00+00:00",
-   "match_line": "Inter v Liverpool",
-   "tier": 2,
-   "phase": "member_sale"
-  },
   {
    "id": "86fb5df8d399624c",
    "file": "/assets/v/manchester-united-v-liverpool-86fb5df8d399624c.mp4",
@@ -26,9 +13,28 @@
    "match_line": "Manchester United v Liverpool",
    "tier": 2,
    "phase": "member_sale"
+  },
+  {
+   "id": "d7c7cf26c48101a1",
+   "file": "/assets/v/arsenal-v-fulham-d7c7cf26c48101a1.mp4",
+   "text": "⏰ Opens Friday: Arsenal v Fulham\n🏟️ Match day: Sat 20 Feb\nBallot opens Fri 8 Jan, 12:00 (UK time)\n\nFree email alerts before it opens: link in bio\n#Arsenal #Fulham",
+   "text_social": "⏰ Opens Friday: Arsenal v Fulham\n🏟️ Match day: Sat 20 Feb\nBallot opens Fri 8 Jan, 12:00 (UK time)\n\nFree email alerts before it opens: link in bio\n#Arsenal #Fulham #PremierLeague",
+   "opens_at": "2027-01-08T12:00:00+00:00",
+   "post_after": "2027-01-02T04:00:00.000Z",
+   "source": "https://www.arsenal.com/ticket-information/ticket-information-arsenal-v-fulham-aJCbf0x7gg3Z",
+   "match_at": "2027-02-20T12:30:00+00:00",
+   "match_line": "Arsenal v Fulham",
+   "tier": 2,
+   "phase": "ballot"
   }
  ],
  "history": [
+  {
+   "match_line": "Arsenal v Fulham",
+   "phase": "ballot",
+   "id": "d7c7cf26c48101a1",
+   "at": "2027-01-02T04:00:00.000Z"
+  },
   {
    "match_line": "Manchester United v Liverpool",
    "phase": "member_sale",
@@ -64,12 +70,6 @@
    "phase": "member_sale",
    "id": "59de7035420e6423",
    "at": "2026-12-27T04:00:00.000Z"
-  },
-  {
-   "match_line": "Everton v Man City",
-   "phase": "member_sale",
-   "id": "62a8ebcb07636da2",
-   "at": "2026-12-26T04:00:00.000Z"
   }
  ]
 }
