@@ -1,6 +1,6 @@
-# Accuracy check 2026-12-31 03:56 UTC
-Sales checked: 151 on 47 pages · accuracy 93.4% · {'VERIFIED': 141, 'NOT_ON_PAGE': 9, 'CHECK': 1, 'UNVERIFIABLE': 0}
-Tokens: {'input_tokens': 126510, 'output_tokens': 32708, 'cache_read_input_tokens': 33442, 'cache_creation_input_tokens': 727}
+# Accuracy check 2027-01-01 04:06 UTC
+Sales checked: 135 on 46 pages · accuracy 93.3% · {'VERIFIED': 125, 'NOT_ON_PAGE': 7, 'CHECK': 2, 'UNVERIFIABLE': 1}
+Tokens: {'input_tokens': 114560, 'output_tokens': 34257, 'cache_read_input_tokens': 31988, 'cache_creation_input_tokens': 727}
 
 ## Problems (fix these)
 - **HIGH** NOT_ON_PAGE · Real Madrid · Real Madrid CF - Levante UD · general_sale · page shows no dated sale · https://www.realmadrid.com/es-ES/futbol/partidos/entradas/real-madrid-levante-09-01-2027
