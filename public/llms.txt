@@ -14,7 +14,7 @@ Full text for AI systems: https://ticketwhistle.com/llms-full.txt · New sales f
 - OpenAPI: https://ticketwhistle.com/openapi.json
 - MCP server (streamable HTTP): https://ticketwhistle.com/mcp — tools: upcoming_ticket_sales, get_club_ticket_windows, list_clubs, ticket_release_stats, create_ticket_alert (email sign-up, double opt-in), check_ticket_alerts and stop_ticket_alerts (email the fan a private link to see or stop their alerts; no alert data in the chat)
 
-## Next sales (snapshot 01 Jan 2027 06:22 Madrid · 05:22 UK)
+## Next sales (snapshot 01 Jan 2027 06:52 Madrid · 05:52 UK)
 - [Leeds United: Ballot / application — Ticket information for trip to Tottenham Hotspur](https://ticketwhistle.com/en/sales/leeds-ticket-information-trip-to-tottenham-hotspur-bbdedc65.html) — opens Fri 01 Jan 2027 10:00 UK time — official source https://www.leedsunited.com/en/news/ticket-information-for-trip-to-tottenham-hotspur
 - [Wrexham AFC: General sale — Middlesbrough vs Wrexham AFC Ticket & Travel Information](https://ticketwhistle.com/en/sales/wrexham-middlesbrough-afc-ticket-travel-information-30d2aa08.html) — opens Fri 01 Jan 2027 17:00 UK time — official source https://www.wrexhamafc.co.uk/news/2026/december/29/middlesbrough-vs-wrexham-afc-ticket---travel-information/
 - [AFC Bournemouth: Members' sale — Information & points drop: Leeds United (A)](https://ticketwhistle.com/en/sales/bournemouth-information-points-drop-leeds-united-0a03b423.html) — opens Sun 03 Jan 2027 10:00 UK time — official source https://www.afcb.co.uk/news/2026/december/28/information---points-drop--leeds-united--a-/
@@ -24,7 +24,7 @@ Full text for AI systems: https://ticketwhistle.com/llms-full.txt · New sales f
 - [Liverpool: Members' sale — Internazionale v Liverpool · Champions League · Tue 19 Jan, 20:00](https://ticketwhistle.com/en/sales/liverpool-internazionale-champions-league-tue-19-jan-20-2e243c5e.html) — opens Mon 04 Jan 2027 08:15 UK time — official source https://www.liverpoolfc.com/tickets/match/liverpool-champions-league-internazionale-202627
 - [Real Madrid: General sale — Real Madrid CF - Levante UD](https://ticketwhistle.com/en/sales/real-madrid-levante-79a95bbc.html) — opens Mon 04 Jan 2027 10:00 Madrid time — official source https://www.realmadrid.com/es-ES/futbol/partidos/entradas/real-madrid-levante-09-01-2027
 - [Sheffield United: Members' sale — Charlton Home Ticket Details](https://ticketwhistle.com/en/sales/sheffield-utd-charlton-home-ticket-details-feef19f3.html) — opens Mon 04 Jan 2027 09:00 UK time — official source https://www.sufc.co.uk/news/2026/december/30/charlton-home-tickets/
-- [Preston North End: Members' sale — Tickets: Sheffield United (A)](https://ticketwhistle.com/en/sales/preston-tickets-sheffield-united-bfcfd689.html) — opens Mon 04 Jan 2027 09:00 UK time — official source https://www.pnefc.net/news/2026/december/31/tickets--sheffield-united--a-/
+- [Preston North End: On sale — Tickets: Sheffield United (A)](https://ticketwhistle.com/en/sales/preston-tickets-sheffield-united-d2b296fe.html) — opens Mon 04 Jan 2027 09:00 UK time — official source https://www.pnefc.net/news/2026/december/31/tickets--sheffield-united--a-/
 - [Aston Villa: Members' sale — Manchester United ticket details](https://ticketwhistle.com/en/sales/aston-villa-manchester-united-ticket-details-54fc96ac.html) — opens Mon 04 Jan 2027 09:30 UK time — official source https://www.avfc.co.uk/news/2026/december/18/ticketing-manchester-united-home-ticket-details-26-27/
 - [Hull City: Members' sale — Ticket Details: Brentford (A)](https://ticketwhistle.com/en/sales/hull-ticket-details-brentford-965157f6.html) — opens Mon 04 Jan 2027 09:30 UK time — official source https://www.wearehullcity.co.uk/news/2026/december/20/ticket-details-brentford-a-26-27/
 - [Fulham: Members' sale — Aston Villa (H) tickets](https://ticketwhistle.com/en/sales/fulham-aston-villa-h-tickets-ffa63044.html) — opens Mon 04 Jan 2027 09:30 UK time — official source https://www.fulhamfc.com/news/2026/december/22/aston-villa-tickets/
@@ -81,6 +81,17 @@ Every sale also has its own page: https://ticketwhistle.com/en/sales/<slug>.html
 - [Türkiye national team tickets](https://ticketwhistle.com/en/turkiye-national-team-tickets.html) — TFF sells Türkiye national team home tickets only on tff.org. No sale is announced right now: follow the team and we email you as soon as one is.
 - [Denmark national team tickets](https://ticketwhistle.com/en/denmark-national-team-tickets.html) — DBU sells Denmark national team home tickets only on dbu.dk/landshold. No sale is announced right now: follow the team and we email you as soon as one is.
 - [Poland national team tickets](https://ticketwhistle.com/en/poland-national-team-tickets.html) — PZPN sells Poland national team home tickets only on bilety.laczynaspilka.pl (PZPN). No sale is announced right now: follow the team and we email you as soon as one is.
+- [Scotland national team tickets](https://ticketwhistle.com/en/scotland-national-team-tickets.html) — Scottish FA sells Scotland national team home tickets only on tickets.scottishfa.co.uk. No sale is announced right now: follow the team and we email you as soon as one is.
+- [Wales national team tickets](https://ticketwhistle.com/en/wales-national-team-tickets.html) — FAW sells Wales national team home tickets only on eticketing.co.uk/fawtickets (FAW). No sale is announced right now: follow the team and we email you as soon as one is.
+- [Republic of Ireland national team tickets](https://ticketwhistle.com/en/republic-of-ireland-national-team-tickets.html) — FAI sells Republic of Ireland national team home tickets only on fai.ie/tickets. No sale is announced right now: follow the team and we email you as soon as one is.
+- [Sweden national team tickets](https://ticketwhistle.com/en/sweden-national-team-tickets.html) — Sweden national team tickets go on sale on 12 January 2027, 10:00 (Sweden time), only on svenskfotboll.se/biljett. This first window is for members only; the general sale comes later.
+- [Norway national team tickets](https://ticketwhistle.com/en/norway-national-team-tickets.html) — NFF sells Norway national team home tickets only on fotball.no · billetter. No sale is announced right now: follow the team and we email you as soon as one is.
+- [Austria national team tickets](https://ticketwhistle.com/en/austria-national-team-tickets.html) — ÖFB sells Austria national team home tickets only on oefb.at/tickets. No sale is announced right now: follow the team and we email you as soon as one is.
+- [Serbia national team tickets](https://ticketwhistle.com/en/serbia-national-team-tickets.html) — FSS sells Serbia national team home tickets only on iticket.rs (FSS). No sale is announced right now: follow the team and we email you as soon as one is.
+- [Ukraine national team tickets](https://ticketwhistle.com/en/ukraine-national-team-tickets.html) — Ukraine national team home games are played abroad for security reasons; the UAF posts the official ticket link for each game on uaf.ua. No sale is announced right now: follow the team and we email you as soon as one is.
+- [Greece national team tickets](https://ticketwhistle.com/en/greece-national-team-tickets.html) — EPO sells Greece national team home tickets only on pame-ethniki.gr (EPO). No sale is announced right now: follow the team and we email you as soon as one is.
+- [Czechia national team tickets](https://ticketwhistle.com/en/czechia-national-team-tickets.html) — FAČR sells Czechia national team home tickets only on fotbal.cz · Fotbal+. No sale is announced right now: follow the team and we email you as soon as one is.
+- [Romania national team tickets](https://ticketwhistle.com/en/romania-national-team-tickets.html) — FRF sells Romania national team home tickets only on bilete.frf.ro. No sale is announced right now: follow the team and we email you as soon as one is.
 - [Brazil national team tickets](https://ticketwhistle.com/en/brazil-national-team-tickets.html) — CBF sells Brazil national team home tickets only on cbf.com.br. No sale is announced right now: follow the team and we email you as soon as one is.
 - [Argentina national team tickets](https://ticketwhistle.com/en/argentina-national-team-tickets.html) — AFA sells Argentina national team home tickets only on deportick.com (AFA). No sale is announced right now: follow the team and we email you as soon as one is.
 - [USA national team tickets](https://ticketwhistle.com/en/usa-national-team-tickets.html) — U.S. Soccer sells USA national team home tickets only on ussoccer.com. No sale is announced right now: follow the team and we email you as soon as one is.
@@ -127,6 +138,7 @@ Every sale also has its own page: https://ticketwhistle.com/en/sales/<slug>.html
 - [How to buy Manchester City tickets](https://ticketwhistle.com/en/guides/how-to-buy-man-city-tickets.html)
 - [How to buy Manchester United tickets](https://ticketwhistle.com/en/guides/how-to-buy-man-utd-tickets.html)
 - [How to buy Newcastle United tickets](https://ticketwhistle.com/en/guides/how-to-buy-newcastle-tickets.html)
+- [How to buy Sunderland tickets](https://ticketwhistle.com/en/guides/how-to-buy-sunderland-tickets.html)
 - [How to buy Tottenham Hotspur tickets](https://ticketwhistle.com/en/guides/how-to-buy-spurs-tickets.html)
 - [How to buy Paris Saint-Germain tickets](https://ticketwhistle.com/en/guides/how-to-buy-psg-tickets.html)
 - [How to buy Bayern München tickets](https://ticketwhistle.com/en/guides/how-to-buy-bayern-tickets.html)
@@ -653,6 +665,7 @@ Every sale also has its own page: https://ticketwhistle.com/en/sales/<slug>.html
 - [Cómo comprar entradas del Monterrey](https://ticketwhistle.com/es/guias/como-comprar-entradas-monterrey.html)
 - [Cómo comprar entradas del Pumas UNAM](https://ticketwhistle.com/es/guias/como-comprar-entradas-pumas.html)
 - [Cómo comprar entradas del New York City FC](https://ticketwhistle.com/es/guias/como-comprar-entradas-nycfc.html)
+- [Cómo comprar entradas del Sunderland](https://ticketwhistle.com/es/guias/como-comprar-entradas-sunderland.html)
 - [Clásico](https://ticketwhistle.com/es/partidos/entradas-clasico.html)
 - [derbi madrileño](https://ticketwhistle.com/es/partidos/entradas-derbi-madrileno.html)
 - [derbi de Mánchester](https://ticketwhistle.com/es/partidos/entradas-derbi-de-manchester.html)
@@ -770,6 +783,7 @@ Every sale also has its own page: https://ticketwhistle.com/en/sales/<slug>.html
 - [كيف تشتري تذاكر مونتيري](https://ticketwhistle.com/ar/guides/how-to-buy-monterrey-tickets.html)
 - [كيف تشتري تذاكر بوماس](https://ticketwhistle.com/ar/guides/how-to-buy-pumas-tickets.html)
 - [كيف تشتري تذاكر نيويورك سيتي](https://ticketwhistle.com/ar/guides/how-to-buy-nycfc-tickets.html)
+- [كيف تشتري تذاكر سندرلاند](https://ticketwhistle.com/ar/guides/how-to-buy-sunderland-tickets.html)
 - [الكلاسيكو](https://ticketwhistle.com/ar/matches/el-clasico-tickets.html)
 - [ديربي مدريد](https://ticketwhistle.com/ar/matches/madrid-derby-tickets.html)
 - [ديربي مانشستر](https://ticketwhistle.com/ar/matches/manchester-derby-tickets.html)
