@@ -2,9 +2,9 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2027-01-02T06:59:29.076042+00:00",
- "last_scan": "2027-01-02T06:41:04.957213+00:00",
- "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "generated_at": "2027-01-02T07:28:48.681253+00:00",
+ "last_scan": "2027-01-02T07:10:43.462944+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. 'away_club_id' names the visiting club whose fans can buy in this home-club sale ('away_fans': 'visitors' = a sale for visiting fans, 'general' = a general sale open to everyone), else null. Always confirm on the official page before buying.",
  "club": {
   "id": "osasuna",
   "name": "CA Osasuna",
@@ -79,7 +79,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-26T09:47:54.384514+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/osasuna.html",
    "official_tickets": "https://entradas.osasuna.es/",
    "slug": "osasuna-venta-entradas-partido-f-c-barcelona-sadar-8587271c",
@@ -92,7 +92,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/osasuna-venta-entradas-partido-f-c-barcelona-sadar-8587271c.html",
     "pt": "https://ticketwhistle.com/pt/vendas/osasuna-venta-entradas-partido-f-c-barcelona-sadar-8587271c.html",
     "tr": "https://ticketwhistle.com/tr/satislar/osasuna-venta-entradas-partido-f-c-barcelona-sadar-8587271c.html"
-   }
+   },
+   "away_club_id": "barcelona",
+   "away_fans": "general"
   },
   {
    "id": "cb8495d4b3434cfb",
@@ -115,7 +117,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-26T09:47:54.384514+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/osasuna.html",
    "official_tickets": "https://entradas.osasuna.es/",
    "slug": "osasuna-venta-entradas-partido-f-c-barcelona-sadar-cb8495d4",
@@ -128,7 +130,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/osasuna-venta-entradas-partido-f-c-barcelona-sadar-cb8495d4.html",
     "pt": "https://ticketwhistle.com/pt/vendas/osasuna-venta-entradas-partido-f-c-barcelona-sadar-cb8495d4.html",
     "tr": "https://ticketwhistle.com/tr/satislar/osasuna-venta-entradas-partido-f-c-barcelona-sadar-cb8495d4.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "09e683dddd57f751",
@@ -151,7 +155,7 @@
    "match_at": "2027-01-02T18:30:00+01:00",
    "match_verified": true,
    "first_seen": "2026-12-24T05:08:20.474274+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/osasuna.html",
    "official_tickets": "https://entradas.osasuna.es/",
    "slug": "osasuna-abierto-plazo-inscripcion-sorteo-entradas-partido-real-09e683dd",
@@ -164,7 +168,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/osasuna-abierto-plazo-inscripcion-sorteo-entradas-partido-real-09e683dd.html",
     "pt": "https://ticketwhistle.com/pt/vendas/osasuna-abierto-plazo-inscripcion-sorteo-entradas-partido-real-09e683dd.html",
     "tr": "https://ticketwhistle.com/tr/satislar/osasuna-abierto-plazo-inscripcion-sorteo-entradas-partido-real-09e683dd.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "7f0c21530bddf720",
@@ -187,7 +193,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-11T13:14:08.186812+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/osasuna.html",
    "official_tickets": "https://entradas.osasuna.es/",
    "slug": "osasuna-manana-se-ponen-venta-entradas-eliminatoria-copa-7f0c2153",
@@ -200,7 +206,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/osasuna-manana-se-ponen-venta-entradas-eliminatoria-copa-7f0c2153.html",
     "pt": "https://ticketwhistle.com/pt/vendas/osasuna-manana-se-ponen-venta-entradas-eliminatoria-copa-7f0c2153.html",
     "tr": "https://ticketwhistle.com/tr/satislar/osasuna-manana-se-ponen-venta-entradas-eliminatoria-copa-7f0c2153.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "e5c153f4ed2c3f6f",
@@ -223,7 +231,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-05T18:22:07.623487+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/osasuna.html",
    "official_tickets": "https://entradas.osasuna.es/",
    "slug": "osasuna-venta-entradas-partido-villarreal-c-f-e5c153f4",
@@ -236,7 +244,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/osasuna-venta-entradas-partido-villarreal-c-f-e5c153f4.html",
     "pt": "https://ticketwhistle.com/pt/vendas/osasuna-venta-entradas-partido-villarreal-c-f-e5c153f4.html",
     "tr": "https://ticketwhistle.com/tr/satislar/osasuna-venta-entradas-partido-villarreal-c-f-e5c153f4.html"
-   }
+   },
+   "away_club_id": "villarreal",
+   "away_fans": "general"
   },
   {
    "id": "845095b41f06fcbe",
@@ -259,7 +269,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-07T13:25:15.582798+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/osasuna.html",
    "official_tickets": "https://entradas.osasuna.es/",
    "slug": "osasuna-venta-entradas-encuentro-real-madrid-santiago-bernabeu-845095b4",
@@ -272,7 +282,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/osasuna-venta-entradas-encuentro-real-madrid-santiago-bernabeu-845095b4.html",
     "pt": "https://ticketwhistle.com/pt/vendas/osasuna-venta-entradas-encuentro-real-madrid-santiago-bernabeu-845095b4.html",
     "tr": "https://ticketwhistle.com/tr/satislar/osasuna-venta-entradas-encuentro-real-madrid-santiago-bernabeu-845095b4.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "4b594dd02c464cce",
@@ -295,7 +307,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-06T03:01:50.611365+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/osasuna.html",
    "official_tickets": "https://entradas.osasuna.es/",
    "slug": "osasuna-venta-entradas-partido-villarreal-c-f-4b594dd0",
@@ -308,7 +320,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/osasuna-venta-entradas-partido-villarreal-c-f-4b594dd0.html",
     "pt": "https://ticketwhistle.com/pt/vendas/osasuna-venta-entradas-partido-villarreal-c-f-4b594dd0.html",
     "tr": "https://ticketwhistle.com/tr/satislar/osasuna-venta-entradas-partido-villarreal-c-f-4b594dd0.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "d28c81661188b7a1",
@@ -344,7 +358,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/osasuna-lunes-se-ponen-venta-entradas-partido-villarreal-d28c8166.html",
     "pt": "https://ticketwhistle.com/pt/vendas/osasuna-lunes-se-ponen-venta-entradas-partido-villarreal-d28c8166.html",
     "tr": "https://ticketwhistle.com/tr/satislar/osasuna-lunes-se-ponen-venta-entradas-partido-villarreal-d28c8166.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "2b553e878cf3bfba",
@@ -380,7 +396,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/osasuna-venta-entradas-partido-villarreal-c-f-2b553e87.html",
     "pt": "https://ticketwhistle.com/pt/vendas/osasuna-venta-entradas-partido-villarreal-c-f-2b553e87.html",
     "tr": "https://ticketwhistle.com/tr/satislar/osasuna-venta-entradas-partido-villarreal-c-f-2b553e87.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "41f8cf9dde878c54",
@@ -403,7 +421,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-26T13:39:03.898096+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/osasuna.html",
    "official_tickets": "https://entradas.osasuna.es/",
    "slug": "osasuna-abierta-venta-entradas-partido-elche-c-f-41f8cf9d",
@@ -416,7 +434,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/osasuna-abierta-venta-entradas-partido-elche-c-f-41f8cf9d.html",
     "pt": "https://ticketwhistle.com/pt/vendas/osasuna-abierta-venta-entradas-partido-elche-c-f-41f8cf9d.html",
     "tr": "https://ticketwhistle.com/tr/satislar/osasuna-abierta-venta-entradas-partido-elche-c-f-41f8cf9d.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "f481b784c34b9234",
@@ -439,7 +459,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-26T13:39:03.898096+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/osasuna.html",
    "official_tickets": "https://entradas.osasuna.es/",
    "slug": "osasuna-venta-entradas-encuentro-mestalla-valencia-c-f-f481b784",
@@ -452,7 +472,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/osasuna-venta-entradas-encuentro-mestalla-valencia-c-f-f481b784.html",
     "pt": "https://ticketwhistle.com/pt/vendas/osasuna-venta-entradas-encuentro-mestalla-valencia-c-f-f481b784.html",
     "tr": "https://ticketwhistle.com/tr/satislar/osasuna-venta-entradas-encuentro-mestalla-valencia-c-f-f481b784.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "c90493619b73924f",
@@ -488,7 +510,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/osasuna-venta-entradas-partido-malaga-c-f-c9049361.html",
     "pt": "https://ticketwhistle.com/pt/vendas/osasuna-venta-entradas-partido-malaga-c-f-c9049361.html",
     "tr": "https://ticketwhistle.com/tr/satislar/osasuna-venta-entradas-partido-malaga-c-f-c9049361.html"
-   }
+   },
+   "away_club_id": "malaga",
+   "away_fans": "general"
   },
   {
    "id": "3c8a7905fcba5cc5",
@@ -524,7 +548,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/osasuna-venta-entradas-encuentro-athletic-3c8a7905.html",
     "pt": "https://ticketwhistle.com/pt/vendas/osasuna-venta-entradas-encuentro-athletic-3c8a7905.html",
     "tr": "https://ticketwhistle.com/tr/satislar/osasuna-venta-entradas-encuentro-athletic-3c8a7905.html"
-   }
+   },
+   "away_club_id": "athletic",
+   "away_fans": "general"
   },
   {
    "id": "21829006cd5324ac",
@@ -560,7 +586,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/osasuna-venta-forma-online-entradas-encuentro-sevilla-f-21829006.html",
     "pt": "https://ticketwhistle.com/pt/vendas/osasuna-venta-forma-online-entradas-encuentro-sevilla-f-21829006.html",
     "tr": "https://ticketwhistle.com/tr/satislar/osasuna-venta-forma-online-entradas-encuentro-sevilla-f-21829006.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "3c1d7d2a9a9ac6ac",
@@ -596,7 +624,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/osasuna-pone-venta-302-entradas-partido-copa-rey-3c1d7d2a.html",
     "pt": "https://ticketwhistle.com/pt/vendas/osasuna-pone-venta-302-entradas-partido-copa-rey-3c1d7d2a.html",
     "tr": "https://ticketwhistle.com/tr/satislar/osasuna-pone-venta-302-entradas-partido-copa-rey-3c1d7d2a.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "0dad8a2f7a017172",
@@ -632,7 +662,49 @@
     "de": "https://ticketwhistle.com/de/verkauf/osasuna-venta-entradas-encuentro-athletic-0dad8a2f.html",
     "pt": "https://ticketwhistle.com/pt/vendas/osasuna-venta-entradas-encuentro-athletic-0dad8a2f.html",
     "tr": "https://ticketwhistle.com/tr/satislar/osasuna-venta-entradas-encuentro-athletic-0dad8a2f.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
+  }
+ ],
+ "away_sales": [
+  {
+   "id": "de79086d95a84ba7",
+   "club_id": "barcelona",
+   "club": "FC Barcelona",
+   "title": "FC Barcelona v Osasuna · La Liga · Sun 02 May",
+   "match_name": "FC Barcelona – Osasuna",
+   "phase": "general_sale",
+   "phase_label_en": "General sale",
+   "opens_at": null,
+   "announced_at": "2026-11-26T13:39:03.898096+00:00",
+   "has_time": false,
+   "timezone": "Europe/Madrid",
+   "league": "LaLiga",
+   "competition": null,
+   "status": "on_sale_or_announced",
+   "source_url": "https://www.fcbarcelona.com/en/tickets/football/regular/champions-league",
+   "source_kind": "platform",
+   "two_sources": false,
+   "match_at": null,
+   "match_verified": false,
+   "first_seen": "2026-11-26T13:39:03.898096+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/barcelona.html",
+   "official_tickets": "https://www.fcbarcelona.es/es/entradas",
+   "slug": "barcelona-osasuna-liga-sun-02-may-de79086d",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/barcelona-osasuna-liga-sun-02-may-de79086d.html",
+    "en": "https://ticketwhistle.com/en/sales/barcelona-osasuna-liga-sun-02-may-de79086d.html",
+    "ar": "https://ticketwhistle.com/ar/sales/barcelona-osasuna-liga-sun-02-may-de79086d.html",
+    "it": "https://ticketwhistle.com/it/vendite/barcelona-osasuna-liga-sun-02-may-de79086d.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/barcelona-osasuna-liga-sun-02-may-de79086d.html",
+    "de": "https://ticketwhistle.com/de/verkauf/barcelona-osasuna-liga-sun-02-may-de79086d.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/barcelona-osasuna-liga-sun-02-may-de79086d.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/barcelona-osasuna-liga-sun-02-may-de79086d.html"
+   },
+   "away_club_id": "osasuna",
+   "away_fans": "general"
   }
  ]
 }

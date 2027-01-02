@@ -2,9 +2,9 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2027-01-02T06:59:29.076042+00:00",
- "last_scan": "2027-01-02T06:41:04.957213+00:00",
- "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "generated_at": "2027-01-02T07:28:48.681253+00:00",
+ "last_scan": "2027-01-02T07:10:43.462944+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. 'away_club_id' names the visiting club whose fans can buy in this home-club sale ('away_fans': 'visitors' = a sale for visiting fans, 'general' = a general sale open to everyone), else null. Always confirm on the official page before buying.",
  "club": {
   "id": "sao-paulo",
   "name": "São Paulo",
@@ -85,7 +85,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sao-paulo-ingressos-x-remo-pelo-campeonato-brasileiro-spfc-bca1db9b.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sao-paulo-ingressos-x-remo-pelo-campeonato-brasileiro-spfc-bca1db9b.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sao-paulo-ingressos-x-remo-pelo-campeonato-brasileiro-spfc-bca1db9b.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "aac4280d93d731e6",
@@ -108,7 +110,7 @@
    "match_at": "2026-11-26T20:00:00-03:00",
    "match_verified": false,
    "first_seen": "2026-12-03T03:28:29.979615+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/sao-paulo.html",
    "official_tickets": "https://www.saopaulofc.net",
    "slug": "sao-paulo-ingressos-x-remo-pelo-campeonato-brasileiro-spfc-aac4280d",
@@ -121,7 +123,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sao-paulo-ingressos-x-remo-pelo-campeonato-brasileiro-spfc-aac4280d.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sao-paulo-ingressos-x-remo-pelo-campeonato-brasileiro-spfc-aac4280d.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sao-paulo-ingressos-x-remo-pelo-campeonato-brasileiro-spfc-aac4280d.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "f01bf30f4cfab5b1",
@@ -144,7 +148,7 @@
    "match_at": "2026-11-26T20:00:00-03:00",
    "match_verified": false,
    "first_seen": "2026-11-29T17:55:40.870207+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/sao-paulo.html",
    "official_tickets": "https://www.saopaulofc.net",
    "slug": "sao-paulo-ingressos-x-remo-pelo-campeonato-brasileiro-spfc-f01bf30f",
@@ -157,7 +161,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sao-paulo-ingressos-x-remo-pelo-campeonato-brasileiro-spfc-f01bf30f.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sao-paulo-ingressos-x-remo-pelo-campeonato-brasileiro-spfc-f01bf30f.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sao-paulo-ingressos-x-remo-pelo-campeonato-brasileiro-spfc-f01bf30f.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "bacde15a4cfd3ed8",
@@ -180,7 +186,7 @@
    "match_at": "2026-11-26T20:00:00-03:00",
    "match_verified": false,
    "first_seen": "2026-11-28T10:50:56.748258+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/sao-paulo.html",
    "official_tickets": "https://www.saopaulofc.net",
    "slug": "sao-paulo-ingressos-x-remo-pelo-campeonato-brasileiro-spfc-bacde15a",
@@ -193,7 +199,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sao-paulo-ingressos-x-remo-pelo-campeonato-brasileiro-spfc-bacde15a.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sao-paulo-ingressos-x-remo-pelo-campeonato-brasileiro-spfc-bacde15a.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sao-paulo-ingressos-x-remo-pelo-campeonato-brasileiro-spfc-bacde15a.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "74acc682f130ba30",
@@ -216,7 +224,7 @@
    "match_at": "2026-11-26T20:00:00-03:00",
    "match_verified": false,
    "first_seen": "2026-11-29T17:55:40.870207+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/sao-paulo.html",
    "official_tickets": "https://www.saopaulofc.net",
    "slug": "sao-paulo-ingressos-x-remo-pelo-campeonato-brasileiro-spfc-74acc682",
@@ -229,7 +237,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sao-paulo-ingressos-x-remo-pelo-campeonato-brasileiro-spfc-74acc682.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sao-paulo-ingressos-x-remo-pelo-campeonato-brasileiro-spfc-74acc682.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sao-paulo-ingressos-x-remo-pelo-campeonato-brasileiro-spfc-74acc682.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "8e1a43c040bc59a8",
@@ -252,7 +262,7 @@
    "match_at": "2026-11-26T20:00:00-03:00",
    "match_verified": false,
    "first_seen": "2026-11-28T10:50:56.748258+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/sao-paulo.html",
    "official_tickets": "https://www.saopaulofc.net",
    "slug": "sao-paulo-ingressos-x-remo-pelo-campeonato-brasileiro-spfc-8e1a43c0",
@@ -265,7 +275,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sao-paulo-ingressos-x-remo-pelo-campeonato-brasileiro-spfc-8e1a43c0.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sao-paulo-ingressos-x-remo-pelo-campeonato-brasileiro-spfc-8e1a43c0.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sao-paulo-ingressos-x-remo-pelo-campeonato-brasileiro-spfc-8e1a43c0.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "80c41b7e3cccc0a6",
@@ -288,7 +300,7 @@
    "match_at": "2026-11-26T20:00:00-03:00",
    "match_verified": false,
    "first_seen": "2026-11-29T17:55:40.870207+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/sao-paulo.html",
    "official_tickets": "https://www.saopaulofc.net",
    "slug": "sao-paulo-ingressos-x-remo-pelo-campeonato-brasileiro-spfc-80c41b7e",
@@ -301,7 +313,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sao-paulo-ingressos-x-remo-pelo-campeonato-brasileiro-spfc-80c41b7e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sao-paulo-ingressos-x-remo-pelo-campeonato-brasileiro-spfc-80c41b7e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sao-paulo-ingressos-x-remo-pelo-campeonato-brasileiro-spfc-80c41b7e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "e3772aab5e88d5e4",
@@ -324,7 +338,7 @@
    "match_at": "2026-11-26T20:00:00-03:00",
    "match_verified": false,
    "first_seen": "2026-11-28T10:50:56.748258+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/sao-paulo.html",
    "official_tickets": "https://www.saopaulofc.net",
    "slug": "sao-paulo-ingressos-x-remo-pelo-campeonato-brasileiro-spfc-e3772aab",
@@ -337,7 +351,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sao-paulo-ingressos-x-remo-pelo-campeonato-brasileiro-spfc-e3772aab.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sao-paulo-ingressos-x-remo-pelo-campeonato-brasileiro-spfc-e3772aab.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sao-paulo-ingressos-x-remo-pelo-campeonato-brasileiro-spfc-e3772aab.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "997d193782e2e90d",
@@ -373,7 +389,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sao-paulo-ingressos-x-fluminense-pelo-campeonato-brasileiro-spfc-997d1937.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sao-paulo-ingressos-x-fluminense-pelo-campeonato-brasileiro-spfc-997d1937.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sao-paulo-ingressos-x-fluminense-pelo-campeonato-brasileiro-spfc-997d1937.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "54189fa21fd8e3df",
@@ -409,7 +427,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sao-paulo-ingressos-x-remo-pelo-campeonato-brasileiro-spfc-54189fa2.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sao-paulo-ingressos-x-remo-pelo-campeonato-brasileiro-spfc-54189fa2.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sao-paulo-ingressos-x-remo-pelo-campeonato-brasileiro-spfc-54189fa2.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "74ddf308f9520faf",
@@ -445,7 +465,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sao-paulo-ingressos-x-fluminense-pelo-campeonato-brasileiro-spfc-74ddf308.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sao-paulo-ingressos-x-fluminense-pelo-campeonato-brasileiro-spfc-74ddf308.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sao-paulo-ingressos-x-fluminense-pelo-campeonato-brasileiro-spfc-74ddf308.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "567635780273a8ec",
@@ -481,7 +503,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sao-paulo-ingressos-x-remo-pelo-campeonato-brasileiro-spfc-56763578.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sao-paulo-ingressos-x-remo-pelo-campeonato-brasileiro-spfc-56763578.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sao-paulo-ingressos-x-remo-pelo-campeonato-brasileiro-spfc-56763578.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "8bb8aab6c44331f3",
@@ -517,7 +541,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sao-paulo-ingressos-x-fluminense-pelo-campeonato-brasileiro-spfc-8bb8aab6.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sao-paulo-ingressos-x-fluminense-pelo-campeonato-brasileiro-spfc-8bb8aab6.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sao-paulo-ingressos-x-fluminense-pelo-campeonato-brasileiro-spfc-8bb8aab6.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "c0ced66f31dd018e",
@@ -553,7 +579,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sao-paulo-ingressos-x-remo-pelo-campeonato-brasileiro-spfc-c0ced66f.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sao-paulo-ingressos-x-remo-pelo-campeonato-brasileiro-spfc-c0ced66f.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sao-paulo-ingressos-x-remo-pelo-campeonato-brasileiro-spfc-c0ced66f.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "db2c455a26efa3ca",
@@ -589,7 +617,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sao-paulo-ingressos-x-fluminense-pelo-campeonato-brasileiro-spfc-db2c455a.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sao-paulo-ingressos-x-fluminense-pelo-campeonato-brasileiro-spfc-db2c455a.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sao-paulo-ingressos-x-fluminense-pelo-campeonato-brasileiro-spfc-db2c455a.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "b6f908c53d65c960",
@@ -625,7 +655,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sao-paulo-ingressos-x-fluminense-pelo-campeonato-brasileiro-spfc-b6f908c5.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sao-paulo-ingressos-x-fluminense-pelo-campeonato-brasileiro-spfc-b6f908c5.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sao-paulo-ingressos-x-fluminense-pelo-campeonato-brasileiro-spfc-b6f908c5.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "4cb29b2811f7c895",
@@ -661,7 +693,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sao-paulo-ingressos-x-fluminense-pelo-campeonato-brasileiro-spfc-4cb29b28.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sao-paulo-ingressos-x-fluminense-pelo-campeonato-brasileiro-spfc-4cb29b28.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sao-paulo-ingressos-x-fluminense-pelo-campeonato-brasileiro-spfc-4cb29b28.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "ffa9aee732817f69",
@@ -697,7 +731,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sao-paulo-ingressos-x-fluminense-pelo-campeonato-brasileiro-spfc-ffa9aee7.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sao-paulo-ingressos-x-fluminense-pelo-campeonato-brasileiro-spfc-ffa9aee7.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sao-paulo-ingressos-x-fluminense-pelo-campeonato-brasileiro-spfc-ffa9aee7.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "8436f71d06d8c6f2",
@@ -733,7 +769,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sao-paulo-ingressos-x-fluminense-pelo-campeonato-brasileiro-spfc-8436f71d.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sao-paulo-ingressos-x-fluminense-pelo-campeonato-brasileiro-spfc-8436f71d.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sao-paulo-ingressos-x-fluminense-pelo-campeonato-brasileiro-spfc-8436f71d.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "0b3ea44d21141216",
@@ -769,7 +807,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sao-paulo-ingressos-x-fluminense-pelo-campeonato-brasileiro-spfc-0b3ea44d.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sao-paulo-ingressos-x-fluminense-pelo-campeonato-brasileiro-spfc-0b3ea44d.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sao-paulo-ingressos-x-fluminense-pelo-campeonato-brasileiro-spfc-0b3ea44d.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "d98c0a3dcbaa4c34",
@@ -805,7 +845,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sao-paulo-ingressos-x-fluminense-pelo-campeonato-brasileiro-spfc-d98c0a3d.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sao-paulo-ingressos-x-fluminense-pelo-campeonato-brasileiro-spfc-d98c0a3d.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sao-paulo-ingressos-x-fluminense-pelo-campeonato-brasileiro-spfc-d98c0a3d.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "b9d3bfce1cf00e2b",
@@ -841,7 +883,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sao-paulo-ingressos-x-fluminense-pelo-campeonato-brasileiro-spfc-b9d3bfce.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sao-paulo-ingressos-x-fluminense-pelo-campeonato-brasileiro-spfc-b9d3bfce.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sao-paulo-ingressos-x-fluminense-pelo-campeonato-brasileiro-spfc-b9d3bfce.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "55c3c41264e9ad33",
@@ -877,7 +921,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sao-paulo-ingressos-x-corinthians-pelo-brasileirao-spfc-55c3c412.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sao-paulo-ingressos-x-corinthians-pelo-brasileirao-spfc-55c3c412.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sao-paulo-ingressos-x-corinthians-pelo-brasileirao-spfc-55c3c412.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "c43afcb777a9aca1",
@@ -913,7 +959,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sao-paulo-ingressos-x-corinthians-pelo-brasileirao-spfc-c43afcb7.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sao-paulo-ingressos-x-corinthians-pelo-brasileirao-spfc-c43afcb7.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sao-paulo-ingressos-x-corinthians-pelo-brasileirao-spfc-c43afcb7.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "a34845d34a018204",
@@ -949,7 +997,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sao-paulo-ingressos-x-vasco-pelo-campeonato-brasileiro-spfc-a34845d3.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sao-paulo-ingressos-x-vasco-pelo-campeonato-brasileiro-spfc-a34845d3.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sao-paulo-ingressos-x-vasco-pelo-campeonato-brasileiro-spfc-a34845d3.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "59d5f8062aa89687",
@@ -985,7 +1035,49 @@
     "de": "https://ticketwhistle.com/de/verkauf/sao-paulo-ingressos-x-vasco-pelo-campeonato-brasileiro-spfc-59d5f806.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sao-paulo-ingressos-x-vasco-pelo-campeonato-brasileiro-spfc-59d5f806.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sao-paulo-ingressos-x-vasco-pelo-campeonato-brasileiro-spfc-59d5f806.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
+  }
+ ],
+ "away_sales": [
+  {
+   "id": "fd2d1705e083e11b",
+   "club_id": "athletico",
+   "club": "Athletico Paranaense",
+   "title": "Athletico x São Paulo: Informações sobre a venda de ingressos para a torcida visitante",
+   "match_name": "Athletico – São Paulo",
+   "phase": "on_sale",
+   "phase_label_en": "On sale",
+   "opens_at": null,
+   "announced_at": "2026-11-24T08:00:00+00:00",
+   "has_time": false,
+   "timezone": "America/Sao_Paulo",
+   "league": "Brasileirão",
+   "competition": null,
+   "status": "on_sale_or_announced",
+   "source_url": "https://www.athletico.com.br",
+   "source_kind": "headline",
+   "two_sources": false,
+   "match_at": null,
+   "match_verified": false,
+   "first_seen": "2026-11-28T10:50:56.748258+00:00",
+   "last_checked": "2026-12-01T20:49:26.735077+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/athletico.html",
+   "official_tickets": "https://www.athletico.com.br",
+   "slug": "athletico-x-sao-paulo-informacoes-sobre-venda-ingressos-fd2d1705",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/athletico-x-sao-paulo-informacoes-sobre-venda-ingressos-fd2d1705.html",
+    "en": "https://ticketwhistle.com/en/sales/athletico-x-sao-paulo-informacoes-sobre-venda-ingressos-fd2d1705.html",
+    "ar": "https://ticketwhistle.com/ar/sales/athletico-x-sao-paulo-informacoes-sobre-venda-ingressos-fd2d1705.html",
+    "it": "https://ticketwhistle.com/it/vendite/athletico-x-sao-paulo-informacoes-sobre-venda-ingressos-fd2d1705.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/athletico-x-sao-paulo-informacoes-sobre-venda-ingressos-fd2d1705.html",
+    "de": "https://ticketwhistle.com/de/verkauf/athletico-x-sao-paulo-informacoes-sobre-venda-ingressos-fd2d1705.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/athletico-x-sao-paulo-informacoes-sobre-venda-ingressos-fd2d1705.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/athletico-x-sao-paulo-informacoes-sobre-venda-ingressos-fd2d1705.html"
+   },
+   "away_club_id": "sao-paulo",
+   "away_fans": "visitors"
   }
  ]
 }

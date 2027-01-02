@@ -2,9 +2,9 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2027-01-02T06:59:29.076042+00:00",
- "last_scan": "2027-01-02T06:41:04.957213+00:00",
- "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "generated_at": "2027-01-02T07:28:48.681253+00:00",
+ "last_scan": "2027-01-02T07:10:43.462944+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. 'away_club_id' names the visiting club whose fans can buy in this home-club sale ('away_fans': 'visitors' = a sale for visiting fans, 'general' = a general sale open to everyone), else null. Always confirm on the official page before buying.",
  "club": {
   "id": "torino",
   "name": "Torino",
@@ -70,7 +70,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-21T14:08:56.034994+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/torino.html",
    "official_tickets": "https://www.torinofc.it/biglietteria",
    "slug": "torino-venezia-sabato-2-gennaio-info-e-biglietti-7b819461",
@@ -83,7 +83,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/torino-venezia-sabato-2-gennaio-info-e-biglietti-7b819461.html",
     "pt": "https://ticketwhistle.com/pt/vendas/torino-venezia-sabato-2-gennaio-info-e-biglietti-7b819461.html",
     "tr": "https://ticketwhistle.com/tr/satislar/torino-venezia-sabato-2-gennaio-info-e-biglietti-7b819461.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "ac4b3436c05d8d42",
@@ -119,7 +121,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/torino-curva-maratona-esaurita-ac4b3436.html",
     "pt": "https://ticketwhistle.com/pt/vendas/torino-curva-maratona-esaurita-ac4b3436.html",
     "tr": "https://ticketwhistle.com/tr/satislar/torino-curva-maratona-esaurita-ac4b3436.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "548bf43b2c2c43d3",
@@ -142,7 +146,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-11T15:32:18.311337+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/torino.html",
    "official_tickets": "https://www.torinofc.it/biglietteria",
    "slug": "torino-juventus-biglietti-e-info-per-i-tifosi-548bf43b",
@@ -155,7 +159,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/torino-juventus-biglietti-e-info-per-i-tifosi-548bf43b.html",
     "pt": "https://ticketwhistle.com/pt/vendas/torino-juventus-biglietti-e-info-per-i-tifosi-548bf43b.html",
     "tr": "https://ticketwhistle.com/tr/satislar/torino-juventus-biglietti-e-info-per-i-tifosi-548bf43b.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "faae054fe009fb93",
@@ -191,7 +197,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/torino-inter-biglietti-e-info-per-i-tifosi-faae054f.html",
     "pt": "https://ticketwhistle.com/pt/vendas/torino-inter-biglietti-e-info-per-i-tifosi-faae054f.html",
     "tr": "https://ticketwhistle.com/tr/satislar/torino-inter-biglietti-e-info-per-i-tifosi-faae054f.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "bd2dd693b20ad4eb",
@@ -227,7 +235,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/torino-cagliari-domenica-20-dicembre-info-e-biglietti-bd2dd693.html",
     "pt": "https://ticketwhistle.com/pt/vendas/torino-cagliari-domenica-20-dicembre-info-e-biglietti-bd2dd693.html",
     "tr": "https://ticketwhistle.com/tr/satislar/torino-cagliari-domenica-20-dicembre-info-e-biglietti-bd2dd693.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "1957b895179eef5b",
@@ -263,7 +273,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/torino-genoa-biglietti-e-info-per-i-tifosi-1957b895.html",
     "pt": "https://ticketwhistle.com/pt/vendas/torino-genoa-biglietti-e-info-per-i-tifosi-1957b895.html",
     "tr": "https://ticketwhistle.com/tr/satislar/torino-genoa-biglietti-e-info-per-i-tifosi-1957b895.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "814c2eb599102ec9",
@@ -299,7 +311,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/torino-napoli-info-e-biglietti-814c2eb5.html",
     "pt": "https://ticketwhistle.com/pt/vendas/torino-napoli-info-e-biglietti-814c2eb5.html",
     "tr": "https://ticketwhistle.com/tr/satislar/torino-napoli-info-e-biglietti-814c2eb5.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "34027494c51c9944",
@@ -335,7 +349,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/torino-napoli-info-e-biglietti-34027494.html",
     "pt": "https://ticketwhistle.com/pt/vendas/torino-napoli-info-e-biglietti-34027494.html",
     "tr": "https://ticketwhistle.com/tr/satislar/torino-napoli-info-e-biglietti-34027494.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "fd9183845af1cb00",
@@ -371,7 +387,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/torino-frosinone-info-e-biglietti-fd918384.html",
     "pt": "https://ticketwhistle.com/pt/vendas/torino-frosinone-info-e-biglietti-fd918384.html",
     "tr": "https://ticketwhistle.com/tr/satislar/torino-frosinone-info-e-biglietti-fd918384.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "4cb28cd1ba513da9",
@@ -407,7 +425,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/torino-bologna-biglietti-e-info-per-i-tifosi-4cb28cd1.html",
     "pt": "https://ticketwhistle.com/pt/vendas/torino-bologna-biglietti-e-info-per-i-tifosi-4cb28cd1.html",
     "tr": "https://ticketwhistle.com/tr/satislar/torino-bologna-biglietti-e-info-per-i-tifosi-4cb28cd1.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "8c90fdfb926c9755",
@@ -443,7 +463,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/torino-fiorentina-biglietti-e-info-per-i-tifosi-8c90fdfb.html",
     "pt": "https://ticketwhistle.com/pt/vendas/torino-fiorentina-biglietti-e-info-per-i-tifosi-8c90fdfb.html",
     "tr": "https://ticketwhistle.com/tr/satislar/torino-fiorentina-biglietti-e-info-per-i-tifosi-8c90fdfb.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "19c0450cc6147076",
@@ -479,7 +501,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/torino-sassuolo-info-e-biglietti-19c0450c.html",
     "pt": "https://ticketwhistle.com/pt/vendas/torino-sassuolo-info-e-biglietti-19c0450c.html",
     "tr": "https://ticketwhistle.com/tr/satislar/torino-sassuolo-info-e-biglietti-19c0450c.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "8161356dfd1588b0",
@@ -515,7 +539,10 @@
     "de": "https://ticketwhistle.com/de/verkauf/torino-abbonamenti-17-e-14-match-8161356d.html",
     "pt": "https://ticketwhistle.com/pt/vendas/torino-abbonamenti-17-e-14-match-8161356d.html",
     "tr": "https://ticketwhistle.com/tr/satislar/torino-abbonamenti-17-e-14-match-8161356d.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   }
- ]
+ ],
+ "away_sales": []
 }

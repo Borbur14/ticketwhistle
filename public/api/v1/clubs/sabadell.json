@@ -2,9 +2,9 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2027-01-02T06:59:29.076042+00:00",
- "last_scan": "2027-01-02T06:41:04.957213+00:00",
- "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "generated_at": "2027-01-02T07:28:48.681253+00:00",
+ "last_scan": "2027-01-02T07:10:43.462944+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. 'away_club_id' names the visiting club whose fans can buy in this home-club sale ('away_fans': 'visitors' = a sale for visiting fans, 'general' = a general sale open to everyone), else null. Always confirm on the official page before buying.",
  "club": {
   "id": "sabadell",
   "name": "CE Sabadell",
@@ -68,7 +68,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-21T12:19:14.112106+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/sabadell.html",
    "official_tickets": "https://www.cesabadellfc.com",
    "slug": "sabadell-informacion-entradas-girona-ce-af30db0c",
@@ -81,7 +81,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sabadell-informacion-entradas-girona-ce-af30db0c.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sabadell-informacion-entradas-girona-ce-af30db0c.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sabadell-informacion-entradas-girona-ce-af30db0c.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "056f75a9c0e4a7a7",
@@ -117,7 +119,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sabadell-informacion-entradas-partido-copa-rey-contra-real-056f75a9.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sabadell-informacion-entradas-partido-copa-rey-contra-real-056f75a9.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sabadell-informacion-entradas-partido-copa-rey-contra-real-056f75a9.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "c201d860190ec76a",
@@ -140,7 +144,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-27T19:26:43.211697+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/sabadell.html",
    "official_tickets": "https://www.cesabadellfc.com",
    "slug": "sabadell-ce-venta-socios-c201d860",
@@ -153,7 +157,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sabadell-ce-venta-socios-c201d860.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sabadell-ce-venta-socios-c201d860.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sabadell-ce-venta-socios-c201d860.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "4e617f64ff2f21fc",
@@ -189,7 +195,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sabadell-ce-venta-socios-4e617f64.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sabadell-ce-venta-socios-4e617f64.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sabadell-ce-venta-socios-4e617f64.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "68552e453090c3a2",
@@ -212,7 +220,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-27T19:26:43.211697+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/sabadell.html",
    "official_tickets": "https://www.cesabadellfc.com",
    "slug": "sabadell-ce-venta-socios-68552e45",
@@ -225,7 +233,10 @@
     "de": "https://ticketwhistle.com/de/verkauf/sabadell-ce-venta-socios-68552e45.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sabadell-ce-venta-socios-68552e45.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sabadell-ce-venta-socios-68552e45.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   }
- ]
+ ],
+ "away_sales": []
 }

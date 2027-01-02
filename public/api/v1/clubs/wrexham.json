@@ -2,9 +2,9 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2027-01-02T06:59:29.076042+00:00",
- "last_scan": "2027-01-02T06:41:04.957213+00:00",
- "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "generated_at": "2027-01-02T07:28:48.681253+00:00",
+ "last_scan": "2027-01-02T07:10:43.462944+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. 'away_club_id' names the visiting club whose fans can buy in this home-club sale ('away_fans': 'visitors' = a sale for visiting fans, 'general' = a general sale open to everyone), else null. Always confirm on the official page before buying.",
  "club": {
   "id": "wrexham",
   "name": "Wrexham AFC",
@@ -70,7 +70,7 @@
    "match_at": "2027-01-27T19:45:00+00:00",
    "match_verified": true,
    "first_seen": "2026-12-29T14:10:39.272796+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/wrexham.html",
    "official_tickets": "https://www.wrexhamafc.co.uk/tickets",
    "slug": "wrexham-middlesbrough-afc-ticket-travel-information-30d2aa08",
@@ -83,7 +83,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/wrexham-middlesbrough-afc-ticket-travel-information-30d2aa08.html",
     "pt": "https://ticketwhistle.com/pt/vendas/wrexham-middlesbrough-afc-ticket-travel-information-30d2aa08.html",
     "tr": "https://ticketwhistle.com/tr/satislar/wrexham-middlesbrough-afc-ticket-travel-information-30d2aa08.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "f0bdff530f9b1bb4",
@@ -106,7 +108,7 @@
    "match_at": "2027-01-27T19:45:00+00:00",
    "match_verified": true,
    "first_seen": "2026-12-29T14:10:39.272796+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/wrexham.html",
    "official_tickets": "https://www.wrexhamafc.co.uk/tickets",
    "slug": "wrexham-middlesbrough-afc-ticket-travel-information-f0bdff53",
@@ -119,7 +121,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/wrexham-middlesbrough-afc-ticket-travel-information-f0bdff53.html",
     "pt": "https://ticketwhistle.com/pt/vendas/wrexham-middlesbrough-afc-ticket-travel-information-f0bdff53.html",
     "tr": "https://ticketwhistle.com/tr/satislar/wrexham-middlesbrough-afc-ticket-travel-information-f0bdff53.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "301f46f8840b5c5b",
@@ -142,7 +146,7 @@
    "match_at": "2027-01-27T19:45:00+00:00",
    "match_verified": true,
    "first_seen": "2026-12-29T14:10:39.272796+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/wrexham.html",
    "official_tickets": "https://www.wrexhamafc.co.uk/tickets",
    "slug": "wrexham-middlesbrough-afc-ticket-travel-information-301f46f8",
@@ -155,7 +159,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/wrexham-middlesbrough-afc-ticket-travel-information-301f46f8.html",
     "pt": "https://ticketwhistle.com/pt/vendas/wrexham-middlesbrough-afc-ticket-travel-information-301f46f8.html",
     "tr": "https://ticketwhistle.com/tr/satislar/wrexham-middlesbrough-afc-ticket-travel-information-301f46f8.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "fffe6ec23f1f9170",
@@ -178,7 +184,7 @@
    "match_at": "2027-01-27T19:45:00+00:00",
    "match_verified": true,
    "first_seen": "2026-12-29T14:10:39.272796+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/wrexham.html",
    "official_tickets": "https://www.wrexhamafc.co.uk/tickets",
    "slug": "wrexham-middlesbrough-afc-ticket-travel-information-fffe6ec2",
@@ -191,7 +197,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/wrexham-middlesbrough-afc-ticket-travel-information-fffe6ec2.html",
     "pt": "https://ticketwhistle.com/pt/vendas/wrexham-middlesbrough-afc-ticket-travel-information-fffe6ec2.html",
     "tr": "https://ticketwhistle.com/tr/satislar/wrexham-middlesbrough-afc-ticket-travel-information-fffe6ec2.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "2b78d8663d2cdd2a",
@@ -214,7 +222,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-23T12:18:28.240313+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/wrexham.html",
    "official_tickets": "https://www.wrexhamafc.co.uk/tickets",
    "slug": "wrexham-afc-watford-fa-cup-third-round-2b78d866",
@@ -227,7 +235,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/wrexham-afc-watford-fa-cup-third-round-2b78d866.html",
     "pt": "https://ticketwhistle.com/pt/vendas/wrexham-afc-watford-fa-cup-third-round-2b78d866.html",
     "tr": "https://ticketwhistle.com/tr/satislar/wrexham-afc-watford-fa-cup-third-round-2b78d866.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "30655268808db117",
@@ -250,7 +260,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-18T16:04:43.805301+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/wrexham.html",
    "official_tickets": "https://www.wrexhamafc.co.uk/tickets",
    "slug": "wrexham-preston-north-end-afc-ticket-travel-information-30655268",
@@ -263,7 +273,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/wrexham-preston-north-end-afc-ticket-travel-information-30655268.html",
     "pt": "https://ticketwhistle.com/pt/vendas/wrexham-preston-north-end-afc-ticket-travel-information-30655268.html",
     "tr": "https://ticketwhistle.com/tr/satislar/wrexham-preston-north-end-afc-ticket-travel-information-30655268.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "d573919ef1951e5b",
@@ -286,7 +298,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-18T04:57:08.725368+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/wrexham.html",
    "official_tickets": "https://www.wrexhamafc.co.uk/tickets",
    "slug": "wrexham-afc-watford-fa-cup-third-round-tickets-d573919e",
@@ -299,7 +311,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/wrexham-afc-watford-fa-cup-third-round-tickets-d573919e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/wrexham-afc-watford-fa-cup-third-round-tickets-d573919e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/wrexham-afc-watford-fa-cup-third-round-tickets-d573919e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "8537f93d316f5ef4",
@@ -322,7 +336,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-18T16:04:43.805301+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/wrexham.html",
    "official_tickets": "https://www.wrexhamafc.co.uk/tickets",
    "slug": "wrexham-preston-north-end-afc-ticket-travel-information-8537f93d",
@@ -335,7 +349,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/wrexham-preston-north-end-afc-ticket-travel-information-8537f93d.html",
     "pt": "https://ticketwhistle.com/pt/vendas/wrexham-preston-north-end-afc-ticket-travel-information-8537f93d.html",
     "tr": "https://ticketwhistle.com/tr/satislar/wrexham-preston-north-end-afc-ticket-travel-information-8537f93d.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "1b35a852007a6a1d",
@@ -358,7 +374,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-18T16:04:43.805301+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/wrexham.html",
    "official_tickets": "https://www.wrexhamafc.co.uk/tickets",
    "slug": "wrexham-preston-north-end-afc-ticket-travel-information-1b35a852",
@@ -371,7 +387,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/wrexham-preston-north-end-afc-ticket-travel-information-1b35a852.html",
     "pt": "https://ticketwhistle.com/pt/vendas/wrexham-preston-north-end-afc-ticket-travel-information-1b35a852.html",
     "tr": "https://ticketwhistle.com/tr/satislar/wrexham-preston-north-end-afc-ticket-travel-information-1b35a852.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "38be5a664b7245fa",
@@ -394,7 +412,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-18T16:04:43.805301+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/wrexham.html",
    "official_tickets": "https://www.wrexhamafc.co.uk/tickets",
    "slug": "wrexham-preston-north-end-afc-ticket-travel-information-38be5a66",
@@ -407,7 +425,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/wrexham-preston-north-end-afc-ticket-travel-information-38be5a66.html",
     "pt": "https://ticketwhistle.com/pt/vendas/wrexham-preston-north-end-afc-ticket-travel-information-38be5a66.html",
     "tr": "https://ticketwhistle.com/tr/satislar/wrexham-preston-north-end-afc-ticket-travel-information-38be5a66.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "d65a483030ee6b25",
@@ -430,7 +450,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-23T12:18:28.240313+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/wrexham.html",
    "official_tickets": "https://www.wrexhamafc.co.uk/tickets",
    "slug": "wrexham-afc-watford-tickets-now-on-sale-to-d65a4830",
@@ -443,7 +463,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/wrexham-afc-watford-tickets-now-on-sale-to-d65a4830.html",
     "pt": "https://ticketwhistle.com/pt/vendas/wrexham-afc-watford-tickets-now-on-sale-to-d65a4830.html",
     "tr": "https://ticketwhistle.com/tr/satislar/wrexham-afc-watford-tickets-now-on-sale-to-d65a4830.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "631cad3d03718eff",
@@ -479,7 +501,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/wrexham-stoke-city-afc-ticket-travel-information-631cad3d.html",
     "pt": "https://ticketwhistle.com/pt/vendas/wrexham-stoke-city-afc-ticket-travel-information-631cad3d.html",
     "tr": "https://ticketwhistle.com/tr/satislar/wrexham-stoke-city-afc-ticket-travel-information-631cad3d.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "4e6072559560943c",
@@ -515,7 +539,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/wrexham-stoke-city-afc-ticket-travel-information-4e607255.html",
     "pt": "https://ticketwhistle.com/pt/vendas/wrexham-stoke-city-afc-ticket-travel-information-4e607255.html",
     "tr": "https://ticketwhistle.com/tr/satislar/wrexham-stoke-city-afc-ticket-travel-information-4e607255.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "90f07bf4589c86b4",
@@ -551,7 +577,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/wrexham-stoke-city-afc-ticket-travel-information-90f07bf4.html",
     "pt": "https://ticketwhistle.com/pt/vendas/wrexham-stoke-city-afc-ticket-travel-information-90f07bf4.html",
     "tr": "https://ticketwhistle.com/tr/satislar/wrexham-stoke-city-afc-ticket-travel-information-90f07bf4.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "a6b888418b6e6b25",
@@ -587,7 +615,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/wrexham-stoke-city-afc-ticket-travel-information-a6b88841.html",
     "pt": "https://ticketwhistle.com/pt/vendas/wrexham-stoke-city-afc-ticket-travel-information-a6b88841.html",
     "tr": "https://ticketwhistle.com/tr/satislar/wrexham-stoke-city-afc-ticket-travel-information-a6b88841.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "624f37320764fb3d",
@@ -610,7 +640,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-18T20:04:44.136314+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/wrexham.html",
    "official_tickets": "https://www.wrexhamafc.co.uk/tickets",
    "slug": "wrexham-afc-stoke-city-tickets-now-off-sale-624f3732",
@@ -623,7 +653,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/wrexham-afc-stoke-city-tickets-now-off-sale-624f3732.html",
     "pt": "https://ticketwhistle.com/pt/vendas/wrexham-afc-stoke-city-tickets-now-off-sale-624f3732.html",
     "tr": "https://ticketwhistle.com/tr/satislar/wrexham-afc-stoke-city-tickets-now-off-sale-624f3732.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "051894733e76c9fa",
@@ -659,7 +691,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/wrexham-bolton-wanderers-afc-ticket-travel-information-05189473.html",
     "pt": "https://ticketwhistle.com/pt/vendas/wrexham-bolton-wanderers-afc-ticket-travel-information-05189473.html",
     "tr": "https://ticketwhistle.com/tr/satislar/wrexham-bolton-wanderers-afc-ticket-travel-information-05189473.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "c6ed14dbdc8d1aca",
@@ -695,7 +729,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/wrexham-bolton-wanderers-afc-ticket-travel-information-c6ed14db.html",
     "pt": "https://ticketwhistle.com/pt/vendas/wrexham-bolton-wanderers-afc-ticket-travel-information-c6ed14db.html",
     "tr": "https://ticketwhistle.com/tr/satislar/wrexham-bolton-wanderers-afc-ticket-travel-information-c6ed14db.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "204b9e76888171ff",
@@ -731,7 +767,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/wrexham-bolton-wanderers-afc-ticket-travel-information-204b9e76.html",
     "pt": "https://ticketwhistle.com/pt/vendas/wrexham-bolton-wanderers-afc-ticket-travel-information-204b9e76.html",
     "tr": "https://ticketwhistle.com/tr/satislar/wrexham-bolton-wanderers-afc-ticket-travel-information-204b9e76.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "b7c312d1132d0627",
@@ -767,7 +805,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/wrexham-norwich-city-afc-ticket-travel-information-b7c312d1.html",
     "pt": "https://ticketwhistle.com/pt/vendas/wrexham-norwich-city-afc-ticket-travel-information-b7c312d1.html",
     "tr": "https://ticketwhistle.com/tr/satislar/wrexham-norwich-city-afc-ticket-travel-information-b7c312d1.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "f1ed719613308f3b",
@@ -803,7 +843,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/wrexham-norwich-city-afc-ticket-travel-information-f1ed7196.html",
     "pt": "https://ticketwhistle.com/pt/vendas/wrexham-norwich-city-afc-ticket-travel-information-f1ed7196.html",
     "tr": "https://ticketwhistle.com/tr/satislar/wrexham-norwich-city-afc-ticket-travel-information-f1ed7196.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "648025e57693afaf",
@@ -839,7 +881,10 @@
     "de": "https://ticketwhistle.com/de/verkauf/wrexham-norwich-city-afc-ticket-travel-information-648025e5.html",
     "pt": "https://ticketwhistle.com/pt/vendas/wrexham-norwich-city-afc-ticket-travel-information-648025e5.html",
     "tr": "https://ticketwhistle.com/tr/satislar/wrexham-norwich-city-afc-ticket-travel-information-648025e5.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   }
- ]
+ ],
+ "away_sales": []
 }

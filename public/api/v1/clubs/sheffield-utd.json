@@ -2,9 +2,9 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2027-01-02T06:59:29.076042+00:00",
- "last_scan": "2027-01-02T06:41:04.957213+00:00",
- "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "generated_at": "2027-01-02T07:28:48.681253+00:00",
+ "last_scan": "2027-01-02T07:10:43.462944+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. 'away_club_id' names the visiting club whose fans can buy in this home-club sale ('away_fans': 'visitors' = a sale for visiting fans, 'general' = a general sale open to everyone), else null. Always confirm on the official page before buying.",
  "club": {
   "id": "sheffield-utd",
   "name": "Sheffield United",
@@ -69,7 +69,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-30T11:59:11.849957+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/sheffield-utd.html",
    "official_tickets": "https://www.sufc.co.uk/category/tickets",
    "slug": "sheffield-utd-charlton-home-ticket-details-a07723d1",
@@ -82,7 +82,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-charlton-home-ticket-details-a07723d1.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-charlton-home-ticket-details-a07723d1.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-charlton-home-ticket-details-a07723d1.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "feef19f3d6663656",
@@ -105,7 +107,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-30T11:59:11.849957+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/sheffield-utd.html",
    "official_tickets": "https://www.sufc.co.uk/category/tickets",
    "slug": "sheffield-utd-charlton-home-ticket-details-feef19f3",
@@ -118,7 +120,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-charlton-home-ticket-details-feef19f3.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-charlton-home-ticket-details-feef19f3.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-charlton-home-ticket-details-feef19f3.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "e19dafda2133a667",
@@ -154,7 +158,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-wrexham-away-ticket-details-e19dafda.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-wrexham-away-ticket-details-e19dafda.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-wrexham-away-ticket-details-e19dafda.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "f4e1204493df1535",
@@ -190,7 +196,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-wrexham-away-ticket-details-f4e12044.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-wrexham-away-ticket-details-f4e12044.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-wrexham-away-ticket-details-f4e12044.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "9bf0559428237cf0",
@@ -226,7 +234,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-wrexham-away-ticket-details-9bf05594.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-wrexham-away-ticket-details-9bf05594.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-wrexham-away-ticket-details-9bf05594.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "a0804974fa30398e",
@@ -262,7 +272,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-wrexham-away-ticket-details-a0804974.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-wrexham-away-ticket-details-a0804974.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-wrexham-away-ticket-details-a0804974.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "5937a9411a77a9cf",
@@ -298,7 +310,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-preston-home-ticket-details-5937a941.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-preston-home-ticket-details-5937a941.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-preston-home-ticket-details-5937a941.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "d0c3f92ddba78105",
@@ -334,7 +348,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-wrexham-away-ticket-details-d0c3f92d.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-wrexham-away-ticket-details-d0c3f92d.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-wrexham-away-ticket-details-d0c3f92d.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "8d3993a5396deab2",
@@ -370,7 +386,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-wrexham-away-ticket-details-8d3993a5.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-wrexham-away-ticket-details-8d3993a5.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-wrexham-away-ticket-details-8d3993a5.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "abc3bfc0857abc99",
@@ -406,7 +424,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-wrexham-away-ticket-details-abc3bfc0.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-wrexham-away-ticket-details-abc3bfc0.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-wrexham-away-ticket-details-abc3bfc0.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "00825371f32a00ed",
@@ -442,7 +462,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-wrexham-away-ticket-details-00825371.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-wrexham-away-ticket-details-00825371.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-wrexham-away-ticket-details-00825371.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "ba73bdf31bed4fe4",
@@ -478,7 +500,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-wrexham-away-ticket-details-ba73bdf3.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-wrexham-away-ticket-details-ba73bdf3.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-wrexham-away-ticket-details-ba73bdf3.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "17d5004e4bd57764",
@@ -514,7 +538,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-wrexham-away-ticket-details-17d5004e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-wrexham-away-ticket-details-17d5004e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-wrexham-away-ticket-details-17d5004e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "a62cf1153bc94827",
@@ -550,7 +576,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-wrexham-away-ticket-details-a62cf115.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-wrexham-away-ticket-details-a62cf115.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-wrexham-away-ticket-details-a62cf115.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "e9f467a62c92f4a8",
@@ -586,7 +614,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-preston-home-ticket-details-e9f467a6.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-preston-home-ticket-details-e9f467a6.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-preston-home-ticket-details-e9f467a6.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "fda11987617fa202",
@@ -622,7 +652,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-bristol-city-home-ticket-details-fda11987.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-bristol-city-home-ticket-details-fda11987.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-bristol-city-home-ticket-details-fda11987.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "123ee27022e39adf",
@@ -658,7 +690,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-bristol-city-home-ticket-details-123ee270.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-bristol-city-home-ticket-details-123ee270.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-bristol-city-home-ticket-details-123ee270.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "bd04490b56069267",
@@ -694,7 +728,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-additional-boro-tickets-released-due-to-high-bd04490b.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-additional-boro-tickets-released-due-to-high-bd04490b.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-additional-boro-tickets-released-due-to-high-bd04490b.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "770d8ef545d41923",
@@ -730,7 +766,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-burnley-away-ticket-details-770d8ef5.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-burnley-away-ticket-details-770d8ef5.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-burnley-away-ticket-details-770d8ef5.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "9f1aa4d42f154199",
@@ -766,7 +804,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-burnley-away-ticket-details-9f1aa4d4.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-burnley-away-ticket-details-9f1aa4d4.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-burnley-away-ticket-details-9f1aa4d4.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "45dd82b1252f313b",
@@ -802,7 +842,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-burnley-away-ticket-details-45dd82b1.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-burnley-away-ticket-details-45dd82b1.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-burnley-away-ticket-details-45dd82b1.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "7431ccf257d6a057",
@@ -838,7 +880,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-burnley-away-ticket-details-7431ccf2.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-burnley-away-ticket-details-7431ccf2.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-burnley-away-ticket-details-7431ccf2.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "222270f7c1b96d0b",
@@ -874,7 +918,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-burnley-away-ticket-details-222270f7.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-burnley-away-ticket-details-222270f7.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-burnley-away-ticket-details-222270f7.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "0cee9a49690b43a2",
@@ -910,7 +956,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-burnley-away-ticket-details-0cee9a49.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-burnley-away-ticket-details-0cee9a49.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-burnley-away-ticket-details-0cee9a49.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "e5da258d95714388",
@@ -946,7 +994,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-burnley-away-ticket-details-e5da258d.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-burnley-away-ticket-details-e5da258d.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-burnley-away-ticket-details-e5da258d.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "d11166a63289b322",
@@ -982,7 +1032,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-burnley-away-ticket-details-d11166a6.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-burnley-away-ticket-details-d11166a6.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-burnley-away-ticket-details-d11166a6.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "55b19aae1e0a8678",
@@ -1018,7 +1070,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-burnley-away-ticket-details-55b19aae.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-burnley-away-ticket-details-55b19aae.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-burnley-away-ticket-details-55b19aae.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "01d332635d08b9d7",
@@ -1054,7 +1108,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-burnley-away-ticket-details-01d33263.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-burnley-away-ticket-details-01d33263.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-burnley-away-ticket-details-01d33263.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "77b3ed1042b5287a",
@@ -1090,7 +1146,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-burnley-away-ticket-details-77b3ed10.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-burnley-away-ticket-details-77b3ed10.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-burnley-away-ticket-details-77b3ed10.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "39ce45206f34d4c4",
@@ -1126,7 +1184,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-burnley-away-ticket-details-39ce4520.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-burnley-away-ticket-details-39ce4520.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-burnley-away-ticket-details-39ce4520.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "57af2376a6bd0f23",
@@ -1162,7 +1222,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-additional-boro-tickets-released-due-to-high-57af2376.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-additional-boro-tickets-released-due-to-high-57af2376.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-additional-boro-tickets-released-due-to-high-57af2376.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "d20ee145d1912e56",
@@ -1198,7 +1260,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-derby-county-away-ticket-details-d20ee145.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-derby-county-away-ticket-details-d20ee145.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-derby-county-away-ticket-details-d20ee145.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "ebf3be2aafd1e289",
@@ -1234,7 +1298,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-derby-county-away-ticket-details-ebf3be2a.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-derby-county-away-ticket-details-ebf3be2a.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-derby-county-away-ticket-details-ebf3be2a.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "35bbc891af3f6701",
@@ -1270,7 +1336,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-derby-county-away-ticket-details-35bbc891.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-derby-county-away-ticket-details-35bbc891.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-derby-county-away-ticket-details-35bbc891.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "af94df895ed909d3",
@@ -1306,7 +1374,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-derby-county-away-ticket-details-af94df89.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-derby-county-away-ticket-details-af94df89.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-derby-county-away-ticket-details-af94df89.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "0cf2ed415191e7e6",
@@ -1342,7 +1412,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-derby-county-away-ticket-details-0cf2ed41.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-derby-county-away-ticket-details-0cf2ed41.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-derby-county-away-ticket-details-0cf2ed41.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "3a6446744cd67069",
@@ -1378,7 +1450,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-derby-county-away-ticket-details-3a644674.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-derby-county-away-ticket-details-3a644674.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-derby-county-away-ticket-details-3a644674.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "7240f2ec0ef5f174",
@@ -1414,7 +1488,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-derby-county-away-ticket-details-7240f2ec.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-derby-county-away-ticket-details-7240f2ec.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-derby-county-away-ticket-details-7240f2ec.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "cf97914c31572db1",
@@ -1450,7 +1526,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-derby-county-away-ticket-details-cf97914c.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-derby-county-away-ticket-details-cf97914c.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-derby-county-away-ticket-details-cf97914c.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "f07622b84ad8b553",
@@ -1486,7 +1564,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-derby-county-away-ticket-details-f07622b8.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-derby-county-away-ticket-details-f07622b8.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-derby-county-away-ticket-details-f07622b8.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "db473288f31f5d21",
@@ -1522,7 +1602,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-derby-county-away-ticket-details-db473288.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-derby-county-away-ticket-details-db473288.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-derby-county-away-ticket-details-db473288.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "ae7686f506afd4b5",
@@ -1558,7 +1640,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-derby-county-away-ticket-details-ae7686f5.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-derby-county-away-ticket-details-ae7686f5.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-derby-county-away-ticket-details-ae7686f5.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "51940f23d098b9a3",
@@ -1594,7 +1678,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-derby-county-away-ticket-details-51940f23.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-derby-county-away-ticket-details-51940f23.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-derby-county-away-ticket-details-51940f23.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "76c3f25054c54f93",
@@ -1630,7 +1716,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-burnley-home-tickets-kids-quid-76c3f250.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-burnley-home-tickets-kids-quid-76c3f250.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-burnley-home-tickets-kids-quid-76c3f250.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "3db5b944c5854feb",
@@ -1666,7 +1754,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-burnley-home-tickets-kids-quid-3db5b944.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-burnley-home-tickets-kids-quid-3db5b944.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-burnley-home-tickets-kids-quid-3db5b944.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "bceb52f30995e1ec",
@@ -1702,7 +1792,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-burnley-home-tickets-kids-quid-bceb52f3.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-burnley-home-tickets-kids-quid-bceb52f3.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-burnley-home-tickets-kids-quid-bceb52f3.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "c29f9b56fde8717b",
@@ -1738,7 +1830,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-millwall-away-ticket-update-c29f9b56.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-millwall-away-ticket-update-c29f9b56.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-millwall-away-ticket-update-c29f9b56.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "58781033e6fcfb0d",
@@ -1774,7 +1868,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-millwall-away-ticket-update-58781033.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-millwall-away-ticket-update-58781033.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-millwall-away-ticket-update-58781033.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "080252e809286bdf",
@@ -1810,7 +1906,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-millwall-away-ticket-update-080252e8.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-millwall-away-ticket-update-080252e8.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-millwall-away-ticket-update-080252e8.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "16bf54285af9bd85",
@@ -1846,7 +1944,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-millwall-away-ticket-update-16bf5428.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-millwall-away-ticket-update-16bf5428.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-millwall-away-ticket-update-16bf5428.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "0a6cc6323392573c",
@@ -1882,7 +1982,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-millwall-away-ticket-update-0a6cc632.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-millwall-away-ticket-update-0a6cc632.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-millwall-away-ticket-update-0a6cc632.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "02a7e5833e55ddfe",
@@ -1918,7 +2020,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-millwall-away-ticket-update-02a7e583.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-millwall-away-ticket-update-02a7e583.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-millwall-away-ticket-update-02a7e583.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "29f734102b7c8067",
@@ -1954,7 +2058,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-millwall-away-ticket-update-29f73410.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-millwall-away-ticket-update-29f73410.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-millwall-away-ticket-update-29f73410.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "e652504feac99191",
@@ -1990,7 +2096,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-millwall-away-ticket-update-e652504f.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-millwall-away-ticket-update-e652504f.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-millwall-away-ticket-update-e652504f.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "24df8a212f3beb1e",
@@ -2026,7 +2134,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-millwall-away-ticket-update-24df8a21.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-millwall-away-ticket-update-24df8a21.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-millwall-away-ticket-update-24df8a21.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "9f4bb9ba896f212f",
@@ -2062,7 +2172,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-millwall-away-ticket-update-9f4bb9ba.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-millwall-away-ticket-update-9f4bb9ba.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-millwall-away-ticket-update-9f4bb9ba.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "15128c8181ad2c5a",
@@ -2098,7 +2210,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-millwall-away-ticket-update-15128c81.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-millwall-away-ticket-update-15128c81.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-millwall-away-ticket-update-15128c81.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "2cfd62a6fc3991d0",
@@ -2134,7 +2248,10 @@
     "de": "https://ticketwhistle.com/de/verkauf/sheffield-utd-millwall-away-ticket-update-2cfd62a6.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sheffield-utd-millwall-away-ticket-update-2cfd62a6.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sheffield-utd-millwall-away-ticket-update-2cfd62a6.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   }
- ]
+ ],
+ "away_sales": []
 }

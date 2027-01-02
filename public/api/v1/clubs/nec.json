@@ -2,9 +2,9 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2027-01-02T06:59:29.076042+00:00",
- "last_scan": "2027-01-02T06:41:04.957213+00:00",
- "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "generated_at": "2027-01-02T07:28:48.681253+00:00",
+ "last_scan": "2027-01-02T07:10:43.462944+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. 'away_club_id' names the visiting club whose fans can buy in this home-club sale ('away_fans': 'visitors' = a sale for visiting fans, 'general' = a general sale open to everyone), else null. Always confirm on the official page before buying.",
  "club": {
   "id": "nec",
   "name": "NEC",
@@ -71,7 +71,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2027-01-01T09:23:37.389141+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/nec.html",
    "official_tickets": "https://www.nec-nijmegen.nl",
    "slug": "nec-kaartverkoopinformatie-sc-heerenveen-n-e-c-be77f826",
@@ -84,7 +84,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/nec-kaartverkoopinformatie-sc-heerenveen-n-e-c-be77f826.html",
     "pt": "https://ticketwhistle.com/pt/vendas/nec-kaartverkoopinformatie-sc-heerenveen-n-e-c-be77f826.html",
     "tr": "https://ticketwhistle.com/tr/satislar/nec-kaartverkoopinformatie-sc-heerenveen-n-e-c-be77f826.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "a0d7f89786687d12",
@@ -107,7 +109,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2027-01-01T09:53:17.434097+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/nec.html",
    "official_tickets": "https://www.nec-nijmegen.nl",
    "slug": "nec-kaartverkoopinformatie-telstar-n-e-c-a0d7f897",
@@ -120,7 +122,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/nec-kaartverkoopinformatie-telstar-n-e-c-a0d7f897.html",
     "pt": "https://ticketwhistle.com/pt/vendas/nec-kaartverkoopinformatie-telstar-n-e-c-a0d7f897.html",
     "tr": "https://ticketwhistle.com/tr/satislar/nec-kaartverkoopinformatie-telstar-n-e-c-a0d7f897.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "4b39439a0095451f",
@@ -143,7 +147,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2027-01-01T09:23:37.389141+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/nec.html",
    "official_tickets": "https://www.nec-nijmegen.nl",
    "slug": "nec-kaartverkoopinformatie-sc-heerenveen-n-e-c-4b39439a",
@@ -156,7 +160,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/nec-kaartverkoopinformatie-sc-heerenveen-n-e-c-4b39439a.html",
     "pt": "https://ticketwhistle.com/pt/vendas/nec-kaartverkoopinformatie-sc-heerenveen-n-e-c-4b39439a.html",
     "tr": "https://ticketwhistle.com/tr/satislar/nec-kaartverkoopinformatie-sc-heerenveen-n-e-c-4b39439a.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "628424706d79b195",
@@ -179,7 +185,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2027-01-01T09:53:17.434097+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/nec.html",
    "official_tickets": "https://www.nec-nijmegen.nl",
    "slug": "nec-kaartverkoopinformatie-telstar-n-e-c-62842470",
@@ -192,7 +198,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/nec-kaartverkoopinformatie-telstar-n-e-c-62842470.html",
     "pt": "https://ticketwhistle.com/pt/vendas/nec-kaartverkoopinformatie-telstar-n-e-c-62842470.html",
     "tr": "https://ticketwhistle.com/tr/satislar/nec-kaartverkoopinformatie-telstar-n-e-c-62842470.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "d7fec3fd692ded68",
@@ -215,7 +223,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2027-01-01T09:23:37.389141+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/nec.html",
    "official_tickets": "https://www.nec-nijmegen.nl",
    "slug": "nec-kaartverkoopinformatie-sc-heerenveen-n-e-c-d7fec3fd",
@@ -228,7 +236,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/nec-kaartverkoopinformatie-sc-heerenveen-n-e-c-d7fec3fd.html",
     "pt": "https://ticketwhistle.com/pt/vendas/nec-kaartverkoopinformatie-sc-heerenveen-n-e-c-d7fec3fd.html",
     "tr": "https://ticketwhistle.com/tr/satislar/nec-kaartverkoopinformatie-sc-heerenveen-n-e-c-d7fec3fd.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "b731ba79113788a8",
@@ -251,7 +261,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2027-01-01T09:53:17.434097+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/nec.html",
    "official_tickets": "https://www.nec-nijmegen.nl",
    "slug": "nec-kaartverkoopinformatie-telstar-n-e-c-b731ba79",
@@ -264,7 +274,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/nec-kaartverkoopinformatie-telstar-n-e-c-b731ba79.html",
     "pt": "https://ticketwhistle.com/pt/vendas/nec-kaartverkoopinformatie-telstar-n-e-c-b731ba79.html",
     "tr": "https://ticketwhistle.com/tr/satislar/nec-kaartverkoopinformatie-telstar-n-e-c-b731ba79.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "d6bba298358790d4",
@@ -287,7 +299,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2027-01-01T09:23:37.389141+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/nec.html",
    "official_tickets": "https://www.nec-nijmegen.nl",
    "slug": "nec-kaartverkoopinformatie-sc-heerenveen-n-e-c-d6bba298",
@@ -300,7 +312,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/nec-kaartverkoopinformatie-sc-heerenveen-n-e-c-d6bba298.html",
     "pt": "https://ticketwhistle.com/pt/vendas/nec-kaartverkoopinformatie-sc-heerenveen-n-e-c-d6bba298.html",
     "tr": "https://ticketwhistle.com/tr/satislar/nec-kaartverkoopinformatie-sc-heerenveen-n-e-c-d6bba298.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "2f7cae536b1ffe23",
@@ -323,7 +337,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2027-01-01T09:53:17.434097+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/nec.html",
    "official_tickets": "https://www.nec-nijmegen.nl",
    "slug": "nec-kaartverkoopinformatie-telstar-n-e-c-2f7cae53",
@@ -336,7 +350,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/nec-kaartverkoopinformatie-telstar-n-e-c-2f7cae53.html",
     "pt": "https://ticketwhistle.com/pt/vendas/nec-kaartverkoopinformatie-telstar-n-e-c-2f7cae53.html",
     "tr": "https://ticketwhistle.com/tr/satislar/nec-kaartverkoopinformatie-telstar-n-e-c-2f7cae53.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "b36614af11f2e3eb",
@@ -372,7 +388,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/nec-kaartverkoopinformatie-nk-celje-n-e-c-b36614af.html",
     "pt": "https://ticketwhistle.com/pt/vendas/nec-kaartverkoopinformatie-nk-celje-n-e-c-b36614af.html",
     "tr": "https://ticketwhistle.com/tr/satislar/nec-kaartverkoopinformatie-nk-celje-n-e-c-b36614af.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "368e0cb03d342165",
@@ -408,7 +426,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/nec-kaartverkoopinformatie-nk-celje-n-e-c-368e0cb0.html",
     "pt": "https://ticketwhistle.com/pt/vendas/nec-kaartverkoopinformatie-nk-celje-n-e-c-368e0cb0.html",
     "tr": "https://ticketwhistle.com/tr/satislar/nec-kaartverkoopinformatie-nk-celje-n-e-c-368e0cb0.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "2e5636de66d5ca1a",
@@ -444,7 +464,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/nec-kaartverkoopinformatie-nk-celje-n-e-c-2e5636de.html",
     "pt": "https://ticketwhistle.com/pt/vendas/nec-kaartverkoopinformatie-nk-celje-n-e-c-2e5636de.html",
     "tr": "https://ticketwhistle.com/tr/satislar/nec-kaartverkoopinformatie-nk-celje-n-e-c-2e5636de.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "1154cf2ac187909b",
@@ -480,7 +502,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/nec-n-e-c-kaartverkoopinformatie-ararat-armenia-n-1154cf2a.html",
     "pt": "https://ticketwhistle.com/pt/vendas/nec-n-e-c-kaartverkoopinformatie-ararat-armenia-n-1154cf2a.html",
     "tr": "https://ticketwhistle.com/tr/satislar/nec-n-e-c-kaartverkoopinformatie-ararat-armenia-n-1154cf2a.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "40db6ca94914c7a4",
@@ -516,7 +540,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/nec-kaartverkoopinformatie-excelsior-31-n-e-c-40db6ca9.html",
     "pt": "https://ticketwhistle.com/pt/vendas/nec-kaartverkoopinformatie-excelsior-31-n-e-c-40db6ca9.html",
     "tr": "https://ticketwhistle.com/tr/satislar/nec-kaartverkoopinformatie-excelsior-31-n-e-c-40db6ca9.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "bf2bea419b1b9efa",
@@ -552,7 +578,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/nec-kaartverkoopinformatie-excelsior-31-n-e-c-bf2bea41.html",
     "pt": "https://ticketwhistle.com/pt/vendas/nec-kaartverkoopinformatie-excelsior-31-n-e-c-bf2bea41.html",
     "tr": "https://ticketwhistle.com/tr/satislar/nec-kaartverkoopinformatie-excelsior-31-n-e-c-bf2bea41.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "3a2418e4b661ebb1",
@@ -588,7 +616,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/nec-kaartverkoopinformatie-excelsior-31-n-e-c-3a2418e4.html",
     "pt": "https://ticketwhistle.com/pt/vendas/nec-kaartverkoopinformatie-excelsior-31-n-e-c-3a2418e4.html",
     "tr": "https://ticketwhistle.com/tr/satislar/nec-kaartverkoopinformatie-excelsior-31-n-e-c-3a2418e4.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "94ef761494ae1335",
@@ -624,7 +654,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/nec-kaartverkoopinformatie-excelsior-31-n-e-c-94ef7614.html",
     "pt": "https://ticketwhistle.com/pt/vendas/nec-kaartverkoopinformatie-excelsior-31-n-e-c-94ef7614.html",
     "tr": "https://ticketwhistle.com/tr/satislar/nec-kaartverkoopinformatie-excelsior-31-n-e-c-94ef7614.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "03faf8a84e08bafe",
@@ -660,7 +692,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/nec-update-kaartverkoopinformatie-ararat-armenia-03faf8a8.html",
     "pt": "https://ticketwhistle.com/pt/vendas/nec-update-kaartverkoopinformatie-ararat-armenia-03faf8a8.html",
     "tr": "https://ticketwhistle.com/tr/satislar/nec-update-kaartverkoopinformatie-ararat-armenia-03faf8a8.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "d0db699fff87b5f9",
@@ -696,7 +730,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/nec-kaartverkoopinformatie-sparta-rotterdam-d0db699f.html",
     "pt": "https://ticketwhistle.com/pt/vendas/nec-kaartverkoopinformatie-sparta-rotterdam-d0db699f.html",
     "tr": "https://ticketwhistle.com/tr/satislar/nec-kaartverkoopinformatie-sparta-rotterdam-d0db699f.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "ebc1987342db9561",
@@ -732,7 +768,10 @@
     "de": "https://ticketwhistle.com/de/verkauf/nec-kaartverkoopinformatie-ararat-armenia-ebc19873.html",
     "pt": "https://ticketwhistle.com/pt/vendas/nec-kaartverkoopinformatie-ararat-armenia-ebc19873.html",
     "tr": "https://ticketwhistle.com/tr/satislar/nec-kaartverkoopinformatie-ararat-armenia-ebc19873.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   }
- ]
+ ],
+ "away_sales": []
 }

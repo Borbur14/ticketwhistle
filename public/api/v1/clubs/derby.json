@@ -2,9 +2,9 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2027-01-02T06:59:29.076042+00:00",
- "last_scan": "2027-01-02T06:41:04.957213+00:00",
- "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "generated_at": "2027-01-02T07:28:48.681253+00:00",
+ "last_scan": "2027-01-02T07:10:43.462944+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. 'away_club_id' names the visiting club whose fans can buy in this home-club sale ('away_fans': 'visitors' = a sale for visiting fans, 'general' = a general sale open to everyone), else null. Always confirm on the official page before buying.",
  "club": {
   "id": "derby",
   "name": "Derby County",
@@ -76,7 +76,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/derby-tickets-blackburn-rovers-h-c54de829.html",
     "pt": "https://ticketwhistle.com/pt/vendas/derby-tickets-blackburn-rovers-h-c54de829.html",
     "tr": "https://ticketwhistle.com/tr/satislar/derby-tickets-blackburn-rovers-h-c54de829.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "6990ca98c16a305a",
@@ -99,7 +101,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-23T15:38:28.532513+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/derby.html",
    "official_tickets": "https://tickets.dcfc.co.uk/",
    "slug": "derby-tickets-norwich-city-fa-cup-6990ca98",
@@ -112,7 +114,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/derby-tickets-norwich-city-fa-cup-6990ca98.html",
     "pt": "https://ticketwhistle.com/pt/vendas/derby-tickets-norwich-city-fa-cup-6990ca98.html",
     "tr": "https://ticketwhistle.com/tr/satislar/derby-tickets-norwich-city-fa-cup-6990ca98.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "59a348b4d3c3c1f4",
@@ -148,7 +152,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/derby-tickets-sheffield-united-h-59a348b4.html",
     "pt": "https://ticketwhistle.com/pt/vendas/derby-tickets-sheffield-united-h-59a348b4.html",
     "tr": "https://ticketwhistle.com/tr/satislar/derby-tickets-sheffield-united-h-59a348b4.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "3f1ebada059d2713",
@@ -184,7 +190,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/derby-tickets-lincoln-h-3f1ebada.html",
     "pt": "https://ticketwhistle.com/pt/vendas/derby-tickets-lincoln-h-3f1ebada.html",
     "tr": "https://ticketwhistle.com/tr/satislar/derby-tickets-lincoln-h-3f1ebada.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "1b7e17dd47713334",
@@ -207,7 +215,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-15T01:33:32.464167+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/derby.html",
    "official_tickets": "https://tickets.dcfc.co.uk/",
    "slug": "derby-tickets-lincoln-city-h-1b7e17dd",
@@ -220,7 +228,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/derby-tickets-lincoln-city-h-1b7e17dd.html",
     "pt": "https://ticketwhistle.com/pt/vendas/derby-tickets-lincoln-city-h-1b7e17dd.html",
     "tr": "https://ticketwhistle.com/tr/satislar/derby-tickets-lincoln-city-h-1b7e17dd.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "ba53bfab68aa03b5",
@@ -243,7 +253,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-07T10:25:15.916318+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/derby.html",
    "official_tickets": "https://tickets.dcfc.co.uk/",
    "slug": "derby-tickets-preston-north-end-ba53bfab",
@@ -256,7 +266,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/derby-tickets-preston-north-end-ba53bfab.html",
     "pt": "https://ticketwhistle.com/pt/vendas/derby-tickets-preston-north-end-ba53bfab.html",
     "tr": "https://ticketwhistle.com/tr/satislar/derby-tickets-preston-north-end-ba53bfab.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "82a630c2fb19de04",
@@ -292,7 +304,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/derby-tickets-bristol-city-h-82a630c2.html",
     "pt": "https://ticketwhistle.com/pt/vendas/derby-tickets-bristol-city-h-82a630c2.html",
     "tr": "https://ticketwhistle.com/tr/satislar/derby-tickets-bristol-city-h-82a630c2.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "823f0aaa070d5546",
@@ -328,7 +342,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/derby-tickets-january-and-february-fixtures-823f0aaa.html",
     "pt": "https://ticketwhistle.com/pt/vendas/derby-tickets-january-and-february-fixtures-823f0aaa.html",
     "tr": "https://ticketwhistle.com/tr/satislar/derby-tickets-january-and-february-fixtures-823f0aaa.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "ffc9f1c023b8f294",
@@ -364,7 +380,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/derby-tickets-middlesbrough-ffc9f1c0.html",
     "pt": "https://ticketwhistle.com/pt/vendas/derby-tickets-middlesbrough-ffc9f1c0.html",
     "tr": "https://ticketwhistle.com/tr/satislar/derby-tickets-middlesbrough-ffc9f1c0.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "da99166e5adcd7cd",
@@ -400,7 +418,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/derby-tickets-blackburn-rovers-da99166e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/derby-tickets-blackburn-rovers-da99166e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/derby-tickets-blackburn-rovers-da99166e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "0bbb1b1085c899f8",
@@ -436,7 +456,10 @@
     "de": "https://ticketwhistle.com/de/verkauf/derby-tickets-watford-h-0bbb1b10.html",
     "pt": "https://ticketwhistle.com/pt/vendas/derby-tickets-watford-h-0bbb1b10.html",
     "tr": "https://ticketwhistle.com/tr/satislar/derby-tickets-watford-h-0bbb1b10.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   }
- ]
+ ],
+ "away_sales": []
 }

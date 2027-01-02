@@ -2,9 +2,9 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2027-01-02T06:59:29.076042+00:00",
- "last_scan": "2027-01-02T06:41:04.957213+00:00",
- "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "generated_at": "2027-01-02T07:28:48.681253+00:00",
+ "last_scan": "2027-01-02T07:10:43.462944+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. 'away_club_id' names the visiting club whose fans can buy in this home-club sale ('away_fans': 'visitors' = a sale for visiting fans, 'general' = a general sale open to everyone), else null. Always confirm on the official page before buying.",
  "club": {
   "id": "everton",
   "name": "Everton",
@@ -91,7 +91,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/everton-brentford-ticket-news-e39d28f1.html",
     "pt": "https://ticketwhistle.com/pt/vendas/everton-brentford-ticket-news-e39d28f1.html",
     "tr": "https://ticketwhistle.com/tr/satislar/everton-brentford-ticket-news-e39d28f1.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "923c9b95ecdddaf1",
@@ -127,7 +129,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/everton-brentford-ticket-news-923c9b95.html",
     "pt": "https://ticketwhistle.com/pt/vendas/everton-brentford-ticket-news-923c9b95.html",
     "tr": "https://ticketwhistle.com/tr/satislar/everton-brentford-ticket-news-923c9b95.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "9e662ab9c44ce7ca",
@@ -163,7 +167,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/everton-coventry-ticket-news-9e662ab9.html",
     "pt": "https://ticketwhistle.com/pt/vendas/everton-coventry-ticket-news-9e662ab9.html",
     "tr": "https://ticketwhistle.com/tr/satislar/everton-coventry-ticket-news-9e662ab9.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "f1430298c12c14c1",
@@ -199,7 +205,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/everton-coventry-ticket-news-f1430298.html",
     "pt": "https://ticketwhistle.com/pt/vendas/everton-coventry-ticket-news-f1430298.html",
     "tr": "https://ticketwhistle.com/tr/satislar/everton-coventry-ticket-news-f1430298.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "7a674618dd769b57",
@@ -235,7 +243,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/everton-coventry-ticket-news-7a674618.html",
     "pt": "https://ticketwhistle.com/pt/vendas/everton-coventry-ticket-news-7a674618.html",
     "tr": "https://ticketwhistle.com/tr/satislar/everton-coventry-ticket-news-7a674618.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "2f13ac703e6f775f",
@@ -271,7 +281,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/everton-coventry-ticket-news-2f13ac70.html",
     "pt": "https://ticketwhistle.com/pt/vendas/everton-coventry-ticket-news-2f13ac70.html",
     "tr": "https://ticketwhistle.com/tr/satislar/everton-coventry-ticket-news-2f13ac70.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "6be5642632df8156",
@@ -307,7 +319,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/everton-manchester-city-cup-semi-final-ticket-news-6be56426.html",
     "pt": "https://ticketwhistle.com/pt/vendas/everton-manchester-city-cup-semi-final-ticket-news-6be56426.html",
     "tr": "https://ticketwhistle.com/tr/satislar/everton-manchester-city-cup-semi-final-ticket-news-6be56426.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "6881c2f84e86b58c",
@@ -343,7 +357,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/everton-wolves-ticket-news-6881c2f8.html",
     "pt": "https://ticketwhistle.com/pt/vendas/everton-wolves-ticket-news-6881c2f8.html",
     "tr": "https://ticketwhistle.com/tr/satislar/everton-wolves-ticket-news-6881c2f8.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "df9be88675946148",
@@ -379,7 +395,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/everton-ticket-news-aston-villa-df9be886.html",
     "pt": "https://ticketwhistle.com/pt/vendas/everton-ticket-news-aston-villa-df9be886.html",
     "tr": "https://ticketwhistle.com/tr/satislar/everton-ticket-news-aston-villa-df9be886.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "c5207c2148a8af70",
@@ -415,7 +433,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/everton-wolves-ticket-news-c5207c21.html",
     "pt": "https://ticketwhistle.com/pt/vendas/everton-wolves-ticket-news-c5207c21.html",
     "tr": "https://ticketwhistle.com/tr/satislar/everton-wolves-ticket-news-c5207c21.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "3f27623e7c008f96",
@@ -451,7 +471,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/everton-wolves-ticket-news-3f27623e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/everton-wolves-ticket-news-3f27623e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/everton-wolves-ticket-news-3f27623e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "246fbf527f99f31e",
@@ -487,7 +509,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/everton-wolves-ticket-news-246fbf52.html",
     "pt": "https://ticketwhistle.com/pt/vendas/everton-wolves-ticket-news-246fbf52.html",
     "tr": "https://ticketwhistle.com/tr/satislar/everton-wolves-ticket-news-246fbf52.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "ec0d6d1e4955e80b",
@@ -523,7 +547,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/everton-wolves-ticket-news-ec0d6d1e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/everton-wolves-ticket-news-ec0d6d1e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/everton-wolves-ticket-news-ec0d6d1e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "275507ecdd345480",
@@ -559,7 +585,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/everton-wolves-ticket-news-275507ec.html",
     "pt": "https://ticketwhistle.com/pt/vendas/everton-wolves-ticket-news-275507ec.html",
     "tr": "https://ticketwhistle.com/tr/satislar/everton-wolves-ticket-news-275507ec.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "f25e0029845be991",
@@ -595,7 +623,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/everton-ticket-news-aston-villa-f25e0029.html",
     "pt": "https://ticketwhistle.com/pt/vendas/everton-ticket-news-aston-villa-f25e0029.html",
     "tr": "https://ticketwhistle.com/tr/satislar/everton-ticket-news-aston-villa-f25e0029.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "8a6e320572eecf28",
@@ -631,7 +661,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/everton-man-city-ticket-news-8a6e3205.html",
     "pt": "https://ticketwhistle.com/pt/vendas/everton-man-city-ticket-news-8a6e3205.html",
     "tr": "https://ticketwhistle.com/tr/satislar/everton-man-city-ticket-news-8a6e3205.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "51850cb02f54c097",
@@ -667,7 +699,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/everton-leeds-ticket-news-51850cb0.html",
     "pt": "https://ticketwhistle.com/pt/vendas/everton-leeds-ticket-news-51850cb0.html",
     "tr": "https://ticketwhistle.com/tr/satislar/everton-leeds-ticket-news-51850cb0.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "e52cfd45b1826f13",
@@ -703,7 +737,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/everton-leeds-ticket-news-e52cfd45.html",
     "pt": "https://ticketwhistle.com/pt/vendas/everton-leeds-ticket-news-e52cfd45.html",
     "tr": "https://ticketwhistle.com/tr/satislar/everton-leeds-ticket-news-e52cfd45.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "2b109c6305666c81",
@@ -739,7 +775,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/everton-leeds-ticket-news-2b109c63.html",
     "pt": "https://ticketwhistle.com/pt/vendas/everton-leeds-ticket-news-2b109c63.html",
     "tr": "https://ticketwhistle.com/tr/satislar/everton-leeds-ticket-news-2b109c63.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "24af8e304edbffb3",
@@ -775,7 +813,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/everton-leeds-ticket-news-24af8e30.html",
     "pt": "https://ticketwhistle.com/pt/vendas/everton-leeds-ticket-news-24af8e30.html",
     "tr": "https://ticketwhistle.com/tr/satislar/everton-leeds-ticket-news-24af8e30.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "68bc71040a5ee318",
@@ -811,7 +851,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/everton-man-city-ticket-news-68bc7104.html",
     "pt": "https://ticketwhistle.com/pt/vendas/everton-man-city-ticket-news-68bc7104.html",
     "tr": "https://ticketwhistle.com/tr/satislar/everton-man-city-ticket-news-68bc7104.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "7465f797d00bdf28",
@@ -847,7 +889,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/everton-sunderland-ticket-news-7465f797.html",
     "pt": "https://ticketwhistle.com/pt/vendas/everton-sunderland-ticket-news-7465f797.html",
     "tr": "https://ticketwhistle.com/tr/satislar/everton-sunderland-ticket-news-7465f797.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "aa99062b3b2d155d",
@@ -883,7 +927,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/everton-additional-tickets-available-fulham-aa99062b.html",
     "pt": "https://ticketwhistle.com/pt/vendas/everton-additional-tickets-available-fulham-aa99062b.html",
     "tr": "https://ticketwhistle.com/tr/satislar/everton-additional-tickets-available-fulham-aa99062b.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "a6b46ad3fed7a6e0",
@@ -919,7 +965,10 @@
     "de": "https://ticketwhistle.com/de/verkauf/everton-sunderland-ticket-news-a6b46ad3.html",
     "pt": "https://ticketwhistle.com/pt/vendas/everton-sunderland-ticket-news-a6b46ad3.html",
     "tr": "https://ticketwhistle.com/tr/satislar/everton-sunderland-ticket-news-a6b46ad3.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   }
- ]
+ ],
+ "away_sales": []
 }

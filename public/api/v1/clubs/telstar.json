@@ -2,9 +2,9 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2027-01-02T06:59:29.076042+00:00",
- "last_scan": "2027-01-02T06:41:04.957213+00:00",
- "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "generated_at": "2027-01-02T07:28:48.681253+00:00",
+ "last_scan": "2027-01-02T07:10:43.462944+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. 'away_club_id' names the visiting club whose fans can buy in this home-club sale ('away_fans': 'visitors' = a sale for visiting fans, 'general' = a general sale open to everyone), else null. Always confirm on the official page before buying.",
  "club": {
   "id": "telstar",
   "name": "Telstar",
@@ -71,7 +71,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-15T11:40:23.217337+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/telstar.html",
    "official_tickets": "https://sctelstar.nl",
    "slug": "telstar-uitwedstrijd-ado-den-haag-i-informatie-kaartverkoop-4bdfdfa1",
@@ -84,7 +84,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/telstar-uitwedstrijd-ado-den-haag-i-informatie-kaartverkoop-4bdfdfa1.html",
     "pt": "https://ticketwhistle.com/pt/vendas/telstar-uitwedstrijd-ado-den-haag-i-informatie-kaartverkoop-4bdfdfa1.html",
     "tr": "https://ticketwhistle.com/tr/satislar/telstar-uitwedstrijd-ado-den-haag-i-informatie-kaartverkoop-4bdfdfa1.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "98960c85d7a18933",
@@ -107,7 +109,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-15T11:40:23.217337+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/telstar.html",
    "official_tickets": "https://sctelstar.nl",
    "slug": "telstar-uitwedstrijd-ado-den-haag-i-informatie-kaartverkoop-98960c85",
@@ -120,7 +122,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/telstar-uitwedstrijd-ado-den-haag-i-informatie-kaartverkoop-98960c85.html",
     "pt": "https://ticketwhistle.com/pt/vendas/telstar-uitwedstrijd-ado-den-haag-i-informatie-kaartverkoop-98960c85.html",
     "tr": "https://ticketwhistle.com/tr/satislar/telstar-uitwedstrijd-ado-den-haag-i-informatie-kaartverkoop-98960c85.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "9d364168ba36912f",
@@ -143,7 +147,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-15T11:40:23.217337+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/telstar.html",
    "official_tickets": "https://sctelstar.nl",
    "slug": "telstar-uitwedstrijd-ado-den-haag-i-informatie-kaartverkoop-9d364168",
@@ -156,7 +160,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/telstar-uitwedstrijd-ado-den-haag-i-informatie-kaartverkoop-9d364168.html",
     "pt": "https://ticketwhistle.com/pt/vendas/telstar-uitwedstrijd-ado-den-haag-i-informatie-kaartverkoop-9d364168.html",
     "tr": "https://ticketwhistle.com/tr/satislar/telstar-uitwedstrijd-ado-den-haag-i-informatie-kaartverkoop-9d364168.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "64630ffcbb63718d",
@@ -179,7 +185,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-15T11:40:23.217337+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/telstar.html",
    "official_tickets": "https://sctelstar.nl",
    "slug": "telstar-uitwedstrijd-ado-den-haag-i-informatie-kaartverkoop-64630ffc",
@@ -192,7 +198,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/telstar-uitwedstrijd-ado-den-haag-i-informatie-kaartverkoop-64630ffc.html",
     "pt": "https://ticketwhistle.com/pt/vendas/telstar-uitwedstrijd-ado-den-haag-i-informatie-kaartverkoop-64630ffc.html",
     "tr": "https://ticketwhistle.com/tr/satislar/telstar-uitwedstrijd-ado-den-haag-i-informatie-kaartverkoop-64630ffc.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "7aee310a24dccdcd",
@@ -228,7 +236,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/telstar-uitwedstrijd-psv-eindhoven-i-informatie-kaartverkoop-7aee310a.html",
     "pt": "https://ticketwhistle.com/pt/vendas/telstar-uitwedstrijd-psv-eindhoven-i-informatie-kaartverkoop-7aee310a.html",
     "tr": "https://ticketwhistle.com/tr/satislar/telstar-uitwedstrijd-psv-eindhoven-i-informatie-kaartverkoop-7aee310a.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "07ee5e8446c51e31",
@@ -264,7 +274,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/telstar-uitwedstrijd-psv-eindhoven-i-informatie-kaartverkoop-07ee5e84.html",
     "pt": "https://ticketwhistle.com/pt/vendas/telstar-uitwedstrijd-psv-eindhoven-i-informatie-kaartverkoop-07ee5e84.html",
     "tr": "https://ticketwhistle.com/tr/satislar/telstar-uitwedstrijd-psv-eindhoven-i-informatie-kaartverkoop-07ee5e84.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "886ea8b693c738f0",
@@ -300,7 +312,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/telstar-uitwedstrijd-psv-eindhoven-i-informatie-kaartverkoop-886ea8b6.html",
     "pt": "https://ticketwhistle.com/pt/vendas/telstar-uitwedstrijd-psv-eindhoven-i-informatie-kaartverkoop-886ea8b6.html",
     "tr": "https://ticketwhistle.com/tr/satislar/telstar-uitwedstrijd-psv-eindhoven-i-informatie-kaartverkoop-886ea8b6.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "74486686ee47551f",
@@ -336,7 +350,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/telstar-uitwedstrijd-psv-eindhoven-i-informatie-kaartverkoop-74486686.html",
     "pt": "https://ticketwhistle.com/pt/vendas/telstar-uitwedstrijd-psv-eindhoven-i-informatie-kaartverkoop-74486686.html",
     "tr": "https://ticketwhistle.com/tr/satislar/telstar-uitwedstrijd-psv-eindhoven-i-informatie-kaartverkoop-74486686.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "20cbb8d6bd2ace58",
@@ -372,7 +388,10 @@
     "de": "https://ticketwhistle.com/de/verkauf/telstar-thuiswedstrijd-pec-zwolle-i-informatie-kaartverkoop-20cbb8d6.html",
     "pt": "https://ticketwhistle.com/pt/vendas/telstar-thuiswedstrijd-pec-zwolle-i-informatie-kaartverkoop-20cbb8d6.html",
     "tr": "https://ticketwhistle.com/tr/satislar/telstar-thuiswedstrijd-pec-zwolle-i-informatie-kaartverkoop-20cbb8d6.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   }
- ]
+ ],
+ "away_sales": []
 }

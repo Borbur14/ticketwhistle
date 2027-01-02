@@ -2,9 +2,9 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2027-01-02T06:59:29.076042+00:00",
- "last_scan": "2027-01-02T06:41:04.957213+00:00",
- "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "generated_at": "2027-01-02T07:28:48.681253+00:00",
+ "last_scan": "2027-01-02T07:10:43.462944+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. 'away_club_id' names the visiting club whose fans can buy in this home-club sale ('away_fans': 'visitors' = a sale for visiting fans, 'general' = a general sale open to everyone), else null. Always confirm on the official page before buying.",
  "club": {
   "id": "flamengo",
   "name": "Flamengo",
@@ -69,7 +69,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-28T17:23:53.227904+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/flamengo.html",
    "official_tickets": "https://www.flamengo.com.br",
    "slug": "flamengo-x-palmeiras-informacoes-sobre-venda-ingressos-supercopa-a3542fa7",
@@ -82,7 +82,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/flamengo-x-palmeiras-informacoes-sobre-venda-ingressos-supercopa-a3542fa7.html",
     "pt": "https://ticketwhistle.com/pt/vendas/flamengo-x-palmeiras-informacoes-sobre-venda-ingressos-supercopa-a3542fa7.html",
     "tr": "https://ticketwhistle.com/tr/satislar/flamengo-x-palmeiras-informacoes-sobre-venda-ingressos-supercopa-a3542fa7.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "c7bcc17602ebe752",
@@ -105,7 +107,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-28T17:23:53.227904+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/flamengo.html",
    "official_tickets": "https://www.flamengo.com.br",
    "slug": "flamengo-x-palmeiras-informacoes-sobre-venda-ingressos-supercopa-c7bcc176",
@@ -118,7 +120,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/flamengo-x-palmeiras-informacoes-sobre-venda-ingressos-supercopa-c7bcc176.html",
     "pt": "https://ticketwhistle.com/pt/vendas/flamengo-x-palmeiras-informacoes-sobre-venda-ingressos-supercopa-c7bcc176.html",
     "tr": "https://ticketwhistle.com/tr/satislar/flamengo-x-palmeiras-informacoes-sobre-venda-ingressos-supercopa-c7bcc176.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "36cb6113056cef5e",
@@ -141,7 +145,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-28T17:23:53.227904+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/flamengo.html",
    "official_tickets": "https://www.flamengo.com.br",
    "slug": "flamengo-x-palmeiras-informacoes-sobre-venda-ingressos-supercopa-36cb6113",
@@ -154,7 +158,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/flamengo-x-palmeiras-informacoes-sobre-venda-ingressos-supercopa-36cb6113.html",
     "pt": "https://ticketwhistle.com/pt/vendas/flamengo-x-palmeiras-informacoes-sobre-venda-ingressos-supercopa-36cb6113.html",
     "tr": "https://ticketwhistle.com/tr/satislar/flamengo-x-palmeiras-informacoes-sobre-venda-ingressos-supercopa-36cb6113.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "4f028d86a9d36f32",
@@ -177,7 +183,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-28T17:23:53.227904+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/flamengo.html",
    "official_tickets": "https://www.flamengo.com.br",
    "slug": "flamengo-x-palmeiras-informacoes-sobre-venda-ingressos-supercopa-4f028d86",
@@ -190,7 +196,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/flamengo-x-palmeiras-informacoes-sobre-venda-ingressos-supercopa-4f028d86.html",
     "pt": "https://ticketwhistle.com/pt/vendas/flamengo-x-palmeiras-informacoes-sobre-venda-ingressos-supercopa-4f028d86.html",
     "tr": "https://ticketwhistle.com/tr/satislar/flamengo-x-palmeiras-informacoes-sobre-venda-ingressos-supercopa-4f028d86.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "3a775b63315a2295",
@@ -213,7 +221,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-28T17:23:53.227904+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/flamengo.html",
    "official_tickets": "https://www.flamengo.com.br",
    "slug": "flamengo-x-palmeiras-informacoes-sobre-venda-ingressos-supercopa-3a775b63",
@@ -226,7 +234,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/flamengo-x-palmeiras-informacoes-sobre-venda-ingressos-supercopa-3a775b63.html",
     "pt": "https://ticketwhistle.com/pt/vendas/flamengo-x-palmeiras-informacoes-sobre-venda-ingressos-supercopa-3a775b63.html",
     "tr": "https://ticketwhistle.com/tr/satislar/flamengo-x-palmeiras-informacoes-sobre-venda-ingressos-supercopa-3a775b63.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "292bb8bd76a61b67",
@@ -249,7 +259,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-28T17:23:53.227904+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/flamengo.html",
    "official_tickets": "https://www.flamengo.com.br",
    "slug": "flamengo-x-palmeiras-informacoes-sobre-venda-ingressos-supercopa-292bb8bd",
@@ -262,7 +272,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/flamengo-x-palmeiras-informacoes-sobre-venda-ingressos-supercopa-292bb8bd.html",
     "pt": "https://ticketwhistle.com/pt/vendas/flamengo-x-palmeiras-informacoes-sobre-venda-ingressos-supercopa-292bb8bd.html",
     "tr": "https://ticketwhistle.com/tr/satislar/flamengo-x-palmeiras-informacoes-sobre-venda-ingressos-supercopa-292bb8bd.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "f501f38b3bd48a62",
@@ -285,7 +297,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-28T17:23:53.227904+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/flamengo.html",
    "official_tickets": "https://www.flamengo.com.br",
    "slug": "flamengo-x-palmeiras-informacoes-sobre-venda-ingressos-supercopa-f501f38b",
@@ -298,7 +310,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/flamengo-x-palmeiras-informacoes-sobre-venda-ingressos-supercopa-f501f38b.html",
     "pt": "https://ticketwhistle.com/pt/vendas/flamengo-x-palmeiras-informacoes-sobre-venda-ingressos-supercopa-f501f38b.html",
     "tr": "https://ticketwhistle.com/tr/satislar/flamengo-x-palmeiras-informacoes-sobre-venda-ingressos-supercopa-f501f38b.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "328dfe9faf58791e",
@@ -321,7 +335,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-28T17:23:53.227904+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/flamengo.html",
    "official_tickets": "https://www.flamengo.com.br",
    "slug": "flamengo-x-palmeiras-informacoes-sobre-venda-ingressos-supercopa-328dfe9f",
@@ -334,7 +348,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/flamengo-x-palmeiras-informacoes-sobre-venda-ingressos-supercopa-328dfe9f.html",
     "pt": "https://ticketwhistle.com/pt/vendas/flamengo-x-palmeiras-informacoes-sobre-venda-ingressos-supercopa-328dfe9f.html",
     "tr": "https://ticketwhistle.com/tr/satislar/flamengo-x-palmeiras-informacoes-sobre-venda-ingressos-supercopa-328dfe9f.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "ac817fbd5b753474",
@@ -357,7 +373,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-28T17:23:53.227904+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/flamengo.html",
    "official_tickets": "https://www.flamengo.com.br",
    "slug": "flamengo-x-palmeiras-informacoes-sobre-venda-ingressos-supercopa-ac817fbd",
@@ -370,7 +386,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/flamengo-x-palmeiras-informacoes-sobre-venda-ingressos-supercopa-ac817fbd.html",
     "pt": "https://ticketwhistle.com/pt/vendas/flamengo-x-palmeiras-informacoes-sobre-venda-ingressos-supercopa-ac817fbd.html",
     "tr": "https://ticketwhistle.com/tr/satislar/flamengo-x-palmeiras-informacoes-sobre-venda-ingressos-supercopa-ac817fbd.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "434f1de9a14f942b",
@@ -406,7 +424,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/flamengo-nota-oficial-venda-ingressos-as-16h-434f1de9.html",
     "pt": "https://ticketwhistle.com/pt/vendas/flamengo-nota-oficial-venda-ingressos-as-16h-434f1de9.html",
     "tr": "https://ticketwhistle.com/tr/satislar/flamengo-nota-oficial-venda-ingressos-as-16h-434f1de9.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "85c8ab79cabe5604",
@@ -442,7 +462,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/flamengo-nota-oficial-venda-ingressos-x-chapecoense-85c8ab79.html",
     "pt": "https://ticketwhistle.com/pt/vendas/flamengo-nota-oficial-venda-ingressos-x-chapecoense-85c8ab79.html",
     "tr": "https://ticketwhistle.com/tr/satislar/flamengo-nota-oficial-venda-ingressos-x-chapecoense-85c8ab79.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "cb9deb399d301e0a",
@@ -478,7 +500,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/flamengo-x-chapecoense-informacoes-sobre-ingressos-partida-pelo-cb9deb39.html",
     "pt": "https://ticketwhistle.com/pt/vendas/flamengo-x-chapecoense-informacoes-sobre-ingressos-partida-pelo-cb9deb39.html",
     "tr": "https://ticketwhistle.com/tr/satislar/flamengo-x-chapecoense-informacoes-sobre-ingressos-partida-pelo-cb9deb39.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "3dbbd10ebc7a075e",
@@ -514,7 +538,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/flamengo-x-palmeiras-informacoes-sobre-ingressos-partida-pelo-3dbbd10e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/flamengo-x-palmeiras-informacoes-sobre-ingressos-partida-pelo-3dbbd10e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/flamengo-x-palmeiras-informacoes-sobre-ingressos-partida-pelo-3dbbd10e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "8e4edd3f00f53e45",
@@ -550,7 +576,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/flamengo-coritiba-x-informacoes-sobre-ingressos-partida-pelo-8e4edd3f.html",
     "pt": "https://ticketwhistle.com/pt/vendas/flamengo-coritiba-x-informacoes-sobre-ingressos-partida-pelo-8e4edd3f.html",
     "tr": "https://ticketwhistle.com/tr/satislar/flamengo-coritiba-x-informacoes-sobre-ingressos-partida-pelo-8e4edd3f.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "e912a7d3f9bf01ec",
@@ -586,7 +614,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/flamengo-x-athletico-pr-informacoes-sobre-ingressos-partida-e912a7d3.html",
     "pt": "https://ticketwhistle.com/pt/vendas/flamengo-x-athletico-pr-informacoes-sobre-ingressos-partida-e912a7d3.html",
     "tr": "https://ticketwhistle.com/tr/satislar/flamengo-x-athletico-pr-informacoes-sobre-ingressos-partida-e912a7d3.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "01bcf4678b61c466",
@@ -622,7 +652,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/flamengo-x-gremio-informacoes-sobre-ingressos-partida-pelo-01bcf467.html",
     "pt": "https://ticketwhistle.com/pt/vendas/flamengo-x-gremio-informacoes-sobre-ingressos-partida-pelo-01bcf467.html",
     "tr": "https://ticketwhistle.com/tr/satislar/flamengo-x-gremio-informacoes-sobre-ingressos-partida-pelo-01bcf467.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "4de99e9d36c0437d",
@@ -645,7 +677,7 @@
    "match_at": "2026-12-02T00:00:00-03:00",
    "match_verified": false,
    "first_seen": "2026-11-28T10:50:56.748258+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/flamengo.html",
    "official_tickets": "https://www.flamengo.com.br",
    "slug": "flamengo-x-chapecoense-informacoes-sobre-ingressos-partida-pelo-4de99e9d",
@@ -658,7 +690,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/flamengo-x-chapecoense-informacoes-sobre-ingressos-partida-pelo-4de99e9d.html",
     "pt": "https://ticketwhistle.com/pt/vendas/flamengo-x-chapecoense-informacoes-sobre-ingressos-partida-pelo-4de99e9d.html",
     "tr": "https://ticketwhistle.com/tr/satislar/flamengo-x-chapecoense-informacoes-sobre-ingressos-partida-pelo-4de99e9d.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "4849bf9a929129ee",
@@ -681,7 +715,7 @@
    "match_at": "2026-12-02T00:00:00-03:00",
    "match_verified": false,
    "first_seen": "2026-11-28T10:50:56.748258+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/flamengo.html",
    "official_tickets": "https://www.flamengo.com.br",
    "slug": "flamengo-x-chapecoense-informacoes-sobre-ingressos-partida-pelo-4849bf9a",
@@ -694,7 +728,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/flamengo-x-chapecoense-informacoes-sobre-ingressos-partida-pelo-4849bf9a.html",
     "pt": "https://ticketwhistle.com/pt/vendas/flamengo-x-chapecoense-informacoes-sobre-ingressos-partida-pelo-4849bf9a.html",
     "tr": "https://ticketwhistle.com/tr/satislar/flamengo-x-chapecoense-informacoes-sobre-ingressos-partida-pelo-4849bf9a.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "c019b2cce3acd636",
@@ -717,7 +753,7 @@
    "match_at": "2026-12-02T00:00:00-03:00",
    "match_verified": false,
    "first_seen": "2026-11-28T10:50:56.748258+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/flamengo.html",
    "official_tickets": "https://www.flamengo.com.br",
    "slug": "flamengo-x-chapecoense-informacoes-sobre-ingressos-partida-pelo-c019b2cc",
@@ -730,7 +766,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/flamengo-x-chapecoense-informacoes-sobre-ingressos-partida-pelo-c019b2cc.html",
     "pt": "https://ticketwhistle.com/pt/vendas/flamengo-x-chapecoense-informacoes-sobre-ingressos-partida-pelo-c019b2cc.html",
     "tr": "https://ticketwhistle.com/tr/satislar/flamengo-x-chapecoense-informacoes-sobre-ingressos-partida-pelo-c019b2cc.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "889b3ab16af43378",
@@ -753,7 +791,7 @@
    "match_at": "2026-12-02T00:00:00-03:00",
    "match_verified": false,
    "first_seen": "2026-11-28T10:50:56.748258+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/flamengo.html",
    "official_tickets": "https://www.flamengo.com.br",
    "slug": "flamengo-x-chapecoense-informacoes-sobre-ingressos-partida-pelo-889b3ab1",
@@ -766,7 +804,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/flamengo-x-chapecoense-informacoes-sobre-ingressos-partida-pelo-889b3ab1.html",
     "pt": "https://ticketwhistle.com/pt/vendas/flamengo-x-chapecoense-informacoes-sobre-ingressos-partida-pelo-889b3ab1.html",
     "tr": "https://ticketwhistle.com/tr/satislar/flamengo-x-chapecoense-informacoes-sobre-ingressos-partida-pelo-889b3ab1.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "fb9725756e4dd095",
@@ -789,7 +829,7 @@
    "match_at": "2026-12-02T00:00:00-03:00",
    "match_verified": false,
    "first_seen": "2026-11-28T10:50:56.748258+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/flamengo.html",
    "official_tickets": "https://www.flamengo.com.br",
    "slug": "flamengo-x-chapecoense-informacoes-sobre-ingressos-partida-pelo-fb972575",
@@ -802,7 +842,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/flamengo-x-chapecoense-informacoes-sobre-ingressos-partida-pelo-fb972575.html",
     "pt": "https://ticketwhistle.com/pt/vendas/flamengo-x-chapecoense-informacoes-sobre-ingressos-partida-pelo-fb972575.html",
     "tr": "https://ticketwhistle.com/tr/satislar/flamengo-x-chapecoense-informacoes-sobre-ingressos-partida-pelo-fb972575.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "f47af7852aafde99",
@@ -825,7 +867,7 @@
    "match_at": "2026-12-02T00:00:00-03:00",
    "match_verified": false,
    "first_seen": "2026-11-28T10:50:56.748258+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/flamengo.html",
    "official_tickets": "https://www.flamengo.com.br",
    "slug": "flamengo-x-chapecoense-informacoes-sobre-ingressos-partida-pelo-f47af785",
@@ -838,7 +880,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/flamengo-x-chapecoense-informacoes-sobre-ingressos-partida-pelo-f47af785.html",
     "pt": "https://ticketwhistle.com/pt/vendas/flamengo-x-chapecoense-informacoes-sobre-ingressos-partida-pelo-f47af785.html",
     "tr": "https://ticketwhistle.com/tr/satislar/flamengo-x-chapecoense-informacoes-sobre-ingressos-partida-pelo-f47af785.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "14793f710e8c9d0b",
@@ -861,7 +905,7 @@
    "match_at": "2026-12-02T00:00:00-03:00",
    "match_verified": false,
    "first_seen": "2026-11-28T10:50:56.748258+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/flamengo.html",
    "official_tickets": "https://www.flamengo.com.br",
    "slug": "flamengo-x-chapecoense-informacoes-sobre-ingressos-partida-pelo-14793f71",
@@ -874,7 +918,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/flamengo-x-chapecoense-informacoes-sobre-ingressos-partida-pelo-14793f71.html",
     "pt": "https://ticketwhistle.com/pt/vendas/flamengo-x-chapecoense-informacoes-sobre-ingressos-partida-pelo-14793f71.html",
     "tr": "https://ticketwhistle.com/tr/satislar/flamengo-x-chapecoense-informacoes-sobre-ingressos-partida-pelo-14793f71.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "b655bc82f57ceb3c",
@@ -897,7 +943,7 @@
    "match_at": "2026-12-02T00:00:00-03:00",
    "match_verified": false,
    "first_seen": "2026-11-28T10:50:56.748258+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/flamengo.html",
    "official_tickets": "https://www.flamengo.com.br",
    "slug": "flamengo-x-chapecoense-informacoes-sobre-ingressos-partida-pelo-b655bc82",
@@ -910,7 +956,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/flamengo-x-chapecoense-informacoes-sobre-ingressos-partida-pelo-b655bc82.html",
     "pt": "https://ticketwhistle.com/pt/vendas/flamengo-x-chapecoense-informacoes-sobre-ingressos-partida-pelo-b655bc82.html",
     "tr": "https://ticketwhistle.com/tr/satislar/flamengo-x-chapecoense-informacoes-sobre-ingressos-partida-pelo-b655bc82.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "9bc217d97ac8ae12",
@@ -933,7 +981,7 @@
    "match_at": "2026-11-29T16:00:00-03:00",
    "match_verified": false,
    "first_seen": "2026-11-28T10:50:56.748258+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/flamengo.html",
    "official_tickets": "https://www.flamengo.com.br",
    "slug": "flamengo-coritiba-x-informacoes-sobre-ingressos-partida-pelo-9bc217d9",
@@ -946,7 +994,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/flamengo-coritiba-x-informacoes-sobre-ingressos-partida-pelo-9bc217d9.html",
     "pt": "https://ticketwhistle.com/pt/vendas/flamengo-coritiba-x-informacoes-sobre-ingressos-partida-pelo-9bc217d9.html",
     "tr": "https://ticketwhistle.com/tr/satislar/flamengo-coritiba-x-informacoes-sobre-ingressos-partida-pelo-9bc217d9.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "1dda73bf7c081f7b",
@@ -969,7 +1019,7 @@
    "match_at": "2026-11-29T16:00:00-03:00",
    "match_verified": false,
    "first_seen": "2026-11-28T10:50:56.748258+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/flamengo.html",
    "official_tickets": "https://www.flamengo.com.br",
    "slug": "flamengo-coritiba-x-informacoes-sobre-ingressos-partida-pelo-1dda73bf",
@@ -982,7 +1032,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/flamengo-coritiba-x-informacoes-sobre-ingressos-partida-pelo-1dda73bf.html",
     "pt": "https://ticketwhistle.com/pt/vendas/flamengo-coritiba-x-informacoes-sobre-ingressos-partida-pelo-1dda73bf.html",
     "tr": "https://ticketwhistle.com/tr/satislar/flamengo-coritiba-x-informacoes-sobre-ingressos-partida-pelo-1dda73bf.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "5799e6e277167920",
@@ -1005,7 +1057,7 @@
    "match_at": "2026-11-29T16:00:00-03:00",
    "match_verified": false,
    "first_seen": "2026-11-28T10:50:56.748258+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/flamengo.html",
    "official_tickets": "https://www.flamengo.com.br",
    "slug": "flamengo-coritiba-x-informacoes-sobre-ingressos-partida-pelo-5799e6e2",
@@ -1018,7 +1070,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/flamengo-coritiba-x-informacoes-sobre-ingressos-partida-pelo-5799e6e2.html",
     "pt": "https://ticketwhistle.com/pt/vendas/flamengo-coritiba-x-informacoes-sobre-ingressos-partida-pelo-5799e6e2.html",
     "tr": "https://ticketwhistle.com/tr/satislar/flamengo-coritiba-x-informacoes-sobre-ingressos-partida-pelo-5799e6e2.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "b2ce599689344405",
@@ -1041,7 +1095,7 @@
    "match_at": "2026-11-29T16:00:00-03:00",
    "match_verified": false,
    "first_seen": "2026-11-28T10:50:56.748258+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/flamengo.html",
    "official_tickets": "https://www.flamengo.com.br",
    "slug": "flamengo-coritiba-x-informacoes-sobre-ingressos-partida-pelo-b2ce5996",
@@ -1054,7 +1108,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/flamengo-coritiba-x-informacoes-sobre-ingressos-partida-pelo-b2ce5996.html",
     "pt": "https://ticketwhistle.com/pt/vendas/flamengo-coritiba-x-informacoes-sobre-ingressos-partida-pelo-b2ce5996.html",
     "tr": "https://ticketwhistle.com/tr/satislar/flamengo-coritiba-x-informacoes-sobre-ingressos-partida-pelo-b2ce5996.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "e3d9100d4b257b2f",
@@ -1077,7 +1133,7 @@
    "match_at": "2026-11-29T16:00:00-03:00",
    "match_verified": false,
    "first_seen": "2026-11-28T10:50:56.748258+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/flamengo.html",
    "official_tickets": "https://www.flamengo.com.br",
    "slug": "flamengo-coritiba-x-informacoes-sobre-ingressos-partida-pelo-e3d9100d",
@@ -1090,7 +1146,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/flamengo-coritiba-x-informacoes-sobre-ingressos-partida-pelo-e3d9100d.html",
     "pt": "https://ticketwhistle.com/pt/vendas/flamengo-coritiba-x-informacoes-sobre-ingressos-partida-pelo-e3d9100d.html",
     "tr": "https://ticketwhistle.com/tr/satislar/flamengo-coritiba-x-informacoes-sobre-ingressos-partida-pelo-e3d9100d.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "ba248b6ee25d383c",
@@ -1113,7 +1171,7 @@
    "match_at": "2026-11-29T16:00:00-03:00",
    "match_verified": false,
    "first_seen": "2026-11-28T10:50:56.748258+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/flamengo.html",
    "official_tickets": "https://www.flamengo.com.br",
    "slug": "flamengo-coritiba-x-informacoes-sobre-ingressos-partida-pelo-ba248b6e",
@@ -1126,7 +1184,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/flamengo-coritiba-x-informacoes-sobre-ingressos-partida-pelo-ba248b6e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/flamengo-coritiba-x-informacoes-sobre-ingressos-partida-pelo-ba248b6e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/flamengo-coritiba-x-informacoes-sobre-ingressos-partida-pelo-ba248b6e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "b3c55995e5598ecd",
@@ -1149,7 +1209,7 @@
    "match_at": "2026-11-29T16:00:00-03:00",
    "match_verified": false,
    "first_seen": "2026-11-28T10:50:56.748258+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/flamengo.html",
    "official_tickets": "https://www.flamengo.com.br",
    "slug": "flamengo-coritiba-x-informacoes-sobre-ingressos-partida-pelo-b3c55995",
@@ -1162,7 +1222,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/flamengo-coritiba-x-informacoes-sobre-ingressos-partida-pelo-b3c55995.html",
     "pt": "https://ticketwhistle.com/pt/vendas/flamengo-coritiba-x-informacoes-sobre-ingressos-partida-pelo-b3c55995.html",
     "tr": "https://ticketwhistle.com/tr/satislar/flamengo-coritiba-x-informacoes-sobre-ingressos-partida-pelo-b3c55995.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "3c50cf5ab2283f3b",
@@ -1185,7 +1247,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-28T10:50:56.748258+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/flamengo.html",
    "official_tickets": "https://www.flamengo.com.br",
    "slug": "flamengo-x-palmeiras-informacoes-sobre-ingressos-partida-pelo-3c50cf5a",
@@ -1198,7 +1260,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/flamengo-x-palmeiras-informacoes-sobre-ingressos-partida-pelo-3c50cf5a.html",
     "pt": "https://ticketwhistle.com/pt/vendas/flamengo-x-palmeiras-informacoes-sobre-ingressos-partida-pelo-3c50cf5a.html",
     "tr": "https://ticketwhistle.com/tr/satislar/flamengo-x-palmeiras-informacoes-sobre-ingressos-partida-pelo-3c50cf5a.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "cc17dab6b4d22cb5",
@@ -1221,7 +1285,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-29T17:55:40.870207+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/flamengo.html",
    "official_tickets": "https://www.flamengo.com.br",
    "slug": "flamengo-x-palmeiras-informacoes-sobre-ingressos-partida-pelo-cc17dab6",
@@ -1234,7 +1298,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/flamengo-x-palmeiras-informacoes-sobre-ingressos-partida-pelo-cc17dab6.html",
     "pt": "https://ticketwhistle.com/pt/vendas/flamengo-x-palmeiras-informacoes-sobre-ingressos-partida-pelo-cc17dab6.html",
     "tr": "https://ticketwhistle.com/tr/satislar/flamengo-x-palmeiras-informacoes-sobre-ingressos-partida-pelo-cc17dab6.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "c25c7887beb648c7",
@@ -1257,7 +1323,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-28T10:50:56.748258+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/flamengo.html",
    "official_tickets": "https://www.flamengo.com.br",
    "slug": "flamengo-x-palmeiras-informacoes-sobre-ingressos-partida-pelo-c25c7887",
@@ -1270,7 +1336,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/flamengo-x-palmeiras-informacoes-sobre-ingressos-partida-pelo-c25c7887.html",
     "pt": "https://ticketwhistle.com/pt/vendas/flamengo-x-palmeiras-informacoes-sobre-ingressos-partida-pelo-c25c7887.html",
     "tr": "https://ticketwhistle.com/tr/satislar/flamengo-x-palmeiras-informacoes-sobre-ingressos-partida-pelo-c25c7887.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "24342d37192e45b9",
@@ -1293,7 +1361,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-29T17:55:40.870207+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/flamengo.html",
    "official_tickets": "https://www.flamengo.com.br",
    "slug": "flamengo-x-palmeiras-informacoes-sobre-ingressos-partida-pelo-24342d37",
@@ -1306,7 +1374,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/flamengo-x-palmeiras-informacoes-sobre-ingressos-partida-pelo-24342d37.html",
     "pt": "https://ticketwhistle.com/pt/vendas/flamengo-x-palmeiras-informacoes-sobre-ingressos-partida-pelo-24342d37.html",
     "tr": "https://ticketwhistle.com/tr/satislar/flamengo-x-palmeiras-informacoes-sobre-ingressos-partida-pelo-24342d37.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "eefe1f21ddd43f25",
@@ -1329,7 +1399,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-28T10:50:56.748258+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/flamengo.html",
    "official_tickets": "https://www.flamengo.com.br",
    "slug": "flamengo-x-palmeiras-informacoes-sobre-ingressos-partida-pelo-eefe1f21",
@@ -1342,7 +1412,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/flamengo-x-palmeiras-informacoes-sobre-ingressos-partida-pelo-eefe1f21.html",
     "pt": "https://ticketwhistle.com/pt/vendas/flamengo-x-palmeiras-informacoes-sobre-ingressos-partida-pelo-eefe1f21.html",
     "tr": "https://ticketwhistle.com/tr/satislar/flamengo-x-palmeiras-informacoes-sobre-ingressos-partida-pelo-eefe1f21.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "986e4091448b42b4",
@@ -1365,7 +1437,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-29T17:55:40.870207+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/flamengo.html",
    "official_tickets": "https://www.flamengo.com.br",
    "slug": "flamengo-x-palmeiras-informacoes-sobre-ingressos-partida-pelo-986e4091",
@@ -1378,7 +1450,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/flamengo-x-palmeiras-informacoes-sobre-ingressos-partida-pelo-986e4091.html",
     "pt": "https://ticketwhistle.com/pt/vendas/flamengo-x-palmeiras-informacoes-sobre-ingressos-partida-pelo-986e4091.html",
     "tr": "https://ticketwhistle.com/tr/satislar/flamengo-x-palmeiras-informacoes-sobre-ingressos-partida-pelo-986e4091.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "fdf5dff63f4d5602",
@@ -1401,7 +1475,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-28T10:50:56.748258+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/flamengo.html",
    "official_tickets": "https://www.flamengo.com.br",
    "slug": "flamengo-x-palmeiras-informacoes-sobre-ingressos-partida-pelo-fdf5dff6",
@@ -1414,7 +1488,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/flamengo-x-palmeiras-informacoes-sobre-ingressos-partida-pelo-fdf5dff6.html",
     "pt": "https://ticketwhistle.com/pt/vendas/flamengo-x-palmeiras-informacoes-sobre-ingressos-partida-pelo-fdf5dff6.html",
     "tr": "https://ticketwhistle.com/tr/satislar/flamengo-x-palmeiras-informacoes-sobre-ingressos-partida-pelo-fdf5dff6.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "26c335ed03ca2a38",
@@ -1450,7 +1526,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/flamengo-x-athletico-pr-informacoes-sobre-ingressos-partida-26c335ed.html",
     "pt": "https://ticketwhistle.com/pt/vendas/flamengo-x-athletico-pr-informacoes-sobre-ingressos-partida-26c335ed.html",
     "tr": "https://ticketwhistle.com/tr/satislar/flamengo-x-athletico-pr-informacoes-sobre-ingressos-partida-26c335ed.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "79474b6dfbcd458c",
@@ -1486,7 +1564,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/flamengo-x-athletico-pr-informacoes-sobre-ingressos-partida-79474b6d.html",
     "pt": "https://ticketwhistle.com/pt/vendas/flamengo-x-athletico-pr-informacoes-sobre-ingressos-partida-79474b6d.html",
     "tr": "https://ticketwhistle.com/tr/satislar/flamengo-x-athletico-pr-informacoes-sobre-ingressos-partida-79474b6d.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "7d76ba0af3dbfe9e",
@@ -1522,7 +1602,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/flamengo-x-athletico-pr-informacoes-sobre-ingressos-partida-7d76ba0a.html",
     "pt": "https://ticketwhistle.com/pt/vendas/flamengo-x-athletico-pr-informacoes-sobre-ingressos-partida-7d76ba0a.html",
     "tr": "https://ticketwhistle.com/tr/satislar/flamengo-x-athletico-pr-informacoes-sobre-ingressos-partida-7d76ba0a.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "cd1608d387e66995",
@@ -1558,7 +1640,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/flamengo-x-athletico-pr-informacoes-sobre-ingressos-partida-cd1608d3.html",
     "pt": "https://ticketwhistle.com/pt/vendas/flamengo-x-athletico-pr-informacoes-sobre-ingressos-partida-cd1608d3.html",
     "tr": "https://ticketwhistle.com/tr/satislar/flamengo-x-athletico-pr-informacoes-sobre-ingressos-partida-cd1608d3.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "5c868cc64ef18a99",
@@ -1594,7 +1678,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/flamengo-x-athletico-pr-informacoes-sobre-ingressos-partida-5c868cc6.html",
     "pt": "https://ticketwhistle.com/pt/vendas/flamengo-x-athletico-pr-informacoes-sobre-ingressos-partida-5c868cc6.html",
     "tr": "https://ticketwhistle.com/tr/satislar/flamengo-x-athletico-pr-informacoes-sobre-ingressos-partida-5c868cc6.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "24eccaa36ef62fcd",
@@ -1630,7 +1716,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/flamengo-x-athletico-pr-informacoes-sobre-ingressos-partida-24eccaa3.html",
     "pt": "https://ticketwhistle.com/pt/vendas/flamengo-x-athletico-pr-informacoes-sobre-ingressos-partida-24eccaa3.html",
     "tr": "https://ticketwhistle.com/tr/satislar/flamengo-x-athletico-pr-informacoes-sobre-ingressos-partida-24eccaa3.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "6ee7b3c0176b23c4",
@@ -1666,7 +1754,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/flamengo-x-athletico-pr-informacoes-sobre-ingressos-partida-6ee7b3c0.html",
     "pt": "https://ticketwhistle.com/pt/vendas/flamengo-x-athletico-pr-informacoes-sobre-ingressos-partida-6ee7b3c0.html",
     "tr": "https://ticketwhistle.com/tr/satislar/flamengo-x-athletico-pr-informacoes-sobre-ingressos-partida-6ee7b3c0.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "0db85ac211892b45",
@@ -1702,7 +1792,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/flamengo-x-athletico-pr-informacoes-sobre-ingressos-partida-0db85ac2.html",
     "pt": "https://ticketwhistle.com/pt/vendas/flamengo-x-athletico-pr-informacoes-sobre-ingressos-partida-0db85ac2.html",
     "tr": "https://ticketwhistle.com/tr/satislar/flamengo-x-athletico-pr-informacoes-sobre-ingressos-partida-0db85ac2.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "ba4ba9f662f2028e",
@@ -1738,7 +1830,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/flamengo-x-gremio-informacoes-sobre-ingressos-partida-pelo-ba4ba9f6.html",
     "pt": "https://ticketwhistle.com/pt/vendas/flamengo-x-gremio-informacoes-sobre-ingressos-partida-pelo-ba4ba9f6.html",
     "tr": "https://ticketwhistle.com/tr/satislar/flamengo-x-gremio-informacoes-sobre-ingressos-partida-pelo-ba4ba9f6.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "23b2c2277e899f93",
@@ -1774,7 +1868,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/flamengo-x-gremio-informacoes-sobre-ingressos-partida-pelo-23b2c227.html",
     "pt": "https://ticketwhistle.com/pt/vendas/flamengo-x-gremio-informacoes-sobre-ingressos-partida-pelo-23b2c227.html",
     "tr": "https://ticketwhistle.com/tr/satislar/flamengo-x-gremio-informacoes-sobre-ingressos-partida-pelo-23b2c227.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "e0055fd224de0f76",
@@ -1810,7 +1906,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/flamengo-x-gremio-informacoes-sobre-ingressos-partida-pelo-e0055fd2.html",
     "pt": "https://ticketwhistle.com/pt/vendas/flamengo-x-gremio-informacoes-sobre-ingressos-partida-pelo-e0055fd2.html",
     "tr": "https://ticketwhistle.com/tr/satislar/flamengo-x-gremio-informacoes-sobre-ingressos-partida-pelo-e0055fd2.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "c0dadbd9dbdc05e9",
@@ -1846,7 +1944,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/flamengo-x-gremio-informacoes-sobre-ingressos-partida-pelo-c0dadbd9.html",
     "pt": "https://ticketwhistle.com/pt/vendas/flamengo-x-gremio-informacoes-sobre-ingressos-partida-pelo-c0dadbd9.html",
     "tr": "https://ticketwhistle.com/tr/satislar/flamengo-x-gremio-informacoes-sobre-ingressos-partida-pelo-c0dadbd9.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "355c57f56d9aef2d",
@@ -1882,7 +1982,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/flamengo-x-gremio-informacoes-sobre-ingressos-partida-pelo-355c57f5.html",
     "pt": "https://ticketwhistle.com/pt/vendas/flamengo-x-gremio-informacoes-sobre-ingressos-partida-pelo-355c57f5.html",
     "tr": "https://ticketwhistle.com/tr/satislar/flamengo-x-gremio-informacoes-sobre-ingressos-partida-pelo-355c57f5.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "07f044cbc5c9410d",
@@ -1918,7 +2020,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/flamengo-x-gremio-informacoes-sobre-ingressos-partida-pelo-07f044cb.html",
     "pt": "https://ticketwhistle.com/pt/vendas/flamengo-x-gremio-informacoes-sobre-ingressos-partida-pelo-07f044cb.html",
     "tr": "https://ticketwhistle.com/tr/satislar/flamengo-x-gremio-informacoes-sobre-ingressos-partida-pelo-07f044cb.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "7ee4eaa9423a9155",
@@ -1954,7 +2058,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/flamengo-x-gremio-informacoes-sobre-ingressos-partida-pelo-7ee4eaa9.html",
     "pt": "https://ticketwhistle.com/pt/vendas/flamengo-x-gremio-informacoes-sobre-ingressos-partida-pelo-7ee4eaa9.html",
     "tr": "https://ticketwhistle.com/tr/satislar/flamengo-x-gremio-informacoes-sobre-ingressos-partida-pelo-7ee4eaa9.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "17c4f3ab823fcd24",
@@ -1990,7 +2096,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/flamengo-x-gremio-informacoes-sobre-ingressos-partida-pelo-17c4f3ab.html",
     "pt": "https://ticketwhistle.com/pt/vendas/flamengo-x-gremio-informacoes-sobre-ingressos-partida-pelo-17c4f3ab.html",
     "tr": "https://ticketwhistle.com/tr/satislar/flamengo-x-gremio-informacoes-sobre-ingressos-partida-pelo-17c4f3ab.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "8ef3abd3932f2db3",
@@ -2026,7 +2134,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/flamengo-vasco-x-informacoes-sobre-ingressos-o-classico-8ef3abd3.html",
     "pt": "https://ticketwhistle.com/pt/vendas/flamengo-vasco-x-informacoes-sobre-ingressos-o-classico-8ef3abd3.html",
     "tr": "https://ticketwhistle.com/tr/satislar/flamengo-vasco-x-informacoes-sobre-ingressos-o-classico-8ef3abd3.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "ada025b4e2a4794d",
@@ -2062,7 +2172,10 @@
     "de": "https://ticketwhistle.com/de/verkauf/flamengo-vasco-x-informacoes-sobre-ingressos-o-classico-ada025b4.html",
     "pt": "https://ticketwhistle.com/pt/vendas/flamengo-vasco-x-informacoes-sobre-ingressos-o-classico-ada025b4.html",
     "tr": "https://ticketwhistle.com/tr/satislar/flamengo-vasco-x-informacoes-sobre-ingressos-o-classico-ada025b4.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   }
- ]
+ ],
+ "away_sales": []
 }

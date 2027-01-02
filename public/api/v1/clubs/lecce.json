@@ -2,9 +2,9 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2027-01-02T06:59:29.076042+00:00",
- "last_scan": "2027-01-02T06:41:04.957213+00:00",
- "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "generated_at": "2027-01-02T07:28:48.681253+00:00",
+ "last_scan": "2027-01-02T07:10:43.462944+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. 'away_club_id' names the visiting club whose fans can buy in this home-club sale ('away_fans': 'visitors' = a sale for visiting fans, 'general' = a general sale open to everyone), else null. Always confirm on the official page before buying.",
  "club": {
   "id": "lecce",
   "name": "Lecce",
@@ -71,7 +71,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-23T16:38:28.201488+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/lecce.html",
    "official_tickets": "https://uslecce.it/biglietteria/",
    "slug": "lecce-parma-info-biglietteria-ca8c10ff",
@@ -84,7 +84,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/lecce-parma-info-biglietteria-ca8c10ff.html",
     "pt": "https://ticketwhistle.com/pt/vendas/lecce-parma-info-biglietteria-ca8c10ff.html",
     "tr": "https://ticketwhistle.com/tr/satislar/lecce-parma-info-biglietteria-ca8c10ff.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "f529b6940049adc1",
@@ -107,7 +109,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-10T10:42:05.400556+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/lecce.html",
    "official_tickets": "https://uslecce.it/biglietteria/",
    "slug": "lecce-inter-info-biglietteria-f529b694",
@@ -120,7 +122,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/lecce-inter-info-biglietteria-f529b694.html",
     "pt": "https://ticketwhistle.com/pt/vendas/lecce-inter-info-biglietteria-f529b694.html",
     "tr": "https://ticketwhistle.com/tr/satislar/lecce-inter-info-biglietteria-f529b694.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "94395b7fe20f4dfa",
@@ -143,7 +147,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-03T16:11:59.988356+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/lecce.html",
    "official_tickets": "https://uslecce.it/biglietteria/",
    "slug": "lecce-sassuolo-info-biglietteria-94395b7f",
@@ -156,7 +160,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/lecce-sassuolo-info-biglietteria-94395b7f.html",
     "pt": "https://ticketwhistle.com/pt/vendas/lecce-sassuolo-info-biglietteria-94395b7f.html",
     "tr": "https://ticketwhistle.com/tr/satislar/lecce-sassuolo-info-biglietteria-94395b7f.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "a6328407a386aea3",
@@ -179,7 +185,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-29T17:55:40.870207+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/lecce.html",
    "official_tickets": "https://uslecce.it/biglietteria/",
    "slug": "lecce-atalanta-info-biglietteria-a6328407",
@@ -192,7 +198,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/lecce-atalanta-info-biglietteria-a6328407.html",
     "pt": "https://ticketwhistle.com/pt/vendas/lecce-atalanta-info-biglietteria-a6328407.html",
     "tr": "https://ticketwhistle.com/tr/satislar/lecce-atalanta-info-biglietteria-a6328407.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "eb731dbd259b105b",
@@ -215,7 +223,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-29T17:55:40.870207+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/lecce.html",
    "official_tickets": "https://uslecce.it/biglietteria/",
    "slug": "lecce-genoa-info-biglietteria-eb731dbd",
@@ -228,7 +236,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/lecce-genoa-info-biglietteria-eb731dbd.html",
     "pt": "https://ticketwhistle.com/pt/vendas/lecce-genoa-info-biglietteria-eb731dbd.html",
     "tr": "https://ticketwhistle.com/tr/satislar/lecce-genoa-info-biglietteria-eb731dbd.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "8a2cb118fbd72b8a",
@@ -251,7 +261,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-29T17:55:40.870207+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/lecce.html",
    "official_tickets": "https://uslecce.it/biglietteria/",
    "slug": "lecce-juventus-info-biglietteria-8a2cb118",
@@ -264,7 +274,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/lecce-juventus-info-biglietteria-8a2cb118.html",
     "pt": "https://ticketwhistle.com/pt/vendas/lecce-juventus-info-biglietteria-8a2cb118.html",
     "tr": "https://ticketwhistle.com/tr/satislar/lecce-juventus-info-biglietteria-8a2cb118.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "60bc7ec21c5f45ee",
@@ -287,7 +299,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-29T17:55:40.870207+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/lecce.html",
    "official_tickets": "https://uslecce.it/biglietteria/",
    "slug": "lecce-bologna-info-biglietteria-60bc7ec2",
@@ -300,7 +312,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/lecce-bologna-info-biglietteria-60bc7ec2.html",
     "pt": "https://ticketwhistle.com/pt/vendas/lecce-bologna-info-biglietteria-60bc7ec2.html",
     "tr": "https://ticketwhistle.com/tr/satislar/lecce-bologna-info-biglietteria-60bc7ec2.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "398208182ceab224",
@@ -323,7 +337,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-29T17:55:40.870207+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/lecce.html",
    "official_tickets": "https://uslecce.it/biglietteria/",
    "slug": "lecce-monza-info-biglietteria-39820818",
@@ -336,7 +350,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/lecce-monza-info-biglietteria-39820818.html",
     "pt": "https://ticketwhistle.com/pt/vendas/lecce-monza-info-biglietteria-39820818.html",
     "tr": "https://ticketwhistle.com/tr/satislar/lecce-monza-info-biglietteria-39820818.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "1ca598ace1b27376",
@@ -359,7 +375,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-29T17:55:40.870207+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/lecce.html",
    "official_tickets": "https://uslecce.it/biglietteria/",
    "slug": "lecce-roma-info-biglietteria-1ca598ac",
@@ -372,7 +388,10 @@
     "de": "https://ticketwhistle.com/de/verkauf/lecce-roma-info-biglietteria-1ca598ac.html",
     "pt": "https://ticketwhistle.com/pt/vendas/lecce-roma-info-biglietteria-1ca598ac.html",
     "tr": "https://ticketwhistle.com/tr/satislar/lecce-roma-info-biglietteria-1ca598ac.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   }
- ]
+ ],
+ "away_sales": []
 }

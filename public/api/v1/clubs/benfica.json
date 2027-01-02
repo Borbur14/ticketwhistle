@@ -2,9 +2,9 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2027-01-02T06:59:29.076042+00:00",
- "last_scan": "2027-01-02T06:41:04.957213+00:00",
- "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "generated_at": "2027-01-02T07:28:48.681253+00:00",
+ "last_scan": "2027-01-02T07:10:43.462944+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. 'away_club_id' names the visiting club whose fans can buy in this home-club sale ('away_fans': 'visitors' = a sale for visiting fans, 'general' = a general sale open to everyone), else null. Always confirm on the official page before buying.",
  "club": {
   "id": "benfica",
   "name": "SL Benfica",
@@ -72,7 +72,7 @@
    "match_at": "2027-01-09T20:15:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-28T05:16:25.982723+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/benfica.html",
    "official_tickets": "https://www.slbenfica.pt/pt-pt/bilhetes",
    "slug": "benfica-allianz-cup-final-leiria-se-sl-se-9b7393cc",
@@ -85,7 +85,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/benfica-allianz-cup-final-leiria-se-sl-se-9b7393cc.html",
     "pt": "https://ticketwhistle.com/pt/vendas/benfica-allianz-cup-final-leiria-se-sl-se-9b7393cc.html",
     "tr": "https://ticketwhistle.com/tr/satislar/benfica-allianz-cup-final-leiria-se-sl-se-9b7393cc.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "c2dcb2a72b45e2fe",
@@ -108,7 +110,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-30T10:59:11.746377+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/benfica.html",
    "official_tickets": "https://www.slbenfica.pt/pt-pt/bilhetes",
    "slug": "benfica-porto-venda-bilhetes-c2dcb2a7",
@@ -121,7 +123,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/benfica-porto-venda-bilhetes-c2dcb2a7.html",
     "pt": "https://ticketwhistle.com/pt/vendas/benfica-porto-venda-bilhetes-c2dcb2a7.html",
     "tr": "https://ticketwhistle.com/tr/satislar/benfica-porto-venda-bilhetes-c2dcb2a7.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "aaabfab5d9aff7f2",
@@ -144,7 +148,7 @@
    "match_at": "2027-01-05T20:15:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-28T05:16:25.982723+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/benfica.html",
    "official_tickets": "https://www.slbenfica.pt/pt-pt/bilhetes",
    "slug": "benfica-porto-sl-allianz-cup-meia-final-aaabfab5",
@@ -157,7 +161,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/benfica-porto-sl-allianz-cup-meia-final-aaabfab5.html",
     "pt": "https://ticketwhistle.com/pt/vendas/benfica-porto-sl-allianz-cup-meia-final-aaabfab5.html",
     "tr": "https://ticketwhistle.com/tr/satislar/benfica-porto-sl-allianz-cup-meia-final-aaabfab5.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "1c60b37c6b931917",
@@ -193,7 +199,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/benfica-sporting-venda-bilhetes-1c60b37c.html",
     "pt": "https://ticketwhistle.com/pt/vendas/benfica-sporting-venda-bilhetes-1c60b37c.html",
     "tr": "https://ticketwhistle.com/tr/satislar/benfica-sporting-venda-bilhetes-1c60b37c.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "3cae7a3533e639ba",
@@ -229,7 +237,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/benfica-porto-bilhetes-esgotados-3cae7a35.html",
     "pt": "https://ticketwhistle.com/pt/vendas/benfica-porto-bilhetes-esgotados-3cae7a35.html",
     "tr": "https://ticketwhistle.com/tr/satislar/benfica-porto-bilhetes-esgotados-3cae7a35.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "714672d7c5a37120",
@@ -265,7 +275,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/benfica-porto-bilhetes-temporariamente-esgotados-714672d7.html",
     "pt": "https://ticketwhistle.com/pt/vendas/benfica-porto-bilhetes-temporariamente-esgotados-714672d7.html",
     "tr": "https://ticketwhistle.com/tr/satislar/benfica-porto-bilhetes-temporariamente-esgotados-714672d7.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "82a6616f04163c72",
@@ -301,7 +313,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/benfica-porto-tickets-are-temporarily-sold-out-82a6616f.html",
     "pt": "https://ticketwhistle.com/pt/vendas/benfica-porto-tickets-are-temporarily-sold-out-82a6616f.html",
     "tr": "https://ticketwhistle.com/tr/satislar/benfica-porto-tickets-are-temporarily-sold-out-82a6616f.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "f819a77a97c07ab3",
@@ -337,7 +351,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/benfica-rio-ave-bilhetes-temporariamente-esgotados-f819a77a.html",
     "pt": "https://ticketwhistle.com/pt/vendas/benfica-rio-ave-bilhetes-temporariamente-esgotados-f819a77a.html",
     "tr": "https://ticketwhistle.com/tr/satislar/benfica-rio-ave-bilhetes-temporariamente-esgotados-f819a77a.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "9fe1cfe9a7935b60",
@@ -373,7 +389,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/benfica-rio-ave-tickets-sold-out-9fe1cfe9.html",
     "pt": "https://ticketwhistle.com/pt/vendas/benfica-rio-ave-tickets-sold-out-9fe1cfe9.html",
     "tr": "https://ticketwhistle.com/tr/satislar/benfica-rio-ave-tickets-sold-out-9fe1cfe9.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "15a26c15e82fcc5b",
@@ -409,7 +427,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/benfica-rio-ave-bilhetes-esgotados-15a26c15.html",
     "pt": "https://ticketwhistle.com/pt/vendas/benfica-rio-ave-bilhetes-esgotados-15a26c15.html",
     "tr": "https://ticketwhistle.com/tr/satislar/benfica-rio-ave-bilhetes-esgotados-15a26c15.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "3162fd15b3da2b0c",
@@ -445,7 +465,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/benfica-tondela-venda-bilhetes-3162fd15.html",
     "pt": "https://ticketwhistle.com/pt/vendas/benfica-tondela-venda-bilhetes-3162fd15.html",
     "tr": "https://ticketwhistle.com/tr/satislar/benfica-tondela-venda-bilhetes-3162fd15.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "414bcb98b2cb2b31",
@@ -481,7 +503,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/benfica-tondela-venda-bilhetes-414bcb98.html",
     "pt": "https://ticketwhistle.com/pt/vendas/benfica-tondela-venda-bilhetes-414bcb98.html",
     "tr": "https://ticketwhistle.com/tr/satislar/benfica-tondela-venda-bilhetes-414bcb98.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "0406fb726ebe1093",
@@ -517,7 +541,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/benfica-sc-braga-venda-bilhetes-0406fb72.html",
     "pt": "https://ticketwhistle.com/pt/vendas/benfica-sc-braga-venda-bilhetes-0406fb72.html",
     "tr": "https://ticketwhistle.com/tr/satislar/benfica-sc-braga-venda-bilhetes-0406fb72.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "a182654ba474933d",
@@ -553,7 +579,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/benfica-sc-braga-venda-bilhetes-a182654b.html",
     "pt": "https://ticketwhistle.com/pt/vendas/benfica-sc-braga-venda-bilhetes-a182654b.html",
     "tr": "https://ticketwhistle.com/tr/satislar/benfica-sc-braga-venda-bilhetes-a182654b.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "d85b774a3cff8bc6",
@@ -589,7 +617,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/benfica-sc-braga-venda-bilhetes-d85b774a.html",
     "pt": "https://ticketwhistle.com/pt/vendas/benfica-sc-braga-venda-bilhetes-d85b774a.html",
     "tr": "https://ticketwhistle.com/tr/satislar/benfica-sc-braga-venda-bilhetes-d85b774a.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "8c6198cdb2a488c1",
@@ -625,7 +655,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/benfica-nacional-bilhetes-esgotados-8c6198cd.html",
     "pt": "https://ticketwhistle.com/pt/vendas/benfica-nacional-bilhetes-esgotados-8c6198cd.html",
     "tr": "https://ticketwhistle.com/tr/satislar/benfica-nacional-bilhetes-esgotados-8c6198cd.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "fe79ca731c225a85",
@@ -661,7 +693,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/benfica-sc-braga-venda-bilhetes-fe79ca73.html",
     "pt": "https://ticketwhistle.com/pt/vendas/benfica-sc-braga-venda-bilhetes-fe79ca73.html",
     "tr": "https://ticketwhistle.com/tr/satislar/benfica-sc-braga-venda-bilhetes-fe79ca73.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "bfefcb7fec2cb697",
@@ -697,7 +731,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/benfica-famalicao-bilhetes-o-jogo-bfefcb7f.html",
     "pt": "https://ticketwhistle.com/pt/vendas/benfica-famalicao-bilhetes-o-jogo-bfefcb7f.html",
     "tr": "https://ticketwhistle.com/tr/satislar/benfica-famalicao-bilhetes-o-jogo-bfefcb7f.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "a20a18b9e018f199",
@@ -720,7 +756,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-27T13:38:57.826179+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/benfica.html",
    "official_tickets": "https://www.slbenfica.pt/pt-pt/bilhetes",
    "slug": "benfica-vitoria-sc-venda-bilhetes-a20a18b9",
@@ -733,7 +769,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/benfica-vitoria-sc-venda-bilhetes-a20a18b9.html",
     "pt": "https://ticketwhistle.com/pt/vendas/benfica-vitoria-sc-venda-bilhetes-a20a18b9.html",
     "tr": "https://ticketwhistle.com/tr/satislar/benfica-vitoria-sc-venda-bilhetes-a20a18b9.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "c8b7ffde0acc1947",
@@ -769,7 +807,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/benfica-torreense-mais-bilhetes-disponiveis-o-jogo-da-c8b7ffde.html",
     "pt": "https://ticketwhistle.com/pt/vendas/benfica-torreense-mais-bilhetes-disponiveis-o-jogo-da-c8b7ffde.html",
     "tr": "https://ticketwhistle.com/tr/satislar/benfica-torreense-mais-bilhetes-disponiveis-o-jogo-da-c8b7ffde.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "e1375844434a7029",
@@ -792,7 +832,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-27T13:38:57.826179+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/benfica.html",
    "official_tickets": "https://www.slbenfica.pt/pt-pt/bilhetes",
    "slug": "benfica-sporting-venda-bilhetes-e1375844",
@@ -805,7 +845,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/benfica-sporting-venda-bilhetes-e1375844.html",
     "pt": "https://ticketwhistle.com/pt/vendas/benfica-sporting-venda-bilhetes-e1375844.html",
     "tr": "https://ticketwhistle.com/tr/satislar/benfica-sporting-venda-bilhetes-e1375844.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "8e660b78bf5eee51",
@@ -841,7 +883,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/benfica-famalicao-venda-bilhetes-8e660b78.html",
     "pt": "https://ticketwhistle.com/pt/vendas/benfica-famalicao-venda-bilhetes-8e660b78.html",
     "tr": "https://ticketwhistle.com/tr/satislar/benfica-famalicao-venda-bilhetes-8e660b78.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "8617cf05ea8192ab",
@@ -877,7 +921,10 @@
     "de": "https://ticketwhistle.com/de/verkauf/benfica-rio-ave-venda-bilhetes-8617cf05.html",
     "pt": "https://ticketwhistle.com/pt/vendas/benfica-rio-ave-venda-bilhetes-8617cf05.html",
     "tr": "https://ticketwhistle.com/tr/satislar/benfica-rio-ave-venda-bilhetes-8617cf05.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   }
- ]
+ ],
+ "away_sales": []
 }

@@ -2,9 +2,9 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2027-01-02T06:59:29.076042+00:00",
- "last_scan": "2027-01-02T06:41:04.957213+00:00",
- "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "generated_at": "2027-01-02T07:28:48.681253+00:00",
+ "last_scan": "2027-01-02T07:10:43.462944+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. 'away_club_id' names the visiting club whose fans can buy in this home-club sale ('away_fans': 'visitors' = a sale for visiting fans, 'general' = a general sale open to everyone), else null. Always confirm on the official page before buying.",
  "club": {
   "id": "malaga",
   "name": "Málaga CF",
@@ -73,7 +73,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-31T12:07:28.845120+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/malaga.html",
    "official_tickets": "https://entradas.malagacf.com/",
    "slug": "malaga-sorteo-localidades-socios-cara-valenciamalaga-e361becf",
@@ -86,7 +86,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/malaga-sorteo-localidades-socios-cara-valenciamalaga-e361becf.html",
     "pt": "https://ticketwhistle.com/pt/vendas/malaga-sorteo-localidades-socios-cara-valenciamalaga-e361becf.html",
     "tr": "https://ticketwhistle.com/tr/satislar/malaga-sorteo-localidades-socios-cara-valenciamalaga-e361becf.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "d7aac945a93c3502",
@@ -122,7 +124,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/malaga-venta-entradas-barcelona-jornada-16-laliga-ea-d7aac945.html",
     "pt": "https://ticketwhistle.com/pt/vendas/malaga-venta-entradas-barcelona-jornada-16-laliga-ea-d7aac945.html",
     "tr": "https://ticketwhistle.com/tr/satislar/malaga-venta-entradas-barcelona-jornada-16-laliga-ea-d7aac945.html"
-   }
+   },
+   "away_club_id": "barcelona",
+   "away_fans": "general"
   },
   {
    "id": "abf0c8b79bf68e0c",
@@ -158,7 +162,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/malaga-venta-entradas-barcelona-jornada-16-laliga-ea-abf0c8b7.html",
     "pt": "https://ticketwhistle.com/pt/vendas/malaga-venta-entradas-barcelona-jornada-16-laliga-ea-abf0c8b7.html",
     "tr": "https://ticketwhistle.com/tr/satislar/malaga-venta-entradas-barcelona-jornada-16-laliga-ea-abf0c8b7.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "c91a69952ee52180",
@@ -194,7 +200,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/malaga-ya-son-1-874-entradas-vendidas-real-c91a6995.html",
     "pt": "https://ticketwhistle.com/pt/vendas/malaga-ya-son-1-874-entradas-vendidas-real-c91a6995.html",
     "tr": "https://ticketwhistle.com/tr/satislar/malaga-ya-son-1-874-entradas-vendidas-real-c91a6995.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "5ec499e78d35cba2",
@@ -230,7 +238,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/malaga-ya-disponibles-online-socios-entradas-malagadepor-5ec499e7.html",
     "pt": "https://ticketwhistle.com/pt/vendas/malaga-ya-disponibles-online-socios-entradas-malagadepor-5ec499e7.html",
     "tr": "https://ticketwhistle.com/tr/satislar/malaga-ya-disponibles-online-socios-entradas-malagadepor-5ec499e7.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "382742d7a6dcde59",
@@ -266,7 +276,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/malaga-sorteo-localidades-socios-cara-sevillamalaga-382742d7.html",
     "pt": "https://ticketwhistle.com/pt/vendas/malaga-sorteo-localidades-socios-cara-sevillamalaga-382742d7.html",
     "tr": "https://ticketwhistle.com/tr/satislar/malaga-sorteo-localidades-socios-cara-sevillamalaga-382742d7.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "c2e9fb4f5bb7f133",
@@ -302,7 +314,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/malaga-sorteo-compra-entradas-santiago-bernabeu-c2e9fb4f.html",
     "pt": "https://ticketwhistle.com/pt/vendas/malaga-sorteo-compra-entradas-santiago-bernabeu-c2e9fb4f.html",
     "tr": "https://ticketwhistle.com/tr/satislar/malaga-sorteo-compra-entradas-santiago-bernabeu-c2e9fb4f.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "ef8158ddb44e873e",
@@ -338,7 +352,87 @@
     "de": "https://ticketwhistle.com/de/verkauf/malaga-informacion-venta-entradas-primera-eliminatoria-play-off-ef8158dd.html",
     "pt": "https://ticketwhistle.com/pt/vendas/malaga-informacion-venta-entradas-primera-eliminatoria-play-off-ef8158dd.html",
     "tr": "https://ticketwhistle.com/tr/satislar/malaga-informacion-venta-entradas-primera-eliminatoria-play-off-ef8158dd.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
+  }
+ ],
+ "away_sales": [
+  {
+   "id": "3faac6dfb188b0b1",
+   "club_id": "barcelona",
+   "club": "FC Barcelona",
+   "title": "FC Barcelona v Malaga · La Liga · Sun 23 May",
+   "match_name": "FC Barcelona – Malaga",
+   "phase": "general_sale",
+   "phase_label_en": "General sale",
+   "opens_at": null,
+   "announced_at": "2026-12-14T09:35:12.572525+00:00",
+   "has_time": false,
+   "timezone": "Europe/Madrid",
+   "league": "LaLiga",
+   "competition": null,
+   "status": "on_sale_or_announced",
+   "source_url": "https://www.fcbarcelona.com/en/tickets/football/regular/champions-league",
+   "source_kind": "platform",
+   "two_sources": false,
+   "match_at": null,
+   "match_verified": false,
+   "first_seen": "2026-12-14T09:35:12.572525+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/barcelona.html",
+   "official_tickets": "https://www.fcbarcelona.es/es/entradas",
+   "slug": "barcelona-malaga-liga-sun-23-may-3faac6df",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/barcelona-malaga-liga-sun-23-may-3faac6df.html",
+    "en": "https://ticketwhistle.com/en/sales/barcelona-malaga-liga-sun-23-may-3faac6df.html",
+    "ar": "https://ticketwhistle.com/ar/sales/barcelona-malaga-liga-sun-23-may-3faac6df.html",
+    "it": "https://ticketwhistle.com/it/vendite/barcelona-malaga-liga-sun-23-may-3faac6df.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/barcelona-malaga-liga-sun-23-may-3faac6df.html",
+    "de": "https://ticketwhistle.com/de/verkauf/barcelona-malaga-liga-sun-23-may-3faac6df.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/barcelona-malaga-liga-sun-23-may-3faac6df.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/barcelona-malaga-liga-sun-23-may-3faac6df.html"
+   },
+   "away_club_id": "malaga",
+   "away_fans": "general"
+  },
+  {
+   "id": "c90493619b73924f",
+   "club_id": "osasuna",
+   "club": "CA Osasuna",
+   "title": "A la venta las entradas para el partido ante el Málaga C. F.",
+   "match_name": null,
+   "phase": "general_sale",
+   "phase_label_en": "General sale",
+   "opens_at": "2026-11-13T09:30:00+01:00",
+   "announced_at": null,
+   "has_time": true,
+   "timezone": "Europe/Madrid",
+   "league": "LaLiga",
+   "competition": null,
+   "status": "past",
+   "source_url": "https://www.osasuna.es/el-lunes-se-ponen-a-la-venta-las-entradas-para-el-partido-ante-el-malaga-c-f",
+   "source_kind": "article",
+   "two_sources": false,
+   "match_at": null,
+   "match_verified": false,
+   "first_seen": "2026-11-26T13:39:03.898096+00:00",
+   "last_checked": "2026-12-26T09:28:44.753111+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/osasuna.html",
+   "official_tickets": "https://entradas.osasuna.es/",
+   "slug": "osasuna-venta-entradas-partido-malaga-c-f-c9049361",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/osasuna-venta-entradas-partido-malaga-c-f-c9049361.html",
+    "en": "https://ticketwhistle.com/en/sales/osasuna-venta-entradas-partido-malaga-c-f-c9049361.html",
+    "ar": "https://ticketwhistle.com/ar/sales/osasuna-venta-entradas-partido-malaga-c-f-c9049361.html",
+    "it": "https://ticketwhistle.com/it/vendite/osasuna-venta-entradas-partido-malaga-c-f-c9049361.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/osasuna-venta-entradas-partido-malaga-c-f-c9049361.html",
+    "de": "https://ticketwhistle.com/de/verkauf/osasuna-venta-entradas-partido-malaga-c-f-c9049361.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/osasuna-venta-entradas-partido-malaga-c-f-c9049361.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/osasuna-venta-entradas-partido-malaga-c-f-c9049361.html"
+   },
+   "away_club_id": "malaga",
+   "away_fans": "general"
   }
  ]
 }

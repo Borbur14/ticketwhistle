@@ -2,9 +2,9 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2027-01-02T06:59:29.076042+00:00",
- "last_scan": "2027-01-02T06:41:04.957213+00:00",
- "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "generated_at": "2027-01-02T07:28:48.681253+00:00",
+ "last_scan": "2027-01-02T07:10:43.462944+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. 'away_club_id' names the visiting club whose fans can buy in this home-club sale ('away_fans': 'visitors' = a sale for visiting fans, 'general' = a general sale open to everyone), else null. Always confirm on the official page before buying.",
  "club": {
   "id": "man-city",
   "name": "Manchester City",
@@ -73,7 +73,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-31T10:47:13.052376+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-brighton-hove-albion-ticket-information-26-27-31f441d3",
@@ -86,7 +86,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-brighton-hove-albion-ticket-information-26-27-31f441d3.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-brighton-hove-albion-ticket-information-26-27-31f441d3.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-brighton-hove-albion-ticket-information-26-27-31f441d3.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "e5433e5d0a49acdb",
@@ -109,7 +111,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-31T10:47:13.052376+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-brighton-hove-albion-ticket-information-26-27-e5433e5d",
@@ -122,7 +124,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-brighton-hove-albion-ticket-information-26-27-e5433e5d.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-brighton-hove-albion-ticket-information-26-27-e5433e5d.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-brighton-hove-albion-ticket-information-26-27-e5433e5d.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "fc011c65d175fd7c",
@@ -145,7 +149,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-31T10:47:13.052376+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-brighton-hove-albion-ticket-information-26-27-fc011c65",
@@ -158,7 +162,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-brighton-hove-albion-ticket-information-26-27-fc011c65.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-brighton-hove-albion-ticket-information-26-27-fc011c65.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-brighton-hove-albion-ticket-information-26-27-fc011c65.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "b9f5ffdd3d4784d1",
@@ -181,7 +187,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-31T10:47:13.052376+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-brighton-hove-albion-ticket-information-26-27-b9f5ffdd",
@@ -194,7 +200,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-brighton-hove-albion-ticket-information-26-27-b9f5ffdd.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-brighton-hove-albion-ticket-information-26-27-b9f5ffdd.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-brighton-hove-albion-ticket-information-26-27-b9f5ffdd.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "469687979ac3e503",
@@ -217,7 +225,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-31T10:47:13.052376+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-brighton-hove-albion-ticket-information-26-27-46968797",
@@ -230,7 +238,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-brighton-hove-albion-ticket-information-26-27-46968797.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-brighton-hove-albion-ticket-information-26-27-46968797.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-brighton-hove-albion-ticket-information-26-27-46968797.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "68bcfdb06bc716e2",
@@ -253,7 +263,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-31T10:47:13.052376+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-brighton-hove-albion-ticket-information-26-27-68bcfdb0",
@@ -266,7 +276,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-brighton-hove-albion-ticket-information-26-27-68bcfdb0.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-brighton-hove-albion-ticket-information-26-27-68bcfdb0.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-brighton-hove-albion-ticket-information-26-27-68bcfdb0.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "c20c4bf7fc05f30b",
@@ -289,7 +301,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-31T10:47:13.052376+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-brighton-hove-albion-ticket-information-26-27-c20c4bf7",
@@ -302,7 +314,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-brighton-hove-albion-ticket-information-26-27-c20c4bf7.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-brighton-hove-albion-ticket-information-26-27-c20c4bf7.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-brighton-hove-albion-ticket-information-26-27-c20c4bf7.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "54a42b51a5760e9a",
@@ -325,7 +339,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-31T10:47:13.052376+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-brighton-hove-albion-ticket-information-26-27-54a42b51",
@@ -338,7 +352,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-brighton-hove-albion-ticket-information-26-27-54a42b51.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-brighton-hove-albion-ticket-information-26-27-54a42b51.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-brighton-hove-albion-ticket-information-26-27-54a42b51.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "695dedba871b1ebd",
@@ -361,7 +377,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-31T12:07:28.845120+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-rc-lens-ticket-information-26-27-695dedba",
@@ -374,7 +390,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-rc-lens-ticket-information-26-27-695dedba.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-rc-lens-ticket-information-26-27-695dedba.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-rc-lens-ticket-information-26-27-695dedba.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "1210fef4750c7c7d",
@@ -397,7 +415,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-31T12:07:28.845120+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-rc-lens-ticket-information-26-27-1210fef4",
@@ -410,7 +428,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-rc-lens-ticket-information-26-27-1210fef4.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-rc-lens-ticket-information-26-27-1210fef4.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-rc-lens-ticket-information-26-27-1210fef4.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "afc936201498e0f6",
@@ -433,7 +453,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-31T10:47:13.052376+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-brighton-hove-albion-ticket-information-26-27-afc93620",
@@ -446,7 +466,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-brighton-hove-albion-ticket-information-26-27-afc93620.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-brighton-hove-albion-ticket-information-26-27-afc93620.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-brighton-hove-albion-ticket-information-26-27-afc93620.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "8fca03673b7c5cbf",
@@ -469,7 +491,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-31T10:47:13.052376+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-brighton-hove-albion-ticket-information-26-27-8fca0367",
@@ -482,7 +504,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-brighton-hove-albion-ticket-information-26-27-8fca0367.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-brighton-hove-albion-ticket-information-26-27-8fca0367.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-brighton-hove-albion-ticket-information-26-27-8fca0367.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "87ed4bf6ef6e8352",
@@ -505,7 +529,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-31T12:07:28.845120+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-rc-lens-ticket-information-26-27-87ed4bf6",
@@ -518,7 +542,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-rc-lens-ticket-information-26-27-87ed4bf6.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-rc-lens-ticket-information-26-27-87ed4bf6.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-rc-lens-ticket-information-26-27-87ed4bf6.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "28c25c37400893b2",
@@ -541,7 +567,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-31T12:07:28.845120+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-rc-lens-ticket-information-26-27-28c25c37",
@@ -554,7 +580,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-rc-lens-ticket-information-26-27-28c25c37.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-rc-lens-ticket-information-26-27-28c25c37.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-rc-lens-ticket-information-26-27-28c25c37.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "577112bb8e29da32",
@@ -577,7 +605,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-31T10:47:13.052376+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-brighton-hove-albion-ticket-information-26-27-577112bb",
@@ -590,7 +618,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-brighton-hove-albion-ticket-information-26-27-577112bb.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-brighton-hove-albion-ticket-information-26-27-577112bb.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-brighton-hove-albion-ticket-information-26-27-577112bb.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "a80ff90aa0fc520b",
@@ -613,7 +643,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-31T10:47:13.052376+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-brighton-hove-albion-ticket-information-26-27-a80ff90a",
@@ -626,7 +656,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-brighton-hove-albion-ticket-information-26-27-a80ff90a.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-brighton-hove-albion-ticket-information-26-27-a80ff90a.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-brighton-hove-albion-ticket-information-26-27-a80ff90a.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "8b1303683734f512",
@@ -649,7 +681,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-31T12:07:28.845120+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-rc-lens-ticket-information-26-27-8b130368",
@@ -662,7 +694,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-rc-lens-ticket-information-26-27-8b130368.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-rc-lens-ticket-information-26-27-8b130368.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-rc-lens-ticket-information-26-27-8b130368.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "caff576e76c9db02",
@@ -685,7 +719,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-31T12:07:28.845120+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-rc-lens-ticket-information-26-27-caff576e",
@@ -698,7 +732,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-rc-lens-ticket-information-26-27-caff576e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-rc-lens-ticket-information-26-27-caff576e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-rc-lens-ticket-information-26-27-caff576e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "a73e5f8e9a5c43a3",
@@ -721,7 +757,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-31T10:47:13.052376+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-brighton-hove-albion-ticket-information-26-27-a73e5f8e",
@@ -734,7 +770,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-brighton-hove-albion-ticket-information-26-27-a73e5f8e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-brighton-hove-albion-ticket-information-26-27-a73e5f8e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-brighton-hove-albion-ticket-information-26-27-a73e5f8e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "6a02e37f3d93e5eb",
@@ -757,7 +795,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-31T10:47:13.052376+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-brighton-hove-albion-ticket-information-26-27-6a02e37f",
@@ -770,7 +808,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-brighton-hove-albion-ticket-information-26-27-6a02e37f.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-brighton-hove-albion-ticket-information-26-27-6a02e37f.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-brighton-hove-albion-ticket-information-26-27-6a02e37f.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "70b360490414a0c4",
@@ -793,7 +833,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-31T12:07:28.845120+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-rc-lens-ticket-information-26-27-70b36049",
@@ -806,7 +846,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-rc-lens-ticket-information-26-27-70b36049.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-rc-lens-ticket-information-26-27-70b36049.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-rc-lens-ticket-information-26-27-70b36049.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "e0a155d4035aafcc",
@@ -829,7 +871,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-31T12:07:28.845120+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-rc-lens-ticket-information-26-27-e0a155d4",
@@ -842,7 +884,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-rc-lens-ticket-information-26-27-e0a155d4.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-rc-lens-ticket-information-26-27-e0a155d4.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-rc-lens-ticket-information-26-27-e0a155d4.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "60fdde4462febde0",
@@ -865,7 +909,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-31T10:47:13.052376+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-brighton-hove-albion-ticket-information-26-27-60fdde44",
@@ -878,7 +922,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-brighton-hove-albion-ticket-information-26-27-60fdde44.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-brighton-hove-albion-ticket-information-26-27-60fdde44.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-brighton-hove-albion-ticket-information-26-27-60fdde44.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "88b37995b7fff3f5",
@@ -901,7 +947,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-31T10:47:13.052376+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-brighton-hove-albion-ticket-information-26-27-88b37995",
@@ -914,7 +960,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-brighton-hove-albion-ticket-information-26-27-88b37995.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-brighton-hove-albion-ticket-information-26-27-88b37995.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-brighton-hove-albion-ticket-information-26-27-88b37995.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "ab3b2893f960b40d",
@@ -937,7 +985,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-31T12:07:28.845120+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-rc-lens-ticket-information-26-27-ab3b2893",
@@ -950,7 +998,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-rc-lens-ticket-information-26-27-ab3b2893.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-rc-lens-ticket-information-26-27-ab3b2893.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-rc-lens-ticket-information-26-27-ab3b2893.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "f7230b62fa2a8a81",
@@ -973,7 +1023,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-31T12:07:28.845120+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-rc-lens-ticket-information-26-27-f7230b62",
@@ -986,7 +1036,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-rc-lens-ticket-information-26-27-f7230b62.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-rc-lens-ticket-information-26-27-f7230b62.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-rc-lens-ticket-information-26-27-f7230b62.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "30a4d4d06dad76d8",
@@ -1009,7 +1061,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-31T10:47:13.052376+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-brighton-hove-albion-ticket-information-26-27-30a4d4d0",
@@ -1022,7 +1074,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-brighton-hove-albion-ticket-information-26-27-30a4d4d0.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-brighton-hove-albion-ticket-information-26-27-30a4d4d0.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-brighton-hove-albion-ticket-information-26-27-30a4d4d0.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "96774af3a2f29c3d",
@@ -1045,7 +1099,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-31T10:47:13.052376+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-brighton-hove-albion-ticket-information-26-27-96774af3",
@@ -1058,7 +1112,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-brighton-hove-albion-ticket-information-26-27-96774af3.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-brighton-hove-albion-ticket-information-26-27-96774af3.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-brighton-hove-albion-ticket-information-26-27-96774af3.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "79af18514872d312",
@@ -1081,7 +1137,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-31T12:07:28.845120+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-rc-lens-ticket-information-26-27-79af1851",
@@ -1094,7 +1150,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-rc-lens-ticket-information-26-27-79af1851.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-rc-lens-ticket-information-26-27-79af1851.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-rc-lens-ticket-information-26-27-79af1851.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "fe7ed7ef7d1061b3",
@@ -1117,7 +1175,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-31T12:07:28.845120+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-rc-lens-ticket-information-26-27-fe7ed7ef",
@@ -1130,7 +1188,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-rc-lens-ticket-information-26-27-fe7ed7ef.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-rc-lens-ticket-information-26-27-fe7ed7ef.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-rc-lens-ticket-information-26-27-fe7ed7ef.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "9265a2edf0a7d246",
@@ -1153,7 +1213,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-30T14:29:11.605112+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-everton-carabao-cup-ticket-information-26-27-9265a2ed",
@@ -1166,7 +1226,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-everton-carabao-cup-ticket-information-26-27-9265a2ed.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-everton-carabao-cup-ticket-information-26-27-9265a2ed.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-everton-carabao-cup-ticket-information-26-27-9265a2ed.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "a4fb10e0904d9191",
@@ -1189,7 +1251,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-30T14:29:11.605112+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-everton-carabao-cup-ticket-information-26-27-a4fb10e0",
@@ -1202,7 +1264,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-everton-carabao-cup-ticket-information-26-27-a4fb10e0.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-everton-carabao-cup-ticket-information-26-27-a4fb10e0.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-everton-carabao-cup-ticket-information-26-27-a4fb10e0.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "c7860a763d1844f5",
@@ -1225,7 +1289,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-30T14:29:11.605112+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-everton-carabao-cup-ticket-information-26-27-c7860a76",
@@ -1238,7 +1302,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-everton-carabao-cup-ticket-information-26-27-c7860a76.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-everton-carabao-cup-ticket-information-26-27-c7860a76.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-everton-carabao-cup-ticket-information-26-27-c7860a76.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "c41f7c060794ecc2",
@@ -1261,7 +1327,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-24T10:57:50.109196+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-everton-carabao-cup-ticket-information-26-27-c41f7c06",
@@ -1274,7 +1340,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-everton-carabao-cup-ticket-information-26-27-c41f7c06.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-everton-carabao-cup-ticket-information-26-27-c41f7c06.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-everton-carabao-cup-ticket-information-26-27-c41f7c06.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "91c7761dc8685098",
@@ -1297,7 +1365,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-24T10:57:50.109196+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-everton-carabao-cup-ticket-information-26-27-91c7761d",
@@ -1310,7 +1378,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-everton-carabao-cup-ticket-information-26-27-91c7761d.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-everton-carabao-cup-ticket-information-26-27-91c7761d.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-everton-carabao-cup-ticket-information-26-27-91c7761d.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "93ef54d0b557f556",
@@ -1333,7 +1403,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-24T10:57:50.109196+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-everton-carabao-cup-ticket-information-26-27-93ef54d0",
@@ -1346,7 +1416,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-everton-carabao-cup-ticket-information-26-27-93ef54d0.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-everton-carabao-cup-ticket-information-26-27-93ef54d0.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-everton-carabao-cup-ticket-information-26-27-93ef54d0.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "78e9efc896509d48",
@@ -1369,7 +1441,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-24T10:57:50.109196+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-everton-carabao-cup-ticket-information-26-27-78e9efc8",
@@ -1382,7 +1454,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-everton-carabao-cup-ticket-information-26-27-78e9efc8.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-everton-carabao-cup-ticket-information-26-27-78e9efc8.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-everton-carabao-cup-ticket-information-26-27-78e9efc8.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "8f1d652e8a064abf",
@@ -1405,7 +1479,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-24T10:57:50.109196+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-everton-carabao-cup-ticket-information-26-27-8f1d652e",
@@ -1418,7 +1492,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-everton-carabao-cup-ticket-information-26-27-8f1d652e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-everton-carabao-cup-ticket-information-26-27-8f1d652e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-everton-carabao-cup-ticket-information-26-27-8f1d652e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "0fc27ab1babcdfa7",
@@ -1441,7 +1517,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-24T10:57:50.109196+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-everton-carabao-cup-ticket-information-26-27-0fc27ab1",
@@ -1454,7 +1530,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-everton-carabao-cup-ticket-information-26-27-0fc27ab1.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-everton-carabao-cup-ticket-information-26-27-0fc27ab1.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-everton-carabao-cup-ticket-information-26-27-0fc27ab1.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "b777e85b1e397c41",
@@ -1477,7 +1555,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-24T10:57:50.109196+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-everton-carabao-cup-ticket-information-26-27-b777e85b",
@@ -1490,7 +1568,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-everton-carabao-cup-ticket-information-26-27-b777e85b.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-everton-carabao-cup-ticket-information-26-27-b777e85b.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-everton-carabao-cup-ticket-information-26-27-b777e85b.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "3ea2a66e78dfa4cb",
@@ -1513,7 +1593,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-24T10:57:50.109196+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-everton-carabao-cup-ticket-information-26-27-3ea2a66e",
@@ -1526,7 +1606,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-everton-carabao-cup-ticket-information-26-27-3ea2a66e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-everton-carabao-cup-ticket-information-26-27-3ea2a66e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-everton-carabao-cup-ticket-information-26-27-3ea2a66e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "d9c1f0b363c3c395",
@@ -1549,7 +1631,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-24T10:57:50.109196+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-everton-carabao-cup-ticket-information-26-27-d9c1f0b3",
@@ -1562,7 +1644,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-everton-carabao-cup-ticket-information-26-27-d9c1f0b3.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-everton-carabao-cup-ticket-information-26-27-d9c1f0b3.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-everton-carabao-cup-ticket-information-26-27-d9c1f0b3.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "fbc14273433626c6",
@@ -1585,7 +1669,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-24T10:57:50.109196+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-everton-carabao-cup-ticket-information-26-27-fbc14273",
@@ -1598,7 +1682,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-everton-carabao-cup-ticket-information-26-27-fbc14273.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-everton-carabao-cup-ticket-information-26-27-fbc14273.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-everton-carabao-cup-ticket-information-26-27-fbc14273.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "d1490425b0a353c8",
@@ -1621,7 +1707,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-24T10:57:50.109196+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-everton-carabao-cup-ticket-information-26-27-d1490425",
@@ -1634,7 +1720,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-everton-carabao-cup-ticket-information-26-27-d1490425.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-everton-carabao-cup-ticket-information-26-27-d1490425.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-everton-carabao-cup-ticket-information-26-27-d1490425.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "eb8a4741edff7724",
@@ -1657,7 +1745,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-24T10:57:50.109196+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-everton-carabao-cup-ticket-information-26-27-eb8a4741",
@@ -1670,7 +1758,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-everton-carabao-cup-ticket-information-26-27-eb8a4741.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-everton-carabao-cup-ticket-information-26-27-eb8a4741.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-everton-carabao-cup-ticket-information-26-27-eb8a4741.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "8b88fcf78521251d",
@@ -1693,7 +1783,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-24T10:57:50.109196+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-everton-carabao-cup-ticket-information-26-27-8b88fcf7",
@@ -1706,7 +1796,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-everton-carabao-cup-ticket-information-26-27-8b88fcf7.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-everton-carabao-cup-ticket-information-26-27-8b88fcf7.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-everton-carabao-cup-ticket-information-26-27-8b88fcf7.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "227ac7d1e55924e0",
@@ -1729,7 +1821,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-24T10:57:50.109196+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-everton-carabao-cup-ticket-information-26-27-227ac7d1",
@@ -1742,7 +1834,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-everton-carabao-cup-ticket-information-26-27-227ac7d1.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-everton-carabao-cup-ticket-information-26-27-227ac7d1.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-everton-carabao-cup-ticket-information-26-27-227ac7d1.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "55770cc51e4d693f",
@@ -1765,7 +1859,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-24T10:57:50.109196+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-everton-carabao-cup-ticket-information-26-27-55770cc5",
@@ -1778,7 +1872,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-everton-carabao-cup-ticket-information-26-27-55770cc5.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-everton-carabao-cup-ticket-information-26-27-55770cc5.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-everton-carabao-cup-ticket-information-26-27-55770cc5.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "729892e254c5320e",
@@ -1801,7 +1897,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-24T10:57:50.109196+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-everton-carabao-cup-ticket-information-26-27-729892e2",
@@ -1814,7 +1910,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-everton-carabao-cup-ticket-information-26-27-729892e2.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-everton-carabao-cup-ticket-information-26-27-729892e2.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-everton-carabao-cup-ticket-information-26-27-729892e2.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "f96af43b603fc57e",
@@ -1837,7 +1935,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-24T10:57:50.109196+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-everton-carabao-cup-ticket-information-26-27-f96af43b",
@@ -1850,7 +1948,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-everton-carabao-cup-ticket-information-26-27-f96af43b.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-everton-carabao-cup-ticket-information-26-27-f96af43b.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-everton-carabao-cup-ticket-information-26-27-f96af43b.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "e640ea9ca26dbc36",
@@ -1873,7 +1973,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-24T10:57:50.109196+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-everton-carabao-cup-ticket-information-26-27-e640ea9c",
@@ -1886,7 +1986,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-everton-carabao-cup-ticket-information-26-27-e640ea9c.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-everton-carabao-cup-ticket-information-26-27-e640ea9c.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-everton-carabao-cup-ticket-information-26-27-e640ea9c.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "62a8ebcb07636da2",
@@ -1909,7 +2011,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-24T10:57:50.109196+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-everton-carabao-cup-ticket-information-26-27-62a8ebcb",
@@ -1922,7 +2024,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-everton-carabao-cup-ticket-information-26-27-62a8ebcb.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-everton-carabao-cup-ticket-information-26-27-62a8ebcb.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-everton-carabao-cup-ticket-information-26-27-62a8ebcb.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "0ca88e7ce4fa7e58",
@@ -1945,7 +2049,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-24T10:57:50.109196+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-everton-carabao-cup-ticket-information-26-27-0ca88e7c",
@@ -1958,7 +2062,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-everton-carabao-cup-ticket-information-26-27-0ca88e7c.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-everton-carabao-cup-ticket-information-26-27-0ca88e7c.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-everton-carabao-cup-ticket-information-26-27-0ca88e7c.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "7957523229a9e596",
@@ -1981,7 +2087,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-18T09:56:18.222565+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-leeds-united-ticket-information-26-27-79575232",
@@ -1994,7 +2100,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-leeds-united-ticket-information-26-27-79575232.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-leeds-united-ticket-information-26-27-79575232.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-leeds-united-ticket-information-26-27-79575232.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "0dd8691c254b8927",
@@ -2017,7 +2125,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-18T09:56:18.222565+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-leeds-united-ticket-information-26-27-0dd8691c",
@@ -2030,7 +2138,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-leeds-united-ticket-information-26-27-0dd8691c.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-leeds-united-ticket-information-26-27-0dd8691c.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-leeds-united-ticket-information-26-27-0dd8691c.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "04b75402bb295b87",
@@ -2053,7 +2163,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-18T10:15:45.388046+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-exeter-ticket-information-26-27-04b75402",
@@ -2066,7 +2176,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-exeter-ticket-information-26-27-04b75402.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-exeter-ticket-information-26-27-04b75402.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-exeter-ticket-information-26-27-04b75402.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "3d69792fedaf8541",
@@ -2089,7 +2201,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-18T09:56:18.222565+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-leeds-united-ticket-information-26-27-3d69792f",
@@ -2102,7 +2214,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-leeds-united-ticket-information-26-27-3d69792f.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-leeds-united-ticket-information-26-27-3d69792f.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-leeds-united-ticket-information-26-27-3d69792f.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "b73221c32b46fdb7",
@@ -2125,7 +2239,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-18T09:56:18.222565+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-leeds-united-ticket-information-26-27-b73221c3",
@@ -2138,7 +2252,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-leeds-united-ticket-information-26-27-b73221c3.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-leeds-united-ticket-information-26-27-b73221c3.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-leeds-united-ticket-information-26-27-b73221c3.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "cc70d9c92563c7d9",
@@ -2161,7 +2277,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-18T10:15:45.388046+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-exeter-ticket-information-26-27-cc70d9c9",
@@ -2174,7 +2290,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-exeter-ticket-information-26-27-cc70d9c9.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-exeter-ticket-information-26-27-cc70d9c9.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-exeter-ticket-information-26-27-cc70d9c9.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "7080177697d67290",
@@ -2197,7 +2315,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-18T09:56:18.222565+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-leeds-united-ticket-information-26-27-70801776",
@@ -2210,7 +2328,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-leeds-united-ticket-information-26-27-70801776.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-leeds-united-ticket-information-26-27-70801776.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-leeds-united-ticket-information-26-27-70801776.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "5f9b354aea8052a0",
@@ -2233,7 +2353,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-18T09:56:18.222565+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-leeds-united-ticket-information-26-27-5f9b354a",
@@ -2246,7 +2366,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-leeds-united-ticket-information-26-27-5f9b354a.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-leeds-united-ticket-information-26-27-5f9b354a.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-leeds-united-ticket-information-26-27-5f9b354a.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "c6d9bf7d3a2cb8eb",
@@ -2269,7 +2391,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-18T10:15:45.388046+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-exeter-ticket-information-26-27-c6d9bf7d",
@@ -2282,7 +2404,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-exeter-ticket-information-26-27-c6d9bf7d.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-exeter-ticket-information-26-27-c6d9bf7d.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-exeter-ticket-information-26-27-c6d9bf7d.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "5039ce94f38d4dfd",
@@ -2305,7 +2429,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-14T17:44:30.619581+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-exeter-ticket-information-26-27-5039ce94",
@@ -2318,7 +2442,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-exeter-ticket-information-26-27-5039ce94.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-exeter-ticket-information-26-27-5039ce94.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-exeter-ticket-information-26-27-5039ce94.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "2ca5348e7c47f30c",
@@ -2341,7 +2467,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-14T17:44:30.619581+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-exeter-ticket-information-26-27-2ca5348e",
@@ -2354,7 +2480,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-exeter-ticket-information-26-27-2ca5348e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-exeter-ticket-information-26-27-2ca5348e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-exeter-ticket-information-26-27-2ca5348e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "6f632a3536c35f31",
@@ -2377,7 +2505,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-16T16:38:36.880756+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-leeds-united-ticket-information-26-27-6f632a35",
@@ -2390,7 +2518,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-leeds-united-ticket-information-26-27-6f632a35.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-leeds-united-ticket-information-26-27-6f632a35.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-leeds-united-ticket-information-26-27-6f632a35.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "d9cb738027589984",
@@ -2413,7 +2543,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-16T16:38:36.880756+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-leeds-united-ticket-information-26-27-d9cb7380",
@@ -2426,7 +2556,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-leeds-united-ticket-information-26-27-d9cb7380.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-leeds-united-ticket-information-26-27-d9cb7380.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-leeds-united-ticket-information-26-27-d9cb7380.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "3cd8d4b4ecaa46f4",
@@ -2449,7 +2581,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-14T17:44:30.619581+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-exeter-ticket-information-26-27-3cd8d4b4",
@@ -2462,7 +2594,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-exeter-ticket-information-26-27-3cd8d4b4.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-exeter-ticket-information-26-27-3cd8d4b4.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-exeter-ticket-information-26-27-3cd8d4b4.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "697185ee31be4705",
@@ -2485,7 +2619,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-14T17:44:30.619581+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-exeter-ticket-information-26-27-697185ee",
@@ -2498,7 +2632,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-exeter-ticket-information-26-27-697185ee.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-exeter-ticket-information-26-27-697185ee.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-exeter-ticket-information-26-27-697185ee.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "b4519ccd41a2e4ea",
@@ -2521,7 +2657,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-16T16:38:36.880756+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-leeds-united-ticket-information-26-27-b4519ccd",
@@ -2534,7 +2670,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-leeds-united-ticket-information-26-27-b4519ccd.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-leeds-united-ticket-information-26-27-b4519ccd.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-leeds-united-ticket-information-26-27-b4519ccd.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "60cc93045ba35a08",
@@ -2557,7 +2695,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-16T16:38:36.880756+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-leeds-united-ticket-information-26-27-60cc9304",
@@ -2570,7 +2708,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-leeds-united-ticket-information-26-27-60cc9304.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-leeds-united-ticket-information-26-27-60cc9304.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-leeds-united-ticket-information-26-27-60cc9304.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "c35a151f3bf4406b",
@@ -2593,7 +2733,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-14T17:44:30.619581+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-exeter-ticket-information-26-27-c35a151f",
@@ -2606,7 +2746,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-exeter-ticket-information-26-27-c35a151f.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-exeter-ticket-information-26-27-c35a151f.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-exeter-ticket-information-26-27-c35a151f.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "f5e95bfbb9382e95",
@@ -2629,7 +2771,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-14T17:44:30.619581+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-exeter-ticket-information-26-27-f5e95bfb",
@@ -2642,7 +2784,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-exeter-ticket-information-26-27-f5e95bfb.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-exeter-ticket-information-26-27-f5e95bfb.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-exeter-ticket-information-26-27-f5e95bfb.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "61ae9c6f8da8dca0",
@@ -2665,7 +2809,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-16T16:38:36.880756+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-leeds-united-ticket-information-26-27-61ae9c6f",
@@ -2678,7 +2822,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-leeds-united-ticket-information-26-27-61ae9c6f.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-leeds-united-ticket-information-26-27-61ae9c6f.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-leeds-united-ticket-information-26-27-61ae9c6f.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "32d9eb829cfbf0d4",
@@ -2701,7 +2847,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-16T16:38:36.880756+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-leeds-united-ticket-information-26-27-32d9eb82",
@@ -2714,7 +2860,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-leeds-united-ticket-information-26-27-32d9eb82.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-leeds-united-ticket-information-26-27-32d9eb82.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-leeds-united-ticket-information-26-27-32d9eb82.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "da92faef380f2b6d",
@@ -2737,7 +2885,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-11T13:14:08.186812+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-leeds-united-ticket-information-26-27-da92faef",
@@ -2750,7 +2898,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-leeds-united-ticket-information-26-27-da92faef.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-leeds-united-ticket-information-26-27-da92faef.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-leeds-united-ticket-information-26-27-da92faef.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "837e2fc630876f0b",
@@ -2773,7 +2923,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-11T13:14:08.186812+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-leeds-united-ticket-information-26-27-837e2fc6",
@@ -2786,7 +2936,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-leeds-united-ticket-information-26-27-837e2fc6.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-leeds-united-ticket-information-26-27-837e2fc6.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-leeds-united-ticket-information-26-27-837e2fc6.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "e464e2f25b5def3e",
@@ -2809,7 +2961,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-14T17:44:30.619581+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-exeter-ticket-information-26-27-e464e2f2",
@@ -2822,7 +2974,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-exeter-ticket-information-26-27-e464e2f2.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-exeter-ticket-information-26-27-e464e2f2.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-exeter-ticket-information-26-27-e464e2f2.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "ee18dbeab9312dc4",
@@ -2845,7 +2999,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-14T17:44:30.619581+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-exeter-ticket-information-26-27-ee18dbea",
@@ -2858,7 +3012,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-exeter-ticket-information-26-27-ee18dbea.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-exeter-ticket-information-26-27-ee18dbea.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-exeter-ticket-information-26-27-ee18dbea.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "e0430469ce901123",
@@ -2881,7 +3037,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-11T13:14:08.186812+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-leeds-united-ticket-information-26-27-e0430469",
@@ -2894,7 +3050,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-leeds-united-ticket-information-26-27-e0430469.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-leeds-united-ticket-information-26-27-e0430469.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-leeds-united-ticket-information-26-27-e0430469.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "564d74aa8bfbd359",
@@ -2917,7 +3075,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-11T13:14:08.186812+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-leeds-united-ticket-information-26-27-564d74aa",
@@ -2930,7 +3088,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-leeds-united-ticket-information-26-27-564d74aa.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-leeds-united-ticket-information-26-27-564d74aa.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-leeds-united-ticket-information-26-27-564d74aa.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "de914b21f3f8ab0c",
@@ -2953,7 +3113,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-14T17:44:30.619581+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-exeter-ticket-information-26-27-de914b21",
@@ -2966,7 +3126,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-exeter-ticket-information-26-27-de914b21.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-exeter-ticket-information-26-27-de914b21.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-exeter-ticket-information-26-27-de914b21.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "2c48b4586da943de",
@@ -2989,7 +3151,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-14T17:44:30.619581+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-exeter-ticket-information-26-27-2c48b458",
@@ -3002,7 +3164,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-exeter-ticket-information-26-27-2c48b458.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-exeter-ticket-information-26-27-2c48b458.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-exeter-ticket-information-26-27-2c48b458.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "490a27aed002790e",
@@ -3025,7 +3189,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-11T13:14:08.186812+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-leeds-united-ticket-information-26-27-490a27ae",
@@ -3038,7 +3202,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-leeds-united-ticket-information-26-27-490a27ae.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-leeds-united-ticket-information-26-27-490a27ae.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-leeds-united-ticket-information-26-27-490a27ae.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "b7503cbea58e4b35",
@@ -3061,7 +3227,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-11T13:14:08.186812+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-leeds-united-ticket-information-26-27-b7503cbe",
@@ -3074,7 +3240,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-leeds-united-ticket-information-26-27-b7503cbe.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-leeds-united-ticket-information-26-27-b7503cbe.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-leeds-united-ticket-information-26-27-b7503cbe.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "78e01ac415ccdfe6",
@@ -3097,7 +3265,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-14T17:44:30.619581+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-exeter-ticket-information-26-27-78e01ac4",
@@ -3110,7 +3278,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-exeter-ticket-information-26-27-78e01ac4.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-exeter-ticket-information-26-27-78e01ac4.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-exeter-ticket-information-26-27-78e01ac4.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "9c70b7ad6c6c2234",
@@ -3133,7 +3303,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-14T17:44:30.619581+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-exeter-ticket-information-26-27-9c70b7ad",
@@ -3146,7 +3316,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-exeter-ticket-information-26-27-9c70b7ad.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-exeter-ticket-information-26-27-9c70b7ad.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-exeter-ticket-information-26-27-9c70b7ad.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "ee60a8199858c271",
@@ -3169,7 +3341,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-11T13:14:08.186812+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-leeds-united-ticket-information-26-27-ee60a819",
@@ -3182,7 +3354,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-leeds-united-ticket-information-26-27-ee60a819.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-leeds-united-ticket-information-26-27-ee60a819.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-leeds-united-ticket-information-26-27-ee60a819.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "b47d75d791d2f458",
@@ -3205,7 +3379,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-11T13:14:08.186812+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-leeds-united-ticket-information-26-27-b47d75d7",
@@ -3218,7 +3392,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-leeds-united-ticket-information-26-27-b47d75d7.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-leeds-united-ticket-information-26-27-b47d75d7.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-leeds-united-ticket-information-26-27-b47d75d7.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "5b39ad901d612876",
@@ -3241,7 +3417,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-11T13:14:08.186812+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-leeds-united-ticket-information-26-27-5b39ad90",
@@ -3254,7 +3430,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-leeds-united-ticket-information-26-27-5b39ad90.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-leeds-united-ticket-information-26-27-5b39ad90.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-leeds-united-ticket-information-26-27-5b39ad90.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "72e7c7b2b84b4e55",
@@ -3277,7 +3455,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-11T13:14:08.186812+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-leeds-united-ticket-information-26-27-72e7c7b2",
@@ -3290,7 +3468,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-leeds-united-ticket-information-26-27-72e7c7b2.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-leeds-united-ticket-information-26-27-72e7c7b2.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-leeds-united-ticket-information-26-27-72e7c7b2.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "9915e9e2a34aa057",
@@ -3313,7 +3493,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-11T13:14:08.186812+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-leeds-united-ticket-information-26-27-9915e9e2",
@@ -3326,7 +3506,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-leeds-united-ticket-information-26-27-9915e9e2.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-leeds-united-ticket-information-26-27-9915e9e2.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-leeds-united-ticket-information-26-27-9915e9e2.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "81d5692211d7ec1f",
@@ -3349,7 +3531,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-11T13:14:08.186812+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-leeds-united-ticket-information-26-27-81d56922",
@@ -3362,7 +3544,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-leeds-united-ticket-information-26-27-81d56922.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-leeds-united-ticket-information-26-27-81d56922.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-leeds-united-ticket-information-26-27-81d56922.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "48df590623c9e1d5",
@@ -3385,7 +3569,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-11T13:14:08.186812+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-leeds-united-ticket-information-26-27-48df5906",
@@ -3398,7 +3582,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-leeds-united-ticket-information-26-27-48df5906.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-leeds-united-ticket-information-26-27-48df5906.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-leeds-united-ticket-information-26-27-48df5906.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "4ba241ccd1d7c8cf",
@@ -3421,7 +3607,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-11T13:14:08.186812+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-leeds-united-ticket-information-26-27-4ba241cc",
@@ -3434,7 +3620,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-leeds-united-ticket-information-26-27-4ba241cc.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-leeds-united-ticket-information-26-27-4ba241cc.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-leeds-united-ticket-information-26-27-4ba241cc.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "1a381441d5ad8961",
@@ -3457,7 +3645,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-11T13:14:08.186812+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-leeds-united-ticket-information-26-27-1a381441",
@@ -3470,7 +3658,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-leeds-united-ticket-information-26-27-1a381441.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-leeds-united-ticket-information-26-27-1a381441.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-leeds-united-ticket-information-26-27-1a381441.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "50659c999b6f2f0e",
@@ -3493,7 +3683,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-11T13:14:08.186812+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-leeds-united-ticket-information-26-27-50659c99",
@@ -3506,7 +3696,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-leeds-united-ticket-information-26-27-50659c99.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-leeds-united-ticket-information-26-27-50659c99.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-leeds-united-ticket-information-26-27-50659c99.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "d85a9ecffb57da5e",
@@ -3529,7 +3721,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-11T13:14:08.186812+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-leeds-united-ticket-information-26-27-d85a9ecf",
@@ -3542,7 +3734,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-leeds-united-ticket-information-26-27-d85a9ecf.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-leeds-united-ticket-information-26-27-d85a9ecf.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-leeds-united-ticket-information-26-27-d85a9ecf.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "a3fa507971060476",
@@ -3565,7 +3759,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-11T13:14:08.186812+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/man-city.html",
    "official_tickets": "https://www.mancity.com/tickets/mens",
    "slug": "man-city-leeds-united-ticket-information-26-27-a3fa5079",
@@ -3578,7 +3772,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-leeds-united-ticket-information-26-27-a3fa5079.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-leeds-united-ticket-information-26-27-a3fa5079.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-leeds-united-ticket-information-26-27-a3fa5079.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "2118800a9f2f446e",
@@ -3614,7 +3810,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-everton-ticket-information-26-27-2118800a.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-everton-ticket-information-26-27-2118800a.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-everton-ticket-information-26-27-2118800a.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "5a101d2102e14b7b",
@@ -3650,7 +3848,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-everton-ticket-information-26-27-5a101d21.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-everton-ticket-information-26-27-5a101d21.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-everton-ticket-information-26-27-5a101d21.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "51028517f576aaba",
@@ -3686,7 +3886,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-everton-ticket-information-26-27-51028517.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-everton-ticket-information-26-27-51028517.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-everton-ticket-information-26-27-51028517.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "cdb975f122dd6428",
@@ -3722,7 +3924,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-everton-ticket-information-26-27-cdb975f1.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-everton-ticket-information-26-27-cdb975f1.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-everton-ticket-information-26-27-cdb975f1.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "b44ab20a716436d7",
@@ -3758,7 +3962,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-everton-ticket-information-26-27-b44ab20a.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-everton-ticket-information-26-27-b44ab20a.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-everton-ticket-information-26-27-b44ab20a.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "b1f1f851808f0df7",
@@ -3794,7 +4000,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-everton-ticket-information-26-27-b1f1f851.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-everton-ticket-information-26-27-b1f1f851.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-everton-ticket-information-26-27-b1f1f851.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "29f8ad4110d740ff",
@@ -3830,7 +4038,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-newcastle-united-ticket-information-26-27-29f8ad41.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-newcastle-united-ticket-information-26-27-29f8ad41.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-newcastle-united-ticket-information-26-27-29f8ad41.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "c706f5ac941b5119",
@@ -3866,7 +4076,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-everton-ticket-information-26-27-c706f5ac.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-everton-ticket-information-26-27-c706f5ac.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-everton-ticket-information-26-27-c706f5ac.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "d4c9446f530d904a",
@@ -3902,7 +4114,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-everton-ticket-information-26-27-d4c9446f.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-everton-ticket-information-26-27-d4c9446f.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-everton-ticket-information-26-27-d4c9446f.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "f4f1d65c15ed4c32",
@@ -3938,7 +4152,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-newcastle-united-ticket-information-26-27-f4f1d65c.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-newcastle-united-ticket-information-26-27-f4f1d65c.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-newcastle-united-ticket-information-26-27-f4f1d65c.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "3e089b01e58018a7",
@@ -3974,7 +4190,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-everton-ticket-information-26-27-3e089b01.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-everton-ticket-information-26-27-3e089b01.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-everton-ticket-information-26-27-3e089b01.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "5bbc8b9d9bf692cc",
@@ -4010,7 +4228,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-everton-ticket-information-26-27-5bbc8b9d.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-everton-ticket-information-26-27-5bbc8b9d.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-everton-ticket-information-26-27-5bbc8b9d.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "5b7b2828e5aa553e",
@@ -4046,7 +4266,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-newcastle-united-ticket-information-26-27-5b7b2828.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-newcastle-united-ticket-information-26-27-5b7b2828.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-newcastle-united-ticket-information-26-27-5b7b2828.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "6fab5fbb81701aa7",
@@ -4082,7 +4304,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-everton-ticket-information-26-27-6fab5fbb.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-everton-ticket-information-26-27-6fab5fbb.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-everton-ticket-information-26-27-6fab5fbb.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "52bbafbf3c197d59",
@@ -4118,7 +4342,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-everton-ticket-information-26-27-52bbafbf.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-everton-ticket-information-26-27-52bbafbf.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-everton-ticket-information-26-27-52bbafbf.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "cbf49ce5c2586258",
@@ -4154,7 +4380,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-newcastle-united-ticket-information-26-27-cbf49ce5.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-newcastle-united-ticket-information-26-27-cbf49ce5.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-newcastle-united-ticket-information-26-27-cbf49ce5.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "95d2af68bb677474",
@@ -4190,7 +4418,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-newcastle-united-ticket-information-26-27-95d2af68.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-newcastle-united-ticket-information-26-27-95d2af68.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-newcastle-united-ticket-information-26-27-95d2af68.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "b795d9be6c3bb86b",
@@ -4226,7 +4456,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-newcastle-united-ticket-information-26-27-b795d9be.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-newcastle-united-ticket-information-26-27-b795d9be.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-newcastle-united-ticket-information-26-27-b795d9be.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "ea18ecf9709937fb",
@@ -4262,7 +4494,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-newcastle-united-ticket-information-26-27-ea18ecf9.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-newcastle-united-ticket-information-26-27-ea18ecf9.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-newcastle-united-ticket-information-26-27-ea18ecf9.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "6069c9e3586980ac",
@@ -4298,7 +4532,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-newcastle-united-ticket-information-26-27-6069c9e3.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-newcastle-united-ticket-information-26-27-6069c9e3.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-newcastle-united-ticket-information-26-27-6069c9e3.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "accae860c2136dcf",
@@ -4334,7 +4570,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-newcastle-united-ticket-information-26-27-accae860.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-newcastle-united-ticket-information-26-27-accae860.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-newcastle-united-ticket-information-26-27-accae860.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "5a4dc71450631793",
@@ -4370,7 +4608,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-newcastle-united-ticket-information-26-27-5a4dc714.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-newcastle-united-ticket-information-26-27-5a4dc714.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-newcastle-united-ticket-information-26-27-5a4dc714.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "916253252c83b80a",
@@ -4406,7 +4646,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-newcastle-united-ticket-information-26-27-91625325.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-newcastle-united-ticket-information-26-27-91625325.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-newcastle-united-ticket-information-26-27-91625325.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "734dca6da913a7fe",
@@ -4442,7 +4684,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-newcastle-united-ticket-information-26-27-734dca6d.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-newcastle-united-ticket-information-26-27-734dca6d.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-newcastle-united-ticket-information-26-27-734dca6d.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "992abc5fa5cd4e45",
@@ -4478,7 +4722,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-newcastle-united-ticket-information-26-27-992abc5f.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-newcastle-united-ticket-information-26-27-992abc5f.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-newcastle-united-ticket-information-26-27-992abc5f.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "8382fdb5a0f39c85",
@@ -4514,7 +4760,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-newcastle-united-ticket-information-26-27-8382fdb5.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-newcastle-united-ticket-information-26-27-8382fdb5.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-newcastle-united-ticket-information-26-27-8382fdb5.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "0cd0bfc284ba00a8",
@@ -4550,7 +4798,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-newcastle-united-ticket-information-26-27-0cd0bfc2.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-newcastle-united-ticket-information-26-27-0cd0bfc2.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-newcastle-united-ticket-information-26-27-0cd0bfc2.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "e885dc66f77853c4",
@@ -4586,7 +4836,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-newcastle-united-ticket-information-26-27-e885dc66.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-newcastle-united-ticket-information-26-27-e885dc66.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-newcastle-united-ticket-information-26-27-e885dc66.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "de5151b8ac2a84cc",
@@ -4622,7 +4874,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-newcastle-united-ticket-information-26-27-de5151b8.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-newcastle-united-ticket-information-26-27-de5151b8.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-newcastle-united-ticket-information-26-27-de5151b8.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "206f0ad85cb3c89f",
@@ -4658,7 +4912,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-newcastle-united-ticket-information-26-27-206f0ad8.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-newcastle-united-ticket-information-26-27-206f0ad8.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-newcastle-united-ticket-information-26-27-206f0ad8.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "e258ee239bfe7483",
@@ -4694,7 +4950,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-newcastle-united-ticket-information-26-27-e258ee23.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-newcastle-united-ticket-information-26-27-e258ee23.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-newcastle-united-ticket-information-26-27-e258ee23.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "e02524d457e20c08",
@@ -4730,7 +4988,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-newcastle-united-ticket-information-26-27-e02524d4.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-newcastle-united-ticket-information-26-27-e02524d4.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-newcastle-united-ticket-information-26-27-e02524d4.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "505a05c0614f6ce2",
@@ -4766,7 +5026,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-newcastle-united-ticket-information-26-27-505a05c0.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-newcastle-united-ticket-information-26-27-505a05c0.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-newcastle-united-ticket-information-26-27-505a05c0.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "ca0f141b4a0b6870",
@@ -4802,7 +5064,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-newcastle-united-ticket-information-26-27-ca0f141b.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-newcastle-united-ticket-information-26-27-ca0f141b.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-newcastle-united-ticket-information-26-27-ca0f141b.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "85a15759d8349ea1",
@@ -4838,7 +5102,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-newcastle-united-ticket-information-26-27-85a15759.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-newcastle-united-ticket-information-26-27-85a15759.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-newcastle-united-ticket-information-26-27-85a15759.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "100e640f18a605a4",
@@ -4874,7 +5140,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-newcastle-united-ticket-information-26-27-100e640f.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-newcastle-united-ticket-information-26-27-100e640f.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-newcastle-united-ticket-information-26-27-100e640f.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "2494dcb8d9d4c915",
@@ -4910,7 +5178,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-newcastle-united-ticket-information-26-27-2494dcb8.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-newcastle-united-ticket-information-26-27-2494dcb8.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-newcastle-united-ticket-information-26-27-2494dcb8.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "b458e941ee18a388",
@@ -4946,7 +5216,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-newcastle-united-ticket-information-26-27-b458e941.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-newcastle-united-ticket-information-26-27-b458e941.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-newcastle-united-ticket-information-26-27-b458e941.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "f6e07d4dff529323",
@@ -4982,7 +5254,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-newcastle-united-ticket-information-26-27-f6e07d4d.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-newcastle-united-ticket-information-26-27-f6e07d4d.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-newcastle-united-ticket-information-26-27-f6e07d4d.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "b5c366272eec9e3d",
@@ -5018,7 +5292,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-newcastle-united-ticket-information-26-27-b5c36627.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-newcastle-united-ticket-information-26-27-b5c36627.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-newcastle-united-ticket-information-26-27-b5c36627.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "12699005c68ad006",
@@ -5054,7 +5330,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-newcastle-united-ticket-information-26-27-12699005.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-newcastle-united-ticket-information-26-27-12699005.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-newcastle-united-ticket-information-26-27-12699005.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "dd23cdebda91db77",
@@ -5090,7 +5368,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-newcastle-united-ticket-information-26-27-dd23cdeb.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-newcastle-united-ticket-information-26-27-dd23cdeb.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-newcastle-united-ticket-information-26-27-dd23cdeb.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "974659dd503125cf",
@@ -5126,7 +5406,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-newcastle-united-ticket-information-26-27-974659dd.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-newcastle-united-ticket-information-26-27-974659dd.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-newcastle-united-ticket-information-26-27-974659dd.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "8678703f05a40134",
@@ -5162,7 +5444,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-newcastle-united-ticket-information-26-27-8678703f.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-newcastle-united-ticket-information-26-27-8678703f.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-newcastle-united-ticket-information-26-27-8678703f.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "ab3b01eaea04c55c",
@@ -5198,7 +5482,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-newcastle-united-ticket-information-26-27-ab3b01ea.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-newcastle-united-ticket-information-26-27-ab3b01ea.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-newcastle-united-ticket-information-26-27-ab3b01ea.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "eacaa7a3d9a9675f",
@@ -5234,7 +5520,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-newcastle-united-ticket-information-26-27-eacaa7a3.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-newcastle-united-ticket-information-26-27-eacaa7a3.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-newcastle-united-ticket-information-26-27-eacaa7a3.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "47388502aa591eba",
@@ -5270,7 +5558,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-newcastle-united-ticket-information-26-27-47388502.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-newcastle-united-ticket-information-26-27-47388502.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-newcastle-united-ticket-information-26-27-47388502.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "9760fd55ef0549ee",
@@ -5306,7 +5596,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-newcastle-united-ticket-information-26-27-9760fd55.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-newcastle-united-ticket-information-26-27-9760fd55.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-newcastle-united-ticket-information-26-27-9760fd55.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "13459211f0e6904e",
@@ -5342,7 +5634,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-newcastle-united-ticket-information-26-27-13459211.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-newcastle-united-ticket-information-26-27-13459211.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-newcastle-united-ticket-information-26-27-13459211.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "0b7a06a9567346cc",
@@ -5378,7 +5672,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-newcastle-united-ticket-information-26-27-0b7a06a9.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-newcastle-united-ticket-information-26-27-0b7a06a9.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-newcastle-united-ticket-information-26-27-0b7a06a9.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "f8c1c6d131637226",
@@ -5414,7 +5710,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-brentford-ticket-information-26-27-f8c1c6d1.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-brentford-ticket-information-26-27-f8c1c6d1.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-brentford-ticket-information-26-27-f8c1c6d1.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "5edc091d3aba3ab5",
@@ -5450,7 +5748,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-brentford-ticket-information-26-27-5edc091d.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-brentford-ticket-information-26-27-5edc091d.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-brentford-ticket-information-26-27-5edc091d.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "d540d743d7b1671e",
@@ -5486,7 +5786,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-brentford-ticket-information-26-27-d540d743.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-brentford-ticket-information-26-27-d540d743.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-brentford-ticket-information-26-27-d540d743.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "4797925a4b176046",
@@ -5522,7 +5824,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-brentford-ticket-information-26-27-4797925a.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-brentford-ticket-information-26-27-4797925a.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-brentford-ticket-information-26-27-4797925a.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "bdbb328169ea704e",
@@ -5558,7 +5862,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-brentford-ticket-information-26-27-bdbb3281.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-brentford-ticket-information-26-27-bdbb3281.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-brentford-ticket-information-26-27-bdbb3281.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "6f80f251668747dc",
@@ -5594,7 +5900,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-brentford-ticket-information-26-27-6f80f251.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-brentford-ticket-information-26-27-6f80f251.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-brentford-ticket-information-26-27-6f80f251.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "fc5136e57d039a32",
@@ -5630,7 +5938,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-brentford-ticket-information-26-27-fc5136e5.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-brentford-ticket-information-26-27-fc5136e5.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-brentford-ticket-information-26-27-fc5136e5.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "eced4b5a68a228b9",
@@ -5666,7 +5976,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-brentford-ticket-information-26-27-eced4b5a.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-brentford-ticket-information-26-27-eced4b5a.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-brentford-ticket-information-26-27-eced4b5a.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "2890d72676b74526",
@@ -5702,7 +6014,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-brentford-ticket-information-26-27-2890d726.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-brentford-ticket-information-26-27-2890d726.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-brentford-ticket-information-26-27-2890d726.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "189ad3eca52af9e9",
@@ -5738,7 +6052,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-brentford-ticket-information-26-27-189ad3ec.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-brentford-ticket-information-26-27-189ad3ec.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-brentford-ticket-information-26-27-189ad3ec.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "2a10e01662808832",
@@ -5774,7 +6090,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-brentford-ticket-information-26-27-2a10e016.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-brentford-ticket-information-26-27-2a10e016.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-brentford-ticket-information-26-27-2a10e016.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "3ee0214cb5044106",
@@ -5810,7 +6128,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-brentford-ticket-information-26-27-3ee0214c.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-brentford-ticket-information-26-27-3ee0214c.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-brentford-ticket-information-26-27-3ee0214c.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "9328361df5121154",
@@ -5846,7 +6166,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-brentford-ticket-information-26-27-9328361d.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-brentford-ticket-information-26-27-9328361d.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-brentford-ticket-information-26-27-9328361d.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "f486e2d81d12e333",
@@ -5882,7 +6204,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-brentford-ticket-information-26-27-f486e2d8.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-brentford-ticket-information-26-27-f486e2d8.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-brentford-ticket-information-26-27-f486e2d8.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "4d6607bd4d3e588e",
@@ -5918,7 +6242,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-brentford-ticket-information-26-27-4d6607bd.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-brentford-ticket-information-26-27-4d6607bd.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-brentford-ticket-information-26-27-4d6607bd.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "bc83bfb9e34c73ed",
@@ -5954,7 +6280,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-brentford-ticket-information-26-27-bc83bfb9.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-brentford-ticket-information-26-27-bc83bfb9.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-brentford-ticket-information-26-27-bc83bfb9.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "9df983e246524e5b",
@@ -5990,7 +6318,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-brentford-ticket-information-26-27-9df983e2.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-brentford-ticket-information-26-27-9df983e2.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-brentford-ticket-information-26-27-9df983e2.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "5697ac703e976228",
@@ -6026,7 +6356,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-brentford-ticket-information-26-27-5697ac70.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-brentford-ticket-information-26-27-5697ac70.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-brentford-ticket-information-26-27-5697ac70.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "6129778c7962e11f",
@@ -6062,7 +6394,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-brentford-ticket-information-26-27-6129778c.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-brentford-ticket-information-26-27-6129778c.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-brentford-ticket-information-26-27-6129778c.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "fb0cc4bc8b40ece3",
@@ -6098,7 +6432,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-brentford-ticket-information-26-27-fb0cc4bc.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-brentford-ticket-information-26-27-fb0cc4bc.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-brentford-ticket-information-26-27-fb0cc4bc.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "5128c187e5d8dd5f",
@@ -6134,7 +6470,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-brentford-ticket-information-26-27-5128c187.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-brentford-ticket-information-26-27-5128c187.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-brentford-ticket-information-26-27-5128c187.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "3b72235407a04904",
@@ -6170,7 +6508,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-brentford-ticket-information-26-27-3b722354.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-brentford-ticket-information-26-27-3b722354.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-brentford-ticket-information-26-27-3b722354.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "747d8cbb18568318",
@@ -6206,7 +6546,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-brentford-ticket-information-26-27-747d8cbb.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-brentford-ticket-information-26-27-747d8cbb.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-brentford-ticket-information-26-27-747d8cbb.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "5fa5122cbca57b33",
@@ -6242,7 +6584,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-brentford-ticket-information-26-27-5fa5122c.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-brentford-ticket-information-26-27-5fa5122c.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-brentford-ticket-information-26-27-5fa5122c.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "6c2dd594b3dfd938",
@@ -6278,7 +6622,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-brentford-ticket-information-26-27-6c2dd594.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-brentford-ticket-information-26-27-6c2dd594.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-brentford-ticket-information-26-27-6c2dd594.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "0c3f01665dd47bad",
@@ -6314,7 +6660,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-barcelona-ticket-information-26-27-0c3f0166.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-barcelona-ticket-information-26-27-0c3f0166.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-barcelona-ticket-information-26-27-0c3f0166.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "1d964ee1cc0b5ec9",
@@ -6350,7 +6698,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-brentford-ticket-information-26-27-1d964ee1.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-brentford-ticket-information-26-27-1d964ee1.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-brentford-ticket-information-26-27-1d964ee1.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "91bf60127eb95208",
@@ -6386,7 +6736,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-brentford-ticket-information-26-27-91bf6012.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-brentford-ticket-information-26-27-91bf6012.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-brentford-ticket-information-26-27-91bf6012.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "ec7146d6646b28cf",
@@ -6422,7 +6774,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-barcelona-ticket-information-26-27-ec7146d6.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-barcelona-ticket-information-26-27-ec7146d6.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-barcelona-ticket-information-26-27-ec7146d6.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "e688bab5968eb55a",
@@ -6458,7 +6812,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-brentford-ticket-information-26-27-e688bab5.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-brentford-ticket-information-26-27-e688bab5.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-brentford-ticket-information-26-27-e688bab5.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "ca7fa815b1c308fe",
@@ -6494,7 +6850,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-brentford-ticket-information-26-27-ca7fa815.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-brentford-ticket-information-26-27-ca7fa815.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-brentford-ticket-information-26-27-ca7fa815.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "bd610efea3130b70",
@@ -6530,7 +6888,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-barcelona-ticket-information-26-27-bd610efe.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-barcelona-ticket-information-26-27-bd610efe.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-barcelona-ticket-information-26-27-bd610efe.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "e645d8e60bb9f2b4",
@@ -6566,7 +6926,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-brentford-ticket-information-26-27-e645d8e6.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-brentford-ticket-information-26-27-e645d8e6.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-brentford-ticket-information-26-27-e645d8e6.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "811fe16fb8ed2091",
@@ -6602,7 +6964,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-barcelona-ticket-information-26-27-811fe16f.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-barcelona-ticket-information-26-27-811fe16f.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-barcelona-ticket-information-26-27-811fe16f.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "7194ec7b2bc88e0a",
@@ -6638,7 +7002,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-brentford-ticket-information-26-27-7194ec7b.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-brentford-ticket-information-26-27-7194ec7b.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-brentford-ticket-information-26-27-7194ec7b.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "e23e5a7a5e73ea39",
@@ -6674,7 +7040,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-brentford-ticket-information-26-27-e23e5a7a.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-brentford-ticket-information-26-27-e23e5a7a.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-brentford-ticket-information-26-27-e23e5a7a.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "d89e9cffd6c08391",
@@ -6710,7 +7078,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-barcelona-ticket-information-26-27-d89e9cff.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-barcelona-ticket-information-26-27-d89e9cff.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-barcelona-ticket-information-26-27-d89e9cff.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "76fce15598dffe6d",
@@ -6746,7 +7116,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-barcelona-ticket-information-26-27-76fce155.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-barcelona-ticket-information-26-27-76fce155.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-barcelona-ticket-information-26-27-76fce155.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "d9742e8588a23e4b",
@@ -6782,7 +7154,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-brentford-ticket-information-26-27-d9742e85.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-brentford-ticket-information-26-27-d9742e85.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-brentford-ticket-information-26-27-d9742e85.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "166c2c95b963cc71",
@@ -6818,7 +7192,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-brentford-ticket-information-26-27-166c2c95.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-brentford-ticket-information-26-27-166c2c95.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-brentford-ticket-information-26-27-166c2c95.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "b36489f355f1a176",
@@ -6854,7 +7230,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-barcelona-ticket-information-26-27-b36489f3.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-barcelona-ticket-information-26-27-b36489f3.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-barcelona-ticket-information-26-27-b36489f3.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "781bb60f18e767ad",
@@ -6890,7 +7268,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-barcelona-ticket-information-26-27-781bb60f.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-barcelona-ticket-information-26-27-781bb60f.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-barcelona-ticket-information-26-27-781bb60f.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "7337ad0c1833da34",
@@ -6926,7 +7306,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-brentford-ticket-information-26-27-7337ad0c.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-brentford-ticket-information-26-27-7337ad0c.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-brentford-ticket-information-26-27-7337ad0c.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "4fe35fc7d9c76091",
@@ -6962,7 +7344,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-brentford-ticket-information-26-27-4fe35fc7.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-brentford-ticket-information-26-27-4fe35fc7.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-brentford-ticket-information-26-27-4fe35fc7.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "2913f9f177ea652f",
@@ -6998,7 +7382,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-barcelona-ticket-information-26-27-2913f9f1.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-barcelona-ticket-information-26-27-2913f9f1.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-barcelona-ticket-information-26-27-2913f9f1.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "e1c24dfcf80a86c4",
@@ -7034,7 +7420,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-barcelona-ticket-information-26-27-e1c24dfc.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-barcelona-ticket-information-26-27-e1c24dfc.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-barcelona-ticket-information-26-27-e1c24dfc.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "2bf22b694c1d3603",
@@ -7070,7 +7458,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-brentford-ticket-information-26-27-2bf22b69.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-brentford-ticket-information-26-27-2bf22b69.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-brentford-ticket-information-26-27-2bf22b69.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "aad8f168ef18c3ca",
@@ -7106,7 +7496,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-barcelona-ticket-information-26-27-aad8f168.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-barcelona-ticket-information-26-27-aad8f168.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-barcelona-ticket-information-26-27-aad8f168.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "35538f670ef3eb2c",
@@ -7142,7 +7534,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-barcelona-ticket-information-26-27-35538f67.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-barcelona-ticket-information-26-27-35538f67.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-barcelona-ticket-information-26-27-35538f67.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "0dff727ff3e29dc3",
@@ -7178,7 +7572,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-barcelona-ticket-information-26-27-0dff727f.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-barcelona-ticket-information-26-27-0dff727f.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-barcelona-ticket-information-26-27-0dff727f.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "46cc0ab5ab766ee0",
@@ -7214,7 +7610,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-barcelona-ticket-information-26-27-46cc0ab5.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-barcelona-ticket-information-26-27-46cc0ab5.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-barcelona-ticket-information-26-27-46cc0ab5.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "dd57dab5436a1cec",
@@ -7250,7 +7648,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-barcelona-ticket-information-26-27-dd57dab5.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-barcelona-ticket-information-26-27-dd57dab5.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-barcelona-ticket-information-26-27-dd57dab5.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "f03570e28111610e",
@@ -7286,7 +7686,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-barcelona-ticket-information-26-27-f03570e2.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-barcelona-ticket-information-26-27-f03570e2.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-barcelona-ticket-information-26-27-f03570e2.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "d569ef92c52c6778",
@@ -7322,7 +7724,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-barcelona-ticket-information-26-27-d569ef92.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-barcelona-ticket-information-26-27-d569ef92.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-barcelona-ticket-information-26-27-d569ef92.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "4305da2dca892f36",
@@ -7358,7 +7762,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-barcelona-ticket-information-26-27-4305da2d.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-barcelona-ticket-information-26-27-4305da2d.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-barcelona-ticket-information-26-27-4305da2d.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "eaec4898579c7b1e",
@@ -7394,7 +7800,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-barcelona-ticket-information-26-27-eaec4898.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-barcelona-ticket-information-26-27-eaec4898.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-barcelona-ticket-information-26-27-eaec4898.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "c842152dcb351126",
@@ -7430,7 +7838,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-barcelona-ticket-information-26-27-c842152d.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-barcelona-ticket-information-26-27-c842152d.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-barcelona-ticket-information-26-27-c842152d.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "4a2218e9edb28310",
@@ -7466,7 +7876,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-barcelona-ticket-information-26-27-4a2218e9.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-barcelona-ticket-information-26-27-4a2218e9.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-barcelona-ticket-information-26-27-4a2218e9.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "1716cc54902df743",
@@ -7502,7 +7914,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-barcelona-ticket-information-26-27-1716cc54.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-barcelona-ticket-information-26-27-1716cc54.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-barcelona-ticket-information-26-27-1716cc54.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "b46b77bbe8c68652",
@@ -7538,7 +7952,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-barcelona-ticket-information-26-27-b46b77bb.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-barcelona-ticket-information-26-27-b46b77bb.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-barcelona-ticket-information-26-27-b46b77bb.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "c97e5f8d17f5a6bf",
@@ -7574,7 +7990,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-barcelona-ticket-information-26-27-c97e5f8d.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-barcelona-ticket-information-26-27-c97e5f8d.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-barcelona-ticket-information-26-27-c97e5f8d.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "86db0630e048e64a",
@@ -7610,7 +8028,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-barcelona-ticket-information-26-27-86db0630.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-barcelona-ticket-information-26-27-86db0630.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-barcelona-ticket-information-26-27-86db0630.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "f29182c0d6d46d0c",
@@ -7646,7 +8066,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-barcelona-ticket-information-26-27-f29182c0.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-barcelona-ticket-information-26-27-f29182c0.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-barcelona-ticket-information-26-27-f29182c0.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "fa81d8aab751256d",
@@ -7682,7 +8104,10 @@
     "de": "https://ticketwhistle.com/de/verkauf/man-city-barcelona-ticket-information-26-27-fa81d8aa.html",
     "pt": "https://ticketwhistle.com/pt/vendas/man-city-barcelona-ticket-information-26-27-fa81d8aa.html",
     "tr": "https://ticketwhistle.com/tr/satislar/man-city-barcelona-ticket-information-26-27-fa81d8aa.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   }
- ]
+ ],
+ "away_sales": []
 }

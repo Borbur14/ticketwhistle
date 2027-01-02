@@ -2,9 +2,9 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2027-01-02T06:59:29.076042+00:00",
- "last_scan": "2027-01-02T06:41:04.957213+00:00",
- "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "generated_at": "2027-01-02T07:28:48.681253+00:00",
+ "last_scan": "2027-01-02T07:10:43.462944+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. 'away_club_id' names the visiting club whose fans can buy in this home-club sale ('away_fans': 'visitors' = a sale for visiting fans, 'general' = a general sale open to everyone), else null. Always confirm on the official page before buying.",
  "club": {
   "id": "groningen",
   "name": "FC Groningen",
@@ -63,7 +63,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-29T13:10:39.346981+00:00",
-   "last_checked": "2027-01-02T06:22:29.588697+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/groningen.html",
    "official_tickets": "https://tickets.fcgroningen.nl/",
    "slug": "groningen-kaartverkoopinformatie-eerste-thuisduels-2027-0cb8111e",
@@ -76,7 +76,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/groningen-kaartverkoopinformatie-eerste-thuisduels-2027-0cb8111e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/groningen-kaartverkoopinformatie-eerste-thuisduels-2027-0cb8111e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/groningen-kaartverkoopinformatie-eerste-thuisduels-2027-0cb8111e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "33faae47494d7e4e",
@@ -99,7 +101,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-15T09:10:23.414906+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/groningen.html",
    "official_tickets": "https://tickets.fcgroningen.nl/",
    "slug": "groningen-kaartverkoop-ajax-uit-gestart-33faae47",
@@ -112,7 +114,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/groningen-kaartverkoop-ajax-uit-gestart-33faae47.html",
     "pt": "https://ticketwhistle.com/pt/vendas/groningen-kaartverkoop-ajax-uit-gestart-33faae47.html",
     "tr": "https://ticketwhistle.com/tr/satislar/groningen-kaartverkoop-ajax-uit-gestart-33faae47.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "4954e790c738fd65",
@@ -148,7 +152,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/groningen-kaartverkoop-eerste-thuisduel-van-2027-woensdag-van-4954e790.html",
     "pt": "https://ticketwhistle.com/pt/vendas/groningen-kaartverkoop-eerste-thuisduel-van-2027-woensdag-van-4954e790.html",
     "tr": "https://ticketwhistle.com/tr/satislar/groningen-kaartverkoop-eerste-thuisduel-van-2027-woensdag-van-4954e790.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "1c72ce97d00a6394",
@@ -184,7 +190,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/groningen-kaartverkoopinformatie-cambuur-uit-1c72ce97.html",
     "pt": "https://ticketwhistle.com/pt/vendas/groningen-kaartverkoopinformatie-cambuur-uit-1c72ce97.html",
     "tr": "https://ticketwhistle.com/tr/satislar/groningen-kaartverkoopinformatie-cambuur-uit-1c72ce97.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "437ff5bb0dcbd825",
@@ -220,7 +228,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/groningen-kaartverkoopinformatie-telstar-uit-437ff5bb.html",
     "pt": "https://ticketwhistle.com/pt/vendas/groningen-kaartverkoopinformatie-telstar-uit-437ff5bb.html",
     "tr": "https://ticketwhistle.com/tr/satislar/groningen-kaartverkoopinformatie-telstar-uit-437ff5bb.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "5e2c1ac62363c368",
@@ -256,7 +266,10 @@
     "de": "https://ticketwhistle.com/de/verkauf/groningen-kaartverkoop-feyenoord-thuis-start-woensdag-10-00-5e2c1ac6.html",
     "pt": "https://ticketwhistle.com/pt/vendas/groningen-kaartverkoop-feyenoord-thuis-start-woensdag-10-00-5e2c1ac6.html",
     "tr": "https://ticketwhistle.com/tr/satislar/groningen-kaartverkoop-feyenoord-thuis-start-woensdag-10-00-5e2c1ac6.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   }
- ]
+ ],
+ "away_sales": []
 }

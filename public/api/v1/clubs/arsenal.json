@@ -2,9 +2,9 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2027-01-02T06:59:29.076042+00:00",
- "last_scan": "2027-01-02T06:41:04.957213+00:00",
- "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "generated_at": "2027-01-02T07:28:48.681253+00:00",
+ "last_scan": "2027-01-02T07:10:43.462944+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. 'away_club_id' names the visiting club whose fans can buy in this home-club sale ('away_fans': 'visitors' = a sale for visiting fans, 'general' = a general sale open to everyone), else null. Always confirm on the official page before buying.",
  "club": {
   "id": "arsenal",
   "name": "Arsenal",
@@ -82,7 +82,7 @@
    "match_at": "2027-02-20T12:30:00+00:00",
    "match_verified": true,
    "first_seen": "2026-12-29T10:51:08.735282+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/arsenal.html",
    "official_tickets": "https://www.arsenal.com/tickets",
    "slug": "arsenal-ticket-information-fulham-1be98671",
@@ -95,7 +95,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/arsenal-ticket-information-fulham-1be98671.html",
     "pt": "https://ticketwhistle.com/pt/vendas/arsenal-ticket-information-fulham-1be98671.html",
     "tr": "https://ticketwhistle.com/tr/satislar/arsenal-ticket-information-fulham-1be98671.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "d7c7cf26c48101a1",
@@ -118,7 +120,7 @@
    "match_at": "2027-02-20T12:30:00+00:00",
    "match_verified": true,
    "first_seen": "2026-12-29T10:51:08.735282+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/arsenal.html",
    "official_tickets": "https://www.arsenal.com/tickets",
    "slug": "arsenal-ticket-information-fulham-d7c7cf26",
@@ -131,7 +133,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/arsenal-ticket-information-fulham-d7c7cf26.html",
     "pt": "https://ticketwhistle.com/pt/vendas/arsenal-ticket-information-fulham-d7c7cf26.html",
     "tr": "https://ticketwhistle.com/tr/satislar/arsenal-ticket-information-fulham-d7c7cf26.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "7dd9fb3480866fbe",
@@ -167,7 +171,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/arsenal-ticket-information-bradford-city-7dd9fb34.html",
     "pt": "https://ticketwhistle.com/pt/vendas/arsenal-ticket-information-bradford-city-7dd9fb34.html",
     "tr": "https://ticketwhistle.com/tr/satislar/arsenal-ticket-information-bradford-city-7dd9fb34.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "ae955a9984235d46",
@@ -203,7 +209,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/arsenal-ticket-information-bradford-city-ae955a99.html",
     "pt": "https://ticketwhistle.com/pt/vendas/arsenal-ticket-information-bradford-city-ae955a99.html",
     "tr": "https://ticketwhistle.com/tr/satislar/arsenal-ticket-information-bradford-city-ae955a99.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "7e37aa844ff1fbcd",
@@ -239,7 +247,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/arsenal-ticket-information-bradford-city-7e37aa84.html",
     "pt": "https://ticketwhistle.com/pt/vendas/arsenal-ticket-information-bradford-city-7e37aa84.html",
     "tr": "https://ticketwhistle.com/tr/satislar/arsenal-ticket-information-bradford-city-7e37aa84.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "b79d5956fbb5d285",
@@ -262,7 +272,7 @@
    "match_at": "2027-02-07T16:30:00+00:00",
    "match_verified": true,
    "first_seen": "2026-11-30T16:08:19.848576+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/arsenal.html",
    "official_tickets": "https://www.arsenal.com/tickets",
    "slug": "arsenal-ticket-information-liverpool-b79d5956",
@@ -275,7 +285,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/arsenal-ticket-information-liverpool-b79d5956.html",
     "pt": "https://ticketwhistle.com/pt/vendas/arsenal-ticket-information-liverpool-b79d5956.html",
     "tr": "https://ticketwhistle.com/tr/satislar/arsenal-ticket-information-liverpool-b79d5956.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "2075c0ac87d75419",
@@ -311,7 +323,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/arsenal-ticket-information-hull-city-2075c0ac.html",
     "pt": "https://ticketwhistle.com/pt/vendas/arsenal-ticket-information-hull-city-2075c0ac.html",
     "tr": "https://ticketwhistle.com/tr/satislar/arsenal-ticket-information-hull-city-2075c0ac.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "76633d1dd30fd920",
@@ -347,7 +361,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/arsenal-ticket-information-hull-city-76633d1d.html",
     "pt": "https://ticketwhistle.com/pt/vendas/arsenal-ticket-information-hull-city-76633d1d.html",
     "tr": "https://ticketwhistle.com/tr/satislar/arsenal-ticket-information-hull-city-76633d1d.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "33575acde110c9cc",
@@ -370,7 +386,7 @@
    "match_at": "2027-02-07T16:30:00+00:00",
    "match_verified": true,
    "first_seen": "2026-11-30T16:08:19.848576+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/arsenal.html",
    "official_tickets": "https://www.arsenal.com/tickets",
    "slug": "arsenal-ticket-information-liverpool-33575acd",
@@ -383,7 +399,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/arsenal-ticket-information-liverpool-33575acd.html",
     "pt": "https://ticketwhistle.com/pt/vendas/arsenal-ticket-information-liverpool-33575acd.html",
     "tr": "https://ticketwhistle.com/tr/satislar/arsenal-ticket-information-liverpool-33575acd.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "78c6699a6a3945e5",
@@ -419,7 +437,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/arsenal-ticket-information-real-betis-78c6699a.html",
     "pt": "https://ticketwhistle.com/pt/vendas/arsenal-ticket-information-real-betis-78c6699a.html",
     "tr": "https://ticketwhistle.com/tr/satislar/arsenal-ticket-information-real-betis-78c6699a.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "a12868ad6add31fa",
@@ -442,7 +462,7 @@
    "match_at": "2027-01-27T20:00:00+00:00",
    "match_verified": true,
    "first_seen": "2026-12-04T13:07:23.223728+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/arsenal.html",
    "official_tickets": "https://www.arsenal.com/tickets",
    "slug": "arsenal-ticket-information-sabah-fk-a12868ad",
@@ -455,7 +475,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/arsenal-ticket-information-sabah-fk-a12868ad.html",
     "pt": "https://ticketwhistle.com/pt/vendas/arsenal-ticket-information-sabah-fk-a12868ad.html",
     "tr": "https://ticketwhistle.com/tr/satislar/arsenal-ticket-information-sabah-fk-a12868ad.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "eb810ba8f853b4aa",
@@ -491,7 +513,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/arsenal-ticket-information-real-betis-balompie-eb810ba8.html",
     "pt": "https://ticketwhistle.com/pt/vendas/arsenal-ticket-information-real-betis-balompie-eb810ba8.html",
     "tr": "https://ticketwhistle.com/tr/satislar/arsenal-ticket-information-real-betis-balompie-eb810ba8.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "6adb540a638c2772",
@@ -527,7 +551,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/arsenal-ticket-information-real-betis-6adb540a.html",
     "pt": "https://ticketwhistle.com/pt/vendas/arsenal-ticket-information-real-betis-6adb540a.html",
     "tr": "https://ticketwhistle.com/tr/satislar/arsenal-ticket-information-real-betis-6adb540a.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "5c28078efe96c139",
@@ -563,7 +589,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/arsenal-ticket-information-real-betis-balompie-5c28078e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/arsenal-ticket-information-real-betis-balompie-5c28078e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/arsenal-ticket-information-real-betis-balompie-5c28078e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "61516e01ffc40f1f",
@@ -599,7 +627,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/arsenal-ticket-information-real-betis-61516e01.html",
     "pt": "https://ticketwhistle.com/pt/vendas/arsenal-ticket-information-real-betis-61516e01.html",
     "tr": "https://ticketwhistle.com/tr/satislar/arsenal-ticket-information-real-betis-61516e01.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "f61bcff9611ef7ef",
@@ -622,7 +652,7 @@
    "match_at": "2027-01-27T20:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-04T13:07:23.223728+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/arsenal.html",
    "official_tickets": "https://www.arsenal.com/tickets",
    "slug": "arsenal-ticket-information-sabah-fk-f61bcff9",
@@ -635,7 +665,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/arsenal-ticket-information-sabah-fk-f61bcff9.html",
     "pt": "https://ticketwhistle.com/pt/vendas/arsenal-ticket-information-sabah-fk-f61bcff9.html",
     "tr": "https://ticketwhistle.com/tr/satislar/arsenal-ticket-information-sabah-fk-f61bcff9.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "cf9796e2ee9bc385",
@@ -658,7 +690,7 @@
    "match_at": "2027-01-27T20:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-04T13:07:23.223728+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/arsenal.html",
    "official_tickets": "https://www.arsenal.com/tickets",
    "slug": "arsenal-ticket-information-sabah-fk-cf9796e2",
@@ -671,7 +703,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/arsenal-ticket-information-sabah-fk-cf9796e2.html",
     "pt": "https://ticketwhistle.com/pt/vendas/arsenal-ticket-information-sabah-fk-cf9796e2.html",
     "tr": "https://ticketwhistle.com/tr/satislar/arsenal-ticket-information-sabah-fk-cf9796e2.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "d8aa0dce5e222cbb",
@@ -707,7 +741,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/arsenal-ticket-information-newcastle-united-d8aa0dce.html",
     "pt": "https://ticketwhistle.com/pt/vendas/arsenal-ticket-information-newcastle-united-d8aa0dce.html",
     "tr": "https://ticketwhistle.com/tr/satislar/arsenal-ticket-information-newcastle-united-d8aa0dce.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "1231baeba8e45b25",
@@ -743,7 +779,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/arsenal-ticket-information-fulham-1231baeb.html",
     "pt": "https://ticketwhistle.com/pt/vendas/arsenal-ticket-information-fulham-1231baeb.html",
     "tr": "https://ticketwhistle.com/tr/satislar/arsenal-ticket-information-fulham-1231baeb.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "7b07fdf6ca489669",
@@ -779,7 +817,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/arsenal-ticket-information-fulham-7b07fdf6.html",
     "pt": "https://ticketwhistle.com/pt/vendas/arsenal-ticket-information-fulham-7b07fdf6.html",
     "tr": "https://ticketwhistle.com/tr/satislar/arsenal-ticket-information-fulham-7b07fdf6.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "8ffde00960af1a1c",
@@ -815,7 +855,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/arsenal-ticket-information-newcastle-united-8ffde009.html",
     "pt": "https://ticketwhistle.com/pt/vendas/arsenal-ticket-information-newcastle-united-8ffde009.html",
     "tr": "https://ticketwhistle.com/tr/satislar/arsenal-ticket-information-newcastle-united-8ffde009.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "3c0313bfa70ed9bb",
@@ -851,7 +893,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/arsenal-ticket-information-brentford-3c0313bf.html",
     "pt": "https://ticketwhistle.com/pt/vendas/arsenal-ticket-information-brentford-3c0313bf.html",
     "tr": "https://ticketwhistle.com/tr/satislar/arsenal-ticket-information-brentford-3c0313bf.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "c04efd7f9c524e32",
@@ -887,7 +931,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/arsenal-ticket-information-brentford-c04efd7f.html",
     "pt": "https://ticketwhistle.com/pt/vendas/arsenal-ticket-information-brentford-c04efd7f.html",
     "tr": "https://ticketwhistle.com/tr/satislar/arsenal-ticket-information-brentford-c04efd7f.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "440be9fe9a20fc28",
@@ -923,7 +969,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/arsenal-ticket-information-ipswich-town-440be9fe.html",
     "pt": "https://ticketwhistle.com/pt/vendas/arsenal-ticket-information-ipswich-town-440be9fe.html",
     "tr": "https://ticketwhistle.com/tr/satislar/arsenal-ticket-information-ipswich-town-440be9fe.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "7a1eb688f8998356",
@@ -959,7 +1007,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/arsenal-ticket-information-ipswich-town-7a1eb688.html",
     "pt": "https://ticketwhistle.com/pt/vendas/arsenal-ticket-information-ipswich-town-7a1eb688.html",
     "tr": "https://ticketwhistle.com/tr/satislar/arsenal-ticket-information-ipswich-town-7a1eb688.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "caebe4cb7814c3aa",
@@ -995,7 +1045,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/arsenal-ticket-information-manchester-united-caebe4cb.html",
     "pt": "https://ticketwhistle.com/pt/vendas/arsenal-ticket-information-manchester-united-caebe4cb.html",
     "tr": "https://ticketwhistle.com/tr/satislar/arsenal-ticket-information-manchester-united-caebe4cb.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "0b63616f0192f5be",
@@ -1031,7 +1083,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/arsenal-ticket-information-manchester-united-0b63616f.html",
     "pt": "https://ticketwhistle.com/pt/vendas/arsenal-ticket-information-manchester-united-0b63616f.html",
     "tr": "https://ticketwhistle.com/tr/satislar/arsenal-ticket-information-manchester-united-0b63616f.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "bed55b65fa80f3ed",
@@ -1067,7 +1121,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/arsenal-ticket-information-manchester-united-bed55b65.html",
     "pt": "https://ticketwhistle.com/pt/vendas/arsenal-ticket-information-manchester-united-bed55b65.html",
     "tr": "https://ticketwhistle.com/tr/satislar/arsenal-ticket-information-manchester-united-bed55b65.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "732b5d2430c4449d",
@@ -1103,7 +1159,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/arsenal-ticket-information-manchester-united-732b5d24.html",
     "pt": "https://ticketwhistle.com/pt/vendas/arsenal-ticket-information-manchester-united-732b5d24.html",
     "tr": "https://ticketwhistle.com/tr/satislar/arsenal-ticket-information-manchester-united-732b5d24.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "a01b48cd742f1844",
@@ -1126,7 +1184,7 @@
    "match_at": "2027-01-27T20:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-04T13:07:23.223728+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/arsenal.html",
    "official_tickets": "https://www.arsenal.com/tickets",
    "slug": "arsenal-ticket-information-sabah-fk-a01b48cd",
@@ -1139,7 +1197,10 @@
     "de": "https://ticketwhistle.com/de/verkauf/arsenal-ticket-information-sabah-fk-a01b48cd.html",
     "pt": "https://ticketwhistle.com/pt/vendas/arsenal-ticket-information-sabah-fk-a01b48cd.html",
     "tr": "https://ticketwhistle.com/tr/satislar/arsenal-ticket-information-sabah-fk-a01b48cd.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   }
- ]
+ ],
+ "away_sales": []
 }

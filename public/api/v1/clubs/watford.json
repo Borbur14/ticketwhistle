@@ -2,9 +2,9 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2027-01-02T06:59:29.076042+00:00",
- "last_scan": "2027-01-02T06:41:04.957213+00:00",
- "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "generated_at": "2027-01-02T07:28:48.681253+00:00",
+ "last_scan": "2027-01-02T07:10:43.462944+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. 'away_club_id' names the visiting club whose fans can buy in this home-club sale ('away_fans': 'visitors' = a sale for visiting fans, 'general' = a general sale open to everyone), else null. Always confirm on the official page before buying.",
  "club": {
   "id": "watford",
   "name": "Watford",
@@ -73,7 +73,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-31T11:47:12.886436+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/watford.html",
    "official_tickets": "https://www.watfordfc.com",
    "slug": "watford-qpr-tickets-start-2027-at-vic-cd26ba5c",
@@ -86,7 +86,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/watford-qpr-tickets-start-2027-at-vic-cd26ba5c.html",
     "pt": "https://ticketwhistle.com/pt/vendas/watford-qpr-tickets-start-2027-at-vic-cd26ba5c.html",
     "tr": "https://ticketwhistle.com/tr/satislar/watford-qpr-tickets-start-2027-at-vic-cd26ba5c.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "c40ef394a26b1956",
@@ -109,7 +111,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-28T11:04:35.363288+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/watford.html",
    "official_tickets": "https://www.watfordfc.com",
    "slug": "watford-wolves-tickets-join-us-last-game-year-c40ef394",
@@ -122,7 +124,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/watford-wolves-tickets-join-us-last-game-year-c40ef394.html",
     "pt": "https://ticketwhistle.com/pt/vendas/watford-wolves-tickets-join-us-last-game-year-c40ef394.html",
     "tr": "https://ticketwhistle.com/tr/satislar/watford-wolves-tickets-join-us-last-game-year-c40ef394.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "a21e5ef1b6e980b4",
@@ -145,7 +149,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-15T14:00:01.282601+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/watford.html",
    "official_tickets": "https://www.watfordfc.com",
    "slug": "watford-emirates-fa-cup-wrexham-ticket-information-a21e5ef1",
@@ -158,7 +162,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/watford-emirates-fa-cup-wrexham-ticket-information-a21e5ef1.html",
     "pt": "https://ticketwhistle.com/pt/vendas/watford-emirates-fa-cup-wrexham-ticket-information-a21e5ef1.html",
     "tr": "https://ticketwhistle.com/tr/satislar/watford-emirates-fa-cup-wrexham-ticket-information-a21e5ef1.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "a6e7a2787a15fa78",
@@ -181,7 +187,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-15T14:00:01.282601+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/watford.html",
    "official_tickets": "https://www.watfordfc.com",
    "slug": "watford-emirates-fa-cup-wrexham-ticket-information-a6e7a278",
@@ -194,7 +200,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/watford-emirates-fa-cup-wrexham-ticket-information-a6e7a278.html",
     "pt": "https://ticketwhistle.com/pt/vendas/watford-emirates-fa-cup-wrexham-ticket-information-a6e7a278.html",
     "tr": "https://ticketwhistle.com/tr/satislar/watford-emirates-fa-cup-wrexham-ticket-information-a6e7a278.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "5b1e73be91e8b20b",
@@ -217,7 +225,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-15T14:00:01.282601+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/watford.html",
    "official_tickets": "https://www.watfordfc.com",
    "slug": "watford-emirates-fa-cup-wrexham-ticket-information-5b1e73be",
@@ -230,7 +238,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/watford-emirates-fa-cup-wrexham-ticket-information-5b1e73be.html",
     "pt": "https://ticketwhistle.com/pt/vendas/watford-emirates-fa-cup-wrexham-ticket-information-5b1e73be.html",
     "tr": "https://ticketwhistle.com/tr/satislar/watford-emirates-fa-cup-wrexham-ticket-information-5b1e73be.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "3c440c36c79fb1c6",
@@ -253,7 +263,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-15T14:00:01.282601+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/watford.html",
    "official_tickets": "https://www.watfordfc.com",
    "slug": "watford-emirates-fa-cup-wrexham-ticket-information-3c440c36",
@@ -266,7 +276,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/watford-emirates-fa-cup-wrexham-ticket-information-3c440c36.html",
     "pt": "https://ticketwhistle.com/pt/vendas/watford-emirates-fa-cup-wrexham-ticket-information-3c440c36.html",
     "tr": "https://ticketwhistle.com/tr/satislar/watford-emirates-fa-cup-wrexham-ticket-information-3c440c36.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "3d18a0ab2c3dde51",
@@ -289,7 +301,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-15T14:00:01.282601+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/watford.html",
    "official_tickets": "https://www.watfordfc.com",
    "slug": "watford-emirates-fa-cup-wrexham-ticket-information-3d18a0ab",
@@ -302,7 +314,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/watford-emirates-fa-cup-wrexham-ticket-information-3d18a0ab.html",
     "pt": "https://ticketwhistle.com/pt/vendas/watford-emirates-fa-cup-wrexham-ticket-information-3d18a0ab.html",
     "tr": "https://ticketwhistle.com/tr/satislar/watford-emirates-fa-cup-wrexham-ticket-information-3d18a0ab.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "a1ea13a04ecc778f",
@@ -325,7 +339,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-15T14:00:01.282601+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/watford.html",
    "official_tickets": "https://www.watfordfc.com",
    "slug": "watford-bolton-tickets-secure-your-seat-at-vic-a1ea13a0",
@@ -338,7 +352,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/watford-bolton-tickets-secure-your-seat-at-vic-a1ea13a0.html",
     "pt": "https://ticketwhistle.com/pt/vendas/watford-bolton-tickets-secure-your-seat-at-vic-a1ea13a0.html",
     "tr": "https://ticketwhistle.com/tr/satislar/watford-bolton-tickets-secure-your-seat-at-vic-a1ea13a0.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "f0e8badd8beb8ab5",
@@ -374,7 +390,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/watford-away-tickets-charlton-athletic-information-f0e8badd.html",
     "pt": "https://ticketwhistle.com/pt/vendas/watford-away-tickets-charlton-athletic-information-f0e8badd.html",
     "tr": "https://ticketwhistle.com/tr/satislar/watford-away-tickets-charlton-athletic-information-f0e8badd.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "9bede3a035dbc1e3",
@@ -410,7 +428,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/watford-away-tickets-charlton-athletic-information-9bede3a0.html",
     "pt": "https://ticketwhistle.com/pt/vendas/watford-away-tickets-charlton-athletic-information-9bede3a0.html",
     "tr": "https://ticketwhistle.com/tr/satislar/watford-away-tickets-charlton-athletic-information-9bede3a0.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "2041b35e81b297ca",
@@ -446,7 +466,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/watford-away-tickets-charlton-athletic-information-2041b35e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/watford-away-tickets-charlton-athletic-information-2041b35e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/watford-away-tickets-charlton-athletic-information-2041b35e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "6daa8dcc01be5954",
@@ -482,7 +504,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/watford-away-tickets-charlton-athletic-information-6daa8dcc.html",
     "pt": "https://ticketwhistle.com/pt/vendas/watford-away-tickets-charlton-athletic-information-6daa8dcc.html",
     "tr": "https://ticketwhistle.com/tr/satislar/watford-away-tickets-charlton-athletic-information-6daa8dcc.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "6bda574f33942f3f",
@@ -518,7 +542,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/watford-away-tickets-portsmouth-information-6bda574f.html",
     "pt": "https://ticketwhistle.com/pt/vendas/watford-away-tickets-portsmouth-information-6bda574f.html",
     "tr": "https://ticketwhistle.com/tr/satislar/watford-away-tickets-portsmouth-information-6bda574f.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "3c365b2708918c62",
@@ -554,7 +580,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/watford-away-tickets-charlton-athletic-information-3c365b27.html",
     "pt": "https://ticketwhistle.com/pt/vendas/watford-away-tickets-charlton-athletic-information-3c365b27.html",
     "tr": "https://ticketwhistle.com/tr/satislar/watford-away-tickets-charlton-athletic-information-3c365b27.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "5436ba721f9273bb",
@@ -590,7 +618,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/watford-away-tickets-portsmouth-information-5436ba72.html",
     "pt": "https://ticketwhistle.com/pt/vendas/watford-away-tickets-portsmouth-information-5436ba72.html",
     "tr": "https://ticketwhistle.com/tr/satislar/watford-away-tickets-portsmouth-information-5436ba72.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "8fce6948d422f99a",
@@ -626,7 +656,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/watford-away-tickets-portsmouth-information-8fce6948.html",
     "pt": "https://ticketwhistle.com/pt/vendas/watford-away-tickets-portsmouth-information-8fce6948.html",
     "tr": "https://ticketwhistle.com/tr/satislar/watford-away-tickets-portsmouth-information-8fce6948.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "d785a1199d8f4577",
@@ -662,7 +694,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/watford-away-tickets-portsmouth-information-d785a119.html",
     "pt": "https://ticketwhistle.com/pt/vendas/watford-away-tickets-portsmouth-information-d785a119.html",
     "tr": "https://ticketwhistle.com/tr/satislar/watford-away-tickets-portsmouth-information-d785a119.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "7e01e56298bf0b2a",
@@ -698,7 +732,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/watford-away-tickets-qpr-information-7e01e562.html",
     "pt": "https://ticketwhistle.com/pt/vendas/watford-away-tickets-qpr-information-7e01e562.html",
     "tr": "https://ticketwhistle.com/tr/satislar/watford-away-tickets-qpr-information-7e01e562.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "855bf8c214ddb3fa",
@@ -734,7 +770,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/watford-away-tickets-portsmouth-information-855bf8c2.html",
     "pt": "https://ticketwhistle.com/pt/vendas/watford-away-tickets-portsmouth-information-855bf8c2.html",
     "tr": "https://ticketwhistle.com/tr/satislar/watford-away-tickets-portsmouth-information-855bf8c2.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "1eb47c92c2c49ad6",
@@ -770,7 +808,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/watford-away-tickets-qpr-information-1eb47c92.html",
     "pt": "https://ticketwhistle.com/pt/vendas/watford-away-tickets-qpr-information-1eb47c92.html",
     "tr": "https://ticketwhistle.com/tr/satislar/watford-away-tickets-qpr-information-1eb47c92.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "07ed6065e1c95765",
@@ -806,7 +846,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/watford-away-tickets-qpr-information-07ed6065.html",
     "pt": "https://ticketwhistle.com/pt/vendas/watford-away-tickets-qpr-information-07ed6065.html",
     "tr": "https://ticketwhistle.com/tr/satislar/watford-away-tickets-qpr-information-07ed6065.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "d6b9ccb825808b78",
@@ -842,7 +884,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/watford-away-tickets-qpr-information-d6b9ccb8.html",
     "pt": "https://ticketwhistle.com/pt/vendas/watford-away-tickets-qpr-information-d6b9ccb8.html",
     "tr": "https://ticketwhistle.com/tr/satislar/watford-away-tickets-qpr-information-d6b9ccb8.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "820902eba08b651a",
@@ -878,7 +922,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/watford-away-tickets-birmingham-city-information-820902eb.html",
     "pt": "https://ticketwhistle.com/pt/vendas/watford-away-tickets-birmingham-city-information-820902eb.html",
     "tr": "https://ticketwhistle.com/tr/satislar/watford-away-tickets-birmingham-city-information-820902eb.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "0a3b32b232685c8e",
@@ -914,7 +960,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/watford-away-tickets-qpr-information-0a3b32b2.html",
     "pt": "https://ticketwhistle.com/pt/vendas/watford-away-tickets-qpr-information-0a3b32b2.html",
     "tr": "https://ticketwhistle.com/tr/satislar/watford-away-tickets-qpr-information-0a3b32b2.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "33bf391b03d29035",
@@ -950,7 +998,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/watford-away-tickets-birmingham-city-information-33bf391b.html",
     "pt": "https://ticketwhistle.com/pt/vendas/watford-away-tickets-birmingham-city-information-33bf391b.html",
     "tr": "https://ticketwhistle.com/tr/satislar/watford-away-tickets-birmingham-city-information-33bf391b.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "961102c5a3fdfec5",
@@ -986,7 +1036,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/watford-away-tickets-birmingham-city-information-961102c5.html",
     "pt": "https://ticketwhistle.com/pt/vendas/watford-away-tickets-birmingham-city-information-961102c5.html",
     "tr": "https://ticketwhistle.com/tr/satislar/watford-away-tickets-birmingham-city-information-961102c5.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "0aead60374068fa5",
@@ -1022,7 +1074,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/watford-away-tickets-birmingham-city-information-0aead603.html",
     "pt": "https://ticketwhistle.com/pt/vendas/watford-away-tickets-birmingham-city-information-0aead603.html",
     "tr": "https://ticketwhistle.com/tr/satislar/watford-away-tickets-birmingham-city-information-0aead603.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "a5bbbb3df683423b",
@@ -1058,7 +1112,10 @@
     "de": "https://ticketwhistle.com/de/verkauf/watford-away-tickets-birmingham-city-information-a5bbbb3d.html",
     "pt": "https://ticketwhistle.com/pt/vendas/watford-away-tickets-birmingham-city-information-a5bbbb3d.html",
     "tr": "https://ticketwhistle.com/tr/satislar/watford-away-tickets-birmingham-city-information-a5bbbb3d.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   }
- ]
+ ],
+ "away_sales": []
 }

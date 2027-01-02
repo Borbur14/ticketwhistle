@@ -2,9 +2,9 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2027-01-02T06:59:29.076042+00:00",
- "last_scan": "2027-01-02T06:41:04.957213+00:00",
- "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "generated_at": "2027-01-02T07:28:48.681253+00:00",
+ "last_scan": "2027-01-02T07:10:43.462944+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. 'away_club_id' names the visiting club whose fans can buy in this home-club sale ('away_fans': 'visitors' = a sale for visiting fans, 'general' = a general sale open to everyone), else null. Always confirm on the official page before buying.",
  "club": {
   "id": "dortmund",
   "name": "Borussia Dortmund",
@@ -72,7 +72,7 @@
    "match_at": "2027-01-12T20:30:00+01:00",
    "match_verified": true,
    "first_seen": "2026-12-03T13:20:30.593726+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/dortmund.html",
    "official_tickets": "https://www.bvb.de/de/de/tickets.html",
    "slug": "dortmund-borussia-1-koln-bundesliga-12-jan-2027-2038fbc4",
@@ -85,7 +85,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/dortmund-borussia-1-koln-bundesliga-12-jan-2027-2038fbc4.html",
     "pt": "https://ticketwhistle.com/pt/vendas/dortmund-borussia-1-koln-bundesliga-12-jan-2027-2038fbc4.html",
     "tr": "https://ticketwhistle.com/tr/satislar/dortmund-borussia-1-koln-bundesliga-12-jan-2027-2038fbc4.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "594f4ff590dac2d8",
@@ -108,7 +110,7 @@
    "match_at": "2027-01-27T21:00:00+01:00",
    "match_verified": true,
    "first_seen": "2026-12-11T12:44:08.041638+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/dortmund.html",
    "official_tickets": "https://www.bvb.de/de/de/tickets.html",
    "slug": "dortmund-borussia-aek-athens-h-champions-league-27-594f4ff5",
@@ -121,7 +123,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/dortmund-borussia-aek-athens-h-champions-league-27-594f4ff5.html",
     "pt": "https://ticketwhistle.com/pt/vendas/dortmund-borussia-aek-athens-h-champions-league-27-594f4ff5.html",
     "tr": "https://ticketwhistle.com/tr/satislar/dortmund-borussia-aek-athens-h-champions-league-27-594f4ff5.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "d353f8edb156d20d",
@@ -144,7 +148,7 @@
    "match_at": "2027-01-23T18:30:00+01:00",
    "match_verified": true,
    "first_seen": "2026-12-11T12:44:08.041638+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/dortmund.html",
    "official_tickets": "https://www.bvb.de/de/de/tickets.html",
    "slug": "dortmund-borussia-hamburger-sv-bundesliga-23-jan-2027-d353f8ed",
@@ -157,7 +161,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/dortmund-borussia-hamburger-sv-bundesliga-23-jan-2027-d353f8ed.html",
     "pt": "https://ticketwhistle.com/pt/vendas/dortmund-borussia-hamburger-sv-bundesliga-23-jan-2027-d353f8ed.html",
     "tr": "https://ticketwhistle.com/tr/satislar/dortmund-borussia-hamburger-sv-bundesliga-23-jan-2027-d353f8ed.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "090b87da77ccb11d",
@@ -180,7 +186,7 @@
    "match_at": "2027-01-19T21:00:00+01:00",
    "match_verified": true,
    "first_seen": "2026-12-03T13:20:30.593726+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/dortmund.html",
    "official_tickets": "https://www.bvb.de/de/de/tickets.html",
    "slug": "dortmund-borussia-aston-villa-champions-league-19-jan-090b87da",
@@ -193,7 +199,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/dortmund-borussia-aston-villa-champions-league-19-jan-090b87da.html",
     "pt": "https://ticketwhistle.com/pt/vendas/dortmund-borussia-aston-villa-champions-league-19-jan-090b87da.html",
     "tr": "https://ticketwhistle.com/tr/satislar/dortmund-borussia-aston-villa-champions-league-19-jan-090b87da.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "74e5eb940ec0b78b",
@@ -216,7 +224,7 @@
    "match_at": "2027-01-27T21:00:00+01:00",
    "match_verified": true,
    "first_seen": "2026-11-27T11:38:58.640933+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/dortmund.html",
    "official_tickets": "https://www.bvb.de/de/de/tickets.html",
    "slug": "dortmund-borussia-aek-athens-h-champions-league-27-74e5eb94",
@@ -229,7 +237,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/dortmund-borussia-aek-athens-h-champions-league-27-74e5eb94.html",
     "pt": "https://ticketwhistle.com/pt/vendas/dortmund-borussia-aek-athens-h-champions-league-27-74e5eb94.html",
     "tr": "https://ticketwhistle.com/tr/satislar/dortmund-borussia-aek-athens-h-champions-league-27-74e5eb94.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "d2655ace7303c807",
@@ -252,7 +262,7 @@
    "match_at": "2026-12-19T18:30:00+01:00",
    "match_verified": false,
    "first_seen": "2026-11-27T11:38:58.640933+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/dortmund.html",
    "official_tickets": "https://www.bvb.de/de/de/tickets.html",
    "slug": "dortmund-borussia-leipzig-bundesliga-19-dec-2026-d2655ace",
@@ -265,7 +275,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/dortmund-borussia-leipzig-bundesliga-19-dec-2026-d2655ace.html",
     "pt": "https://ticketwhistle.com/pt/vendas/dortmund-borussia-leipzig-bundesliga-19-dec-2026-d2655ace.html",
     "tr": "https://ticketwhistle.com/tr/satislar/dortmund-borussia-leipzig-bundesliga-19-dec-2026-d2655ace.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "7840954c72d2831a",
@@ -301,7 +313,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/dortmund-borussia-schalke-04-bundesliga-12-06-26-7840954c.html",
     "pt": "https://ticketwhistle.com/pt/vendas/dortmund-borussia-schalke-04-bundesliga-12-06-26-7840954c.html",
     "tr": "https://ticketwhistle.com/tr/satislar/dortmund-borussia-schalke-04-bundesliga-12-06-26-7840954c.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "23606293d30bbf62",
@@ -324,7 +338,7 @@
    "match_at": "2027-01-08T20:30:00+01:00",
    "match_verified": false,
    "first_seen": "2026-11-27T11:38:58.640933+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/dortmund.html",
    "official_tickets": "https://www.bvb.de/de/de/tickets.html",
    "slug": "dortmund-borussia-fsv-mainz-05-h-bundesliga-8-23606293",
@@ -337,7 +351,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/dortmund-borussia-fsv-mainz-05-h-bundesliga-8-23606293.html",
     "pt": "https://ticketwhistle.com/pt/vendas/dortmund-borussia-fsv-mainz-05-h-bundesliga-8-23606293.html",
     "tr": "https://ticketwhistle.com/tr/satislar/dortmund-borussia-fsv-mainz-05-h-bundesliga-8-23606293.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "7e6b7d64c65a0f8f",
@@ -360,7 +376,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-27T11:38:58.640933+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/dortmund.html",
    "official_tickets": "https://www.bvb.de/de/de/tickets.html",
    "slug": "dortmund-borussia-tsg-hoffenheim-h-bundesliga-tba-7e6b7d64",
@@ -373,7 +389,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/dortmund-borussia-tsg-hoffenheim-h-bundesliga-tba-7e6b7d64.html",
     "pt": "https://ticketwhistle.com/pt/vendas/dortmund-borussia-tsg-hoffenheim-h-bundesliga-tba-7e6b7d64.html",
     "tr": "https://ticketwhistle.com/tr/satislar/dortmund-borussia-tsg-hoffenheim-h-bundesliga-tba-7e6b7d64.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "23bc8d1903ac905c",
@@ -396,7 +414,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-27T11:38:58.640933+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/dortmund.html",
    "official_tickets": "https://www.bvb.de/de/de/tickets.html",
    "slug": "dortmund-borussia-tsg-hoffenheim-h-bundesliga-tba-23bc8d19",
@@ -409,7 +427,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/dortmund-borussia-tsg-hoffenheim-h-bundesliga-tba-23bc8d19.html",
     "pt": "https://ticketwhistle.com/pt/vendas/dortmund-borussia-tsg-hoffenheim-h-bundesliga-tba-23bc8d19.html",
     "tr": "https://ticketwhistle.com/tr/satislar/dortmund-borussia-tsg-hoffenheim-h-bundesliga-tba-23bc8d19.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "efaadb12b4ff1669",
@@ -432,7 +452,7 @@
    "match_at": "2027-01-16T15:30:00+01:00",
    "match_verified": false,
    "first_seen": "2026-11-27T11:38:58.640933+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/dortmund.html",
    "official_tickets": "https://www.bvb.de/de/de/tickets.html",
    "slug": "dortmund-borussia-sc-freiburg-h-bundesliga-16-jan-efaadb12",
@@ -445,7 +465,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/dortmund-borussia-sc-freiburg-h-bundesliga-16-jan-efaadb12.html",
     "pt": "https://ticketwhistle.com/pt/vendas/dortmund-borussia-sc-freiburg-h-bundesliga-16-jan-efaadb12.html",
     "tr": "https://ticketwhistle.com/tr/satislar/dortmund-borussia-sc-freiburg-h-bundesliga-16-jan-efaadb12.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "83f4f7eea8acf04a",
@@ -468,7 +490,7 @@
    "match_at": "2027-01-08T20:30:00+01:00",
    "match_verified": false,
    "first_seen": "2026-11-27T11:38:58.640933+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/dortmund.html",
    "official_tickets": "https://www.bvb.de/de/de/tickets.html",
    "slug": "dortmund-borussia-fsv-mainz-05-h-bundesliga-8-83f4f7ee",
@@ -481,7 +503,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/dortmund-borussia-fsv-mainz-05-h-bundesliga-8-83f4f7ee.html",
     "pt": "https://ticketwhistle.com/pt/vendas/dortmund-borussia-fsv-mainz-05-h-bundesliga-8-83f4f7ee.html",
     "tr": "https://ticketwhistle.com/tr/satislar/dortmund-borussia-fsv-mainz-05-h-bundesliga-8-83f4f7ee.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "7700e02ceb67f4cc",
@@ -517,7 +541,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/dortmund-borussia-fsv-mainz-05-h-bundesliga-01-7700e02c.html",
     "pt": "https://ticketwhistle.com/pt/vendas/dortmund-borussia-fsv-mainz-05-h-bundesliga-01-7700e02c.html",
     "tr": "https://ticketwhistle.com/tr/satislar/dortmund-borussia-fsv-mainz-05-h-bundesliga-01-7700e02c.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "6ce1996fdbd5132c",
@@ -553,7 +579,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/dortmund-borussia-augsburg-h-bundesliga-12-dec-2026-6ce1996f.html",
     "pt": "https://ticketwhistle.com/pt/vendas/dortmund-borussia-augsburg-h-bundesliga-12-dec-2026-6ce1996f.html",
     "tr": "https://ticketwhistle.com/tr/satislar/dortmund-borussia-augsburg-h-bundesliga-12-dec-2026-6ce1996f.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "dba2974467337ca1",
@@ -589,7 +617,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/dortmund-borussia-inter-mailand-h-champions-league-12-dba29744.html",
     "pt": "https://ticketwhistle.com/pt/vendas/dortmund-borussia-inter-mailand-h-champions-league-12-dba29744.html",
     "tr": "https://ticketwhistle.com/tr/satislar/dortmund-borussia-inter-mailand-h-champions-league-12-dba29744.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "e9b1aa059c18895e",
@@ -625,7 +655,10 @@
     "de": "https://ticketwhistle.com/de/verkauf/dortmund-borussia-bayer-04-leverkusen-h-bundesliga-11-e9b1aa05.html",
     "pt": "https://ticketwhistle.com/pt/vendas/dortmund-borussia-bayer-04-leverkusen-h-bundesliga-11-e9b1aa05.html",
     "tr": "https://ticketwhistle.com/tr/satislar/dortmund-borussia-bayer-04-leverkusen-h-bundesliga-11-e9b1aa05.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   }
- ]
+ ],
+ "away_sales": []
 }

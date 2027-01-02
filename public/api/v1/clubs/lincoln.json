@@ -2,9 +2,9 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2027-01-02T06:59:29.076042+00:00",
- "last_scan": "2027-01-02T06:41:04.957213+00:00",
- "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "generated_at": "2027-01-02T07:28:48.681253+00:00",
+ "last_scan": "2027-01-02T07:10:43.462944+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. 'away_club_id' names the visiting club whose fans can buy in this home-club sale ('away_fans': 'visitors' = a sale for visiting fans, 'general' = a general sale open to everyone), else null. Always confirm on the official page before buying.",
  "club": {
   "id": "lincoln",
   "name": "Lincoln City",
@@ -63,7 +63,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-31T10:17:13.125326+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/lincoln.html",
    "official_tickets": "https://www.weareimps.com/tickets",
    "slug": "lincoln-tickets-birmingham-city-8244c513",
@@ -76,7 +76,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/lincoln-tickets-birmingham-city-8244c513.html",
     "pt": "https://ticketwhistle.com/pt/vendas/lincoln-tickets-birmingham-city-8244c513.html",
     "tr": "https://ticketwhistle.com/tr/satislar/lincoln-tickets-birmingham-city-8244c513.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "141b2aa6aa9e23fc",
@@ -99,7 +101,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-30T18:19:07.987198+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/lincoln.html",
    "official_tickets": "https://www.weareimps.com/tickets",
    "slug": "lincoln-get-your-millwall-tickets-before-they-re-141b2aa6",
@@ -112,7 +114,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/lincoln-get-your-millwall-tickets-before-they-re-141b2aa6.html",
     "pt": "https://ticketwhistle.com/pt/vendas/lincoln-get-your-millwall-tickets-before-they-re-141b2aa6.html",
     "tr": "https://ticketwhistle.com/tr/satislar/lincoln-get-your-millwall-tickets-before-they-re-141b2aa6.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "08531ed30c428b64",
@@ -148,7 +152,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/lincoln-get-your-burnley-ticket-before-midday-08531ed3.html",
     "pt": "https://ticketwhistle.com/pt/vendas/lincoln-get-your-burnley-ticket-before-midday-08531ed3.html",
     "tr": "https://ticketwhistle.com/tr/satislar/lincoln-get-your-burnley-ticket-before-midday-08531ed3.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "6c1a5480cbae3b5b",
@@ -171,7 +177,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-27T18:38:47.489509+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/lincoln.html",
    "official_tickets": "https://www.weareimps.com/tickets",
    "slug": "lincoln-imps-store-and-ticket-office-to-reopen-6c1a5480",
@@ -184,7 +190,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/lincoln-imps-store-and-ticket-office-to-reopen-6c1a5480.html",
     "pt": "https://ticketwhistle.com/pt/vendas/lincoln-imps-store-and-ticket-office-to-reopen-6c1a5480.html",
     "tr": "https://ticketwhistle.com/tr/satislar/lincoln-imps-store-and-ticket-office-to-reopen-6c1a5480.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "9ecb4787043ba84f",
@@ -220,7 +228,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/lincoln-ticket-details-watford-h-9ecb4787.html",
     "pt": "https://ticketwhistle.com/pt/vendas/lincoln-ticket-details-watford-h-9ecb4787.html",
     "tr": "https://ticketwhistle.com/tr/satislar/lincoln-ticket-details-watford-h-9ecb4787.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "28037c6e57fd7023",
@@ -256,7 +266,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/lincoln-sold-out-26-12-26-west-bromwich-28037c6e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/lincoln-sold-out-26-12-26-west-bromwich-28037c6e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/lincoln-sold-out-26-12-26-west-bromwich-28037c6e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "d0172e942ae32cc3",
@@ -292,7 +304,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/lincoln-fewer-than-100-wba-tickets-left-d0172e94.html",
     "pt": "https://ticketwhistle.com/pt/vendas/lincoln-fewer-than-100-wba-tickets-left-d0172e94.html",
     "tr": "https://ticketwhistle.com/tr/satislar/lincoln-fewer-than-100-wba-tickets-left-d0172e94.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "75357405e13c47c9",
@@ -315,7 +329,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-16T18:08:36.845176+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/lincoln.html",
    "official_tickets": "https://www.weareimps.com/tickets",
    "slug": "lincoln-tickets-selling-fast-upcoming-city-fixtures-75357405",
@@ -328,7 +342,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/lincoln-tickets-selling-fast-upcoming-city-fixtures-75357405.html",
     "pt": "https://ticketwhistle.com/pt/vendas/lincoln-tickets-selling-fast-upcoming-city-fixtures-75357405.html",
     "tr": "https://ticketwhistle.com/tr/satislar/lincoln-tickets-selling-fast-upcoming-city-fixtures-75357405.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "013f041165f20d5f",
@@ -364,7 +380,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/lincoln-tickets-millwall-h-013f0411.html",
     "pt": "https://ticketwhistle.com/pt/vendas/lincoln-tickets-millwall-h-013f0411.html",
     "tr": "https://ticketwhistle.com/tr/satislar/lincoln-tickets-millwall-h-013f0411.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "41dff60fe2675a60",
@@ -400,7 +418,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/lincoln-tickets-norwich-city-41dff60f.html",
     "pt": "https://ticketwhistle.com/pt/vendas/lincoln-tickets-norwich-city-41dff60f.html",
     "tr": "https://ticketwhistle.com/tr/satislar/lincoln-tickets-norwich-city-41dff60f.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "20ffecd5ddeec3a6",
@@ -436,7 +456,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/lincoln-tickets-burnley-20ffecd5.html",
     "pt": "https://ticketwhistle.com/pt/vendas/lincoln-tickets-burnley-20ffecd5.html",
     "tr": "https://ticketwhistle.com/tr/satislar/lincoln-tickets-burnley-20ffecd5.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "d618f53728956eb4",
@@ -472,7 +494,10 @@
     "de": "https://ticketwhistle.com/de/verkauf/lincoln-limited-tickets-remaining-city-s-upcoming-home-d618f537.html",
     "pt": "https://ticketwhistle.com/pt/vendas/lincoln-limited-tickets-remaining-city-s-upcoming-home-d618f537.html",
     "tr": "https://ticketwhistle.com/tr/satislar/lincoln-limited-tickets-remaining-city-s-upcoming-home-d618f537.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   }
- ]
+ ],
+ "away_sales": []
 }

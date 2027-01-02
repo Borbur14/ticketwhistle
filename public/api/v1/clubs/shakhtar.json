@@ -2,9 +2,9 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2027-01-02T06:59:29.076042+00:00",
- "last_scan": "2027-01-02T06:41:04.957213+00:00",
- "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "generated_at": "2027-01-02T07:28:48.681253+00:00",
+ "last_scan": "2027-01-02T07:10:43.462944+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. 'away_club_id' names the visiting club whose fans can buy in this home-club sale ('away_fans': 'visitors' = a sale for visiting fans, 'general' = a general sale open to everyone), else null. Always confirm on the official page before buying.",
  "club": {
   "id": "shakhtar",
   "name": "Shakhtar Donetsk",
@@ -85,7 +85,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/shakhtar-8879ac6b.html",
     "pt": "https://ticketwhistle.com/pt/vendas/shakhtar-8879ac6b.html",
     "tr": "https://ticketwhistle.com/tr/satislar/shakhtar-8879ac6b.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "3141ba0e6b7b04a1",
@@ -108,7 +110,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-28T06:39:06.541192+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/shakhtar.html",
    "official_tickets": "https://tickets.shakhtar.com/",
    "slug": "shakhtar-real-madrid-tickets-stamford-bridge-3141ba0e",
@@ -121,7 +123,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/shakhtar-real-madrid-tickets-stamford-bridge-3141ba0e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/shakhtar-real-madrid-tickets-stamford-bridge-3141ba0e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/shakhtar-real-madrid-tickets-stamford-bridge-3141ba0e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "ff13fd8e39dd8375",
@@ -144,7 +148,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-29T17:55:40.870207+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/shakhtar.html",
    "official_tickets": "https://tickets.shakhtar.com/",
    "slug": "shakhtar-real-madrid-tickets-stamford-bridge-ff13fd8e",
@@ -157,7 +161,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/shakhtar-real-madrid-tickets-stamford-bridge-ff13fd8e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/shakhtar-real-madrid-tickets-stamford-bridge-ff13fd8e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/shakhtar-real-madrid-tickets-stamford-bridge-ff13fd8e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "3236a39f38e63c8f",
@@ -193,7 +199,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/shakhtar-3236a39f.html",
     "pt": "https://ticketwhistle.com/pt/vendas/shakhtar-3236a39f.html",
     "tr": "https://ticketwhistle.com/tr/satislar/shakhtar-3236a39f.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "d9a3f84b387d3b89",
@@ -229,7 +237,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/shakhtar-d9a3f84b.html",
     "pt": "https://ticketwhistle.com/pt/vendas/shakhtar-d9a3f84b.html",
     "tr": "https://ticketwhistle.com/tr/satislar/shakhtar-d9a3f84b.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "e04829dbe3184792",
@@ -252,7 +262,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-07T15:46:21.300906+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/shakhtar.html",
    "official_tickets": "https://tickets.shakhtar.com/",
    "slug": "shakhtar-fenerbahce-tickets-stamford-bridge-go-on-sale-e04829db",
@@ -265,7 +275,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/shakhtar-fenerbahce-tickets-stamford-bridge-go-on-sale-e04829db.html",
     "pt": "https://ticketwhistle.com/pt/vendas/shakhtar-fenerbahce-tickets-stamford-bridge-go-on-sale-e04829db.html",
     "tr": "https://ticketwhistle.com/tr/satislar/shakhtar-fenerbahce-tickets-stamford-bridge-go-on-sale-e04829db.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "391a2f6c51dce80e",
@@ -288,7 +300,7 @@
    "match_at": "2026-11-08T18:00:00+02:00",
    "match_verified": false,
    "first_seen": "2026-11-28T06:39:06.541192+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/shakhtar.html",
    "official_tickets": "https://tickets.shakhtar.com/",
    "slug": "shakhtar-dynamo-tickets-arena-lviv-391a2f6c",
@@ -301,7 +313,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/shakhtar-dynamo-tickets-arena-lviv-391a2f6c.html",
     "pt": "https://ticketwhistle.com/pt/vendas/shakhtar-dynamo-tickets-arena-lviv-391a2f6c.html",
     "tr": "https://ticketwhistle.com/tr/satislar/shakhtar-dynamo-tickets-arena-lviv-391a2f6c.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "fd70699cc1ef6a7e",
@@ -324,7 +338,7 @@
    "match_at": "2026-11-08T18:00:00+02:00",
    "match_verified": false,
    "first_seen": "2026-11-28T06:39:06.541192+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/shakhtar.html",
    "official_tickets": "https://tickets.shakhtar.com/",
    "slug": "shakhtar-dynamo-tickets-arena-lviv-fd70699c",
@@ -337,7 +351,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/shakhtar-dynamo-tickets-arena-lviv-fd70699c.html",
     "pt": "https://ticketwhistle.com/pt/vendas/shakhtar-dynamo-tickets-arena-lviv-fd70699c.html",
     "tr": "https://ticketwhistle.com/tr/satislar/shakhtar-dynamo-tickets-arena-lviv-fd70699c.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "ccdb93358217ec1d",
@@ -360,7 +376,7 @@
    "match_at": "2026-11-08T18:00:00+02:00",
    "match_verified": false,
    "first_seen": "2026-11-28T06:39:06.541192+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/shakhtar.html",
    "official_tickets": "https://tickets.shakhtar.com/",
    "slug": "shakhtar-dynamo-tickets-arena-lviv-ccdb9335",
@@ -373,7 +389,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/shakhtar-dynamo-tickets-arena-lviv-ccdb9335.html",
     "pt": "https://ticketwhistle.com/pt/vendas/shakhtar-dynamo-tickets-arena-lviv-ccdb9335.html",
     "tr": "https://ticketwhistle.com/tr/satislar/shakhtar-dynamo-tickets-arena-lviv-ccdb9335.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "2e22998513e69883",
@@ -396,7 +414,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-29T17:55:40.870207+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/shakhtar.html",
    "official_tickets": "https://tickets.shakhtar.com/",
    "slug": "shakhtar-dynamo-tickets-ukrainian-cup-match-are-on-2e229985",
@@ -409,7 +427,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/shakhtar-dynamo-tickets-ukrainian-cup-match-are-on-2e229985.html",
     "pt": "https://ticketwhistle.com/pt/vendas/shakhtar-dynamo-tickets-ukrainian-cup-match-are-on-2e229985.html",
     "tr": "https://ticketwhistle.com/tr/satislar/shakhtar-dynamo-tickets-ukrainian-cup-match-are-on-2e229985.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "316bc2f4d065dfeb",
@@ -432,7 +452,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-29T17:55:40.870207+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/shakhtar.html",
    "official_tickets": "https://tickets.shakhtar.com/",
    "slug": "shakhtar-dynamo-tickets-ukrainian-cup-match-are-on-316bc2f4",
@@ -445,7 +465,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/shakhtar-dynamo-tickets-ukrainian-cup-match-are-on-316bc2f4.html",
     "pt": "https://ticketwhistle.com/pt/vendas/shakhtar-dynamo-tickets-ukrainian-cup-match-are-on-316bc2f4.html",
     "tr": "https://ticketwhistle.com/tr/satislar/shakhtar-dynamo-tickets-ukrainian-cup-match-are-on-316bc2f4.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "dfbb4f21c6d3dffa",
@@ -468,7 +490,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-29T17:55:40.870207+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/shakhtar.html",
    "official_tickets": "https://tickets.shakhtar.com/",
    "slug": "shakhtar-dynamo-tickets-ukrainian-cup-match-are-on-dfbb4f21",
@@ -481,7 +503,10 @@
     "de": "https://ticketwhistle.com/de/verkauf/shakhtar-dynamo-tickets-ukrainian-cup-match-are-on-dfbb4f21.html",
     "pt": "https://ticketwhistle.com/pt/vendas/shakhtar-dynamo-tickets-ukrainian-cup-match-are-on-dfbb4f21.html",
     "tr": "https://ticketwhistle.com/tr/satislar/shakhtar-dynamo-tickets-ukrainian-cup-match-are-on-dfbb4f21.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   }
- ]
+ ],
+ "away_sales": []
 }

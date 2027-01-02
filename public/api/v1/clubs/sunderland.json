@@ -2,9 +2,9 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2027-01-02T06:59:29.076042+00:00",
- "last_scan": "2027-01-02T06:41:04.957213+00:00",
- "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "generated_at": "2027-01-02T07:28:48.681253+00:00",
+ "last_scan": "2027-01-02T07:10:43.462944+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. 'away_club_id' names the visiting club whose fans can buy in this home-club sale ('away_fans': 'visitors' = a sale for visiting fans, 'general' = a general sale open to everyone), else null. Always confirm on the official page before buying.",
  "club": {
   "id": "sunderland",
   "name": "Sunderland",
@@ -80,7 +80,7 @@
    "match_at": "2027-01-28T20:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-15T12:40:22.883694+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/sunderland.html",
    "official_tickets": "https://www.safc.com/tickets",
    "slug": "sunderland-ticket-information-pfc-levski-sofia-0a8f7efc",
@@ -93,7 +93,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-ticket-information-pfc-levski-sofia-0a8f7efc.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-ticket-information-pfc-levski-sofia-0a8f7efc.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-ticket-information-pfc-levski-sofia-0a8f7efc.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "9cdbdbf20509c358",
@@ -116,7 +118,7 @@
    "match_at": "2027-02-06T15:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-11-30T16:08:19.848576+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/sunderland.html",
    "official_tickets": "https://www.safc.com/tickets",
    "slug": "sunderland-ticketing-in-december-key-dates-9cdbdbf2",
@@ -129,7 +131,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-ticketing-in-december-key-dates-9cdbdbf2.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-ticketing-in-december-key-dates-9cdbdbf2.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-ticketing-in-december-key-dates-9cdbdbf2.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "fc6dd122e777d326",
@@ -152,7 +156,7 @@
    "match_at": "2027-01-21T20:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-21T11:49:14.362793+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/sunderland.html",
    "official_tickets": "https://www.safc.com/tickets",
    "slug": "sunderland-rsc-anderlecht-tickets-on-sale-tuesday-22-fc6dd122",
@@ -165,7 +169,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-rsc-anderlecht-tickets-on-sale-tuesday-22-fc6dd122.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-rsc-anderlecht-tickets-on-sale-tuesday-22-fc6dd122.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-rsc-anderlecht-tickets-on-sale-tuesday-22-fc6dd122.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "9d909602e0394b7e",
@@ -188,7 +194,7 @@
    "match_at": "2027-01-16T15:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-21T11:49:14.362793+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/sunderland.html",
    "official_tickets": "https://www.safc.com/tickets",
    "slug": "sunderland-chelsea-tickets-on-sale-tuesday-22-december-9d909602",
@@ -201,7 +207,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-chelsea-tickets-on-sale-tuesday-22-december-9d909602.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-chelsea-tickets-on-sale-tuesday-22-december-9d909602.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-chelsea-tickets-on-sale-tuesday-22-december-9d909602.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "c07cc5b8cd0d2863",
@@ -224,7 +232,7 @@
    "match_at": "2027-01-21T20:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-21T11:49:14.362793+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/sunderland.html",
    "official_tickets": "https://www.safc.com/tickets",
    "slug": "sunderland-rsc-anderlecht-tickets-on-sale-tuesday-22-c07cc5b8",
@@ -237,7 +245,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-rsc-anderlecht-tickets-on-sale-tuesday-22-c07cc5b8.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-rsc-anderlecht-tickets-on-sale-tuesday-22-c07cc5b8.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-rsc-anderlecht-tickets-on-sale-tuesday-22-c07cc5b8.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "41b87e6677176a55",
@@ -260,7 +270,7 @@
    "match_at": "2027-01-16T15:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-21T11:49:14.362793+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/sunderland.html",
    "official_tickets": "https://www.safc.com/tickets",
    "slug": "sunderland-chelsea-tickets-on-sale-tuesday-22-december-41b87e66",
@@ -273,7 +283,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-chelsea-tickets-on-sale-tuesday-22-december-41b87e66.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-chelsea-tickets-on-sale-tuesday-22-december-41b87e66.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-chelsea-tickets-on-sale-tuesday-22-december-41b87e66.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "155db73ea4fc2667",
@@ -296,7 +308,7 @@
    "match_at": "2027-01-28T20:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-30T11:29:10.916894+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/sunderland.html",
    "official_tickets": "https://www.safc.com/tickets",
    "slug": "sunderland-ticket-information-pfc-levski-sofia-155db73e",
@@ -309,7 +321,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-ticket-information-pfc-levski-sofia-155db73e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-ticket-information-pfc-levski-sofia-155db73e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-ticket-information-pfc-levski-sofia-155db73e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "8f034b60de291b82",
@@ -332,7 +346,7 @@
    "match_at": "2027-01-21T20:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-21T11:49:14.362793+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/sunderland.html",
    "official_tickets": "https://www.safc.com/tickets",
    "slug": "sunderland-rsc-anderlecht-tickets-on-sale-tuesday-22-8f034b60",
@@ -345,7 +359,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-rsc-anderlecht-tickets-on-sale-tuesday-22-8f034b60.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-rsc-anderlecht-tickets-on-sale-tuesday-22-8f034b60.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-rsc-anderlecht-tickets-on-sale-tuesday-22-8f034b60.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "023b7b68a9c26324",
@@ -368,7 +384,7 @@
    "match_at": "2027-01-16T15:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-21T11:49:14.362793+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/sunderland.html",
    "official_tickets": "https://www.safc.com/tickets",
    "slug": "sunderland-chelsea-tickets-on-sale-tuesday-22-december-023b7b68",
@@ -381,7 +397,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-chelsea-tickets-on-sale-tuesday-22-december-023b7b68.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-chelsea-tickets-on-sale-tuesday-22-december-023b7b68.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-chelsea-tickets-on-sale-tuesday-22-december-023b7b68.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "050b3edca1b7eabf",
@@ -404,7 +422,7 @@
    "match_at": "2027-01-09T12:15:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-24T13:57:49.984554+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/sunderland.html",
    "official_tickets": "https://www.safc.com/tickets",
    "slug": "sunderland-middlesbrough-h-fa-cup-tickets-on-sale-050b3edc",
@@ -417,7 +435,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-middlesbrough-h-fa-cup-tickets-on-sale-050b3edc.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-middlesbrough-h-fa-cup-tickets-on-sale-050b3edc.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-middlesbrough-h-fa-cup-tickets-on-sale-050b3edc.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "0ecd96a7aecbf49e",
@@ -440,7 +460,7 @@
    "match_at": "2027-02-06T15:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-11-30T16:08:19.848576+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/sunderland.html",
    "official_tickets": "https://www.safc.com/tickets",
    "slug": "sunderland-ticketing-in-december-key-dates-0ecd96a7",
@@ -453,7 +473,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-ticketing-in-december-key-dates-0ecd96a7.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-ticketing-in-december-key-dates-0ecd96a7.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-ticketing-in-december-key-dates-0ecd96a7.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "7ca9a6de91753770",
@@ -476,7 +498,7 @@
    "match_at": "2027-01-09T12:15:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-24T13:57:49.984554+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/sunderland.html",
    "official_tickets": "https://www.safc.com/tickets",
    "slug": "sunderland-middlesbrough-h-fa-cup-tickets-on-sale-7ca9a6de",
@@ -489,7 +511,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-middlesbrough-h-fa-cup-tickets-on-sale-7ca9a6de.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-middlesbrough-h-fa-cup-tickets-on-sale-7ca9a6de.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-middlesbrough-h-fa-cup-tickets-on-sale-7ca9a6de.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "b01e424f0aac9de2",
@@ -512,7 +536,7 @@
    "match_at": "2027-01-28T20:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-30T11:29:10.916894+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/sunderland.html",
    "official_tickets": "https://www.safc.com/tickets",
    "slug": "sunderland-ticket-information-pfc-levski-sofia-b01e424f",
@@ -525,7 +549,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-ticket-information-pfc-levski-sofia-b01e424f.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-ticket-information-pfc-levski-sofia-b01e424f.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-ticket-information-pfc-levski-sofia-b01e424f.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "8165887db96a215d",
@@ -561,7 +587,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-ticket-information-pfc-levski-sofia-8165887d.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-ticket-information-pfc-levski-sofia-8165887d.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-ticket-information-pfc-levski-sofia-8165887d.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "b45aedd49ee8a284",
@@ -584,7 +612,7 @@
    "match_at": "2027-02-06T15:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-11-30T16:08:19.848576+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/sunderland.html",
    "official_tickets": "https://www.safc.com/tickets",
    "slug": "sunderland-ticketing-in-december-key-dates-b45aedd4",
@@ -597,7 +625,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-ticketing-in-december-key-dates-b45aedd4.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-ticketing-in-december-key-dates-b45aedd4.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-ticketing-in-december-key-dates-b45aedd4.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "2fbdaa93b56f2ec5",
@@ -620,7 +650,7 @@
    "match_at": "2027-01-21T20:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-21T11:49:14.362793+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/sunderland.html",
    "official_tickets": "https://www.safc.com/tickets",
    "slug": "sunderland-rsc-anderlecht-tickets-on-sale-tuesday-22-2fbdaa93",
@@ -633,7 +663,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-rsc-anderlecht-tickets-on-sale-tuesday-22-2fbdaa93.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-rsc-anderlecht-tickets-on-sale-tuesday-22-2fbdaa93.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-rsc-anderlecht-tickets-on-sale-tuesday-22-2fbdaa93.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "816b32b60b75704f",
@@ -656,7 +688,7 @@
    "match_at": "2027-01-16T15:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-21T11:49:14.362793+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/sunderland.html",
    "official_tickets": "https://www.safc.com/tickets",
    "slug": "sunderland-chelsea-tickets-on-sale-tuesday-22-december-816b32b6",
@@ -669,7 +701,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-chelsea-tickets-on-sale-tuesday-22-december-816b32b6.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-chelsea-tickets-on-sale-tuesday-22-december-816b32b6.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-chelsea-tickets-on-sale-tuesday-22-december-816b32b6.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "9831fefaf10dea36",
@@ -692,7 +726,7 @@
    "match_at": "2027-01-09T12:15:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-24T13:57:49.984554+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/sunderland.html",
    "official_tickets": "https://www.safc.com/tickets",
    "slug": "sunderland-middlesbrough-h-fa-cup-tickets-on-sale-9831fefa",
@@ -705,7 +739,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-middlesbrough-h-fa-cup-tickets-on-sale-9831fefa.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-middlesbrough-h-fa-cup-tickets-on-sale-9831fefa.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-middlesbrough-h-fa-cup-tickets-on-sale-9831fefa.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "7fa81fb641992748",
@@ -728,7 +764,7 @@
    "match_at": "2027-01-21T20:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-21T11:49:14.362793+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/sunderland.html",
    "official_tickets": "https://www.safc.com/tickets",
    "slug": "sunderland-rsc-anderlecht-tickets-on-sale-tuesday-22-7fa81fb6",
@@ -741,7 +777,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-rsc-anderlecht-tickets-on-sale-tuesday-22-7fa81fb6.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-rsc-anderlecht-tickets-on-sale-tuesday-22-7fa81fb6.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-rsc-anderlecht-tickets-on-sale-tuesday-22-7fa81fb6.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "b844e725e09bbd00",
@@ -764,7 +802,7 @@
    "match_at": "2027-01-16T15:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-21T11:49:14.362793+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/sunderland.html",
    "official_tickets": "https://www.safc.com/tickets",
    "slug": "sunderland-chelsea-tickets-on-sale-tuesday-22-december-b844e725",
@@ -777,7 +815,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-chelsea-tickets-on-sale-tuesday-22-december-b844e725.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-chelsea-tickets-on-sale-tuesday-22-december-b844e725.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-chelsea-tickets-on-sale-tuesday-22-december-b844e725.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "a99537f3e9de72dc",
@@ -813,7 +853,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-ticket-information-coventry-city-a99537f3.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-ticket-information-coventry-city-a99537f3.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-ticket-information-coventry-city-a99537f3.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "df148468ae7383d5",
@@ -836,7 +878,7 @@
    "match_at": "2027-01-21T20:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-21T11:49:14.362793+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/sunderland.html",
    "official_tickets": "https://www.safc.com/tickets",
    "slug": "sunderland-rsc-anderlecht-tickets-on-sale-tuesday-22-df148468",
@@ -849,7 +891,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-rsc-anderlecht-tickets-on-sale-tuesday-22-df148468.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-rsc-anderlecht-tickets-on-sale-tuesday-22-df148468.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-rsc-anderlecht-tickets-on-sale-tuesday-22-df148468.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "5489356cb54017ca",
@@ -872,7 +916,7 @@
    "match_at": "2027-01-16T15:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-21T11:49:14.362793+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/sunderland.html",
    "official_tickets": "https://www.safc.com/tickets",
    "slug": "sunderland-chelsea-tickets-on-sale-tuesday-22-december-5489356c",
@@ -885,7 +929,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-chelsea-tickets-on-sale-tuesday-22-december-5489356c.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-chelsea-tickets-on-sale-tuesday-22-december-5489356c.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-chelsea-tickets-on-sale-tuesday-22-december-5489356c.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "f9e8078ba59af08f",
@@ -908,7 +954,7 @@
    "match_at": "2027-01-16T15:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-21T11:49:14.362793+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/sunderland.html",
    "official_tickets": "https://www.safc.com/tickets",
    "slug": "sunderland-chelsea-tickets-on-sale-tuesday-22-december-f9e8078b",
@@ -921,7 +967,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-chelsea-tickets-on-sale-tuesday-22-december-f9e8078b.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-chelsea-tickets-on-sale-tuesday-22-december-f9e8078b.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-chelsea-tickets-on-sale-tuesday-22-december-f9e8078b.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "2d531ce2df6be14a",
@@ -944,7 +992,7 @@
    "match_at": "2027-01-21T20:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-21T11:49:14.362793+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/sunderland.html",
    "official_tickets": "https://www.safc.com/tickets",
    "slug": "sunderland-rsc-anderlecht-tickets-on-sale-tuesday-22-2d531ce2",
@@ -957,7 +1005,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-rsc-anderlecht-tickets-on-sale-tuesday-22-2d531ce2.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-rsc-anderlecht-tickets-on-sale-tuesday-22-2d531ce2.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-rsc-anderlecht-tickets-on-sale-tuesday-22-2d531ce2.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "0d001e73fe1f9503",
@@ -993,7 +1043,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-ticket-information-coventry-city-0d001e73.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-ticket-information-coventry-city-0d001e73.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-ticket-information-coventry-city-0d001e73.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "8e32eae2d2431d6c",
@@ -1029,7 +1081,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-ticket-information-pfc-levski-sofia-8e32eae2.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-ticket-information-pfc-levski-sofia-8e32eae2.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-ticket-information-pfc-levski-sofia-8e32eae2.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "4da76125bbf1e542",
@@ -1065,7 +1119,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-ticket-information-pfc-levski-sofia-4da76125.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-ticket-information-pfc-levski-sofia-4da76125.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-ticket-information-pfc-levski-sofia-4da76125.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "2c7d3e1bfdae5242",
@@ -1101,7 +1157,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-manchester-united-away-tickets-on-sale-tuesday-2c7d3e1b.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-manchester-united-away-tickets-on-sale-tuesday-2c7d3e1b.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-manchester-united-away-tickets-on-sale-tuesday-2c7d3e1b.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "9dfea91a222c2192",
@@ -1137,7 +1195,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-manchester-united-away-tickets-on-sale-tuesday-9dfea91a.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-manchester-united-away-tickets-on-sale-tuesday-9dfea91a.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-manchester-united-away-tickets-on-sale-tuesday-9dfea91a.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "f0447ba4a2bb197f",
@@ -1173,7 +1233,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-manchester-united-away-tickets-on-sale-tuesday-f0447ba4.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-manchester-united-away-tickets-on-sale-tuesday-f0447ba4.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-manchester-united-away-tickets-on-sale-tuesday-f0447ba4.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "2c15a4814e462734",
@@ -1209,7 +1271,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-manchester-united-away-tickets-on-sale-tuesday-2c15a481.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-manchester-united-away-tickets-on-sale-tuesday-2c15a481.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-manchester-united-away-tickets-on-sale-tuesday-2c15a481.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "a8fe083ea58ebcb9",
@@ -1245,7 +1309,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-manchester-united-away-tickets-on-sale-tuesday-a8fe083e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-manchester-united-away-tickets-on-sale-tuesday-a8fe083e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-manchester-united-away-tickets-on-sale-tuesday-a8fe083e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "30359257e6abf079",
@@ -1281,7 +1347,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-crystal-palace-away-tickets-on-sale-tuesday-30359257.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-crystal-palace-away-tickets-on-sale-tuesday-30359257.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-crystal-palace-away-tickets-on-sale-tuesday-30359257.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "a7506d1b095549e8",
@@ -1317,7 +1385,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-everton-away-tickets-on-sale-tuesday-24-a7506d1b.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-everton-away-tickets-on-sale-tuesday-24-a7506d1b.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-everton-away-tickets-on-sale-tuesday-24-a7506d1b.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "4299fa6da5ba5fb6",
@@ -1353,7 +1423,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-ticketing-in-november-key-dates-4299fa6d.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-ticketing-in-november-key-dates-4299fa6d.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-ticketing-in-november-key-dates-4299fa6d.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "25989e546bb52704",
@@ -1389,7 +1461,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-manchester-united-away-tickets-on-sale-tuesday-25989e54.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-manchester-united-away-tickets-on-sale-tuesday-25989e54.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-manchester-united-away-tickets-on-sale-tuesday-25989e54.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "d593442f611c44c6",
@@ -1425,7 +1499,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-crystal-palace-away-tickets-on-sale-tuesday-d593442f.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-crystal-palace-away-tickets-on-sale-tuesday-d593442f.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-crystal-palace-away-tickets-on-sale-tuesday-d593442f.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "0843361f7c3aaaee",
@@ -1461,7 +1537,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-everton-away-tickets-on-sale-tuesday-24-0843361f.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-everton-away-tickets-on-sale-tuesday-24-0843361f.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-everton-away-tickets-on-sale-tuesday-24-0843361f.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "51dba321da6eff9a",
@@ -1497,7 +1575,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-crystal-palace-away-tickets-on-sale-tuesday-51dba321.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-crystal-palace-away-tickets-on-sale-tuesday-51dba321.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-crystal-palace-away-tickets-on-sale-tuesday-51dba321.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "828e402951587b23",
@@ -1533,7 +1613,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-everton-away-tickets-on-sale-tuesday-24-828e4029.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-everton-away-tickets-on-sale-tuesday-24-828e4029.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-everton-away-tickets-on-sale-tuesday-24-828e4029.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "044ced5e86fbe4f6",
@@ -1569,7 +1651,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-ticketing-in-november-key-dates-044ced5e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-ticketing-in-november-key-dates-044ced5e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-ticketing-in-november-key-dates-044ced5e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "38d00d4987141f31",
@@ -1605,7 +1689,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-crystal-palace-away-tickets-on-sale-tuesday-38d00d49.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-crystal-palace-away-tickets-on-sale-tuesday-38d00d49.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-crystal-palace-away-tickets-on-sale-tuesday-38d00d49.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "f024571231cf4397",
@@ -1641,7 +1727,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-everton-away-tickets-on-sale-tuesday-24-f0245712.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-everton-away-tickets-on-sale-tuesday-24-f0245712.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-everton-away-tickets-on-sale-tuesday-24-f0245712.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "d6ab0e522e4d36d9",
@@ -1677,7 +1765,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-crystal-palace-away-tickets-on-sale-tuesday-d6ab0e52.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-crystal-palace-away-tickets-on-sale-tuesday-d6ab0e52.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-crystal-palace-away-tickets-on-sale-tuesday-d6ab0e52.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "617d637c75e7fb53",
@@ -1713,7 +1803,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-everton-away-tickets-on-sale-tuesday-24-617d637c.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-everton-away-tickets-on-sale-tuesday-24-617d637c.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-everton-away-tickets-on-sale-tuesday-24-617d637c.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "047c3499165d3709",
@@ -1749,7 +1841,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-crystal-palace-away-tickets-on-sale-tuesday-047c3499.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-crystal-palace-away-tickets-on-sale-tuesday-047c3499.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-crystal-palace-away-tickets-on-sale-tuesday-047c3499.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "9843ead689a8dc01",
@@ -1785,7 +1879,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-everton-away-tickets-on-sale-tuesday-24-9843ead6.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-everton-away-tickets-on-sale-tuesday-24-9843ead6.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-everton-away-tickets-on-sale-tuesday-24-9843ead6.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "319c10e7f3827adf",
@@ -1821,7 +1917,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-all-latest-afc-ticket-information-319c10e7.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-all-latest-afc-ticket-information-319c10e7.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-all-latest-afc-ticket-information-319c10e7.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "2d3335209d8ba677",
@@ -1857,7 +1955,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-crystal-palace-away-tickets-on-sale-tuesday-2d333520.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-crystal-palace-away-tickets-on-sale-tuesday-2d333520.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-crystal-palace-away-tickets-on-sale-tuesday-2d333520.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "e3cddb648beffe27",
@@ -1893,7 +1993,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-crystal-palace-away-tickets-on-sale-tuesday-e3cddb64.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-crystal-palace-away-tickets-on-sale-tuesday-e3cddb64.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-crystal-palace-away-tickets-on-sale-tuesday-e3cddb64.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "ce480527e3ae44f1",
@@ -1929,7 +2031,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-everton-away-tickets-on-sale-tuesday-24-ce480527.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-everton-away-tickets-on-sale-tuesday-24-ce480527.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-everton-away-tickets-on-sale-tuesday-24-ce480527.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "f6f504ff63a99a8d",
@@ -1965,7 +2069,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-everton-away-tickets-on-sale-tuesday-24-f6f504ff.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-everton-away-tickets-on-sale-tuesday-24-f6f504ff.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-everton-away-tickets-on-sale-tuesday-24-f6f504ff.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "bd18c0aa33bb9a41",
@@ -2001,7 +2107,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-ticketing-in-november-key-dates-bd18c0aa.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-ticketing-in-november-key-dates-bd18c0aa.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-ticketing-in-november-key-dates-bd18c0aa.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "8f296f54e125d076",
@@ -2037,7 +2145,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-crystal-palace-away-tickets-on-sale-tuesday-8f296f54.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-crystal-palace-away-tickets-on-sale-tuesday-8f296f54.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-crystal-palace-away-tickets-on-sale-tuesday-8f296f54.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "61b9064e9302912a",
@@ -2073,7 +2183,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-everton-away-tickets-on-sale-tuesday-24-61b9064e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-everton-away-tickets-on-sale-tuesday-24-61b9064e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-everton-away-tickets-on-sale-tuesday-24-61b9064e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "0d391797b83e2438",
@@ -2109,7 +2221,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-all-latest-afc-ticket-information-0d391797.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-all-latest-afc-ticket-information-0d391797.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-all-latest-afc-ticket-information-0d391797.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "fa335423ea33eb42",
@@ -2145,7 +2259,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-all-latest-afc-ticket-information-fa335423.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-all-latest-afc-ticket-information-fa335423.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-all-latest-afc-ticket-information-fa335423.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "f2b9fd293ece2656",
@@ -2181,7 +2297,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-crystal-palace-away-tickets-on-sale-tuesday-f2b9fd29.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-crystal-palace-away-tickets-on-sale-tuesday-f2b9fd29.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-crystal-palace-away-tickets-on-sale-tuesday-f2b9fd29.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "71feac0f726edf95",
@@ -2217,7 +2335,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-crystal-palace-away-tickets-on-sale-tuesday-71feac0f.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-crystal-palace-away-tickets-on-sale-tuesday-71feac0f.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-crystal-palace-away-tickets-on-sale-tuesday-71feac0f.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "6c4d5d065752876c",
@@ -2253,7 +2373,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-everton-away-tickets-on-sale-tuesday-24-6c4d5d06.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-everton-away-tickets-on-sale-tuesday-24-6c4d5d06.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-everton-away-tickets-on-sale-tuesday-24-6c4d5d06.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "cebb21153a4b09f7",
@@ -2289,7 +2411,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-everton-away-tickets-on-sale-tuesday-24-cebb2115.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-everton-away-tickets-on-sale-tuesday-24-cebb2115.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-everton-away-tickets-on-sale-tuesday-24-cebb2115.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "42527f2846c6f9b9",
@@ -2325,7 +2449,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-tickets-what-s-on-sale-this-week-42527f28.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-tickets-what-s-on-sale-this-week-42527f28.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-tickets-what-s-on-sale-this-week-42527f28.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "30f08d7470433902",
@@ -2361,7 +2487,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-chelsea-tickets-on-sale-22-november-30f08d74.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-chelsea-tickets-on-sale-22-november-30f08d74.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-chelsea-tickets-on-sale-22-november-30f08d74.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "f99f6225bb5ae465",
@@ -2397,7 +2525,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-ticketing-in-november-key-dates-f99f6225.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-ticketing-in-november-key-dates-f99f6225.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-ticketing-in-november-key-dates-f99f6225.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "5f7e6c695cf9555a",
@@ -2433,7 +2563,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-tickets-what-s-on-sale-this-week-5f7e6c69.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-tickets-what-s-on-sale-this-week-5f7e6c69.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-tickets-what-s-on-sale-this-week-5f7e6c69.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "5c4c671bc4f3248f",
@@ -2469,7 +2601,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-ticketing-in-november-key-dates-5c4c671b.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-ticketing-in-november-key-dates-5c4c671b.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-ticketing-in-november-key-dates-5c4c671b.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "64bd4b1385c43c05",
@@ -2505,7 +2639,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-ticketing-in-november-key-dates-64bd4b13.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-ticketing-in-november-key-dates-64bd4b13.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-ticketing-in-november-key-dates-64bd4b13.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "11c8548afcf3f021",
@@ -2541,7 +2677,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-ticketing-in-november-key-dates-11c8548a.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-ticketing-in-november-key-dates-11c8548a.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-ticketing-in-november-key-dates-11c8548a.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "ae04850a66897598",
@@ -2577,7 +2715,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-ticketing-in-november-key-dates-ae04850a.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-ticketing-in-november-key-dates-ae04850a.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-ticketing-in-november-key-dates-ae04850a.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "00f0a2959332ca9f",
@@ -2613,7 +2753,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-ticketing-in-november-key-dates-00f0a295.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-ticketing-in-november-key-dates-00f0a295.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-ticketing-in-november-key-dates-00f0a295.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "09caec3d36c13451",
@@ -2649,7 +2791,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-ticketing-in-november-key-dates-09caec3d.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-ticketing-in-november-key-dates-09caec3d.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-ticketing-in-november-key-dates-09caec3d.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "33d5edb8cdc32a79",
@@ -2685,7 +2829,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-ticketing-in-november-key-dates-33d5edb8.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-ticketing-in-november-key-dates-33d5edb8.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-ticketing-in-november-key-dates-33d5edb8.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "eec9762f43241f48",
@@ -2721,7 +2867,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-ticketing-in-november-key-dates-eec9762f.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-ticketing-in-november-key-dates-eec9762f.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-ticketing-in-november-key-dates-eec9762f.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "b9d11426cecd7871",
@@ -2757,7 +2905,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-ticketing-in-november-key-dates-b9d11426.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-ticketing-in-november-key-dates-b9d11426.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-ticketing-in-november-key-dates-b9d11426.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "091518406bbf681c",
@@ -2793,7 +2943,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-crystal-palace-away-tickets-on-sale-tuesday-09151840.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-crystal-palace-away-tickets-on-sale-tuesday-09151840.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-crystal-palace-away-tickets-on-sale-tuesday-09151840.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "d8d98c61f35efe64",
@@ -2829,7 +2981,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-everton-away-tickets-on-sale-tuesday-24-d8d98c61.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-everton-away-tickets-on-sale-tuesday-24-d8d98c61.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-everton-away-tickets-on-sale-tuesday-24-d8d98c61.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "14ba3087131a808b",
@@ -2865,7 +3019,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-all-latest-afc-ticket-information-14ba3087.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-all-latest-afc-ticket-information-14ba3087.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-all-latest-afc-ticket-information-14ba3087.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "9554e9ca9396c073",
@@ -2901,7 +3057,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-tickets-what-s-on-sale-this-week-9554e9ca.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-tickets-what-s-on-sale-this-week-9554e9ca.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-tickets-what-s-on-sale-this-week-9554e9ca.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "ff24b5cd59c55446",
@@ -2937,7 +3095,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-ticketing-in-november-key-dates-ff24b5cd.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-ticketing-in-november-key-dates-ff24b5cd.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-ticketing-in-november-key-dates-ff24b5cd.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "6944351c57b1fffd",
@@ -2973,7 +3133,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-ticketing-in-november-key-dates-6944351c.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-ticketing-in-november-key-dates-6944351c.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-ticketing-in-november-key-dates-6944351c.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "ef1b659ecf22f844",
@@ -3009,7 +3171,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-ticketing-in-november-key-dates-ef1b659e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-ticketing-in-november-key-dates-ef1b659e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-ticketing-in-november-key-dates-ef1b659e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "a0a4f3e556a90b44",
@@ -3045,7 +3209,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-ticketing-in-november-key-dates-a0a4f3e5.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-ticketing-in-november-key-dates-a0a4f3e5.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-ticketing-in-november-key-dates-a0a4f3e5.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "b5afdead92776bd8",
@@ -3081,7 +3247,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-ticketing-in-november-key-dates-b5afdead.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-ticketing-in-november-key-dates-b5afdead.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-ticketing-in-november-key-dates-b5afdead.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "51ccc5ee1b2de2d3",
@@ -3117,7 +3285,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-ticketing-in-november-key-dates-51ccc5ee.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-ticketing-in-november-key-dates-51ccc5ee.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-ticketing-in-november-key-dates-51ccc5ee.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "be58788833f99cff",
@@ -3153,7 +3323,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-ticketing-in-november-key-dates-be587888.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-ticketing-in-november-key-dates-be587888.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-ticketing-in-november-key-dates-be587888.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "0c1d5992fe0377b2",
@@ -3189,7 +3361,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-ticketing-in-november-key-dates-0c1d5992.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-ticketing-in-november-key-dates-0c1d5992.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-ticketing-in-november-key-dates-0c1d5992.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "2d033cd9c24a29da",
@@ -3225,7 +3399,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-ticketing-in-november-key-dates-2d033cd9.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-ticketing-in-november-key-dates-2d033cd9.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-ticketing-in-november-key-dates-2d033cd9.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "44a54ef15485d1e9",
@@ -3261,7 +3437,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-ticketing-in-november-key-dates-44a54ef1.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-ticketing-in-november-key-dates-44a54ef1.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-ticketing-in-november-key-dates-44a54ef1.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "adc480991e63afde",
@@ -3297,7 +3475,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-ticketing-in-november-key-dates-adc48099.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-ticketing-in-november-key-dates-adc48099.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-ticketing-in-november-key-dates-adc48099.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "180230eaf3d43e2b",
@@ -3333,7 +3513,10 @@
     "de": "https://ticketwhistle.com/de/verkauf/sunderland-ticketing-in-november-key-dates-180230ea.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sunderland-ticketing-in-november-key-dates-180230ea.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sunderland-ticketing-in-november-key-dates-180230ea.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   }
- ]
+ ],
+ "away_sales": []
 }

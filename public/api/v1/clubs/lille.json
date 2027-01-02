@@ -2,9 +2,9 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2027-01-02T06:59:29.076042+00:00",
- "last_scan": "2027-01-02T06:41:04.957213+00:00",
- "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "generated_at": "2027-01-02T07:28:48.681253+00:00",
+ "last_scan": "2027-01-02T07:10:43.462944+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. 'away_club_id' names the visiting club whose fans can buy in this home-club sale ('away_fans': 'visitors' = a sale for visiting fans, 'general' = a general sale open to everyone), else null. Always confirm on the official page before buying.",
  "club": {
   "id": "lille",
   "name": "LOSC Lille",
@@ -72,7 +72,7 @@
    "match_at": "2027-01-09T18:00:00+01:00",
    "match_verified": false,
    "first_seen": "2026-12-22T09:07:57.914864+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/lille.html",
    "official_tickets": "https://billetterie.losc.fr/",
    "slug": "lille-losc-estac-ouverture-billetterie-et-priorite-dachat-f606e061",
@@ -85,7 +85,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/lille-losc-estac-ouverture-billetterie-et-priorite-dachat-f606e061.html",
     "pt": "https://ticketwhistle.com/pt/vendas/lille-losc-estac-ouverture-billetterie-et-priorite-dachat-f606e061.html",
     "tr": "https://ticketwhistle.com/tr/satislar/lille-losc-estac-ouverture-billetterie-et-priorite-dachat-f606e061.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "d77251e70fe6d01d",
@@ -121,7 +123,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/lille-losc-estac-ouverture-billetterie-et-priorite-dachat-d77251e7.html",
     "pt": "https://ticketwhistle.com/pt/vendas/lille-losc-estac-ouverture-billetterie-et-priorite-dachat-d77251e7.html",
     "tr": "https://ticketwhistle.com/tr/satislar/lille-losc-estac-ouverture-billetterie-et-priorite-dachat-d77251e7.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "90ac6350353c9445",
@@ -144,7 +148,7 @@
    "match_at": "2027-01-09T18:00:00+01:00",
    "match_verified": false,
    "first_seen": "2026-12-22T09:07:57.914864+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/lille.html",
    "official_tickets": "https://billetterie.losc.fr/",
    "slug": "lille-losc-estac-ouverture-billetterie-et-priorite-dachat-90ac6350",
@@ -157,7 +161,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/lille-losc-estac-ouverture-billetterie-et-priorite-dachat-90ac6350.html",
     "pt": "https://ticketwhistle.com/pt/vendas/lille-losc-estac-ouverture-billetterie-et-priorite-dachat-90ac6350.html",
     "tr": "https://ticketwhistle.com/tr/satislar/lille-losc-estac-ouverture-billetterie-et-priorite-dachat-90ac6350.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "9385e1a2e0e1fc8a",
@@ -193,7 +199,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/lille-valenciennes-losc-billetterie-est-ouverte-pour-les-9385e1a2.html",
     "pt": "https://ticketwhistle.com/pt/vendas/lille-valenciennes-losc-billetterie-est-ouverte-pour-les-9385e1a2.html",
     "tr": "https://ticketwhistle.com/tr/satislar/lille-valenciennes-losc-billetterie-est-ouverte-pour-les-9385e1a2.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "36f6ceea0fa59e3f",
@@ -229,7 +237,10 @@
     "de": "https://ticketwhistle.com/de/verkauf/lille-stuttgart-losc-cloture-billetterie-ce-lundi-36f6ceea.html",
     "pt": "https://ticketwhistle.com/pt/vendas/lille-stuttgart-losc-cloture-billetterie-ce-lundi-36f6ceea.html",
     "tr": "https://ticketwhistle.com/tr/satislar/lille-stuttgart-losc-cloture-billetterie-ce-lundi-36f6ceea.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   }
- ]
+ ],
+ "away_sales": []
 }

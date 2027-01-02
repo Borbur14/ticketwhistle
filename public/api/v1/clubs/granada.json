@@ -2,9 +2,9 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2027-01-02T06:59:29.076042+00:00",
- "last_scan": "2027-01-02T06:41:04.957213+00:00",
- "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "generated_at": "2027-01-02T07:28:48.681253+00:00",
+ "last_scan": "2027-01-02T07:10:43.462944+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. 'away_club_id' names the visiting club whose fans can buy in this home-club sale ('away_fans': 'visitors' = a sale for visiting fans, 'general' = a general sale open to everyone), else null. Always confirm on the official page before buying.",
  "club": {
   "id": "granada",
   "name": "Granada CF",
@@ -63,7 +63,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-22T09:58:07.027864+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/granada.html",
    "official_tickets": "https://www.granadacf.es",
    "slug": "granada-pone-venta-entradas-recibir-almeria-primer-partido-23474682",
@@ -76,7 +76,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/granada-pone-venta-entradas-recibir-almeria-primer-partido-23474682.html",
     "pt": "https://ticketwhistle.com/pt/vendas/granada-pone-venta-entradas-recibir-almeria-primer-partido-23474682.html",
     "tr": "https://ticketwhistle.com/tr/satislar/granada-pone-venta-entradas-recibir-almeria-primer-partido-23474682.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "ad84baac86811382",
@@ -99,7 +101,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-14T11:22:19.035647+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/granada.html",
    "official_tickets": "https://www.granadacf.es",
    "slug": "granada-pone-venta-entradas-partido-cd-castellon-ad84baac",
@@ -112,7 +114,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/granada-pone-venta-entradas-partido-cd-castellon-ad84baac.html",
     "pt": "https://ticketwhistle.com/pt/vendas/granada-pone-venta-entradas-partido-cd-castellon-ad84baac.html",
     "tr": "https://ticketwhistle.com/tr/satislar/granada-pone-venta-entradas-partido-cd-castellon-ad84baac.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "76356f9768848422",
@@ -148,7 +152,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/granada-pone-venta-entradas-recibir-athletic-prioridad-abonados-76356f97.html",
     "pt": "https://ticketwhistle.com/pt/vendas/granada-pone-venta-entradas-recibir-athletic-prioridad-abonados-76356f97.html",
     "tr": "https://ticketwhistle.com/tr/satislar/granada-pone-venta-entradas-recibir-athletic-prioridad-abonados-76356f97.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "abd694a9a43b1231",
@@ -184,7 +190,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/granada-pone-venta-entradas-encuentro-girona-abd694a9.html",
     "pt": "https://ticketwhistle.com/pt/vendas/granada-pone-venta-entradas-encuentro-girona-abd694a9.html",
     "tr": "https://ticketwhistle.com/tr/satislar/granada-pone-venta-entradas-encuentro-girona-abd694a9.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "5005bbb065f17304",
@@ -220,7 +228,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/granada-mejor-regalo-es-vivirlo-ya-estan-venta-5005bbb0.html",
     "pt": "https://ticketwhistle.com/pt/vendas/granada-mejor-regalo-es-vivirlo-ya-estan-venta-5005bbb0.html",
     "tr": "https://ticketwhistle.com/tr/satislar/granada-mejor-regalo-es-vivirlo-ya-estan-venta-5005bbb0.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "b2980f74eb726621",
@@ -256,7 +266,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/granada-pone-venta-entradas-partido-cd-tenerife-b2980f74.html",
     "pt": "https://ticketwhistle.com/pt/vendas/granada-pone-venta-entradas-partido-cd-tenerife-b2980f74.html",
     "tr": "https://ticketwhistle.com/tr/satislar/granada-pone-venta-entradas-partido-cd-tenerife-b2980f74.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "e5bceb43d52bbf82",
@@ -292,7 +304,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/granada-pone-venta-entradas-visitantes-partido-real-sporting-e5bceb43.html",
     "pt": "https://ticketwhistle.com/pt/vendas/granada-pone-venta-entradas-visitantes-partido-real-sporting-e5bceb43.html",
     "tr": "https://ticketwhistle.com/tr/satislar/granada-pone-venta-entradas-visitantes-partido-real-sporting-e5bceb43.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "f100794cc95afc74",
@@ -328,7 +342,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/granada-pone-venta-entradas-visitantes-partido-copa-rey-f100794c.html",
     "pt": "https://ticketwhistle.com/pt/vendas/granada-pone-venta-entradas-visitantes-partido-copa-rey-f100794c.html",
     "tr": "https://ticketwhistle.com/tr/satislar/granada-pone-venta-entradas-visitantes-partido-copa-rey-f100794c.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "967aeec4cfa313a6",
@@ -364,7 +380,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/granada-pone-disposicion-sus-aficionados-entradas-partido-ad-967aeec4.html",
     "pt": "https://ticketwhistle.com/pt/vendas/granada-pone-disposicion-sus-aficionados-entradas-partido-ad-967aeec4.html",
     "tr": "https://ticketwhistle.com/tr/satislar/granada-pone-disposicion-sus-aficionados-entradas-partido-ad-967aeec4.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "6a88e8e4bae10fe7",
@@ -400,7 +418,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/granada-venta-entradas-visitantes-ce-sabadell-6a88e8e4.html",
     "pt": "https://ticketwhistle.com/pt/vendas/granada-venta-entradas-visitantes-ce-sabadell-6a88e8e4.html",
     "tr": "https://ticketwhistle.com/tr/satislar/granada-venta-entradas-visitantes-ce-sabadell-6a88e8e4.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "3ec05314df6706f0",
@@ -436,7 +456,10 @@
     "de": "https://ticketwhistle.com/de/verkauf/granada-pone-disposicion-sus-aficionados-entradas-partido-palmas-3ec05314.html",
     "pt": "https://ticketwhistle.com/pt/vendas/granada-pone-disposicion-sus-aficionados-entradas-partido-palmas-3ec05314.html",
     "tr": "https://ticketwhistle.com/tr/satislar/granada-pone-disposicion-sus-aficionados-entradas-partido-palmas-3ec05314.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   }
- ]
+ ],
+ "away_sales": []
 }

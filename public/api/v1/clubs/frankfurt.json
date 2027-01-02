@@ -2,9 +2,9 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2027-01-02T06:59:29.076042+00:00",
- "last_scan": "2027-01-02T06:41:04.957213+00:00",
- "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "generated_at": "2027-01-02T07:28:48.681253+00:00",
+ "last_scan": "2027-01-02T07:10:43.462944+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. 'away_club_id' names the visiting club whose fans can buy in this home-club sale ('away_fans': 'visitors' = a sale for visiting fans, 'general' = a general sale open to everyone), else null. Always confirm on the official page before buying.",
  "club": {
   "id": "frankfurt",
   "name": "Eintracht Frankfurt",
@@ -76,7 +76,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/frankfurt-auswartstickets-gegen-augsburg-470188fd.html",
     "pt": "https://ticketwhistle.com/pt/vendas/frankfurt-auswartstickets-gegen-augsburg-470188fd.html",
     "tr": "https://ticketwhistle.com/tr/satislar/frankfurt-auswartstickets-gegen-augsburg-470188fd.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "7e7c795584e4ec2b",
@@ -112,7 +114,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/frankfurt-heimtickets-gegen-monchengladbach-leverkusen-und-elversberg-7e7c7955.html",
     "pt": "https://ticketwhistle.com/pt/vendas/frankfurt-heimtickets-gegen-monchengladbach-leverkusen-und-elversberg-7e7c7955.html",
     "tr": "https://ticketwhistle.com/tr/satislar/frankfurt-heimtickets-gegen-monchengladbach-leverkusen-und-elversberg-7e7c7955.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "acd328b8cdd8fea1",
@@ -148,7 +152,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/frankfurt-auswartstickets-gegen-elversberg-acd328b8.html",
     "pt": "https://ticketwhistle.com/pt/vendas/frankfurt-auswartstickets-gegen-elversberg-acd328b8.html",
     "tr": "https://ticketwhistle.com/tr/satislar/frankfurt-auswartstickets-gegen-elversberg-acd328b8.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "1752ce09edbc1b85",
@@ -184,7 +190,10 @@
     "de": "https://ticketwhistle.com/de/verkauf/frankfurt-auswartstickets-gegen-bremen-1752ce09.html",
     "pt": "https://ticketwhistle.com/pt/vendas/frankfurt-auswartstickets-gegen-bremen-1752ce09.html",
     "tr": "https://ticketwhistle.com/tr/satislar/frankfurt-auswartstickets-gegen-bremen-1752ce09.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   }
- ]
+ ],
+ "away_sales": []
 }

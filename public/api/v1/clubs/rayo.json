@@ -2,9 +2,9 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2027-01-02T06:59:29.076042+00:00",
- "last_scan": "2027-01-02T06:41:04.957213+00:00",
- "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "generated_at": "2027-01-02T07:28:48.681253+00:00",
+ "last_scan": "2027-01-02T07:10:43.462944+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. 'away_club_id' names the visiting club whose fans can buy in this home-club sale ('away_fans': 'visitors' = a sale for visiting fans, 'general' = a general sale open to everyone), else null. Always confirm on the official page before buying.",
  "club": {
   "id": "rayo",
   "name": "Rayo Vallecano",
@@ -63,7 +63,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-23T08:18:28.549980+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/rayo.html",
    "official_tickets": "https://entradas.rayovallecano.es/",
    "slug": "rayo-informacion-entradas-vallecano-atletico-madrid-cfa133e3",
@@ -76,7 +76,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/rayo-informacion-entradas-vallecano-atletico-madrid-cfa133e3.html",
     "pt": "https://ticketwhistle.com/pt/vendas/rayo-informacion-entradas-vallecano-atletico-madrid-cfa133e3.html",
     "tr": "https://ticketwhistle.com/tr/satislar/rayo-informacion-entradas-vallecano-atletico-madrid-cfa133e3.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "2e6c15d99d66a08e",
@@ -112,7 +114,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/rayo-entradas-vallecano-malaga-2e6c15d9.html",
     "pt": "https://ticketwhistle.com/pt/vendas/rayo-entradas-vallecano-malaga-2e6c15d9.html",
     "tr": "https://ticketwhistle.com/tr/satislar/rayo-entradas-vallecano-malaga-2e6c15d9.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "23b3b747ac45cede",
@@ -148,7 +152,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/rayo-entradas-vallecano-levante-23b3b747.html",
     "pt": "https://ticketwhistle.com/pt/vendas/rayo-entradas-vallecano-levante-23b3b747.html",
     "tr": "https://ticketwhistle.com/tr/satislar/rayo-entradas-vallecano-levante-23b3b747.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "4c911c271f64a6db",
@@ -171,7 +177,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-02T03:41:08.431996+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/rayo.html",
    "official_tickets": "https://entradas.rayovallecano.es/",
    "slug": "rayo-procedimiento-solicitud-adquisicion-entradas-final-conference-league-4c911c27",
@@ -184,7 +190,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/rayo-procedimiento-solicitud-adquisicion-entradas-final-conference-league-4c911c27.html",
     "pt": "https://ticketwhistle.com/pt/vendas/rayo-procedimiento-solicitud-adquisicion-entradas-final-conference-league-4c911c27.html",
     "tr": "https://ticketwhistle.com/tr/satislar/rayo-procedimiento-solicitud-adquisicion-entradas-final-conference-league-4c911c27.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "d6c4779428564640",
@@ -220,7 +228,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/rayo-informacion-entradas-villarreal-d6c47794.html",
     "pt": "https://ticketwhistle.com/pt/vendas/rayo-informacion-entradas-villarreal-d6c47794.html",
     "tr": "https://ticketwhistle.com/tr/satislar/rayo-informacion-entradas-villarreal-d6c47794.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "608e669a5c09c732",
@@ -256,7 +266,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/rayo-comunicado-oficial-entradas-vallecano-atletico-madrid-608e669a.html",
     "pt": "https://ticketwhistle.com/pt/vendas/rayo-comunicado-oficial-entradas-vallecano-atletico-madrid-608e669a.html",
     "tr": "https://ticketwhistle.com/tr/satislar/rayo-comunicado-oficial-entradas-vallecano-atletico-madrid-608e669a.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "0165dd1c54a05fd9",
@@ -292,7 +304,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/rayo-entradas-sevilla-0165dd1c.html",
     "pt": "https://ticketwhistle.com/pt/vendas/rayo-entradas-sevilla-0165dd1c.html",
     "tr": "https://ticketwhistle.com/tr/satislar/rayo-entradas-sevilla-0165dd1c.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "3dd80d8709b61243",
@@ -328,7 +342,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/rayo-entradas-ce-europa-3dd80d87.html",
     "pt": "https://ticketwhistle.com/pt/vendas/rayo-entradas-ce-europa-3dd80d87.html",
     "tr": "https://ticketwhistle.com/tr/satislar/rayo-entradas-ce-europa-3dd80d87.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "663c944a0977f774",
@@ -364,7 +380,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/rayo-entradas-vallecano-valencia-663c944a.html",
     "pt": "https://ticketwhistle.com/pt/vendas/rayo-entradas-vallecano-valencia-663c944a.html",
     "tr": "https://ticketwhistle.com/tr/satislar/rayo-entradas-vallecano-valencia-663c944a.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "bc713dfc15692ac2",
@@ -400,7 +418,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/rayo-informacion-entradas-real-betis-bc713dfc.html",
     "pt": "https://ticketwhistle.com/pt/vendas/rayo-informacion-entradas-real-betis-bc713dfc.html",
     "tr": "https://ticketwhistle.com/tr/satislar/rayo-informacion-entradas-real-betis-bc713dfc.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "eb1ced1a74ca5893",
@@ -436,7 +456,10 @@
     "de": "https://ticketwhistle.com/de/verkauf/rayo-informacion-entradas-real-sociedad-eb1ced1a.html",
     "pt": "https://ticketwhistle.com/pt/vendas/rayo-informacion-entradas-real-sociedad-eb1ced1a.html",
     "tr": "https://ticketwhistle.com/tr/satislar/rayo-informacion-entradas-real-sociedad-eb1ced1a.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   }
- ]
+ ],
+ "away_sales": []
 }

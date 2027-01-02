@@ -2,9 +2,9 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2027-01-02T06:59:29.076042+00:00",
- "last_scan": "2027-01-02T06:41:04.957213+00:00",
- "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "generated_at": "2027-01-02T07:28:48.681253+00:00",
+ "last_scan": "2027-01-02T07:10:43.462944+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. 'away_club_id' names the visiting club whose fans can buy in this home-club sale ('away_fans': 'visitors' = a sale for visiting fans, 'general' = a general sale open to everyone), else null. Always confirm on the official page before buying.",
  "club": {
   "id": "leeds",
   "name": "Leeds United",
@@ -71,7 +71,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2027-01-02T00:32:48.511339+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/leeds.html",
    "official_tickets": "https://tickets.leedsunited.com/",
    "slug": "leeds-ticket-information-revealed-chelsea-clash-a5cb79be",
@@ -84,7 +84,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-revealed-chelsea-clash-a5cb79be.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-revealed-chelsea-clash-a5cb79be.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-revealed-chelsea-clash-a5cb79be.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "54f83a82e4c1fb61",
@@ -107,7 +109,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2027-01-02T00:32:48.511339+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/leeds.html",
    "official_tickets": "https://tickets.leedsunited.com/",
    "slug": "leeds-ticket-information-revealed-chelsea-clash-54f83a82",
@@ -120,7 +122,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-revealed-chelsea-clash-54f83a82.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-revealed-chelsea-clash-54f83a82.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-revealed-chelsea-clash-54f83a82.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "3ac3ce284e111255",
@@ -143,7 +147,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2027-01-02T00:32:48.511339+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/leeds.html",
    "official_tickets": "https://tickets.leedsunited.com/",
    "slug": "leeds-ticket-information-revealed-chelsea-clash-3ac3ce28",
@@ -156,7 +160,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-revealed-chelsea-clash-3ac3ce28.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-revealed-chelsea-clash-3ac3ce28.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-revealed-chelsea-clash-3ac3ce28.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "84897ea745714fae",
@@ -179,7 +185,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2027-01-02T00:32:48.511339+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/leeds.html",
    "official_tickets": "https://tickets.leedsunited.com/",
    "slug": "leeds-ticket-information-revealed-chelsea-clash-84897ea7",
@@ -192,7 +198,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-revealed-chelsea-clash-84897ea7.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-revealed-chelsea-clash-84897ea7.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-revealed-chelsea-clash-84897ea7.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "cd3273b50bd53889",
@@ -215,7 +223,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2027-01-02T00:32:48.511339+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/leeds.html",
    "official_tickets": "https://tickets.leedsunited.com/",
    "slug": "leeds-ticket-information-revealed-chelsea-clash-cd3273b5",
@@ -228,7 +236,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-revealed-chelsea-clash-cd3273b5.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-revealed-chelsea-clash-cd3273b5.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-revealed-chelsea-clash-cd3273b5.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "93630f975a35e9aa",
@@ -251,7 +261,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2027-01-02T00:32:48.511339+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/leeds.html",
    "official_tickets": "https://tickets.leedsunited.com/",
    "slug": "leeds-ticket-information-revealed-chelsea-clash-93630f97",
@@ -264,7 +274,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-revealed-chelsea-clash-93630f97.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-revealed-chelsea-clash-93630f97.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-revealed-chelsea-clash-93630f97.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "bbdedc65801968b8",
@@ -287,7 +299,7 @@
    "match_at": "2027-01-17T16:30:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-22T16:17:54.797302+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/leeds.html",
    "official_tickets": "https://tickets.leedsunited.com/",
    "slug": "leeds-ticket-information-trip-to-tottenham-hotspur-bbdedc65",
@@ -300,7 +312,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-trip-to-tottenham-hotspur-bbdedc65.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-trip-to-tottenham-hotspur-bbdedc65.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-trip-to-tottenham-hotspur-bbdedc65.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "2b8d24732063e2d1",
@@ -323,7 +337,7 @@
    "match_at": "2027-01-09T17:45:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-16T19:08:36.747742+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/leeds.html",
    "official_tickets": "https://tickets.leedsunited.com/",
    "slug": "leeds-ticket-information-crystal-palace-emirates-fa-cup-2b8d2473",
@@ -336,7 +350,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-crystal-palace-emirates-fa-cup-2b8d2473.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-crystal-palace-emirates-fa-cup-2b8d2473.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-crystal-palace-emirates-fa-cup-2b8d2473.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "9fbdcdc2b38a52f2",
@@ -359,7 +375,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-09T11:23:56.141328+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/leeds.html",
    "official_tickets": "https://tickets.leedsunited.com/",
    "slug": "leeds-ticket-information-manchester-city-fixture-9fbdcdc2",
@@ -372,7 +388,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-manchester-city-fixture-9fbdcdc2.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-manchester-city-fixture-9fbdcdc2.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-manchester-city-fixture-9fbdcdc2.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "5c80ca818cdd54d9",
@@ -395,7 +413,7 @@
    "match_at": "2027-01-17T16:30:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-22T16:17:54.797302+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/leeds.html",
    "official_tickets": "https://tickets.leedsunited.com/",
    "slug": "leeds-ticket-information-trip-to-tottenham-hotspur-5c80ca81",
@@ -408,7 +426,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-trip-to-tottenham-hotspur-5c80ca81.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-trip-to-tottenham-hotspur-5c80ca81.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-trip-to-tottenham-hotspur-5c80ca81.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "3076c1f85894edae",
@@ -431,7 +451,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-09T11:23:56.141328+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/leeds.html",
    "official_tickets": "https://tickets.leedsunited.com/",
    "slug": "leeds-ticket-information-manchester-city-fixture-3076c1f8",
@@ -444,7 +464,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-manchester-city-fixture-3076c1f8.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-manchester-city-fixture-3076c1f8.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-manchester-city-fixture-3076c1f8.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "5616304634880bae",
@@ -467,7 +489,7 @@
    "match_at": "2027-01-09T17:45:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-17T04:48:43.990568+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/leeds.html",
    "official_tickets": "https://tickets.leedsunited.com/",
    "slug": "leeds-ticket-information-crystal-palace-emirates-fa-cup-56163046",
@@ -480,7 +502,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-crystal-palace-emirates-fa-cup-56163046.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-crystal-palace-emirates-fa-cup-56163046.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-crystal-palace-emirates-fa-cup-56163046.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "53afe34b632ff6e5",
@@ -503,7 +527,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-01T23:49:27.051248+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/leeds.html",
    "official_tickets": "https://tickets.leedsunited.com/",
    "slug": "leeds-ticket-information-new-year-s-day-fixture-53afe34b",
@@ -516,7 +540,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-new-year-s-day-fixture-53afe34b.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-new-year-s-day-fixture-53afe34b.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-new-year-s-day-fixture-53afe34b.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "b862f4aa71f84e1e",
@@ -539,7 +565,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-01T23:49:27.051248+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/leeds.html",
    "official_tickets": "https://tickets.leedsunited.com/",
    "slug": "leeds-ticket-information-new-year-s-day-fixture-b862f4aa",
@@ -552,7 +578,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-new-year-s-day-fixture-b862f4aa.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-new-year-s-day-fixture-b862f4aa.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-new-year-s-day-fixture-b862f4aa.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "e22644346578a860",
@@ -575,7 +603,7 @@
    "match_at": "2027-01-09T17:45:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-16T19:08:36.747742+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/leeds.html",
    "official_tickets": "https://tickets.leedsunited.com/",
    "slug": "leeds-ticket-information-crystal-palace-emirates-fa-cup-e2264434",
@@ -588,7 +616,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-crystal-palace-emirates-fa-cup-e2264434.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-crystal-palace-emirates-fa-cup-e2264434.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-crystal-palace-emirates-fa-cup-e2264434.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "30359b3ecf4871aa",
@@ -611,7 +641,7 @@
    "match_at": "2027-01-09T17:45:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-16T19:08:36.747742+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/leeds.html",
    "official_tickets": "https://tickets.leedsunited.com/",
    "slug": "leeds-ticket-information-crystal-palace-emirates-fa-cup-30359b3e",
@@ -624,7 +654,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-crystal-palace-emirates-fa-cup-30359b3e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-crystal-palace-emirates-fa-cup-30359b3e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-crystal-palace-emirates-fa-cup-30359b3e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "f47e66e956e7bb34",
@@ -647,7 +679,7 @@
    "match_at": "2027-01-09T17:45:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-16T19:08:36.747742+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/leeds.html",
    "official_tickets": "https://tickets.leedsunited.com/",
    "slug": "leeds-ticket-information-crystal-palace-emirates-fa-cup-f47e66e9",
@@ -660,7 +692,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-crystal-palace-emirates-fa-cup-f47e66e9.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-crystal-palace-emirates-fa-cup-f47e66e9.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-crystal-palace-emirates-fa-cup-f47e66e9.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "1b44bb2a358fdeb1",
@@ -683,7 +717,7 @@
    "match_at": "2027-01-09T17:45:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-16T19:08:36.747742+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/leeds.html",
    "official_tickets": "https://tickets.leedsunited.com/",
    "slug": "leeds-ticket-information-crystal-palace-emirates-fa-cup-1b44bb2a",
@@ -696,7 +730,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-crystal-palace-emirates-fa-cup-1b44bb2a.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-crystal-palace-emirates-fa-cup-1b44bb2a.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-crystal-palace-emirates-fa-cup-1b44bb2a.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "019d34e617418926",
@@ -719,7 +755,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-09T11:23:56.141328+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/leeds.html",
    "official_tickets": "https://tickets.leedsunited.com/",
    "slug": "leeds-ticket-information-manchester-city-fixture-019d34e6",
@@ -732,7 +768,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-manchester-city-fixture-019d34e6.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-manchester-city-fixture-019d34e6.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-manchester-city-fixture-019d34e6.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "67f4ad05ce59d714",
@@ -755,7 +793,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-09T11:23:56.141328+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/leeds.html",
    "official_tickets": "https://tickets.leedsunited.com/",
    "slug": "leeds-ticket-information-manchester-city-fixture-67f4ad05",
@@ -768,7 +806,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-manchester-city-fixture-67f4ad05.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-manchester-city-fixture-67f4ad05.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-manchester-city-fixture-67f4ad05.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "938f14242b97e6bc",
@@ -791,7 +831,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-09T11:23:56.141328+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/leeds.html",
    "official_tickets": "https://tickets.leedsunited.com/",
    "slug": "leeds-ticket-information-manchester-city-fixture-938f1424",
@@ -804,7 +844,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-manchester-city-fixture-938f1424.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-manchester-city-fixture-938f1424.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-manchester-city-fixture-938f1424.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "dac9a77c4ae42fa7",
@@ -827,7 +869,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-09T11:23:56.141328+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/leeds.html",
    "official_tickets": "https://tickets.leedsunited.com/",
    "slug": "leeds-ticket-information-manchester-city-fixture-dac9a77c",
@@ -840,7 +882,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-manchester-city-fixture-dac9a77c.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-manchester-city-fixture-dac9a77c.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-manchester-city-fixture-dac9a77c.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "229d916af4a0e61c",
@@ -863,7 +907,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-29T17:55:40.870207+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/leeds.html",
    "official_tickets": "https://tickets.leedsunited.com/",
    "slug": "leeds-ticket-information-fulham-home-fixture-229d916a",
@@ -876,7 +920,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-fulham-home-fixture-229d916a.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-fulham-home-fixture-229d916a.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-fulham-home-fixture-229d916a.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "6e7ed2f1dd7079d4",
@@ -899,7 +945,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-27T06:43:28.919662+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/leeds.html",
    "official_tickets": "https://tickets.leedsunited.com/",
    "slug": "leeds-ticket-information-fulham-home-fixture-6e7ed2f1",
@@ -912,7 +958,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-fulham-home-fixture-6e7ed2f1.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-fulham-home-fixture-6e7ed2f1.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-fulham-home-fixture-6e7ed2f1.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "77f83512823554d7",
@@ -935,7 +983,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-01T23:49:27.051248+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/leeds.html",
    "official_tickets": "https://tickets.leedsunited.com/",
    "slug": "leeds-ticket-information-new-year-s-day-fixture-77f83512",
@@ -948,7 +996,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-new-year-s-day-fixture-77f83512.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-new-year-s-day-fixture-77f83512.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-new-year-s-day-fixture-77f83512.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "96f235d13cb82ee4",
@@ -971,7 +1021,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-01T23:49:27.051248+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/leeds.html",
    "official_tickets": "https://tickets.leedsunited.com/",
    "slug": "leeds-ticket-information-new-year-s-day-fixture-96f235d1",
@@ -984,7 +1034,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-new-year-s-day-fixture-96f235d1.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-new-year-s-day-fixture-96f235d1.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-new-year-s-day-fixture-96f235d1.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "e74868f40bdf0560",
@@ -1007,7 +1059,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-01T23:49:27.051248+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/leeds.html",
    "official_tickets": "https://tickets.leedsunited.com/",
    "slug": "leeds-ticket-information-new-year-s-day-fixture-e74868f4",
@@ -1020,7 +1072,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-new-year-s-day-fixture-e74868f4.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-new-year-s-day-fixture-e74868f4.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-new-year-s-day-fixture-e74868f4.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "736cabb56bd857fe",
@@ -1043,7 +1097,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-01T23:49:27.051248+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/leeds.html",
    "official_tickets": "https://tickets.leedsunited.com/",
    "slug": "leeds-ticket-information-new-year-s-day-fixture-736cabb5",
@@ -1056,7 +1110,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-new-year-s-day-fixture-736cabb5.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-new-year-s-day-fixture-736cabb5.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-new-year-s-day-fixture-736cabb5.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "31bc7416d726c664",
@@ -1079,7 +1135,7 @@
    "match_at": "2026-12-26T12:30:00+00:00",
    "match_verified": false,
    "first_seen": "2026-11-30T03:36:06.934728+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/leeds.html",
    "official_tickets": "https://tickets.leedsunited.com/",
    "slug": "leeds-ticket-info-boxing-day-aston-villa-trip-31bc7416",
@@ -1092,7 +1148,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-info-boxing-day-aston-villa-trip-31bc7416.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-info-boxing-day-aston-villa-trip-31bc7416.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-info-boxing-day-aston-villa-trip-31bc7416.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "0db1126a899a004e",
@@ -1115,7 +1173,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-27T06:43:28.919662+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/leeds.html",
    "official_tickets": "https://tickets.leedsunited.com/",
    "slug": "leeds-ticket-information-fulham-home-fixture-0db1126a",
@@ -1128,7 +1186,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-fulham-home-fixture-0db1126a.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-fulham-home-fixture-0db1126a.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-fulham-home-fixture-0db1126a.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "774ee410bbc4b238",
@@ -1151,7 +1211,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-30T03:36:06.934728+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/leeds.html",
    "official_tickets": "https://tickets.leedsunited.com/",
    "slug": "leeds-ticket-information-fulham-home-fixture-774ee410",
@@ -1164,7 +1224,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-fulham-home-fixture-774ee410.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-fulham-home-fixture-774ee410.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-fulham-home-fixture-774ee410.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "c05db39787c7f252",
@@ -1187,7 +1249,7 @@
    "match_at": "2026-12-26T12:30:00+00:00",
    "match_verified": false,
    "first_seen": "2026-11-30T03:36:06.934728+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/leeds.html",
    "official_tickets": "https://tickets.leedsunited.com/",
    "slug": "leeds-ticket-info-boxing-day-aston-villa-trip-c05db397",
@@ -1200,7 +1262,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-info-boxing-day-aston-villa-trip-c05db397.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-info-boxing-day-aston-villa-trip-c05db397.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-info-boxing-day-aston-villa-trip-c05db397.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "1addb990288ed889",
@@ -1223,7 +1287,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-27T06:43:28.919662+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/leeds.html",
    "official_tickets": "https://tickets.leedsunited.com/",
    "slug": "leeds-ticket-information-fulham-home-fixture-1addb990",
@@ -1236,7 +1300,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-fulham-home-fixture-1addb990.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-fulham-home-fixture-1addb990.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-fulham-home-fixture-1addb990.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "3630c75770be4bfa",
@@ -1259,7 +1325,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-27T06:43:28.919662+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/leeds.html",
    "official_tickets": "https://tickets.leedsunited.com/",
    "slug": "leeds-ticket-information-fulham-home-fixture-3630c757",
@@ -1272,7 +1338,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-fulham-home-fixture-3630c757.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-fulham-home-fixture-3630c757.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-fulham-home-fixture-3630c757.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "5823f233df2eb5b3",
@@ -1295,7 +1363,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-29T17:55:40.870207+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/leeds.html",
    "official_tickets": "https://tickets.leedsunited.com/",
    "slug": "leeds-ticket-information-ipswich-fixture-5823f233",
@@ -1308,7 +1376,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-ipswich-fixture-5823f233.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-ipswich-fixture-5823f233.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-ipswich-fixture-5823f233.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "a7ff3c59d8384b2f",
@@ -1331,7 +1401,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-27T06:43:28.919662+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/leeds.html",
    "official_tickets": "https://tickets.leedsunited.com/",
    "slug": "leeds-ticket-information-ipswich-fixture-a7ff3c59",
@@ -1344,7 +1414,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-ipswich-fixture-a7ff3c59.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-ipswich-fixture-a7ff3c59.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-ipswich-fixture-a7ff3c59.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "10c5c5ed0be0ab75",
@@ -1380,7 +1452,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-ipswich-fixture-10c5c5ed.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-ipswich-fixture-10c5c5ed.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-ipswich-fixture-10c5c5ed.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "ebfe351147d9bcc2",
@@ -1416,7 +1490,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-ipswich-fixture-ebfe3511.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-ipswich-fixture-ebfe3511.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-ipswich-fixture-ebfe3511.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "d228093b8eab9665",
@@ -1452,7 +1528,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-coventry-clash-d228093b.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-coventry-clash-d228093b.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-coventry-clash-d228093b.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "2e00baf2fd1f5d06",
@@ -1488,7 +1566,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-coventry-clash-2e00baf2.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-coventry-clash-2e00baf2.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-coventry-clash-2e00baf2.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "0a0ec28b67fba8b0",
@@ -1511,7 +1591,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-27T06:43:28.919662+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/leeds.html",
    "official_tickets": "https://tickets.leedsunited.com/",
    "slug": "leeds-ticket-information-ipswich-fixture-0a0ec28b",
@@ -1524,7 +1604,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-ipswich-fixture-0a0ec28b.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-ipswich-fixture-0a0ec28b.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-ipswich-fixture-0a0ec28b.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "a09704695285044d",
@@ -1547,7 +1629,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-30T03:36:06.934728+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/leeds.html",
    "official_tickets": "https://tickets.leedsunited.com/",
    "slug": "leeds-ticket-information-ipswich-fixture-a0970469",
@@ -1560,7 +1642,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-ipswich-fixture-a0970469.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-ipswich-fixture-a0970469.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-ipswich-fixture-a0970469.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "9a02c771345fb523",
@@ -1596,7 +1680,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-ipswich-fixture-9a02c771.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-ipswich-fixture-9a02c771.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-ipswich-fixture-9a02c771.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "92792033b89e8e10",
@@ -1619,7 +1705,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-27T06:43:28.919662+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/leeds.html",
    "official_tickets": "https://tickets.leedsunited.com/",
    "slug": "leeds-ticket-information-ipswich-fixture-92792033",
@@ -1632,7 +1718,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-ipswich-fixture-92792033.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-ipswich-fixture-92792033.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-ipswich-fixture-92792033.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "e53b2a0ab39b0e05",
@@ -1655,7 +1743,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-27T06:43:28.919662+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/leeds.html",
    "official_tickets": "https://tickets.leedsunited.com/",
    "slug": "leeds-ticket-information-ipswich-fixture-e53b2a0a",
@@ -1668,7 +1756,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-ipswich-fixture-e53b2a0a.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-ipswich-fixture-e53b2a0a.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-ipswich-fixture-e53b2a0a.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "f9b5af3125ab83bb",
@@ -1704,7 +1794,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-coventry-clash-f9b5af31.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-coventry-clash-f9b5af31.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-coventry-clash-f9b5af31.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "55a26cabc01aab75",
@@ -1740,7 +1832,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-coventry-clash-55a26cab.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-coventry-clash-55a26cab.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-coventry-clash-55a26cab.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "f05801410b350171",
@@ -1776,7 +1870,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-coventry-clash-f0580141.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-coventry-clash-f0580141.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-coventry-clash-f0580141.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "b99afc9f5c11615f",
@@ -1812,7 +1908,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-coventry-clash-b99afc9f.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-coventry-clash-b99afc9f.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-coventry-clash-b99afc9f.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "a619038e14298737",
@@ -1835,7 +1933,7 @@
    "match_at": "2026-12-02T19:30:00+00:00",
    "match_verified": false,
    "first_seen": "2026-11-30T03:36:06.934728+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/leeds.html",
    "official_tickets": "https://tickets.leedsunited.com/",
    "slug": "leeds-ticket-information-visit-to-manchester-city-a619038e",
@@ -1848,7 +1946,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-visit-to-manchester-city-a619038e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-visit-to-manchester-city-a619038e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-visit-to-manchester-city-a619038e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "bd08ccb6f31ee16c",
@@ -1884,7 +1984,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-visit-to-manchester-city-bd08ccb6.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-visit-to-manchester-city-bd08ccb6.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-visit-to-manchester-city-bd08ccb6.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "87bf6eac96818e62",
@@ -1920,7 +2022,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-coventry-clash-87bf6eac.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-coventry-clash-87bf6eac.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-coventry-clash-87bf6eac.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "6ea4e80e73b5252b",
@@ -1956,7 +2060,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-coventry-clash-6ea4e80e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-coventry-clash-6ea4e80e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-coventry-clash-6ea4e80e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "514f3bca213ef98a",
@@ -1979,7 +2085,7 @@
    "match_at": "2026-12-02T19:30:00+00:00",
    "match_verified": false,
    "first_seen": "2026-11-30T03:36:06.934728+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/leeds.html",
    "official_tickets": "https://tickets.leedsunited.com/",
    "slug": "leeds-ticket-information-visit-to-manchester-city-514f3bca",
@@ -1992,7 +2098,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-visit-to-manchester-city-514f3bca.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-visit-to-manchester-city-514f3bca.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-visit-to-manchester-city-514f3bca.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "b6702c0423f457f6",
@@ -2028,7 +2136,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-visit-to-manchester-city-b6702c04.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-visit-to-manchester-city-b6702c04.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-visit-to-manchester-city-b6702c04.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "3591266811f43278",
@@ -2064,7 +2174,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-allocation-and-information-stamford-bridge-trip-35912668.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-allocation-and-information-stamford-bridge-trip-35912668.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-allocation-and-information-stamford-bridge-trip-35912668.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "376998862bc7ca12",
@@ -2100,7 +2212,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-allocation-and-information-stamford-bridge-trip-37699886.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-allocation-and-information-stamford-bridge-trip-37699886.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-allocation-and-information-stamford-bridge-trip-37699886.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "6c9aa8b1d2cfbf6c",
@@ -2136,7 +2250,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-allocation-and-information-stamford-bridge-trip-6c9aa8b1.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-allocation-and-information-stamford-bridge-trip-6c9aa8b1.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-allocation-and-information-stamford-bridge-trip-6c9aa8b1.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "2a218ecba90d5b97",
@@ -2172,7 +2288,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-allocation-and-information-stamford-bridge-trip-2a218ecb.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-allocation-and-information-stamford-bridge-trip-2a218ecb.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-allocation-and-information-stamford-bridge-trip-2a218ecb.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "11478a1e2e020b5e",
@@ -2208,7 +2326,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-spurs-clash-11478a1e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-spurs-clash-11478a1e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-spurs-clash-11478a1e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "7c5b47f6de95aeca",
@@ -2244,7 +2364,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-spurs-clash-7c5b47f6.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-spurs-clash-7c5b47f6.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-spurs-clash-7c5b47f6.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "9ce147345ae74d17",
@@ -2280,7 +2402,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-spurs-clash-9ce14734.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-spurs-clash-9ce14734.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-spurs-clash-9ce14734.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "e171f7ec12b0d6a4",
@@ -2316,7 +2440,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-spurs-clash-e171f7ec.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-spurs-clash-e171f7ec.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-spurs-clash-e171f7ec.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "846d2d9ddd8201ee",
@@ -2352,7 +2478,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-spurs-clash-846d2d9d.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-spurs-clash-846d2d9d.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-spurs-clash-846d2d9d.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "5f1e7f52f951f951",
@@ -2388,7 +2516,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-spurs-clash-5f1e7f52.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-spurs-clash-5f1e7f52.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-spurs-clash-5f1e7f52.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "e8e3a02c819f0cec",
@@ -2424,7 +2554,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-spurs-clash-e8e3a02c.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-spurs-clash-e8e3a02c.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-spurs-clash-e8e3a02c.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "4206b225e08ada40",
@@ -2460,7 +2592,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-bournemouth-trip-4206b225.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-bournemouth-trip-4206b225.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-bournemouth-trip-4206b225.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "80fed27b7728afcc",
@@ -2496,7 +2630,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-bournemouth-trip-80fed27b.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-bournemouth-trip-80fed27b.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-bournemouth-trip-80fed27b.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "83877fd51f161667",
@@ -2532,7 +2668,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-bournemouth-trip-83877fd5.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-bournemouth-trip-83877fd5.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-bournemouth-trip-83877fd5.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "08ed356d0ad3649b",
@@ -2568,7 +2706,10 @@
     "de": "https://ticketwhistle.com/de/verkauf/leeds-ticket-information-bournemouth-trip-08ed356d.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leeds-ticket-information-bournemouth-trip-08ed356d.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leeds-ticket-information-bournemouth-trip-08ed356d.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   }
- ]
+ ],
+ "away_sales": []
 }

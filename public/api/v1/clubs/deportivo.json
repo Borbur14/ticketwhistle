@@ -2,9 +2,9 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2027-01-02T06:59:29.076042+00:00",
- "last_scan": "2027-01-02T06:41:04.957213+00:00",
- "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "generated_at": "2027-01-02T07:28:48.681253+00:00",
+ "last_scan": "2027-01-02T07:10:43.462944+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. 'away_club_id' names the visiting club whose fans can buy in this home-club sale ('away_fans': 'visitors' = a sale for visiting fans, 'general' = a general sale open to everyone), else null. Always confirm on the official page before buying.",
  "club": {
   "id": "deportivo",
   "name": "RC Deportivo",
@@ -74,7 +74,7 @@
    "match_at": "2027-01-06T18:45:00+01:00",
    "match_verified": false,
    "first_seen": "2026-12-28T10:04:35.474138+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/deportivo.html",
    "official_tickets": "https://ticketing.rcdeportivo.es/",
    "slug": "deportivo-abierto-plazo-solicitud-entradas-partido-copa-rey-1c59b2ec",
@@ -87,7 +87,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/deportivo-abierto-plazo-solicitud-entradas-partido-copa-rey-1c59b2ec.html",
     "pt": "https://ticketwhistle.com/pt/vendas/deportivo-abierto-plazo-solicitud-entradas-partido-copa-rey-1c59b2ec.html",
     "tr": "https://ticketwhistle.com/tr/satislar/deportivo-abierto-plazo-solicitud-entradas-partido-copa-rey-1c59b2ec.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "9966ec5ec5499700",
@@ -123,7 +125,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/deportivo-venta-entradas-publico-depor-rayo-vallecano-sabado-9966ec5e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/deportivo-venta-entradas-publico-depor-rayo-vallecano-sabado-9966ec5e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/deportivo-venta-entradas-publico-depor-rayo-vallecano-sabado-9966ec5e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "46b3a1bcfbe2c8f0",
@@ -146,7 +150,7 @@
    "match_at": "2027-01-03T21:00:00+01:00",
    "match_verified": false,
    "first_seen": "2026-12-21T17:08:56.570635+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/deportivo.html",
    "official_tickets": "https://ticketing.rcdeportivo.es/",
    "slug": "deportivo-abierto-plazo-solicitud-entradas-partido-rc-celta-46b3a1bc",
@@ -159,7 +163,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/deportivo-abierto-plazo-solicitud-entradas-partido-rc-celta-46b3a1bc.html",
     "pt": "https://ticketwhistle.com/pt/vendas/deportivo-abierto-plazo-solicitud-entradas-partido-rc-celta-46b3a1bc.html",
     "tr": "https://ticketwhistle.com/tr/satislar/deportivo-abierto-plazo-solicitud-entradas-partido-rc-celta-46b3a1bc.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "7c2702f552f3d55d",
@@ -195,7 +201,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/deportivo-agotadas-entradas-publico-real-madrid-solo-salen-7c2702f5.html",
     "pt": "https://ticketwhistle.com/pt/vendas/deportivo-agotadas-entradas-publico-real-madrid-solo-salen-7c2702f5.html",
     "tr": "https://ticketwhistle.com/tr/satislar/deportivo-agotadas-entradas-publico-real-madrid-solo-salen-7c2702f5.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "60f31cf851386d0a",
@@ -218,7 +226,7 @@
    "match_at": "2026-12-20T21:00:00+01:00",
    "match_verified": true,
    "first_seen": "2026-12-10T15:00:22.140825+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/deportivo.html",
    "official_tickets": "https://ticketing.rcdeportivo.es/",
    "slug": "deportivo-venta-exclusivamente-abonados-abonadas-deportivistas-deportivistas-ent-60f31cf8",
@@ -231,7 +239,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/deportivo-venta-exclusivamente-abonados-abonadas-deportivistas-deportivistas-ent-60f31cf8.html",
     "pt": "https://ticketwhistle.com/pt/vendas/deportivo-venta-exclusivamente-abonados-abonadas-deportivistas-deportivistas-ent-60f31cf8.html",
     "tr": "https://ticketwhistle.com/tr/satislar/deportivo-venta-exclusivamente-abonados-abonadas-deportivistas-deportivistas-ent-60f31cf8.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "b4be2bcd4430c0c7",
@@ -267,7 +277,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/deportivo-depor-voa-agota-entradas-su-sesion-estreno-b4be2bcd.html",
     "pt": "https://ticketwhistle.com/pt/vendas/deportivo-depor-voa-agota-entradas-su-sesion-estreno-b4be2bcd.html",
     "tr": "https://ticketwhistle.com/tr/satislar/deportivo-depor-voa-agota-entradas-su-sesion-estreno-b4be2bcd.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "c1d5d042982b824b",
@@ -290,7 +302,7 @@
    "match_at": "2026-12-05T14:00:00+01:00",
    "match_verified": false,
    "first_seen": "2026-12-21T17:08:56.570635+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/deportivo.html",
    "official_tickets": "https://ticketing.rcdeportivo.es/",
    "slug": "deportivo-abierto-plazo-solicitud-entradas-partido-real-racing-c1d5d042",
@@ -303,7 +315,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/deportivo-abierto-plazo-solicitud-entradas-partido-real-racing-c1d5d042.html",
     "pt": "https://ticketwhistle.com/pt/vendas/deportivo-abierto-plazo-solicitud-entradas-partido-real-racing-c1d5d042.html",
     "tr": "https://ticketwhistle.com/tr/satislar/deportivo-abierto-plazo-solicitud-entradas-partido-real-racing-c1d5d042.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "263a18b0fdc5d89a",
@@ -326,7 +340,7 @@
    "match_at": "2026-11-21T14:00:00+01:00",
    "match_verified": false,
    "first_seen": "2026-12-21T17:08:56.570635+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/deportivo.html",
    "official_tickets": "https://ticketing.rcdeportivo.es/",
    "slug": "deportivo-abierto-plazo-solicitud-entradas-partido-alaves-sabado-263a18b0",
@@ -339,7 +353,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/deportivo-abierto-plazo-solicitud-entradas-partido-alaves-sabado-263a18b0.html",
     "pt": "https://ticketwhistle.com/pt/vendas/deportivo-abierto-plazo-solicitud-entradas-partido-alaves-sabado-263a18b0.html",
     "tr": "https://ticketwhistle.com/tr/satislar/deportivo-abierto-plazo-solicitud-entradas-partido-alaves-sabado-263a18b0.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "931430ec23b9a457",
@@ -375,7 +391,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/deportivo-este-miercoles-11-noviembre-salen-venta-exclusivamente-931430ec.html",
     "pt": "https://ticketwhistle.com/pt/vendas/deportivo-este-miercoles-11-noviembre-salen-venta-exclusivamente-931430ec.html",
     "tr": "https://ticketwhistle.com/tr/satislar/deportivo-este-miercoles-11-noviembre-salen-venta-exclusivamente-931430ec.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "8ef7627f2ad50367",
@@ -411,7 +429,49 @@
     "de": "https://ticketwhistle.com/de/verkauf/deportivo-este-miercoles-11-noviembre-salen-venta-exclusivamente-8ef7627f.html",
     "pt": "https://ticketwhistle.com/pt/vendas/deportivo-este-miercoles-11-noviembre-salen-venta-exclusivamente-8ef7627f.html",
     "tr": "https://ticketwhistle.com/tr/satislar/deportivo-este-miercoles-11-noviembre-salen-venta-exclusivamente-8ef7627f.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
+  }
+ ],
+ "away_sales": [
+  {
+   "id": "0e9590281b5c5bcb",
+   "club_id": "barcelona",
+   "club": "FC Barcelona",
+   "title": "FC Barcelona v Deportivo De La Coruna · La Liga · Sun 14 Mar",
+   "match_name": "FC Barcelona – Deportivo",
+   "phase": "general_sale",
+   "phase_label_en": "General sale",
+   "opens_at": null,
+   "announced_at": "2026-11-26T13:39:03.898096+00:00",
+   "has_time": false,
+   "timezone": "Europe/Madrid",
+   "league": "LaLiga",
+   "competition": null,
+   "status": "on_sale_or_announced",
+   "source_url": "https://www.fcbarcelona.com/en/tickets/football/regular/champions-league",
+   "source_kind": "platform",
+   "two_sources": false,
+   "match_at": null,
+   "match_verified": false,
+   "first_seen": "2026-11-26T13:39:03.898096+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/barcelona.html",
+   "official_tickets": "https://www.fcbarcelona.es/es/entradas",
+   "slug": "barcelona-deportivo-coruna-liga-sun-14-mar-0e959028",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/barcelona-deportivo-coruna-liga-sun-14-mar-0e959028.html",
+    "en": "https://ticketwhistle.com/en/sales/barcelona-deportivo-coruna-liga-sun-14-mar-0e959028.html",
+    "ar": "https://ticketwhistle.com/ar/sales/barcelona-deportivo-coruna-liga-sun-14-mar-0e959028.html",
+    "it": "https://ticketwhistle.com/it/vendite/barcelona-deportivo-coruna-liga-sun-14-mar-0e959028.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/barcelona-deportivo-coruna-liga-sun-14-mar-0e959028.html",
+    "de": "https://ticketwhistle.com/de/verkauf/barcelona-deportivo-coruna-liga-sun-14-mar-0e959028.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/barcelona-deportivo-coruna-liga-sun-14-mar-0e959028.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/barcelona-deportivo-coruna-liga-sun-14-mar-0e959028.html"
+   },
+   "away_club_id": "deportivo",
+   "away_fans": "general"
   }
  ]
 }

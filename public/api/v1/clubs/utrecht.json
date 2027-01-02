@@ -2,9 +2,9 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2027-01-02T06:59:29.076042+00:00",
- "last_scan": "2027-01-02T06:41:04.957213+00:00",
- "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "generated_at": "2027-01-02T07:28:48.681253+00:00",
+ "last_scan": "2027-01-02T07:10:43.462944+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. 'away_club_id' names the visiting club whose fans can buy in this home-club sale ('away_fans': 'visitors' = a sale for visiting fans, 'general' = a general sale open to everyone), else null. Always confirm on the official page before buying.",
  "club": {
   "id": "utrecht",
   "name": "FC Utrecht",
@@ -63,7 +63,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-23T09:18:28.407693+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/utrecht.html",
    "official_tickets": "https://www.fcutrecht.nl/kaartverkoop/",
    "slug": "utrecht-kaartverkoop-excelsior-van-start-gegaan-c540437a",
@@ -76,7 +76,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/utrecht-kaartverkoop-excelsior-van-start-gegaan-c540437a.html",
     "pt": "https://ticketwhistle.com/pt/vendas/utrecht-kaartverkoop-excelsior-van-start-gegaan-c540437a.html",
     "tr": "https://ticketwhistle.com/tr/satislar/utrecht-kaartverkoop-excelsior-van-start-gegaan-c540437a.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "4bcadd89a9e7bb51",
@@ -99,7 +101,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-16T08:59:05.641864+00:00",
-   "last_checked": "2027-01-02T05:22:30.121087+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/utrecht.html",
    "official_tickets": "https://www.fcutrecht.nl/kaartverkoop/",
    "slug": "utrecht-tickets-voor-eerste-thuisduel-2027-nu-verkrijgbaar-4bcadd89",
@@ -112,7 +114,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/utrecht-tickets-voor-eerste-thuisduel-2027-nu-verkrijgbaar-4bcadd89.html",
     "pt": "https://ticketwhistle.com/pt/vendas/utrecht-tickets-voor-eerste-thuisduel-2027-nu-verkrijgbaar-4bcadd89.html",
     "tr": "https://ticketwhistle.com/tr/satislar/utrecht-tickets-voor-eerste-thuisduel-2027-nu-verkrijgbaar-4bcadd89.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "36ae80b96930b44b",
@@ -148,7 +152,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/utrecht-kaartverkoop-sc-heerenveen-van-start-gegaan-36ae80b9.html",
     "pt": "https://ticketwhistle.com/pt/vendas/utrecht-kaartverkoop-sc-heerenveen-van-start-gegaan-36ae80b9.html",
     "tr": "https://ticketwhistle.com/tr/satislar/utrecht-kaartverkoop-sc-heerenveen-van-start-gegaan-36ae80b9.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "898bdf7a855c5163",
@@ -184,7 +190,10 @@
     "de": "https://ticketwhistle.com/de/verkauf/utrecht-tickets-fortuna-sittard-nu-verkrijgbaar-898bdf7a.html",
     "pt": "https://ticketwhistle.com/pt/vendas/utrecht-tickets-fortuna-sittard-nu-verkrijgbaar-898bdf7a.html",
     "tr": "https://ticketwhistle.com/tr/satislar/utrecht-tickets-fortuna-sittard-nu-verkrijgbaar-898bdf7a.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   }
- ]
+ ],
+ "away_sales": []
 }

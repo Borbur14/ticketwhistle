@@ -2,9 +2,9 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2027-01-02T06:59:29.076042+00:00",
- "last_scan": "2027-01-02T06:41:04.957213+00:00",
- "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "generated_at": "2027-01-02T07:28:48.681253+00:00",
+ "last_scan": "2027-01-02T07:10:43.462944+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. 'away_club_id' names the visiting club whose fans can buy in this home-club sale ('away_fans': 'visitors' = a sale for visiting fans, 'general' = a general sale open to everyone), else null. Always confirm on the official page before buying.",
  "club": {
   "id": "leipzig",
   "name": "RB Leipzig",
@@ -76,7 +76,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leipzig-ticketinfos-1-koln-rb-76b9f851.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leipzig-ticketinfos-1-koln-rb-76b9f851.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leipzig-ticketinfos-1-koln-rb-76b9f851.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "2051402eed00aafa",
@@ -99,7 +101,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-30T14:49:44.880152+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/leipzig.html",
    "official_tickets": "https://rbleipzig.com/de/matches-tickets",
    "slug": "leipzig-vorverkauf-gestartet-tickets-fur-das-spiel-in-2051402e",
@@ -112,7 +114,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leipzig-vorverkauf-gestartet-tickets-fur-das-spiel-in-2051402e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leipzig-vorverkauf-gestartet-tickets-fur-das-spiel-in-2051402e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leipzig-vorverkauf-gestartet-tickets-fur-das-spiel-in-2051402e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "f1450325d67cd0e8",
@@ -148,7 +152,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leipzig-ticket-und-auswartsinfos-fur-das-bundesliga-spiel-f1450325.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leipzig-ticket-und-auswartsinfos-fur-das-bundesliga-spiel-f1450325.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leipzig-ticket-und-auswartsinfos-fur-das-bundesliga-spiel-f1450325.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "19327ea11671b44a",
@@ -184,7 +190,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leipzig-neue-tickets-fur-bremen-und-gladbach-19327ea1.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leipzig-neue-tickets-fur-bremen-und-gladbach-19327ea1.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leipzig-neue-tickets-fur-bremen-und-gladbach-19327ea1.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "aedd2de81f11e6ee",
@@ -220,7 +228,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leipzig-tickets-fur-das-duell-gegen-den-sv-aedd2de8.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leipzig-tickets-fur-das-duell-gegen-den-sv-aedd2de8.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leipzig-tickets-fur-das-duell-gegen-den-sv-aedd2de8.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "e5716774fd111cae",
@@ -256,7 +266,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leipzig-manchester-united-gegen-rb-auswartstickets-e5716774.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leipzig-manchester-united-gegen-rb-auswartstickets-e5716774.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leipzig-manchester-united-gegen-rb-auswartstickets-e5716774.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "33209d15dc7a1723",
@@ -292,7 +304,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leipzig-ab-sofort-tickets-fur-das-cl-auswartsspiel-33209d15.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leipzig-ab-sofort-tickets-fur-das-cl-auswartsspiel-33209d15.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leipzig-ab-sofort-tickets-fur-das-cl-auswartsspiel-33209d15.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "b5bdd12c2a5f9409",
@@ -328,7 +342,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leipzig-ticket-und-auswartsspielinfos-manchester-united-rb-b5bdd12c.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leipzig-ticket-und-auswartsspielinfos-manchester-united-rb-b5bdd12c.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leipzig-ticket-und-auswartsspielinfos-manchester-united-rb-b5bdd12c.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "87f985103d3e461f",
@@ -364,7 +380,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leipzig-ab-sofort-tickets-furs-spiel-in-hoffenheim-87f98510.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leipzig-ab-sofort-tickets-furs-spiel-in-hoffenheim-87f98510.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leipzig-ab-sofort-tickets-furs-spiel-in-hoffenheim-87f98510.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "e8e20a80bb190a14",
@@ -400,7 +418,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leipzig-vvk-lauft-tickets-fur-das-spiel-in-e8e20a80.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leipzig-vvk-lauft-tickets-fur-das-spiel-in-e8e20a80.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leipzig-vvk-lauft-tickets-fur-das-spiel-in-e8e20a80.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "052ed45da505a3bd",
@@ -436,7 +456,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leipzig-tickets-fur-das-duell-gegen-mainz-05-052ed45d.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leipzig-tickets-fur-das-duell-gegen-mainz-05-052ed45d.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leipzig-tickets-fur-das-duell-gegen-mainz-05-052ed45d.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "f602cc11368710bd",
@@ -472,7 +494,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leipzig-neue-tickets-fur-stuttgart-shakhtar-und-hoffenheim-f602cc11.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leipzig-neue-tickets-fur-stuttgart-shakhtar-und-hoffenheim-f602cc11.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leipzig-neue-tickets-fur-stuttgart-shakhtar-und-hoffenheim-f602cc11.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "65c85035b9a3981b",
@@ -508,7 +532,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leipzig-tickets-fur-das-duell-gegen-shakhtar-donetsk-65c85035.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leipzig-tickets-fur-das-duell-gegen-shakhtar-donetsk-65c85035.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leipzig-tickets-fur-das-duell-gegen-shakhtar-donetsk-65c85035.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "a1bc2e55952d3273",
@@ -544,7 +570,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leipzig-ticketinfos-sc-paderborn-07-gegen-rb-a1bc2e55.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leipzig-ticketinfos-sc-paderborn-07-gegen-rb-a1bc2e55.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leipzig-ticketinfos-sc-paderborn-07-gegen-rb-a1bc2e55.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "eb977ce5fc8f5e75",
@@ -580,7 +608,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leipzig-tickets-fur-das-duell-gegen-borussia-dortmund-eb977ce5.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leipzig-tickets-fur-das-duell-gegen-borussia-dortmund-eb977ce5.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leipzig-tickets-fur-das-duell-gegen-borussia-dortmund-eb977ce5.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "bc2f517e41980f48",
@@ -616,7 +646,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leipzig-tickets-furs-heimspiel-gegen-lens-sichern-bc2f517e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leipzig-tickets-furs-heimspiel-gegen-lens-sichern-bc2f517e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leipzig-tickets-furs-heimspiel-gegen-lens-sichern-bc2f517e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "c208a80d68562322",
@@ -652,7 +684,10 @@
     "de": "https://ticketwhistle.com/de/verkauf/leipzig-vvk-lauft-tickets-fur-das-pokalspiel-in-c208a80d.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leipzig-vvk-lauft-tickets-fur-das-pokalspiel-in-c208a80d.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leipzig-vvk-lauft-tickets-fur-das-pokalspiel-in-c208a80d.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   }
- ]
+ ],
+ "away_sales": []
 }

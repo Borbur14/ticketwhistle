@@ -2,9 +2,9 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2027-01-02T06:59:29.076042+00:00",
- "last_scan": "2027-01-02T06:41:04.957213+00:00",
- "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "generated_at": "2027-01-02T07:28:48.681253+00:00",
+ "last_scan": "2027-01-02T07:10:43.462944+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. 'away_club_id' names the visiting club whose fans can buy in this home-club sale ('away_fans': 'visitors' = a sale for visiting fans, 'general' = a general sale open to everyone), else null. Always confirm on the official page before buying.",
  "club": {
   "id": "famalicao",
   "name": "FC Famalicão",
@@ -69,7 +69,7 @@
    "match_at": "2027-01-09T20:15:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-28T05:16:25.982723+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/famalicao.html",
    "official_tickets": "https://www.fcfamalicao.pt",
    "slug": "famalicao-allianz-cup-final-leiria-se-se-apurar-5cafa41d",
@@ -82,7 +82,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/famalicao-allianz-cup-final-leiria-se-se-apurar-5cafa41d.html",
     "pt": "https://ticketwhistle.com/pt/vendas/famalicao-allianz-cup-final-leiria-se-se-apurar-5cafa41d.html",
     "tr": "https://ticketwhistle.com/tr/satislar/famalicao-allianz-cup-final-leiria-se-se-apurar-5cafa41d.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "e8482f07b64663a4",
@@ -105,7 +107,7 @@
    "match_at": "2027-01-06T20:15:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-28T05:16:25.982723+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/famalicao.html",
    "official_tickets": "https://www.fcfamalicao.pt",
    "slug": "famalicao-sporting-cp-allianz-cup-meia-final-e8482f07",
@@ -118,7 +120,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/famalicao-sporting-cp-allianz-cup-meia-final-e8482f07.html",
     "pt": "https://ticketwhistle.com/pt/vendas/famalicao-sporting-cp-allianz-cup-meia-final-e8482f07.html",
     "tr": "https://ticketwhistle.com/tr/satislar/famalicao-sporting-cp-allianz-cup-meia-final-e8482f07.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "ea8663510c47b358",
@@ -141,7 +145,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2027-01-01T04:34:16.554072+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/famalicao.html",
    "official_tickets": "https://www.fcfamalicao.pt",
    "slug": "famalicao-bilhetes-rececao-ao-porto-ea866351",
@@ -154,7 +158,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/famalicao-bilhetes-rececao-ao-porto-ea866351.html",
     "pt": "https://ticketwhistle.com/pt/vendas/famalicao-bilhetes-rececao-ao-porto-ea866351.html",
     "tr": "https://ticketwhistle.com/tr/satislar/famalicao-bilhetes-rececao-ao-porto-ea866351.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "9361caab17c9f429",
@@ -190,7 +196,10 @@
     "de": "https://ticketwhistle.com/de/verkauf/famalicao-bilhetes-venda-o-jogo-na-amadora-9361caab.html",
     "pt": "https://ticketwhistle.com/pt/vendas/famalicao-bilhetes-venda-o-jogo-na-amadora-9361caab.html",
     "tr": "https://ticketwhistle.com/tr/satislar/famalicao-bilhetes-venda-o-jogo-na-amadora-9361caab.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   }
- ]
+ ],
+ "away_sales": []
 }

@@ -2,9 +2,9 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2027-01-02T06:59:29.076042+00:00",
- "last_scan": "2027-01-02T06:41:04.957213+00:00",
- "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "generated_at": "2027-01-02T07:28:48.681253+00:00",
+ "last_scan": "2027-01-02T07:10:43.462944+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. 'away_club_id' names the visiting club whose fans can buy in this home-club sale ('away_fans': 'visitors' = a sale for visiting fans, 'general' = a general sale open to everyone), else null. Always confirm on the official page before buying.",
  "club": {
   "id": "sporting-gijon",
   "name": "Real Sporting de Gijón",
@@ -37,52 +37,54 @@
   },
   "official_alternatives": [],
   "sale_patterns": {
-   "sales": 5,
+   "sales": 4,
    "since": "2026-12",
    "phases": {
     "member_sale": 3,
-    "general_sale": 2
+    "general_sale": 1
    },
-   "mostly": "general"
+   "mostly": "members"
   },
   "popularity_rank": 76
  },
  "windows": [
   {
-   "id": "33503966f071fea3",
+   "id": "db0d6c937958db14",
    "club_id": "sporting-gijon",
    "club": "Real Sporting de Gijón",
-   "title": "Entradas Real Sporting-FC Barcelona",
-   "match_name": "Real Sporting – FC Barcelona",
-   "phase": "general_sale",
-   "phase_label_en": "General sale",
-   "opens_at": "2027-01-04T00:00:00+01:00",
-   "announced_at": null,
+   "title": "Nota informativa: entradas Sporting-FC Barcelona",
+   "match_name": "Sporting – FC Barcelona",
+   "phase": "sold_out",
+   "phase_label_en": "Sold out",
+   "opens_at": null,
+   "announced_at": "2026-12-31T19:31:15+01:00",
    "has_time": false,
    "timezone": "Europe/Madrid",
    "league": "Segunda División",
    "competition": null,
-   "status": "upcoming",
-   "source_url": "https://www.realsporting.com/noticias/entradas-real-sporting-fc-barcelona-informacion",
+   "status": "sold_out",
+   "source_url": "https://www.realsporting.com/noticias/nota-informativa-entradas-sporting-fc-barcelona",
    "source_kind": "article",
    "two_sources": false,
    "match_at": null,
    "match_verified": false,
-   "first_seen": "2026-12-24T05:08:20.474274+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "first_seen": "2027-01-02T07:10:43.462944+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/sporting-gijon.html",
    "official_tickets": "https://www.realsporting.com",
-   "slug": "sporting-gijon-entradas-real-barcelona-33503966",
+   "slug": "sporting-gijon-nota-informativa-entradas-barcelona-db0d6c93",
    "pages": {
-    "es": "https://ticketwhistle.com/es/ventas/sporting-gijon-entradas-real-barcelona-33503966.html",
-    "en": "https://ticketwhistle.com/en/sales/sporting-gijon-entradas-real-barcelona-33503966.html",
-    "ar": "https://ticketwhistle.com/ar/sales/sporting-gijon-entradas-real-barcelona-33503966.html",
-    "it": "https://ticketwhistle.com/it/vendite/sporting-gijon-entradas-real-barcelona-33503966.html",
-    "fr": "https://ticketwhistle.com/fr/ventes/sporting-gijon-entradas-real-barcelona-33503966.html",
-    "de": "https://ticketwhistle.com/de/verkauf/sporting-gijon-entradas-real-barcelona-33503966.html",
-    "pt": "https://ticketwhistle.com/pt/vendas/sporting-gijon-entradas-real-barcelona-33503966.html",
-    "tr": "https://ticketwhistle.com/tr/satislar/sporting-gijon-entradas-real-barcelona-33503966.html"
-   }
+    "es": "https://ticketwhistle.com/es/ventas/sporting-gijon-nota-informativa-entradas-barcelona-db0d6c93.html",
+    "en": "https://ticketwhistle.com/en/sales/sporting-gijon-nota-informativa-entradas-barcelona-db0d6c93.html",
+    "ar": "https://ticketwhistle.com/ar/sales/sporting-gijon-nota-informativa-entradas-barcelona-db0d6c93.html",
+    "it": "https://ticketwhistle.com/it/vendite/sporting-gijon-nota-informativa-entradas-barcelona-db0d6c93.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/sporting-gijon-nota-informativa-entradas-barcelona-db0d6c93.html",
+    "de": "https://ticketwhistle.com/de/verkauf/sporting-gijon-nota-informativa-entradas-barcelona-db0d6c93.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/sporting-gijon-nota-informativa-entradas-barcelona-db0d6c93.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/sporting-gijon-nota-informativa-entradas-barcelona-db0d6c93.html"
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "4803ae2f7a40ed89",
@@ -105,7 +107,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-24T05:08:20.474274+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/sporting-gijon.html",
    "official_tickets": "https://www.realsporting.com",
    "slug": "sporting-gijon-entradas-real-barcelona-4803ae2f",
@@ -118,43 +120,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sporting-gijon-entradas-real-barcelona-4803ae2f.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sporting-gijon-entradas-real-barcelona-4803ae2f.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sporting-gijon-entradas-real-barcelona-4803ae2f.html"
-   }
-  },
-  {
-   "id": "293d0765f18e815f",
-   "club_id": "sporting-gijon",
-   "club": "Real Sporting de Gijón",
-   "title": "Jueves: venta prioritaria de entradas",
-   "match_name": null,
-   "phase": "on_sale",
-   "phase_label_en": "On sale",
-   "opens_at": null,
-   "announced_at": "2026-12-29T18:36:57+00:00",
-   "has_time": false,
-   "timezone": "Europe/Madrid",
-   "league": "Segunda División",
-   "competition": null,
-   "status": "on_sale_or_announced",
-   "source_url": "https://www.realsporting.com",
-   "source_kind": "headline",
-   "two_sources": false,
-   "match_at": null,
-   "match_verified": false,
-   "first_seen": "2026-12-31T08:47:13.485415+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
-   "club_page": "https://ticketwhistle.com/en/tickets/sporting-gijon.html",
-   "official_tickets": "https://www.realsporting.com",
-   "slug": "sporting-gijon-jueves-venta-prioritaria-entradas-293d0765",
-   "pages": {
-    "es": "https://ticketwhistle.com/es/ventas/sporting-gijon-jueves-venta-prioritaria-entradas-293d0765.html",
-    "en": "https://ticketwhistle.com/en/sales/sporting-gijon-jueves-venta-prioritaria-entradas-293d0765.html",
-    "ar": "https://ticketwhistle.com/ar/sales/sporting-gijon-jueves-venta-prioritaria-entradas-293d0765.html",
-    "it": "https://ticketwhistle.com/it/vendite/sporting-gijon-jueves-venta-prioritaria-entradas-293d0765.html",
-    "fr": "https://ticketwhistle.com/fr/ventes/sporting-gijon-jueves-venta-prioritaria-entradas-293d0765.html",
-    "de": "https://ticketwhistle.com/de/verkauf/sporting-gijon-jueves-venta-prioritaria-entradas-293d0765.html",
-    "pt": "https://ticketwhistle.com/pt/vendas/sporting-gijon-jueves-venta-prioritaria-entradas-293d0765.html",
-    "tr": "https://ticketwhistle.com/tr/satislar/sporting-gijon-jueves-venta-prioritaria-entradas-293d0765.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "1ddddedb6a842ef4",
@@ -190,7 +158,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sporting-gijon-entradas-nuestros-socios-simpatizantes-1ddddedb.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sporting-gijon-entradas-nuestros-socios-simpatizantes-1ddddedb.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sporting-gijon-entradas-nuestros-socios-simpatizantes-1ddddedb.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "48aa3187d749a07d",
@@ -226,7 +196,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sporting-gijon-entradas-mallorca-48aa3187.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sporting-gijon-entradas-mallorca-48aa3187.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sporting-gijon-entradas-mallorca-48aa3187.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "137e432eed6c76ff",
@@ -245,11 +217,11 @@
    "status": "past",
    "source_url": "https://www.realsporting.com/noticias/entradas-real-sporting-fc-barcelona-informacion",
    "source_kind": "article",
-   "two_sources": true,
+   "two_sources": false,
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-24T05:08:20.474274+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/sporting-gijon.html",
    "official_tickets": "https://www.realsporting.com",
    "slug": "sporting-gijon-entradas-real-barcelona-137e432e",
@@ -262,7 +234,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sporting-gijon-entradas-real-barcelona-137e432e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sporting-gijon-entradas-real-barcelona-137e432e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sporting-gijon-entradas-real-barcelona-137e432e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "3cd6c080d9c60166",
@@ -285,7 +259,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-21T16:08:56.346141+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/sporting-gijon.html",
    "official_tickets": "https://www.realsporting.com",
    "slug": "sporting-gijon-entradas-mallorca-3cd6c080",
@@ -298,7 +272,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sporting-gijon-entradas-mallorca-3cd6c080.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sporting-gijon-entradas-mallorca-3cd6c080.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sporting-gijon-entradas-mallorca-3cd6c080.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "31f60c723f821989",
@@ -334,7 +310,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sporting-gijon-entradas-cadiz-copa-31f60c72.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sporting-gijon-entradas-cadiz-copa-31f60c72.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sporting-gijon-entradas-cadiz-copa-31f60c72.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "af04d7e0d0d1f9a7",
@@ -370,7 +348,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sporting-gijon-entradas-eibar-af04d7e0.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sporting-gijon-entradas-eibar-af04d7e0.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sporting-gijon-entradas-eibar-af04d7e0.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "6f83b507873b8920",
@@ -406,7 +386,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/sporting-gijon-entradas-ce-sabadell-copa-6f83b507.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sporting-gijon-entradas-ce-sabadell-copa-6f83b507.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sporting-gijon-entradas-ce-sabadell-copa-6f83b507.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "8ccac35742400b77",
@@ -442,7 +424,10 @@
     "de": "https://ticketwhistle.com/de/verkauf/sporting-gijon-entradas-almeria-real-8ccac357.html",
     "pt": "https://ticketwhistle.com/pt/vendas/sporting-gijon-entradas-almeria-real-8ccac357.html",
     "tr": "https://ticketwhistle.com/tr/satislar/sporting-gijon-entradas-almeria-real-8ccac357.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   }
- ]
+ ],
+ "away_sales": []
 }

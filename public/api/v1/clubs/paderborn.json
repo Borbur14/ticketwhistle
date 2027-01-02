@@ -2,9 +2,9 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2027-01-02T06:59:29.076042+00:00",
- "last_scan": "2027-01-02T06:41:04.957213+00:00",
- "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "generated_at": "2027-01-02T07:28:48.681253+00:00",
+ "last_scan": "2027-01-02T07:10:43.462944+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. 'away_club_id' names the visiting club whose fans can buy in this home-club sale ('away_fans': 'visitors' = a sale for visiting fans, 'general' = a general sale open to everyone), else null. Always confirm on the official page before buying.",
  "club": {
   "id": "paderborn",
   "name": "SC Paderborn",
@@ -80,7 +80,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/paderborn-auf-nach-berlin-4df985c8.html",
     "pt": "https://ticketwhistle.com/pt/vendas/paderborn-auf-nach-berlin-4df985c8.html",
     "tr": "https://ticketwhistle.com/tr/satislar/paderborn-auf-nach-berlin-4df985c8.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "0f89ccb02610da6c",
@@ -116,7 +118,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/paderborn-freier-verkauf-0f89ccb0.html",
     "pt": "https://ticketwhistle.com/pt/vendas/paderborn-freier-verkauf-0f89ccb0.html",
     "tr": "https://ticketwhistle.com/tr/satislar/paderborn-freier-verkauf-0f89ccb0.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "6c61cd1dd42bdd5e",
@@ -139,7 +143,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-01T16:27:48.464539+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/paderborn.html",
    "official_tickets": "https://www.scp07.de/Tickets-kaufen/",
    "slug": "paderborn-weiterer-verkauf-6c61cd1d",
@@ -152,7 +156,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/paderborn-weiterer-verkauf-6c61cd1d.html",
     "pt": "https://ticketwhistle.com/pt/vendas/paderborn-weiterer-verkauf-6c61cd1d.html",
     "tr": "https://ticketwhistle.com/tr/satislar/paderborn-weiterer-verkauf-6c61cd1d.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "82d5e539e289867c",
@@ -188,7 +194,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/paderborn-vorgezogene-vorverkaufe-82d5e539.html",
     "pt": "https://ticketwhistle.com/pt/vendas/paderborn-vorgezogene-vorverkaufe-82d5e539.html",
     "tr": "https://ticketwhistle.com/tr/satislar/paderborn-vorgezogene-vorverkaufe-82d5e539.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "db2bab0767de556b",
@@ -224,7 +232,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/paderborn-exklusiver-vorverkauf-newsarchiv-sc-07-db2bab07.html",
     "pt": "https://ticketwhistle.com/pt/vendas/paderborn-exklusiver-vorverkauf-newsarchiv-sc-07-db2bab07.html",
     "tr": "https://ticketwhistle.com/tr/satislar/paderborn-exklusiver-vorverkauf-newsarchiv-sc-07-db2bab07.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "9738a98c46a38c64",
@@ -260,7 +270,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/paderborn-groe-nachfrage-9738a98c.html",
     "pt": "https://ticketwhistle.com/pt/vendas/paderborn-groe-nachfrage-9738a98c.html",
     "tr": "https://ticketwhistle.com/tr/satislar/paderborn-groe-nachfrage-9738a98c.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "32328ae28537d081",
@@ -296,7 +308,10 @@
     "de": "https://ticketwhistle.com/de/verkauf/paderborn-exklusiver-vorverkauf-32328ae2.html",
     "pt": "https://ticketwhistle.com/pt/vendas/paderborn-exklusiver-vorverkauf-32328ae2.html",
     "tr": "https://ticketwhistle.com/tr/satislar/paderborn-exklusiver-vorverkauf-32328ae2.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   }
- ]
+ ],
+ "away_sales": []
 }

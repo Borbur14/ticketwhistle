@@ -2,9 +2,9 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2027-01-02T06:59:29.076042+00:00",
- "last_scan": "2027-01-02T06:41:04.957213+00:00",
- "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "generated_at": "2027-01-02T07:28:48.681253+00:00",
+ "last_scan": "2027-01-02T07:10:43.462944+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. 'away_club_id' names the visiting club whose fans can buy in this home-club sale ('away_fans': 'visitors' = a sale for visiting fans, 'general' = a general sale open to everyone), else null. Always confirm on the official page before buying.",
  "club": {
   "id": "villarreal",
   "name": "Villarreal",
@@ -81,7 +81,49 @@
     "de": "https://ticketwhistle.com/de/verkauf/villarreal-venta-entradas-visitantes-sestao-river-351b3aae.html",
     "pt": "https://ticketwhistle.com/pt/vendas/villarreal-venta-entradas-visitantes-sestao-river-351b3aae.html",
     "tr": "https://ticketwhistle.com/tr/satislar/villarreal-venta-entradas-visitantes-sestao-river-351b3aae.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
+  }
+ ],
+ "away_sales": [
+  {
+   "id": "e5c153f4ed2c3f6f",
+   "club_id": "osasuna",
+   "club": "CA Osasuna",
+   "title": "A la venta las entradas del partido ante el Villarreal C. F.",
+   "match_name": null,
+   "phase": "general_sale",
+   "phase_label_en": "General sale",
+   "opens_at": "2026-12-11T09:30:00+01:00",
+   "announced_at": null,
+   "has_time": true,
+   "timezone": "Europe/Madrid",
+   "league": "LaLiga",
+   "competition": null,
+   "status": "past",
+   "source_url": "https://www.osasuna.es/entradas-osasunavillarreal-2026",
+   "source_kind": "article",
+   "two_sources": false,
+   "match_at": null,
+   "match_verified": false,
+   "first_seen": "2026-12-05T18:22:07.623487+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/osasuna.html",
+   "official_tickets": "https://entradas.osasuna.es/",
+   "slug": "osasuna-venta-entradas-partido-villarreal-c-f-e5c153f4",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/osasuna-venta-entradas-partido-villarreal-c-f-e5c153f4.html",
+    "en": "https://ticketwhistle.com/en/sales/osasuna-venta-entradas-partido-villarreal-c-f-e5c153f4.html",
+    "ar": "https://ticketwhistle.com/ar/sales/osasuna-venta-entradas-partido-villarreal-c-f-e5c153f4.html",
+    "it": "https://ticketwhistle.com/it/vendite/osasuna-venta-entradas-partido-villarreal-c-f-e5c153f4.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/osasuna-venta-entradas-partido-villarreal-c-f-e5c153f4.html",
+    "de": "https://ticketwhistle.com/de/verkauf/osasuna-venta-entradas-partido-villarreal-c-f-e5c153f4.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/osasuna-venta-entradas-partido-villarreal-c-f-e5c153f4.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/osasuna-venta-entradas-partido-villarreal-c-f-e5c153f4.html"
+   },
+   "away_club_id": "villarreal",
+   "away_fans": "general"
   }
  ]
 }

@@ -2,9 +2,9 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2027-01-02T06:59:29.076042+00:00",
- "last_scan": "2027-01-02T06:41:04.957213+00:00",
- "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "generated_at": "2027-01-02T07:28:48.681253+00:00",
+ "last_scan": "2027-01-02T07:10:43.462944+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. 'away_club_id' names the visiting club whose fans can buy in this home-club sale ('away_fans': 'visitors' = a sale for visiting fans, 'general' = a general sale open to everyone), else null. Always confirm on the official page before buying.",
  "club": {
   "id": "liverpool",
   "name": "Liverpool",
@@ -79,7 +79,7 @@
    "match_at": "2027-01-16T15:00:00+00:00",
    "match_verified": true,
    "first_seen": "2026-12-29T15:40:39.407834+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/liverpool.html",
    "official_tickets": "https://www.liverpoolfc.com/tickets",
    "slug": "liverpool-crystal-palace-premier-league-sat-16-jan-1c7015d4",
@@ -92,7 +92,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-crystal-palace-premier-league-sat-16-jan-1c7015d4.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-crystal-palace-premier-league-sat-16-jan-1c7015d4.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-crystal-palace-premier-league-sat-16-jan-1c7015d4.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "b89a4b109e99bfec",
@@ -115,7 +117,7 @@
    "match_at": "2027-01-13T20:00:00+00:00",
    "match_verified": true,
    "first_seen": "2026-12-22T16:17:54.797302+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/liverpool.html",
    "official_tickets": "https://www.liverpoolfc.com/tickets",
    "slug": "liverpool-crystal-palace-carabao-cup-wed-13-jan-b89a4b10",
@@ -128,7 +130,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-crystal-palace-carabao-cup-wed-13-jan-b89a4b10.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-crystal-palace-carabao-cup-wed-13-jan-b89a4b10.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-crystal-palace-carabao-cup-wed-13-jan-b89a4b10.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "846f2ef255a5e846",
@@ -151,7 +155,7 @@
    "match_at": "2027-01-24T16:30:00+00:00",
    "match_verified": true,
    "first_seen": "2026-12-29T14:40:38.927235+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/liverpool.html",
    "official_tickets": "https://www.liverpoolfc.com/tickets",
    "slug": "liverpool-manchester-united-premier-league-sun-24-jan-846f2ef2",
@@ -164,7 +168,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-manchester-united-premier-league-sun-24-jan-846f2ef2.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-manchester-united-premier-league-sun-24-jan-846f2ef2.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-manchester-united-premier-league-sun-24-jan-846f2ef2.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "4d996515b5ae0baf",
@@ -187,7 +193,7 @@
    "match_at": "2027-01-24T16:30:00+00:00",
    "match_verified": true,
    "first_seen": "2026-12-29T14:40:38.927235+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/liverpool.html",
    "official_tickets": "https://www.liverpoolfc.com/tickets",
    "slug": "liverpool-manchester-united-premier-league-sun-24-jan-4d996515",
@@ -200,7 +206,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-manchester-united-premier-league-sun-24-jan-4d996515.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-manchester-united-premier-league-sun-24-jan-4d996515.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-manchester-united-premier-league-sun-24-jan-4d996515.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "b0c208f4745873e5",
@@ -223,7 +231,7 @@
    "match_at": "2027-01-24T16:30:00+00:00",
    "match_verified": true,
    "first_seen": "2026-12-29T14:40:38.927235+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/liverpool.html",
    "official_tickets": "https://www.liverpoolfc.com/tickets",
    "slug": "liverpool-manchester-united-premier-league-sun-24-jan-b0c208f4",
@@ -236,7 +244,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-manchester-united-premier-league-sun-24-jan-b0c208f4.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-manchester-united-premier-league-sun-24-jan-b0c208f4.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-manchester-united-premier-league-sun-24-jan-b0c208f4.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "eff3ddd248ca2b24",
@@ -259,7 +269,7 @@
    "match_at": "2027-01-24T16:30:00+00:00",
    "match_verified": true,
    "first_seen": "2026-12-29T14:40:38.927235+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/liverpool.html",
    "official_tickets": "https://www.liverpoolfc.com/tickets",
    "slug": "liverpool-manchester-united-premier-league-sun-24-jan-eff3ddd2",
@@ -272,7 +282,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-manchester-united-premier-league-sun-24-jan-eff3ddd2.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-manchester-united-premier-league-sun-24-jan-eff3ddd2.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-manchester-united-premier-league-sun-24-jan-eff3ddd2.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "8f6a63c815c4237d",
@@ -295,7 +307,7 @@
    "match_at": "2027-01-24T16:30:00+00:00",
    "match_verified": true,
    "first_seen": "2026-12-29T14:40:38.927235+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/liverpool.html",
    "official_tickets": "https://www.liverpoolfc.com/tickets",
    "slug": "liverpool-manchester-united-premier-league-sun-24-jan-8f6a63c8",
@@ -308,7 +320,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-manchester-united-premier-league-sun-24-jan-8f6a63c8.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-manchester-united-premier-league-sun-24-jan-8f6a63c8.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-manchester-united-premier-league-sun-24-jan-8f6a63c8.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "3656c9236077ff36",
@@ -331,7 +345,7 @@
    "match_at": "2027-01-24T16:30:00+00:00",
    "match_verified": true,
    "first_seen": "2026-12-29T14:40:38.927235+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/liverpool.html",
    "official_tickets": "https://www.liverpoolfc.com/tickets",
    "slug": "liverpool-manchester-united-premier-league-sun-24-jan-3656c923",
@@ -344,7 +358,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-manchester-united-premier-league-sun-24-jan-3656c923.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-manchester-united-premier-league-sun-24-jan-3656c923.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-manchester-united-premier-league-sun-24-jan-3656c923.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "07a3a9ffdf1b3612",
@@ -367,7 +383,7 @@
    "match_at": "2027-01-13T20:00:00+00:00",
    "match_verified": true,
    "first_seen": "2026-12-22T16:17:54.797302+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/liverpool.html",
    "official_tickets": "https://www.liverpoolfc.com/tickets",
    "slug": "liverpool-crystal-palace-carabao-cup-wed-13-jan-07a3a9ff",
@@ -380,7 +396,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-crystal-palace-carabao-cup-wed-13-jan-07a3a9ff.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-crystal-palace-carabao-cup-wed-13-jan-07a3a9ff.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-crystal-palace-carabao-cup-wed-13-jan-07a3a9ff.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "f869fcbc0a31dcdb",
@@ -403,7 +421,7 @@
    "match_at": "2027-01-13T20:00:00+00:00",
    "match_verified": true,
    "first_seen": "2026-12-22T16:17:54.797302+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/liverpool.html",
    "official_tickets": "https://www.liverpoolfc.com/tickets",
    "slug": "liverpool-crystal-palace-carabao-cup-wed-13-jan-f869fcbc",
@@ -416,7 +434,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-crystal-palace-carabao-cup-wed-13-jan-f869fcbc.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-crystal-palace-carabao-cup-wed-13-jan-f869fcbc.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-crystal-palace-carabao-cup-wed-13-jan-f869fcbc.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "6b22d248b31990fb",
@@ -439,7 +459,7 @@
    "match_at": "2027-01-13T20:00:00+00:00",
    "match_verified": true,
    "first_seen": "2026-12-22T16:17:54.797302+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/liverpool.html",
    "official_tickets": "https://www.liverpoolfc.com/tickets",
    "slug": "liverpool-crystal-palace-carabao-cup-wed-13-jan-6b22d248",
@@ -452,7 +472,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-crystal-palace-carabao-cup-wed-13-jan-6b22d248.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-crystal-palace-carabao-cup-wed-13-jan-6b22d248.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-crystal-palace-carabao-cup-wed-13-jan-6b22d248.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "0cece2d99911cc01",
@@ -475,7 +497,7 @@
    "match_at": "2027-01-13T20:00:00+00:00",
    "match_verified": true,
    "first_seen": "2026-12-22T16:17:54.797302+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/liverpool.html",
    "official_tickets": "https://www.liverpoolfc.com/tickets",
    "slug": "liverpool-crystal-palace-carabao-cup-wed-13-jan-0cece2d9",
@@ -488,7 +510,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-crystal-palace-carabao-cup-wed-13-jan-0cece2d9.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-crystal-palace-carabao-cup-wed-13-jan-0cece2d9.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-crystal-palace-carabao-cup-wed-13-jan-0cece2d9.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "5a23363dc6637684",
@@ -511,7 +535,7 @@
    "match_at": "2027-01-13T20:00:00+00:00",
    "match_verified": true,
    "first_seen": "2026-12-22T16:17:54.797302+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/liverpool.html",
    "official_tickets": "https://www.liverpoolfc.com/tickets",
    "slug": "liverpool-crystal-palace-carabao-cup-wed-13-jan-5a23363d",
@@ -524,7 +548,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-crystal-palace-carabao-cup-wed-13-jan-5a23363d.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-crystal-palace-carabao-cup-wed-13-jan-5a23363d.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-crystal-palace-carabao-cup-wed-13-jan-5a23363d.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "86fb5df8d399624c",
@@ -547,7 +573,7 @@
    "match_at": "2027-01-24T16:30:00+00:00",
    "match_verified": true,
    "first_seen": "2026-12-29T14:40:38.927235+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/liverpool.html",
    "official_tickets": "https://www.liverpoolfc.com/tickets",
    "slug": "liverpool-manchester-united-premier-league-sun-24-jan-86fb5df8",
@@ -560,7 +586,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-manchester-united-premier-league-sun-24-jan-86fb5df8.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-manchester-united-premier-league-sun-24-jan-86fb5df8.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-manchester-united-premier-league-sun-24-jan-86fb5df8.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "93993665995861b3",
@@ -583,7 +611,7 @@
    "match_at": "2027-01-24T16:30:00+00:00",
    "match_verified": true,
    "first_seen": "2026-12-29T14:40:38.927235+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/liverpool.html",
    "official_tickets": "https://www.liverpoolfc.com/tickets",
    "slug": "liverpool-manchester-united-premier-league-sun-24-jan-93993665",
@@ -596,7 +624,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-manchester-united-premier-league-sun-24-jan-93993665.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-manchester-united-premier-league-sun-24-jan-93993665.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-manchester-united-premier-league-sun-24-jan-93993665.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "6f23d60a7b7779b4",
@@ -619,7 +649,7 @@
    "match_at": "2027-01-09T17:15:00+00:00",
    "match_verified": true,
    "first_seen": "2026-12-31T10:47:13.052376+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/liverpool.html",
    "official_tickets": "https://www.liverpoolfc.com/tickets",
    "slug": "liverpool-nottingham-forest-fa-cup-sat-9-jan-6f23d60a",
@@ -632,7 +662,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-nottingham-forest-fa-cup-sat-9-jan-6f23d60a.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-nottingham-forest-fa-cup-sat-9-jan-6f23d60a.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-nottingham-forest-fa-cup-sat-9-jan-6f23d60a.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "e5562a0d03df846c",
@@ -655,7 +687,7 @@
    "match_at": "2027-01-09T17:15:00+00:00",
    "match_verified": true,
    "first_seen": "2026-12-31T10:47:13.052376+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/liverpool.html",
    "official_tickets": "https://www.liverpoolfc.com/tickets",
    "slug": "liverpool-nottingham-forest-fa-cup-sat-9-jan-e5562a0d",
@@ -668,7 +700,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-nottingham-forest-fa-cup-sat-9-jan-e5562a0d.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-nottingham-forest-fa-cup-sat-9-jan-e5562a0d.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-nottingham-forest-fa-cup-sat-9-jan-e5562a0d.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "4d8bd02ac6dccad2",
@@ -691,7 +725,7 @@
    "match_at": "2027-01-09T17:15:00+00:00",
    "match_verified": true,
    "first_seen": "2026-12-31T10:47:13.052376+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/liverpool.html",
    "official_tickets": "https://www.liverpoolfc.com/tickets",
    "slug": "liverpool-nottingham-forest-fa-cup-sat-9-jan-4d8bd02a",
@@ -704,7 +738,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-nottingham-forest-fa-cup-sat-9-jan-4d8bd02a.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-nottingham-forest-fa-cup-sat-9-jan-4d8bd02a.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-nottingham-forest-fa-cup-sat-9-jan-4d8bd02a.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "3692032bc966c6d0",
@@ -727,7 +763,7 @@
    "match_at": "2027-01-09T17:15:00+00:00",
    "match_verified": true,
    "first_seen": "2026-12-31T10:47:13.052376+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/liverpool.html",
    "official_tickets": "https://www.liverpoolfc.com/tickets",
    "slug": "liverpool-nottingham-forest-fa-cup-sat-9-jan-3692032b",
@@ -740,7 +776,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-nottingham-forest-fa-cup-sat-9-jan-3692032b.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-nottingham-forest-fa-cup-sat-9-jan-3692032b.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-nottingham-forest-fa-cup-sat-9-jan-3692032b.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "126d556e817b829d",
@@ -763,7 +801,7 @@
    "match_at": "2027-01-16T15:00:00+00:00",
    "match_verified": true,
    "first_seen": "2026-12-29T15:40:39.407834+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/liverpool.html",
    "official_tickets": "https://www.liverpoolfc.com/tickets",
    "slug": "liverpool-crystal-palace-premier-league-sat-16-jan-126d556e",
@@ -776,7 +814,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-crystal-palace-premier-league-sat-16-jan-126d556e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-crystal-palace-premier-league-sat-16-jan-126d556e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-crystal-palace-premier-league-sat-16-jan-126d556e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "c44388cf10a8e747",
@@ -799,7 +839,7 @@
    "match_at": "2027-01-16T15:00:00+00:00",
    "match_verified": true,
    "first_seen": "2026-12-29T15:40:39.407834+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/liverpool.html",
    "official_tickets": "https://www.liverpoolfc.com/tickets",
    "slug": "liverpool-crystal-palace-premier-league-sat-16-jan-c44388cf",
@@ -812,7 +852,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-crystal-palace-premier-league-sat-16-jan-c44388cf.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-crystal-palace-premier-league-sat-16-jan-c44388cf.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-crystal-palace-premier-league-sat-16-jan-c44388cf.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "2e243c5e6a89be7b",
@@ -835,7 +877,7 @@
    "match_at": "2027-01-19T20:00:00+00:00",
    "match_verified": true,
    "first_seen": "2026-12-19T12:33:09.134046+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/liverpool.html",
    "official_tickets": "https://www.liverpoolfc.com/tickets",
    "slug": "liverpool-internazionale-champions-league-tue-19-jan-20-2e243c5e",
@@ -848,7 +890,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-internazionale-champions-league-tue-19-jan-20-2e243c5e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-internazionale-champions-league-tue-19-jan-20-2e243c5e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-internazionale-champions-league-tue-19-jan-20-2e243c5e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "812ecfdf45282c69",
@@ -884,7 +928,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-sunderland-premier-league-tue-5-jan-20-812ecfdf.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-sunderland-premier-league-tue-5-jan-20-812ecfdf.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-sunderland-premier-league-tue-5-jan-20-812ecfdf.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "15cf62e5fba52ccd",
@@ -920,7 +966,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-internazionale-champions-league-tue-19-jan-20-15cf62e5.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-internazionale-champions-league-tue-19-jan-20-15cf62e5.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-internazionale-champions-league-tue-19-jan-20-15cf62e5.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "6acc5d131304767f",
@@ -943,7 +991,7 @@
    "match_at": "2027-01-13T20:00:00+00:00",
    "match_verified": true,
    "first_seen": "2026-12-22T16:17:54.797302+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/liverpool.html",
    "official_tickets": "https://www.liverpoolfc.com/tickets",
    "slug": "liverpool-crystal-palace-carabao-cup-wed-13-jan-6acc5d13",
@@ -956,7 +1004,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-crystal-palace-carabao-cup-wed-13-jan-6acc5d13.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-crystal-palace-carabao-cup-wed-13-jan-6acc5d13.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-crystal-palace-carabao-cup-wed-13-jan-6acc5d13.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "eec1eb5aa1354984",
@@ -992,7 +1042,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-internazionale-champions-league-tue-19-jan-20-eec1eb5a.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-internazionale-champions-league-tue-19-jan-20-eec1eb5a.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-internazionale-champions-league-tue-19-jan-20-eec1eb5a.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "7a5752cd45ecfb87",
@@ -1028,7 +1080,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-nottingham-forest-fa-cup-sat-9-jan-7a5752cd.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-nottingham-forest-fa-cup-sat-9-jan-7a5752cd.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-nottingham-forest-fa-cup-sat-9-jan-7a5752cd.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "5a14265dcd39233f",
@@ -1051,7 +1105,7 @@
    "match_at": "2027-01-02T15:00:00+00:00",
    "match_verified": true,
    "first_seen": "2026-12-09T15:43:51.488772+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/liverpool.html",
    "official_tickets": "https://www.liverpoolfc.com/tickets",
    "slug": "liverpool-coventry-city-premier-league-sat-2-jan-5a14265d",
@@ -1064,7 +1118,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-coventry-city-premier-league-sat-2-jan-5a14265d.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-coventry-city-premier-league-sat-2-jan-5a14265d.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-coventry-city-premier-league-sat-2-jan-5a14265d.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "9c7ccdc9e3c17748",
@@ -1100,7 +1156,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-crystal-palace-carabao-cup-wed-13-jan-9c7ccdc9.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-crystal-palace-carabao-cup-wed-13-jan-9c7ccdc9.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-crystal-palace-carabao-cup-wed-13-jan-9c7ccdc9.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "078cfba4fb4f71fb",
@@ -1136,7 +1194,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-nottingham-forest-fa-cup-sat-9-jan-078cfba4.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-nottingham-forest-fa-cup-sat-9-jan-078cfba4.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-nottingham-forest-fa-cup-sat-9-jan-078cfba4.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "1ce490ab10234431",
@@ -1172,7 +1232,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-nottingham-forest-fa-cup-sat-9-jan-1ce490ab.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-nottingham-forest-fa-cup-sat-9-jan-1ce490ab.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-nottingham-forest-fa-cup-sat-9-jan-1ce490ab.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "bf358be5d387b865",
@@ -1208,7 +1270,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-nottingham-forest-fa-cup-sat-9-jan-bf358be5.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-nottingham-forest-fa-cup-sat-9-jan-bf358be5.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-nottingham-forest-fa-cup-sat-9-jan-bf358be5.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "49413cfa82fb42b9",
@@ -1244,7 +1308,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-nottingham-forest-fa-cup-sat-9-jan-49413cfa.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-nottingham-forest-fa-cup-sat-9-jan-49413cfa.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-nottingham-forest-fa-cup-sat-9-jan-49413cfa.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "af4faaf39dc132a5",
@@ -1280,7 +1346,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-sunderland-premier-league-tue-5-jan-20-af4faaf3.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-sunderland-premier-league-tue-5-jan-20-af4faaf3.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-sunderland-premier-league-tue-5-jan-20-af4faaf3.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "a56e5e2c995ea87d",
@@ -1316,7 +1384,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-sunderland-premier-league-tue-5-jan-20-a56e5e2c.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-sunderland-premier-league-tue-5-jan-20-a56e5e2c.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-sunderland-premier-league-tue-5-jan-20-a56e5e2c.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "79c136e9fc65de7c",
@@ -1352,7 +1422,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-internazionale-champions-league-tue-19-jan-20-79c136e9.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-internazionale-champions-league-tue-19-jan-20-79c136e9.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-internazionale-champions-league-tue-19-jan-20-79c136e9.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "321ebf69e261109c",
@@ -1388,7 +1460,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-nottingham-forest-fa-cup-sat-9-jan-321ebf69.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-nottingham-forest-fa-cup-sat-9-jan-321ebf69.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-nottingham-forest-fa-cup-sat-9-jan-321ebf69.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "5f243b4d9e4ce771",
@@ -1424,7 +1498,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-tottenham-hotspur-premier-league-sat-19-dec-5f243b4d.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-tottenham-hotspur-premier-league-sat-19-dec-5f243b4d.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-tottenham-hotspur-premier-league-sat-19-dec-5f243b4d.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "6450211367111eec",
@@ -1460,7 +1536,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-tottenham-hotspur-premier-league-sat-19-dec-64502113.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-tottenham-hotspur-premier-league-sat-19-dec-64502113.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-tottenham-hotspur-premier-league-sat-19-dec-64502113.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "2c1f56a18709c3aa",
@@ -1496,7 +1574,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-tottenham-hotspur-premier-league-sat-19-dec-2c1f56a1.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-tottenham-hotspur-premier-league-sat-19-dec-2c1f56a1.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-tottenham-hotspur-premier-league-sat-19-dec-2c1f56a1.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "02a6d9bbd46be210",
@@ -1532,7 +1612,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-tottenham-hotspur-premier-league-sat-19-dec-02a6d9bb.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-tottenham-hotspur-premier-league-sat-19-dec-02a6d9bb.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-tottenham-hotspur-premier-league-sat-19-dec-02a6d9bb.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "05d98db2e6c8e900",
@@ -1568,7 +1650,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-tottenham-hotspur-premier-league-sat-19-dec-05d98db2.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-tottenham-hotspur-premier-league-sat-19-dec-05d98db2.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-tottenham-hotspur-premier-league-sat-19-dec-05d98db2.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "3cc212aa996c6a47",
@@ -1604,7 +1688,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-tottenham-hotspur-premier-league-sat-19-dec-3cc212aa.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-tottenham-hotspur-premier-league-sat-19-dec-3cc212aa.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-tottenham-hotspur-premier-league-sat-19-dec-3cc212aa.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "38890a3286846a73",
@@ -1640,7 +1726,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-aston-villa-premier-league-wed-30-dec-38890a32.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-aston-villa-premier-league-wed-30-dec-38890a32.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-aston-villa-premier-league-wed-30-dec-38890a32.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "5f4ffbf23ce69644",
@@ -1676,7 +1764,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-aston-villa-premier-league-wed-30-dec-5f4ffbf2.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-aston-villa-premier-league-wed-30-dec-5f4ffbf2.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-aston-villa-premier-league-wed-30-dec-5f4ffbf2.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "745ca91dedc51035",
@@ -1712,7 +1802,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-aston-villa-premier-league-wed-30-dec-745ca91d.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-aston-villa-premier-league-wed-30-dec-745ca91d.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-aston-villa-premier-league-wed-30-dec-745ca91d.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "53fdbfbd42b791ab",
@@ -1748,7 +1840,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-aston-villa-premier-league-wed-30-dec-53fdbfbd.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-aston-villa-premier-league-wed-30-dec-53fdbfbd.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-aston-villa-premier-league-wed-30-dec-53fdbfbd.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "ddef73a993515509",
@@ -1784,7 +1878,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-tottenham-hotspur-premier-league-sat-19-dec-ddef73a9.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-tottenham-hotspur-premier-league-sat-19-dec-ddef73a9.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-tottenham-hotspur-premier-league-sat-19-dec-ddef73a9.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "e87bbf13f712be6f",
@@ -1820,7 +1916,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-tottenham-hotspur-premier-league-sat-19-dec-e87bbf13.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-tottenham-hotspur-premier-league-sat-19-dec-e87bbf13.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-tottenham-hotspur-premier-league-sat-19-dec-e87bbf13.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "64e5eecf290b1345",
@@ -1856,7 +1954,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-hull-city-premier-league-sat-26-dec-64e5eecf.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-hull-city-premier-league-sat-26-dec-64e5eecf.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-hull-city-premier-league-sat-26-dec-64e5eecf.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "51bfd823a6f36c40",
@@ -1892,7 +1992,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-coventry-city-premier-league-sat-2-jan-51bfd823.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-coventry-city-premier-league-sat-2-jan-51bfd823.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-coventry-city-premier-league-sat-2-jan-51bfd823.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "5fce47a19819ac92",
@@ -1928,7 +2030,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-coventry-city-premier-league-sat-2-jan-5fce47a1.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-coventry-city-premier-league-sat-2-jan-5fce47a1.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-coventry-city-premier-league-sat-2-jan-5fce47a1.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "fa5d29b50e877850",
@@ -1964,7 +2068,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-hull-city-premier-league-sat-26-dec-fa5d29b5.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-hull-city-premier-league-sat-26-dec-fa5d29b5.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-hull-city-premier-league-sat-26-dec-fa5d29b5.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "6e39e3ed42aea817",
@@ -1987,7 +2093,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-15T15:30:02.548764+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/liverpool.html",
    "official_tickets": "https://www.liverpoolfc.com/tickets",
    "slug": "liverpool-sunderland-premier-league-tue-5-jan-20-6e39e3ed",
@@ -2000,7 +2106,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-sunderland-premier-league-tue-5-jan-20-6e39e3ed.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-sunderland-premier-league-tue-5-jan-20-6e39e3ed.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-sunderland-premier-league-tue-5-jan-20-6e39e3ed.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "3e2f8ed05d9b6c88",
@@ -2036,7 +2144,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-sunderland-premier-league-tue-5-jan-20-3e2f8ed0.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-sunderland-premier-league-tue-5-jan-20-3e2f8ed0.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-sunderland-premier-league-tue-5-jan-20-3e2f8ed0.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "503e74bb75f61cde",
@@ -2072,7 +2182,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-sunderland-premier-league-tue-5-jan-20-503e74bb.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-sunderland-premier-league-tue-5-jan-20-503e74bb.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-sunderland-premier-league-tue-5-jan-20-503e74bb.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "49216268bcd26333",
@@ -2108,7 +2220,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-sunderland-premier-league-tue-5-jan-20-49216268.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-sunderland-premier-league-tue-5-jan-20-49216268.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-sunderland-premier-league-tue-5-jan-20-49216268.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "23a5bfe7e4850b6d",
@@ -2144,7 +2258,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-sunderland-premier-league-tue-5-jan-20-23a5bfe7.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-sunderland-premier-league-tue-5-jan-20-23a5bfe7.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-sunderland-premier-league-tue-5-jan-20-23a5bfe7.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "e288250f0f3e2c97",
@@ -2180,7 +2296,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-sunderland-premier-league-tue-5-jan-20-e288250f.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-sunderland-premier-league-tue-5-jan-20-e288250f.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-sunderland-premier-league-tue-5-jan-20-e288250f.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "48474d3a1ef4d2c4",
@@ -2216,7 +2334,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-sunderland-premier-league-tue-5-jan-20-48474d3a.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-sunderland-premier-league-tue-5-jan-20-48474d3a.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-sunderland-premier-league-tue-5-jan-20-48474d3a.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "b4fd5f09cea7d344",
@@ -2252,7 +2372,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-tottenham-hotspur-premier-league-sat-19-dec-b4fd5f09.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-tottenham-hotspur-premier-league-sat-19-dec-b4fd5f09.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-tottenham-hotspur-premier-league-sat-19-dec-b4fd5f09.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "1a7b895ee9a18b16",
@@ -2288,7 +2410,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-sunderland-premier-league-tue-5-jan-20-1a7b895e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-sunderland-premier-league-tue-5-jan-20-1a7b895e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-sunderland-premier-league-tue-5-jan-20-1a7b895e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "d69adf9457e83e82",
@@ -2324,7 +2448,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-sunderland-premier-league-tue-5-jan-20-d69adf94.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-sunderland-premier-league-tue-5-jan-20-d69adf94.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-sunderland-premier-league-tue-5-jan-20-d69adf94.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "cc5607a79dddf52d",
@@ -2360,7 +2486,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-leeds-united-premier-league-sat-12-dec-cc5607a7.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-leeds-united-premier-league-sat-12-dec-cc5607a7.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-leeds-united-premier-league-sat-12-dec-cc5607a7.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "c80393ed854cc69f",
@@ -2396,7 +2524,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-aston-villa-premier-league-wed-30-dec-c80393ed.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-aston-villa-premier-league-wed-30-dec-c80393ed.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-aston-villa-premier-league-wed-30-dec-c80393ed.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "e3afd957cb91d904",
@@ -2432,7 +2562,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-aston-villa-premier-league-wed-30-dec-e3afd957.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-aston-villa-premier-league-wed-30-dec-e3afd957.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-aston-villa-premier-league-wed-30-dec-e3afd957.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "ea219e91b8a45742",
@@ -2468,7 +2600,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-aston-villa-premier-league-wed-30-dec-ea219e91.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-aston-villa-premier-league-wed-30-dec-ea219e91.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-aston-villa-premier-league-wed-30-dec-ea219e91.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "889487fa05c613ee",
@@ -2504,7 +2638,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-aston-villa-premier-league-wed-30-dec-889487fa.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-aston-villa-premier-league-wed-30-dec-889487fa.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-aston-villa-premier-league-wed-30-dec-889487fa.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "89cdf39f4b099cf4",
@@ -2540,7 +2676,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-aston-villa-premier-league-wed-30-dec-89cdf39f.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-aston-villa-premier-league-wed-30-dec-89cdf39f.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-aston-villa-premier-league-wed-30-dec-89cdf39f.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "f95ccaa71cfe5b0a",
@@ -2576,7 +2714,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-aston-villa-premier-league-wed-30-dec-f95ccaa7.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-aston-villa-premier-league-wed-30-dec-f95ccaa7.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-aston-villa-premier-league-wed-30-dec-f95ccaa7.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "da9d375191595ee6",
@@ -2612,7 +2752,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-aston-villa-premier-league-wed-30-dec-da9d3751.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-aston-villa-premier-league-wed-30-dec-da9d3751.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-aston-villa-premier-league-wed-30-dec-da9d3751.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "95164cca2c00a8ae",
@@ -2648,7 +2790,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-bournemouth-carabao-cup-wed-16-dec-20-95164cca.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-bournemouth-carabao-cup-wed-16-dec-20-95164cca.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-bournemouth-carabao-cup-wed-16-dec-20-95164cca.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "c5ed24c5c33066cc",
@@ -2684,7 +2828,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-porto-champions-league-wed-9-dec-20-c5ed24c5.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-porto-champions-league-wed-9-dec-20-c5ed24c5.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-porto-champions-league-wed-9-dec-20-c5ed24c5.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "4d64aad58d72a287",
@@ -2720,7 +2866,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-aston-villa-premier-league-wed-30-dec-4d64aad5.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-aston-villa-premier-league-wed-30-dec-4d64aad5.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-aston-villa-premier-league-wed-30-dec-4d64aad5.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "3d4e83a5d01c4979",
@@ -2756,7 +2904,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-aston-villa-premier-league-wed-30-dec-3d4e83a5.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-aston-villa-premier-league-wed-30-dec-3d4e83a5.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-aston-villa-premier-league-wed-30-dec-3d4e83a5.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "9c70913c0a62c3e8",
@@ -2792,7 +2942,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-bournemouth-carabao-cup-wed-16-dec-20-9c70913c.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-bournemouth-carabao-cup-wed-16-dec-20-9c70913c.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-bournemouth-carabao-cup-wed-16-dec-20-9c70913c.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "3f2be854be59bc15",
@@ -2828,7 +2980,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-tottenham-hotspur-premier-league-sat-19-dec-3f2be854.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-tottenham-hotspur-premier-league-sat-19-dec-3f2be854.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-tottenham-hotspur-premier-league-sat-19-dec-3f2be854.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "aa423a184c5aef93",
@@ -2864,7 +3018,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-tottenham-hotspur-premier-league-sat-19-dec-aa423a18.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-tottenham-hotspur-premier-league-sat-19-dec-aa423a18.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-tottenham-hotspur-premier-league-sat-19-dec-aa423a18.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "18df5b9bfe332376",
@@ -2900,7 +3056,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-leeds-united-premier-league-sat-12-dec-18df5b9b.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-leeds-united-premier-league-sat-12-dec-18df5b9b.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-leeds-united-premier-league-sat-12-dec-18df5b9b.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "be76ddd7bf67dc9a",
@@ -2936,7 +3094,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-hull-city-premier-league-sat-26-dec-be76ddd7.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-hull-city-premier-league-sat-26-dec-be76ddd7.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-hull-city-premier-league-sat-26-dec-be76ddd7.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "91e5df69cdc6a732",
@@ -2972,7 +3132,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-hull-city-premier-league-sat-26-dec-91e5df69.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-hull-city-premier-league-sat-26-dec-91e5df69.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-hull-city-premier-league-sat-26-dec-91e5df69.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "e3590cd6cb57d253",
@@ -3008,7 +3170,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-hull-city-premier-league-sat-26-dec-e3590cd6.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-hull-city-premier-league-sat-26-dec-e3590cd6.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-hull-city-premier-league-sat-26-dec-e3590cd6.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "6ea91564216b9fe4",
@@ -3044,7 +3208,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-hull-city-premier-league-sat-26-dec-6ea91564.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-hull-city-premier-league-sat-26-dec-6ea91564.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-hull-city-premier-league-sat-26-dec-6ea91564.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "eefc46096c3bd03e",
@@ -3080,7 +3246,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-hull-city-premier-league-sat-26-dec-eefc4609.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-hull-city-premier-league-sat-26-dec-eefc4609.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-hull-city-premier-league-sat-26-dec-eefc4609.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "747d1526a778f74e",
@@ -3116,7 +3284,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-bournemouth-carabao-cup-wed-16-dec-20-747d1526.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-bournemouth-carabao-cup-wed-16-dec-20-747d1526.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-bournemouth-carabao-cup-wed-16-dec-20-747d1526.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "94bcce56baa60698",
@@ -3152,7 +3322,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-hull-city-premier-league-sat-26-dec-94bcce56.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-hull-city-premier-league-sat-26-dec-94bcce56.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-hull-city-premier-league-sat-26-dec-94bcce56.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "a3c47f76a0636828",
@@ -3188,7 +3360,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-hull-city-premier-league-sat-26-dec-a3c47f76.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-hull-city-premier-league-sat-26-dec-a3c47f76.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-hull-city-premier-league-sat-26-dec-a3c47f76.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "84a9b40adc3ac808",
@@ -3224,7 +3398,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-bournemouth-carabao-cup-wed-16-dec-20-84a9b40a.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-bournemouth-carabao-cup-wed-16-dec-20-84a9b40a.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-bournemouth-carabao-cup-wed-16-dec-20-84a9b40a.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "9648bb75075efeed",
@@ -3260,7 +3436,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-bournemouth-carabao-cup-wed-16-dec-20-9648bb75.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-bournemouth-carabao-cup-wed-16-dec-20-9648bb75.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-bournemouth-carabao-cup-wed-16-dec-20-9648bb75.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "68c8c723cc4519e2",
@@ -3296,7 +3474,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-bournemouth-carabao-cup-wed-16-dec-20-68c8c723.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-bournemouth-carabao-cup-wed-16-dec-20-68c8c723.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-bournemouth-carabao-cup-wed-16-dec-20-68c8c723.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "15664acee2c72fb9",
@@ -3332,7 +3512,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-sunderland-premier-league-wed-2-dec-19-15664ace.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-sunderland-premier-league-wed-2-dec-19-15664ace.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-sunderland-premier-league-wed-2-dec-19-15664ace.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "4c1bf2714b836749",
@@ -3368,7 +3550,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-sunderland-premier-league-wed-2-dec-19-4c1bf271.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-sunderland-premier-league-wed-2-dec-19-4c1bf271.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-sunderland-premier-league-wed-2-dec-19-4c1bf271.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "b397bef7b751fa27",
@@ -3404,7 +3588,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-bournemouth-carabao-cup-wed-16-dec-20-b397bef7.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-bournemouth-carabao-cup-wed-16-dec-20-b397bef7.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-bournemouth-carabao-cup-wed-16-dec-20-b397bef7.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "fc6d1530f4c9a021",
@@ -3440,7 +3626,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-bournemouth-carabao-cup-wed-16-dec-20-fc6d1530.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-bournemouth-carabao-cup-wed-16-dec-20-fc6d1530.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-bournemouth-carabao-cup-wed-16-dec-20-fc6d1530.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "eceedbb26b897e5c",
@@ -3476,7 +3664,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-bournemouth-carabao-cup-wed-16-dec-20-eceedbb2.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-bournemouth-carabao-cup-wed-16-dec-20-eceedbb2.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-bournemouth-carabao-cup-wed-16-dec-20-eceedbb2.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "b0e3a4a9240d567c",
@@ -3512,7 +3702,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-porto-champions-league-wed-9-dec-20-b0e3a4a9.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-porto-champions-league-wed-9-dec-20-b0e3a4a9.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-porto-champions-league-wed-9-dec-20-b0e3a4a9.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "92eec4b41bbcda93",
@@ -3548,7 +3740,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-chelsea-premier-league-sat-5-dec-12-92eec4b4.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-chelsea-premier-league-sat-5-dec-12-92eec4b4.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-chelsea-premier-league-sat-5-dec-12-92eec4b4.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "2517ae192831f781",
@@ -3584,7 +3778,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-chelsea-premier-league-sat-5-dec-12-2517ae19.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-chelsea-premier-league-sat-5-dec-12-2517ae19.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-chelsea-premier-league-sat-5-dec-12-2517ae19.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "4874f34c2f712349",
@@ -3620,7 +3816,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-chelsea-premier-league-sat-5-dec-12-4874f34c.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-chelsea-premier-league-sat-5-dec-12-4874f34c.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-chelsea-premier-league-sat-5-dec-12-4874f34c.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "bbcdba04808ae4cf",
@@ -3656,7 +3854,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-leeds-united-premier-league-sat-12-dec-bbcdba04.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-leeds-united-premier-league-sat-12-dec-bbcdba04.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-leeds-united-premier-league-sat-12-dec-bbcdba04.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "9f6e51d918a47aee",
@@ -3692,7 +3892,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-leeds-united-premier-league-sat-12-dec-9f6e51d9.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-leeds-united-premier-league-sat-12-dec-9f6e51d9.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-leeds-united-premier-league-sat-12-dec-9f6e51d9.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "3b9f271e858afef0",
@@ -3728,7 +3930,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-chelsea-premier-league-sat-5-dec-12-3b9f271e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-chelsea-premier-league-sat-5-dec-12-3b9f271e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-chelsea-premier-league-sat-5-dec-12-3b9f271e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "12ff32c0c59bdf2f",
@@ -3764,7 +3968,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-porto-champions-league-wed-9-dec-20-12ff32c0.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-porto-champions-league-wed-9-dec-20-12ff32c0.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-porto-champions-league-wed-9-dec-20-12ff32c0.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "36a147feee40bc8d",
@@ -3800,7 +4006,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-porto-champions-league-wed-9-dec-20-36a147fe.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-porto-champions-league-wed-9-dec-20-36a147fe.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-porto-champions-league-wed-9-dec-20-36a147fe.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "68ca09824eac2324",
@@ -3836,7 +4044,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-everton-premier-league-sun-29-nov-12-68ca0982.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-everton-premier-league-sun-29-nov-12-68ca0982.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-everton-premier-league-sun-29-nov-12-68ca0982.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "6685bf681a5b8025",
@@ -3872,7 +4082,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-chelsea-premier-league-sat-5-dec-12-6685bf68.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-chelsea-premier-league-sat-5-dec-12-6685bf68.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-chelsea-premier-league-sat-5-dec-12-6685bf68.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "81ddd541350a47ad",
@@ -3908,7 +4120,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-sunderland-premier-league-wed-2-dec-19-81ddd541.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-sunderland-premier-league-wed-2-dec-19-81ddd541.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-sunderland-premier-league-wed-2-dec-19-81ddd541.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "0a14f0bb658e28c1",
@@ -3944,7 +4158,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-porto-champions-league-wed-9-dec-20-0a14f0bb.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-porto-champions-league-wed-9-dec-20-0a14f0bb.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-porto-champions-league-wed-9-dec-20-0a14f0bb.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "45b56cad7421eac4",
@@ -3980,7 +4196,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-porto-champions-league-wed-9-dec-20-45b56cad.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-porto-champions-league-wed-9-dec-20-45b56cad.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-porto-champions-league-wed-9-dec-20-45b56cad.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "075fe0eaec489b90",
@@ -4016,7 +4234,10 @@
     "de": "https://ticketwhistle.com/de/verkauf/liverpool-sunderland-premier-league-wed-2-dec-19-075fe0ea.html",
     "pt": "https://ticketwhistle.com/pt/vendas/liverpool-sunderland-premier-league-wed-2-dec-19-075fe0ea.html",
     "tr": "https://ticketwhistle.com/tr/satislar/liverpool-sunderland-premier-league-wed-2-dec-19-075fe0ea.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   }
- ]
+ ],
+ "away_sales": []
 }

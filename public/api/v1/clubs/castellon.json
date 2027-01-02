@@ -2,9 +2,9 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2027-01-02T06:59:29.076042+00:00",
- "last_scan": "2027-01-02T06:41:04.957213+00:00",
- "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "generated_at": "2027-01-02T07:28:48.681253+00:00",
+ "last_scan": "2027-01-02T07:10:43.462944+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. 'away_club_id' names the visiting club whose fans can buy in this home-club sale ('away_fans': 'visitors' = a sale for visiting fans, 'general' = a general sale open to everyone), else null. Always confirm on the official page before buying.",
  "club": {
   "id": "castellon",
   "name": "CD Castellón",
@@ -63,7 +63,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-28T10:04:35.474138+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/castellon.html",
    "official_tickets": "https://www.cdcastellon.com",
    "slug": "castellon-venta-entradas-abonados-carnet-albinegre-real-betis-0441a52b",
@@ -76,7 +76,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/castellon-venta-entradas-abonados-carnet-albinegre-real-betis-0441a52b.html",
     "pt": "https://ticketwhistle.com/pt/vendas/castellon-venta-entradas-abonados-carnet-albinegre-real-betis-0441a52b.html",
     "tr": "https://ticketwhistle.com/tr/satislar/castellon-venta-entradas-abonados-carnet-albinegre-real-betis-0441a52b.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "fb54650007e2029b",
@@ -112,7 +114,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/castellon-ya-venta-entradas-visitantes-real-oviedo-cd-fb546500.html",
     "pt": "https://ticketwhistle.com/pt/vendas/castellon-ya-venta-entradas-visitantes-real-oviedo-cd-fb546500.html",
     "tr": "https://ticketwhistle.com/tr/satislar/castellon-ya-venta-entradas-visitantes-real-oviedo-cd-fb546500.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "c6cf5546fc6eeea1",
@@ -135,7 +139,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-24T16:17:27.535388+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/castellon.html",
    "official_tickets": "https://www.cdcastellon.com",
    "slug": "castellon-ya-venta-entradas-visitantes-real-oviedo-cd-c6cf5546",
@@ -148,7 +152,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/castellon-ya-venta-entradas-visitantes-real-oviedo-cd-c6cf5546.html",
     "pt": "https://ticketwhistle.com/pt/vendas/castellon-ya-venta-entradas-visitantes-real-oviedo-cd-c6cf5546.html",
     "tr": "https://ticketwhistle.com/tr/satislar/castellon-ya-venta-entradas-visitantes-real-oviedo-cd-c6cf5546.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "2c4e3aeb938cce1e",
@@ -171,7 +177,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-15T15:00:02.201638+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/castellon.html",
    "official_tickets": "https://www.cdcastellon.com",
    "slug": "castellon-ya-venta-entradas-despedir-2026-granada-skyfi-2c4e3aeb",
@@ -184,7 +190,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/castellon-ya-venta-entradas-despedir-2026-granada-skyfi-2c4e3aeb.html",
     "pt": "https://ticketwhistle.com/pt/vendas/castellon-ya-venta-entradas-despedir-2026-granada-skyfi-2c4e3aeb.html",
     "tr": "https://ticketwhistle.com/tr/satislar/castellon-ya-venta-entradas-despedir-2026-granada-skyfi-2c4e3aeb.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "e31b9900ca3f2e6b",
@@ -220,7 +228,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/castellon-cd-abre-venta-entradas-abonados-cara-dieciseisavos-e31b9900.html",
     "pt": "https://ticketwhistle.com/pt/vendas/castellon-cd-abre-venta-entradas-abonados-cara-dieciseisavos-e31b9900.html",
     "tr": "https://ticketwhistle.com/tr/satislar/castellon-cd-abre-venta-entradas-abonados-cara-dieciseisavos-e31b9900.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "ab5a113b98d1320e",
@@ -256,7 +266,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/castellon-cd-abre-venta-entradas-abonados-cara-dieciseisavos-ab5a113b.html",
     "pt": "https://ticketwhistle.com/pt/vendas/castellon-cd-abre-venta-entradas-abonados-cara-dieciseisavos-ab5a113b.html",
     "tr": "https://ticketwhistle.com/tr/satislar/castellon-cd-abre-venta-entradas-abonados-cara-dieciseisavos-ab5a113b.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "05b3e3a6ded18349",
@@ -292,7 +304,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/castellon-cd-abre-venta-entradas-generales-dieciseisavos-copa-05b3e3a6.html",
     "pt": "https://ticketwhistle.com/pt/vendas/castellon-cd-abre-venta-entradas-generales-dieciseisavos-copa-05b3e3a6.html",
     "tr": "https://ticketwhistle.com/tr/satislar/castellon-cd-abre-venta-entradas-generales-dieciseisavos-copa-05b3e3a6.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "803e125edbca856b",
@@ -328,7 +342,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/castellon-ya-venta-entradas-visitantes-cordoba-cd-803e125e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/castellon-ya-venta-entradas-visitantes-cordoba-cd-803e125e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/castellon-ya-venta-entradas-visitantes-cordoba-cd-803e125e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "2fce8b586c44c0a1",
@@ -364,7 +380,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/castellon-ya-venta-entradas-partido-eibar-skyfi-castalia-2fce8b58.html",
     "pt": "https://ticketwhistle.com/pt/vendas/castellon-ya-venta-entradas-partido-eibar-skyfi-castalia-2fce8b58.html",
     "tr": "https://ticketwhistle.com/tr/satislar/castellon-ya-venta-entradas-partido-eibar-skyfi-castalia-2fce8b58.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "02327d7f80a01fa9",
@@ -400,7 +418,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/castellon-ya-venta-entradas-partido-almeria-skyfi-castalia-02327d7f.html",
     "pt": "https://ticketwhistle.com/pt/vendas/castellon-ya-venta-entradas-partido-almeria-skyfi-castalia-02327d7f.html",
     "tr": "https://ticketwhistle.com/tr/satislar/castellon-ya-venta-entradas-partido-almeria-skyfi-castalia-02327d7f.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "0141bb408403cb8b",
@@ -436,7 +456,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/castellon-cd-pone-venta-entradas-partido-copa-rey-0141bb40.html",
     "pt": "https://ticketwhistle.com/pt/vendas/castellon-cd-pone-venta-entradas-partido-copa-rey-0141bb40.html",
     "tr": "https://ticketwhistle.com/tr/satislar/castellon-cd-pone-venta-entradas-partido-copa-rey-0141bb40.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "e9237fa08ca96fcf",
@@ -472,7 +494,10 @@
     "de": "https://ticketwhistle.com/de/verkauf/castellon-ya-venta-entradas-visitantes-mallorca-cd-e9237fa0.html",
     "pt": "https://ticketwhistle.com/pt/vendas/castellon-ya-venta-entradas-visitantes-mallorca-cd-e9237fa0.html",
     "tr": "https://ticketwhistle.com/tr/satislar/castellon-ya-venta-entradas-visitantes-mallorca-cd-e9237fa0.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   }
- ]
+ ],
+ "away_sales": []
 }

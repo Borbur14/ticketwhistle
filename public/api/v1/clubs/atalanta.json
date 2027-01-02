@@ -2,9 +2,9 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2027-01-02T06:59:29.076042+00:00",
- "last_scan": "2027-01-02T06:41:04.957213+00:00",
- "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "generated_at": "2027-01-02T07:28:48.681253+00:00",
+ "last_scan": "2027-01-02T07:10:43.462944+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. 'away_club_id' names the visiting club whose fans can buy in this home-club sale ('away_fans': 'visitors' = a sale for visiting fans, 'general' = a general sale open to everyone), else null. Always confirm on the official page before buying.",
  "club": {
   "id": "atalanta",
   "name": "Atalanta",
@@ -85,7 +85,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/atalanta-torino-info-tagliandi-settore-ospiti-f679f5f6.html",
     "pt": "https://ticketwhistle.com/pt/vendas/atalanta-torino-info-tagliandi-settore-ospiti-f679f5f6.html",
     "tr": "https://ticketwhistle.com/tr/satislar/atalanta-torino-info-tagliandi-settore-ospiti-f679f5f6.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "951d35f72140113e",
@@ -108,7 +110,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-21T11:19:14.047223+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/atalanta.html",
    "official_tickets": "https://www.atalanta.it/biglietteria",
    "slug": "atalanta-como-info-biglietti-serie-enilive-2026-27-951d35f7",
@@ -121,7 +123,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/atalanta-como-info-biglietti-serie-enilive-2026-27-951d35f7.html",
     "pt": "https://ticketwhistle.com/pt/vendas/atalanta-como-info-biglietti-serie-enilive-2026-27-951d35f7.html",
     "tr": "https://ticketwhistle.com/tr/satislar/atalanta-como-info-biglietti-serie-enilive-2026-27-951d35f7.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "0717357ffac484dc",
@@ -144,7 +148,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-14T12:22:18.106794+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/atalanta.html",
    "official_tickets": "https://www.atalanta.it/biglietteria",
    "slug": "atalanta-napoli-info-biglietti-settore-ospiti-0717357f",
@@ -157,7 +161,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/atalanta-napoli-info-biglietti-settore-ospiti-0717357f.html",
     "pt": "https://ticketwhistle.com/pt/vendas/atalanta-napoli-info-biglietti-settore-ospiti-0717357f.html",
     "tr": "https://ticketwhistle.com/tr/satislar/atalanta-napoli-info-biglietti-settore-ospiti-0717357f.html"
-   }
+   },
+   "away_club_id": "napoli",
+   "away_fans": "visitors"
   },
   {
    "id": "85f47339bc5da962",
@@ -193,7 +199,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/atalanta-napoli-info-biglietti-per-il-christmas-match-85f47339.html",
     "pt": "https://ticketwhistle.com/pt/vendas/atalanta-napoli-info-biglietti-per-il-christmas-match-85f47339.html",
     "tr": "https://ticketwhistle.com/tr/satislar/atalanta-napoli-info-biglietti-per-il-christmas-match-85f47339.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "1c1669b8d71f997f",
@@ -229,7 +237,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/atalanta-genoa-info-biglietti-serie-enilive-2026-27-1c1669b8.html",
     "pt": "https://ticketwhistle.com/pt/vendas/atalanta-genoa-info-biglietti-serie-enilive-2026-27-1c1669b8.html",
     "tr": "https://ticketwhistle.com/tr/satislar/atalanta-genoa-info-biglietti-serie-enilive-2026-27-1c1669b8.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "32cd20b742a11db3",
@@ -265,7 +275,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/atalanta-mjallby-info-biglietti-league-phase-uecl-md6-32cd20b7.html",
     "pt": "https://ticketwhistle.com/pt/vendas/atalanta-mjallby-info-biglietti-league-phase-uecl-md6-32cd20b7.html",
     "tr": "https://ticketwhistle.com/tr/satislar/atalanta-mjallby-info-biglietti-league-phase-uecl-md6-32cd20b7.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "ea00a1089b6c5622",
@@ -301,7 +313,10 @@
     "de": "https://ticketwhistle.com/de/verkauf/atalanta-inter-info-biglietti-serie-enilive-2026-27-ea00a108.html",
     "pt": "https://ticketwhistle.com/pt/vendas/atalanta-inter-info-biglietti-serie-enilive-2026-27-ea00a108.html",
     "tr": "https://ticketwhistle.com/tr/satislar/atalanta-inter-info-biglietti-serie-enilive-2026-27-ea00a108.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   }
- ]
+ ],
+ "away_sales": []
 }

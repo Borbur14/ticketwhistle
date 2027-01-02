@@ -2,9 +2,9 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2027-01-02T06:59:29.076042+00:00",
- "last_scan": "2027-01-02T06:41:04.957213+00:00",
- "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "generated_at": "2027-01-02T07:28:48.681253+00:00",
+ "last_scan": "2027-01-02T07:10:43.462944+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. 'away_club_id' names the visiting club whose fans can buy in this home-club sale ('away_fans': 'visitors' = a sale for visiting fans, 'general' = a general sale open to everyone), else null. Always confirm on the official page before buying.",
  "club": {
   "id": "leganes",
   "name": "CD Leganés",
@@ -63,7 +63,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-29T14:10:39.272796+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/leganes.html",
    "official_tickets": "https://cdleganes.entradas.com/ticketing/es",
    "slug": "leganes-tickets-game-against-eibar-are-now-on-57320c6b",
@@ -76,7 +76,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leganes-tickets-game-against-eibar-are-now-on-57320c6b.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leganes-tickets-game-against-eibar-are-now-on-57320c6b.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leganes-tickets-game-against-eibar-are-now-on-57320c6b.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "7b63860048588c01",
@@ -99,7 +101,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-28T12:34:35.711288+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/leganes.html",
    "official_tickets": "https://cdleganes.entradas.com/ticketing/es",
    "slug": "leganes-venta-entradas-duelo-celta-fortuna-reyes-magos-7b638600",
@@ -112,7 +114,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leganes-venta-entradas-duelo-celta-fortuna-reyes-magos-7b638600.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leganes-venta-entradas-duelo-celta-fortuna-reyes-magos-7b638600.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leganes-venta-entradas-duelo-celta-fortuna-reyes-magos-7b638600.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "b49944072ab15953",
@@ -148,7 +152,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leganes-venta-entradas-duelo-celta-fortuna-reyes-magos-b4994407.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leganes-venta-entradas-duelo-celta-fortuna-reyes-magos-b4994407.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leganes-venta-entradas-duelo-celta-fortuna-reyes-magos-b4994407.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "0d1c542ac156c01b",
@@ -171,7 +177,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-28T13:34:34.950737+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/leganes.html",
    "official_tickets": "https://cdleganes.entradas.com/ticketing/es",
    "slug": "leganes-tickets-are-on-sale-match-against-celta-0d1c542a",
@@ -184,7 +190,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leganes-tickets-are-on-sale-match-against-celta-0d1c542a.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leganes-tickets-are-on-sale-match-against-celta-0d1c542a.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leganes-tickets-are-on-sale-match-against-celta-0d1c542a.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "f6764f5cd2b7f5a3",
@@ -207,7 +215,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-30T01:20:04.666950+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/leganes.html",
    "official_tickets": "https://cdleganes.entradas.com/ticketing/es",
    "slug": "leganes-entradas-gijon-venta-este-miercoles-f6764f5c",
@@ -220,7 +228,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leganes-entradas-gijon-venta-este-miercoles-f6764f5c.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leganes-entradas-gijon-venta-este-miercoles-f6764f5c.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leganes-entradas-gijon-venta-este-miercoles-f6764f5c.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "4fdeb1fbbe2eb4c3",
@@ -256,7 +266,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leganes-venta-entradas-visitas-mirandes-real-sociedad-b-4fdeb1fb.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leganes-venta-entradas-visitas-mirandes-real-sociedad-b-4fdeb1fb.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leganes-venta-entradas-visitas-mirandes-real-sociedad-b-4fdeb1fb.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "ff0133e10e53788b",
@@ -292,7 +304,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/leganes-tickets-are-now-on-sale-away-games-ff0133e1.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leganes-tickets-are-now-on-sale-away-games-ff0133e1.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leganes-tickets-are-now-on-sale-away-games-ff0133e1.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "d840f010116e5712",
@@ -328,7 +342,10 @@
     "de": "https://ticketwhistle.com/de/verkauf/leganes-entradas-andorra-venta-este-lunes-d840f010.html",
     "pt": "https://ticketwhistle.com/pt/vendas/leganes-entradas-andorra-venta-este-lunes-d840f010.html",
     "tr": "https://ticketwhistle.com/tr/satislar/leganes-entradas-andorra-venta-este-lunes-d840f010.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   }
- ]
+ ],
+ "away_sales": []
 }

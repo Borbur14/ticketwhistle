@@ -2,9 +2,9 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2027-01-02T06:59:29.076042+00:00",
- "last_scan": "2027-01-02T06:41:04.957213+00:00",
- "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "generated_at": "2027-01-02T07:28:48.681253+00:00",
+ "last_scan": "2027-01-02T07:10:43.462944+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. 'away_club_id' names the visiting club whose fans can buy in this home-club sale ('away_fans': 'visitors' = a sale for visiting fans, 'general' = a general sale open to everyone), else null. Always confirm on the official page before buying.",
  "club": {
   "id": "america",
   "name": "América",
@@ -63,7 +63,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2027-01-01T03:15:27.314231+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/america.html",
    "official_tickets": "https://www.clubamerica.com.mx",
    "slug": "america-cinco-razones-vivir-temporada-2026-27-como-85db6f8b",
@@ -76,7 +76,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/america-cinco-razones-vivir-temporada-2026-27-como-85db6f8b.html",
     "pt": "https://ticketwhistle.com/pt/vendas/america-cinco-razones-vivir-temporada-2026-27-como-85db6f8b.html",
     "tr": "https://ticketwhistle.com/tr/satislar/america-cinco-razones-vivir-temporada-2026-27-como-85db6f8b.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "108061947464c66e",
@@ -99,7 +101,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-22T02:47:52.740422+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/america.html",
    "official_tickets": "https://www.clubamerica.com.mx",
    "slug": "america-conoce-localidades-estadio-banorte-encuentra-tu-lugar-10806194",
@@ -112,7 +114,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/america-conoce-localidades-estadio-banorte-encuentra-tu-lugar-10806194.html",
     "pt": "https://ticketwhistle.com/pt/vendas/america-conoce-localidades-estadio-banorte-encuentra-tu-lugar-10806194.html",
     "tr": "https://ticketwhistle.com/tr/satislar/america-conoce-localidades-estadio-banorte-encuentra-tu-lugar-10806194.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "cffc5d73325a270b",
@@ -135,7 +139,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-18T03:06:35.659782+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/america.html",
    "official_tickets": "https://www.clubamerica.com.mx",
    "slug": "america-terminos-condiciones-abono-amepass-ap26-cl27-cffc5d73",
@@ -148,7 +152,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/america-terminos-condiciones-abono-amepass-ap26-cl27-cffc5d73.html",
     "pt": "https://ticketwhistle.com/pt/vendas/america-terminos-condiciones-abono-amepass-ap26-cl27-cffc5d73.html",
     "tr": "https://ticketwhistle.com/tr/satislar/america-terminos-condiciones-abono-amepass-ap26-cl27-cffc5d73.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "13c78f4e16b34c84",
@@ -171,7 +177,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-08T20:26:15.407861+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/america.html",
    "official_tickets": "https://www.clubamerica.com.mx",
    "slug": "america-guia-adquirir-tu-abono-amepass-temporada-2026-13c78f4e",
@@ -184,7 +190,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/america-guia-adquirir-tu-abono-amepass-temporada-2026-13c78f4e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/america-guia-adquirir-tu-abono-amepass-temporada-2026-13c78f4e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/america-guia-adquirir-tu-abono-amepass-temporada-2026-13c78f4e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "f6717f1b11cb0963",
@@ -220,7 +228,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/america-queremos-vivir-liguilla-contigo-adquiere-tus-entradas-f6717f1b.html",
     "pt": "https://ticketwhistle.com/pt/vendas/america-queremos-vivir-liguilla-contigo-adquiere-tus-entradas-f6717f1b.html",
     "tr": "https://ticketwhistle.com/tr/satislar/america-queremos-vivir-liguilla-contigo-adquiere-tus-entradas-f6717f1b.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "a2d30a709d6932f8",
@@ -243,7 +253,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-28T19:23:09.026235+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/america.html",
    "official_tickets": "https://www.clubamerica.com.mx",
    "slug": "america-que-incluye-tu-abono-amepass-temporada-2026-a2d30a70",
@@ -256,7 +266,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/america-que-incluye-tu-abono-amepass-temporada-2026-a2d30a70.html",
     "pt": "https://ticketwhistle.com/pt/vendas/america-que-incluye-tu-abono-amepass-temporada-2026-a2d30a70.html",
     "tr": "https://ticketwhistle.com/tr/satislar/america-que-incluye-tu-abono-amepass-temporada-2026-a2d30a70.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "f82f78ea8b1b0ae1",
@@ -279,7 +291,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-28T13:50:56.324232+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/america.html",
    "official_tickets": "https://www.clubamerica.com.mx",
    "slug": "america-amepass-nuevo-atractivo-abono-anual-disfrutar-todos-f82f78ea",
@@ -292,7 +304,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/america-amepass-nuevo-atractivo-abono-anual-disfrutar-todos-f82f78ea.html",
     "pt": "https://ticketwhistle.com/pt/vendas/america-amepass-nuevo-atractivo-abono-anual-disfrutar-todos-f82f78ea.html",
     "tr": "https://ticketwhistle.com/tr/satislar/america-amepass-nuevo-atractivo-abono-anual-disfrutar-todos-f82f78ea.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "071f0b1ee97d5ae2",
@@ -328,7 +342,10 @@
     "de": "https://ticketwhistle.com/de/verkauf/america-tenemos-cita-legendaria-muy-pronto-ya-tienes-071f0b1e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/america-tenemos-cita-legendaria-muy-pronto-ya-tienes-071f0b1e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/america-tenemos-cita-legendaria-muy-pronto-ya-tienes-071f0b1e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   }
- ]
+ ],
+ "away_sales": []
 }

@@ -2,9 +2,9 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2027-01-02T06:59:29.076042+00:00",
- "last_scan": "2027-01-02T06:41:04.957213+00:00",
- "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "generated_at": "2027-01-02T07:28:48.681253+00:00",
+ "last_scan": "2027-01-02T07:10:43.462944+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. 'away_club_id' names the visiting club whose fans can buy in this home-club sale ('away_fans': 'visitors' = a sale for visiting fans, 'general' = a general sale open to everyone), else null. Always confirm on the official page before buying.",
  "club": {
   "id": "norwich",
   "name": "Norwich City",
@@ -84,7 +84,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/norwich-ticket-information-derby-county-and-bristol-city-7116071c.html",
     "pt": "https://ticketwhistle.com/pt/vendas/norwich-ticket-information-derby-county-and-bristol-city-7116071c.html",
     "tr": "https://ticketwhistle.com/tr/satislar/norwich-ticket-information-derby-county-and-bristol-city-7116071c.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "e29cbce6bb84ee00",
@@ -120,7 +122,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/norwich-ticket-information-derby-county-and-bristol-city-e29cbce6.html",
     "pt": "https://ticketwhistle.com/pt/vendas/norwich-ticket-information-derby-county-and-bristol-city-e29cbce6.html",
     "tr": "https://ticketwhistle.com/tr/satislar/norwich-ticket-information-derby-county-and-bristol-city-e29cbce6.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "67452d71351d059c",
@@ -156,7 +160,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/norwich-ticket-information-derby-county-and-bristol-city-67452d71.html",
     "pt": "https://ticketwhistle.com/pt/vendas/norwich-ticket-information-derby-county-and-bristol-city-67452d71.html",
     "tr": "https://ticketwhistle.com/tr/satislar/norwich-ticket-information-derby-county-and-bristol-city-67452d71.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "87debf37ad3db226",
@@ -179,7 +185,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-31T15:36:50.514232+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/norwich.html",
    "official_tickets": "https://www.canaries.co.uk/tickets",
    "slug": "norwich-tomasson-what-great-way-to-start-year-87debf37",
@@ -192,7 +198,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/norwich-tomasson-what-great-way-to-start-year-87debf37.html",
     "pt": "https://ticketwhistle.com/pt/vendas/norwich-tomasson-what-great-way-to-start-year-87debf37.html",
     "tr": "https://ticketwhistle.com/tr/satislar/norwich-tomasson-what-great-way-to-start-year-87debf37.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "efe24187156618fc",
@@ -228,7 +236,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/norwich-ticket-information-watford-efe24187.html",
     "pt": "https://ticketwhistle.com/pt/vendas/norwich-ticket-information-watford-efe24187.html",
     "tr": "https://ticketwhistle.com/tr/satislar/norwich-ticket-information-watford-efe24187.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "35cbd19b8c70d89c",
@@ -264,7 +274,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/norwich-ticket-information-watford-35cbd19b.html",
     "pt": "https://ticketwhistle.com/pt/vendas/norwich-ticket-information-watford-35cbd19b.html",
     "tr": "https://ticketwhistle.com/tr/satislar/norwich-ticket-information-watford-35cbd19b.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "06265cd2d72e683b",
@@ -300,7 +312,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/norwich-ticket-information-watford-06265cd2.html",
     "pt": "https://ticketwhistle.com/pt/vendas/norwich-ticket-information-watford-06265cd2.html",
     "tr": "https://ticketwhistle.com/tr/satislar/norwich-ticket-information-watford-06265cd2.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "5c54ea6dd9b9468e",
@@ -336,7 +350,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/norwich-ticket-information-watford-5c54ea6d.html",
     "pt": "https://ticketwhistle.com/pt/vendas/norwich-ticket-information-watford-5c54ea6d.html",
     "tr": "https://ticketwhistle.com/tr/satislar/norwich-ticket-information-watford-5c54ea6d.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "5cbfdb3c9b402966",
@@ -372,7 +388,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/norwich-ticket-information-derby-county-h-fa-cup-5cbfdb3c.html",
     "pt": "https://ticketwhistle.com/pt/vendas/norwich-ticket-information-derby-county-h-fa-cup-5cbfdb3c.html",
     "tr": "https://ticketwhistle.com/tr/satislar/norwich-ticket-information-derby-county-h-fa-cup-5cbfdb3c.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "a61ce9d8dd0deab0",
@@ -408,7 +426,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/norwich-ticket-news-portsmouth-a61ce9d8.html",
     "pt": "https://ticketwhistle.com/pt/vendas/norwich-ticket-news-portsmouth-a61ce9d8.html",
     "tr": "https://ticketwhistle.com/tr/satislar/norwich-ticket-news-portsmouth-a61ce9d8.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "1c54481f13436ca2",
@@ -444,7 +464,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/norwich-ticket-news-portsmouth-1c54481f.html",
     "pt": "https://ticketwhistle.com/pt/vendas/norwich-ticket-news-portsmouth-1c54481f.html",
     "tr": "https://ticketwhistle.com/tr/satislar/norwich-ticket-news-portsmouth-1c54481f.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "e19bc00e46d0bd9b",
@@ -480,7 +502,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/norwich-ticket-news-portsmouth-e19bc00e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/norwich-ticket-news-portsmouth-e19bc00e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/norwich-ticket-news-portsmouth-e19bc00e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "6c4935219284b97f",
@@ -516,7 +540,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/norwich-ticket-information-west-ham-6c493521.html",
     "pt": "https://ticketwhistle.com/pt/vendas/norwich-ticket-information-west-ham-6c493521.html",
     "tr": "https://ticketwhistle.com/tr/satislar/norwich-ticket-information-west-ham-6c493521.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "b7fefd526cd9760b",
@@ -552,7 +578,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/norwich-ticket-information-west-ham-b7fefd52.html",
     "pt": "https://ticketwhistle.com/pt/vendas/norwich-ticket-information-west-ham-b7fefd52.html",
     "tr": "https://ticketwhistle.com/tr/satislar/norwich-ticket-information-west-ham-b7fefd52.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "88e95f822eb7134e",
@@ -588,7 +616,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/norwich-ticket-information-west-ham-88e95f82.html",
     "pt": "https://ticketwhistle.com/pt/vendas/norwich-ticket-information-west-ham-88e95f82.html",
     "tr": "https://ticketwhistle.com/tr/satislar/norwich-ticket-information-west-ham-88e95f82.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "820e77d071390231",
@@ -624,7 +654,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/norwich-ticket-information-west-ham-820e77d0.html",
     "pt": "https://ticketwhistle.com/pt/vendas/norwich-ticket-information-west-ham-820e77d0.html",
     "tr": "https://ticketwhistle.com/tr/satislar/norwich-ticket-information-west-ham-820e77d0.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "5aed82557c40d33d",
@@ -660,7 +692,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/norwich-ticket-information-west-ham-5aed8255.html",
     "pt": "https://ticketwhistle.com/pt/vendas/norwich-ticket-information-west-ham-5aed8255.html",
     "tr": "https://ticketwhistle.com/tr/satislar/norwich-ticket-information-west-ham-5aed8255.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "66809190c8ed5793",
@@ -696,7 +730,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/norwich-ticket-information-west-ham-66809190.html",
     "pt": "https://ticketwhistle.com/pt/vendas/norwich-ticket-information-west-ham-66809190.html",
     "tr": "https://ticketwhistle.com/tr/satislar/norwich-ticket-information-west-ham-66809190.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "306e25927a77fd89",
@@ -732,7 +768,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/norwich-ticket-information-queens-park-rangers-h-306e2592.html",
     "pt": "https://ticketwhistle.com/pt/vendas/norwich-ticket-information-queens-park-rangers-h-306e2592.html",
     "tr": "https://ticketwhistle.com/tr/satislar/norwich-ticket-information-queens-park-rangers-h-306e2592.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "a8b2da770d11d460",
@@ -768,7 +806,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/norwich-ticket-information-wolves-charlton-and-lincoln-h-a8b2da77.html",
     "pt": "https://ticketwhistle.com/pt/vendas/norwich-ticket-information-wolves-charlton-and-lincoln-h-a8b2da77.html",
     "tr": "https://ticketwhistle.com/tr/satislar/norwich-ticket-information-wolves-charlton-and-lincoln-h-a8b2da77.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "1594437e396e6bd6",
@@ -804,7 +844,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/norwich-ticket-information-wolves-charlton-and-lincoln-h-1594437e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/norwich-ticket-information-wolves-charlton-and-lincoln-h-1594437e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/norwich-ticket-information-wolves-charlton-and-lincoln-h-1594437e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "8f42686b761c77b0",
@@ -840,7 +882,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/norwich-ticket-information-wolves-charlton-and-lincoln-h-8f42686b.html",
     "pt": "https://ticketwhistle.com/pt/vendas/norwich-ticket-information-wolves-charlton-and-lincoln-h-8f42686b.html",
     "tr": "https://ticketwhistle.com/tr/satislar/norwich-ticket-information-wolves-charlton-and-lincoln-h-8f42686b.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "7bd5db513595a160",
@@ -876,7 +920,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/norwich-ticket-information-wolves-charlton-and-lincoln-h-7bd5db51.html",
     "pt": "https://ticketwhistle.com/pt/vendas/norwich-ticket-information-wolves-charlton-and-lincoln-h-7bd5db51.html",
     "tr": "https://ticketwhistle.com/tr/satislar/norwich-ticket-information-wolves-charlton-and-lincoln-h-7bd5db51.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "ead463421f750f7b",
@@ -912,7 +958,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/norwich-ticket-update-lincoln-city-ead46342.html",
     "pt": "https://ticketwhistle.com/pt/vendas/norwich-ticket-update-lincoln-city-ead46342.html",
     "tr": "https://ticketwhistle.com/tr/satislar/norwich-ticket-update-lincoln-city-ead46342.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "21b6a021e9f34f10",
@@ -948,7 +996,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/norwich-ticket-information-blackburn-rovers-21b6a021.html",
     "pt": "https://ticketwhistle.com/pt/vendas/norwich-ticket-information-blackburn-rovers-21b6a021.html",
     "tr": "https://ticketwhistle.com/tr/satislar/norwich-ticket-information-blackburn-rovers-21b6a021.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "41ddddc129715044",
@@ -984,7 +1034,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/norwich-ticket-information-blackburn-rovers-41ddddc1.html",
     "pt": "https://ticketwhistle.com/pt/vendas/norwich-ticket-information-blackburn-rovers-41ddddc1.html",
     "tr": "https://ticketwhistle.com/tr/satislar/norwich-ticket-information-blackburn-rovers-41ddddc1.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "635c756ede4e9bf4",
@@ -1020,7 +1072,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/norwich-ticket-information-preston-north-end-635c756e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/norwich-ticket-information-preston-north-end-635c756e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/norwich-ticket-information-preston-north-end-635c756e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "a9d036eae3bf71d9",
@@ -1056,7 +1110,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/norwich-ticket-information-preston-north-end-a9d036ea.html",
     "pt": "https://ticketwhistle.com/pt/vendas/norwich-ticket-information-preston-north-end-a9d036ea.html",
     "tr": "https://ticketwhistle.com/tr/satislar/norwich-ticket-information-preston-north-end-a9d036ea.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "7ace7bc7ac466bb4",
@@ -1092,7 +1148,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/norwich-ticket-information-queens-park-rangers-h-7ace7bc7.html",
     "pt": "https://ticketwhistle.com/pt/vendas/norwich-ticket-information-queens-park-rangers-h-7ace7bc7.html",
     "tr": "https://ticketwhistle.com/tr/satislar/norwich-ticket-information-queens-park-rangers-h-7ace7bc7.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "ffb1f523892a5078",
@@ -1128,7 +1186,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/norwich-ticket-information-queens-park-rangers-h-ffb1f523.html",
     "pt": "https://ticketwhistle.com/pt/vendas/norwich-ticket-information-queens-park-rangers-h-ffb1f523.html",
     "tr": "https://ticketwhistle.com/tr/satislar/norwich-ticket-information-queens-park-rangers-h-ffb1f523.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "47f53ef7c8323649",
@@ -1164,7 +1224,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/norwich-ticket-information-queens-park-rangers-h-47f53ef7.html",
     "pt": "https://ticketwhistle.com/pt/vendas/norwich-ticket-information-queens-park-rangers-h-47f53ef7.html",
     "tr": "https://ticketwhistle.com/tr/satislar/norwich-ticket-information-queens-park-rangers-h-47f53ef7.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "34e8d64fb938ccee",
@@ -1200,7 +1262,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/norwich-ticket-information-bristol-city-34e8d64f.html",
     "pt": "https://ticketwhistle.com/pt/vendas/norwich-ticket-information-bristol-city-34e8d64f.html",
     "tr": "https://ticketwhistle.com/tr/satislar/norwich-ticket-information-bristol-city-34e8d64f.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "45cc0eeaca102e6a",
@@ -1236,7 +1300,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/norwich-ticket-information-derby-county-45cc0eea.html",
     "pt": "https://ticketwhistle.com/pt/vendas/norwich-ticket-information-derby-county-45cc0eea.html",
     "tr": "https://ticketwhistle.com/tr/satislar/norwich-ticket-information-derby-county-45cc0eea.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "55f93a8c4c91e5c2",
@@ -1272,7 +1338,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/norwich-ticket-information-bristol-city-55f93a8c.html",
     "pt": "https://ticketwhistle.com/pt/vendas/norwich-ticket-information-bristol-city-55f93a8c.html",
     "tr": "https://ticketwhistle.com/tr/satislar/norwich-ticket-information-bristol-city-55f93a8c.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "49fa7c1bc59d8a45",
@@ -1308,7 +1376,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/norwich-ticket-information-derby-county-49fa7c1b.html",
     "pt": "https://ticketwhistle.com/pt/vendas/norwich-ticket-information-derby-county-49fa7c1b.html",
     "tr": "https://ticketwhistle.com/tr/satislar/norwich-ticket-information-derby-county-49fa7c1b.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "dc3cdb1e61d54f08",
@@ -1344,7 +1414,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/norwich-ticket-information-bristol-city-dc3cdb1e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/norwich-ticket-information-bristol-city-dc3cdb1e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/norwich-ticket-information-bristol-city-dc3cdb1e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "982b1e23990abe2f",
@@ -1380,7 +1452,10 @@
     "de": "https://ticketwhistle.com/de/verkauf/norwich-ticket-information-derby-county-982b1e23.html",
     "pt": "https://ticketwhistle.com/pt/vendas/norwich-ticket-information-derby-county-982b1e23.html",
     "tr": "https://ticketwhistle.com/tr/satislar/norwich-ticket-information-derby-county-982b1e23.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   }
- ]
+ ],
+ "away_sales": []
 }

@@ -2,9 +2,9 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2027-01-02T06:59:29.076042+00:00",
- "last_scan": "2027-01-02T06:41:04.957213+00:00",
- "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "generated_at": "2027-01-02T07:28:48.681253+00:00",
+ "last_scan": "2027-01-02T07:10:43.462944+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. 'away_club_id' names the visiting club whose fans can buy in this home-club sale ('away_fans': 'visitors' = a sale for visiting fans, 'general' = a general sale open to everyone), else null. Always confirm on the official page before buying.",
  "club": {
   "id": "parma",
   "name": "Parma",
@@ -74,7 +74,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-22T11:27:41.680586+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/parma.html",
    "official_tickets": "https://www.parmacalcio1913.com/tickets/",
    "slug": "parma-serie-enilive-inter-info-prevendita-biglietti-721dee0f",
@@ -87,7 +87,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/parma-serie-enilive-inter-info-prevendita-biglietti-721dee0f.html",
     "pt": "https://ticketwhistle.com/pt/vendas/parma-serie-enilive-inter-info-prevendita-biglietti-721dee0f.html",
     "tr": "https://ticketwhistle.com/tr/satislar/parma-serie-enilive-inter-info-prevendita-biglietti-721dee0f.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "32b16ff0fda06efd",
@@ -110,7 +112,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-22T19:17:55.107909+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/parma.html",
    "official_tickets": "https://www.parmacalcio1913.com/tickets/",
    "slug": "parma-serie-enilive-inter-info-prevendita-biglietti-32b16ff0",
@@ -123,7 +125,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/parma-serie-enilive-inter-info-prevendita-biglietti-32b16ff0.html",
     "pt": "https://ticketwhistle.com/pt/vendas/parma-serie-enilive-inter-info-prevendita-biglietti-32b16ff0.html",
     "tr": "https://ticketwhistle.com/tr/satislar/parma-serie-enilive-inter-info-prevendita-biglietti-32b16ff0.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "a3fa152bd8290a03",
@@ -146,7 +150,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-22T11:27:41.680586+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/parma.html",
    "official_tickets": "https://www.parmacalcio1913.com/tickets/",
    "slug": "parma-serie-enilive-inter-info-prevendita-biglietti-a3fa152b",
@@ -159,7 +163,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/parma-serie-enilive-inter-info-prevendita-biglietti-a3fa152b.html",
     "pt": "https://ticketwhistle.com/pt/vendas/parma-serie-enilive-inter-info-prevendita-biglietti-a3fa152b.html",
     "tr": "https://ticketwhistle.com/tr/satislar/parma-serie-enilive-inter-info-prevendita-biglietti-a3fa152b.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "b863e17e11541520",
@@ -182,7 +188,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-18T09:56:18.222565+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/parma.html",
    "official_tickets": "https://www.parmacalcio1913.com/tickets/",
    "slug": "parma-serie-enilive-napoli-info-prevendita-biglietti-b863e17e",
@@ -195,7 +201,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/parma-serie-enilive-napoli-info-prevendita-biglietti-b863e17e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/parma-serie-enilive-napoli-info-prevendita-biglietti-b863e17e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/parma-serie-enilive-napoli-info-prevendita-biglietti-b863e17e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "3d20b9b0bc068b7f",
@@ -218,7 +226,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-30T09:09:34.470239+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/parma.html",
    "official_tickets": "https://www.parmacalcio1913.com/tickets/",
    "slug": "parma-serie-enilive-napoli-info-prevendita-biglietti-3d20b9b0",
@@ -231,7 +239,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/parma-serie-enilive-napoli-info-prevendita-biglietti-3d20b9b0.html",
     "pt": "https://ticketwhistle.com/pt/vendas/parma-serie-enilive-napoli-info-prevendita-biglietti-3d20b9b0.html",
     "tr": "https://ticketwhistle.com/tr/satislar/parma-serie-enilive-napoli-info-prevendita-biglietti-3d20b9b0.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "0b98669511b45c01",
@@ -254,7 +264,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-22T11:27:41.680586+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/parma.html",
    "official_tickets": "https://www.parmacalcio1913.com/tickets/",
    "slug": "parma-serie-enilive-inter-info-prevendita-biglietti-0b986695",
@@ -267,7 +277,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/parma-serie-enilive-inter-info-prevendita-biglietti-0b986695.html",
     "pt": "https://ticketwhistle.com/pt/vendas/parma-serie-enilive-inter-info-prevendita-biglietti-0b986695.html",
     "tr": "https://ticketwhistle.com/tr/satislar/parma-serie-enilive-inter-info-prevendita-biglietti-0b986695.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "376038dcabfc2a23",
@@ -290,7 +302,7 @@
    "match_at": "2027-01-10T00:00:00+01:00",
    "match_verified": false,
    "first_seen": "2026-12-21T11:19:14.047223+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/parma.html",
    "official_tickets": "https://www.parmacalcio1913.com/tickets/",
    "slug": "parma-serie-enilive-venezia-info-prevendita-biglietti-376038dc",
@@ -303,7 +315,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/parma-serie-enilive-venezia-info-prevendita-biglietti-376038dc.html",
     "pt": "https://ticketwhistle.com/pt/vendas/parma-serie-enilive-venezia-info-prevendita-biglietti-376038dc.html",
     "tr": "https://ticketwhistle.com/tr/satislar/parma-serie-enilive-venezia-info-prevendita-biglietti-376038dc.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "9f227c11e0d590de",
@@ -339,7 +353,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/parma-serie-enilive-napoli-info-prevendita-biglietti-9f227c11.html",
     "pt": "https://ticketwhistle.com/pt/vendas/parma-serie-enilive-napoli-info-prevendita-biglietti-9f227c11.html",
     "tr": "https://ticketwhistle.com/tr/satislar/parma-serie-enilive-napoli-info-prevendita-biglietti-9f227c11.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "578f6779510975c7",
@@ -375,7 +391,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/parma-serie-enilive-napoli-info-prevendita-biglietti-578f6779.html",
     "pt": "https://ticketwhistle.com/pt/vendas/parma-serie-enilive-napoli-info-prevendita-biglietti-578f6779.html",
     "tr": "https://ticketwhistle.com/tr/satislar/parma-serie-enilive-napoli-info-prevendita-biglietti-578f6779.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "091f1734a48e0d75",
@@ -411,7 +429,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/parma-serie-enilive-milan-info-prevendita-settore-ospiti-091f1734.html",
     "pt": "https://ticketwhistle.com/pt/vendas/parma-serie-enilive-milan-info-prevendita-settore-ospiti-091f1734.html",
     "tr": "https://ticketwhistle.com/tr/satislar/parma-serie-enilive-milan-info-prevendita-settore-ospiti-091f1734.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "96de539ef48955f9",
@@ -434,7 +454,7 @@
    "match_at": "2026-12-13T00:00:00+01:00",
    "match_verified": false,
    "first_seen": "2026-11-27T09:38:58.890979+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/parma.html",
    "official_tickets": "https://www.parmacalcio1913.com/tickets/",
    "slug": "parma-serie-enilive-fiorentina-info-prevendita-biglietti-96de539e",
@@ -447,7 +467,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/parma-serie-enilive-fiorentina-info-prevendita-biglietti-96de539e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/parma-serie-enilive-fiorentina-info-prevendita-biglietti-96de539e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/parma-serie-enilive-fiorentina-info-prevendita-biglietti-96de539e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "3988777bdb364f73",
@@ -470,7 +492,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-27T09:38:58.890979+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/parma.html",
    "official_tickets": "https://www.parmacalcio1913.com/tickets/",
    "slug": "parma-serie-enilive-roma-info-prevendita-biglietti-3988777b",
@@ -483,7 +505,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/parma-serie-enilive-roma-info-prevendita-biglietti-3988777b.html",
     "pt": "https://ticketwhistle.com/pt/vendas/parma-serie-enilive-roma-info-prevendita-biglietti-3988777b.html",
     "tr": "https://ticketwhistle.com/tr/satislar/parma-serie-enilive-roma-info-prevendita-biglietti-3988777b.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "f5c1786c6b88575f",
@@ -506,7 +530,7 @@
    "match_at": "2026-11-20T15:00:00+01:00",
    "match_verified": false,
    "first_seen": "2026-11-27T09:38:58.890979+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/parma.html",
    "official_tickets": "https://www.parmacalcio1913.com/tickets/",
    "slug": "parma-serie-enilive-roma-ticket-sales-info-f5c1786c",
@@ -519,7 +543,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/parma-serie-enilive-roma-ticket-sales-info-f5c1786c.html",
     "pt": "https://ticketwhistle.com/pt/vendas/parma-serie-enilive-roma-ticket-sales-info-f5c1786c.html",
     "tr": "https://ticketwhistle.com/tr/satislar/parma-serie-enilive-roma-ticket-sales-info-f5c1786c.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "8ae31f9fdf14f53e",
@@ -542,7 +568,7 @@
    "match_at": "2026-11-20T15:00:00+01:00",
    "match_verified": false,
    "first_seen": "2026-11-27T09:38:58.890979+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/parma.html",
    "official_tickets": "https://www.parmacalcio1913.com/tickets/",
    "slug": "parma-serie-enilive-roma-ticket-sales-info-8ae31f9f",
@@ -555,7 +581,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/parma-serie-enilive-roma-ticket-sales-info-8ae31f9f.html",
     "pt": "https://ticketwhistle.com/pt/vendas/parma-serie-enilive-roma-ticket-sales-info-8ae31f9f.html",
     "tr": "https://ticketwhistle.com/tr/satislar/parma-serie-enilive-roma-ticket-sales-info-8ae31f9f.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "a6fc7a325058ff30",
@@ -591,7 +619,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/parma-serie-enilive-roma-ticket-sales-info-a6fc7a32.html",
     "pt": "https://ticketwhistle.com/pt/vendas/parma-serie-enilive-roma-ticket-sales-info-a6fc7a32.html",
     "tr": "https://ticketwhistle.com/tr/satislar/parma-serie-enilive-roma-ticket-sales-info-a6fc7a32.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "36c7e0cdd91f77ea",
@@ -627,7 +657,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/parma-serie-enilive-roma-ticket-sales-info-36c7e0cd.html",
     "pt": "https://ticketwhistle.com/pt/vendas/parma-serie-enilive-roma-ticket-sales-info-36c7e0cd.html",
     "tr": "https://ticketwhistle.com/tr/satislar/parma-serie-enilive-roma-ticket-sales-info-36c7e0cd.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "2852235ca2a1fc62",
@@ -650,7 +682,7 @@
    "match_at": "2026-11-20T15:00:00+01:00",
    "match_verified": false,
    "first_seen": "2026-12-21T17:08:56.570635+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/parma.html",
    "official_tickets": "https://www.parmacalcio1913.com/tickets/",
    "slug": "parma-serie-enilive-roma-ticket-sales-info-2852235c",
@@ -663,7 +695,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/parma-serie-enilive-roma-ticket-sales-info-2852235c.html",
     "pt": "https://ticketwhistle.com/pt/vendas/parma-serie-enilive-roma-ticket-sales-info-2852235c.html",
     "tr": "https://ticketwhistle.com/tr/satislar/parma-serie-enilive-roma-ticket-sales-info-2852235c.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "4987c5bb6daadde2",
@@ -699,7 +733,10 @@
     "de": "https://ticketwhistle.com/de/verkauf/parma-serie-enilive-udinese-info-prevendita-biglietti-4987c5bb.html",
     "pt": "https://ticketwhistle.com/pt/vendas/parma-serie-enilive-udinese-info-prevendita-biglietti-4987c5bb.html",
     "tr": "https://ticketwhistle.com/tr/satislar/parma-serie-enilive-udinese-info-prevendita-biglietti-4987c5bb.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   }
- ]
+ ],
+ "away_sales": []
 }

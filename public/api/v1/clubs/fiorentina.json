@@ -2,9 +2,9 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2027-01-02T06:59:29.076042+00:00",
- "last_scan": "2027-01-02T06:41:04.957213+00:00",
- "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "generated_at": "2027-01-02T07:28:48.681253+00:00",
+ "last_scan": "2027-01-02T07:10:43.462944+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. 'away_club_id' names the visiting club whose fans can buy in this home-club sale ('away_fans': 'visitors' = a sale for visiting fans, 'general' = a general sale open to everyone), else null. Always confirm on the official page before buying.",
  "club": {
   "id": "fiorentina",
   "name": "Fiorentina",
@@ -70,7 +70,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-30T09:09:34.470239+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/fiorentina.html",
    "official_tickets": "https://www.acffiorentina.com/ticketing",
    "slug": "fiorentina-lecce-9bbf4f0f",
@@ -83,7 +83,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/fiorentina-lecce-9bbf4f0f.html",
     "pt": "https://ticketwhistle.com/pt/vendas/fiorentina-lecce-9bbf4f0f.html",
     "tr": "https://ticketwhistle.com/tr/satislar/fiorentina-lecce-9bbf4f0f.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "1316ce587f9c7055",
@@ -106,7 +108,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-30T09:09:34.470239+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/fiorentina.html",
    "official_tickets": "https://www.acffiorentina.com/ticketing",
    "slug": "fiorentina-lecce-1316ce58",
@@ -119,7 +121,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/fiorentina-lecce-1316ce58.html",
     "pt": "https://ticketwhistle.com/pt/vendas/fiorentina-lecce-1316ce58.html",
     "tr": "https://ticketwhistle.com/tr/satislar/fiorentina-lecce-1316ce58.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "192a518326478cbd",
@@ -142,7 +146,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-16T14:18:12.790921+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/fiorentina.html",
    "official_tickets": "https://www.acffiorentina.com/ticketing",
    "slug": "fiorentina-lazio-192a5183",
@@ -155,7 +159,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/fiorentina-lazio-192a5183.html",
     "pt": "https://ticketwhistle.com/pt/vendas/fiorentina-lazio-192a5183.html",
     "tr": "https://ticketwhistle.com/tr/satislar/fiorentina-lazio-192a5183.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "391cafe5aed61e8d",
@@ -178,7 +184,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-16T14:18:12.790921+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/fiorentina.html",
    "official_tickets": "https://www.acffiorentina.com/ticketing",
    "slug": "fiorentina-lazio-391cafe5",
@@ -191,7 +197,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/fiorentina-lazio-391cafe5.html",
     "pt": "https://ticketwhistle.com/pt/vendas/fiorentina-lazio-391cafe5.html",
     "tr": "https://ticketwhistle.com/tr/satislar/fiorentina-lazio-391cafe5.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "4ab64dab2d079cfa",
@@ -227,7 +235,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/fiorentina-bologna-4ab64dab.html",
     "pt": "https://ticketwhistle.com/pt/vendas/fiorentina-bologna-4ab64dab.html",
     "tr": "https://ticketwhistle.com/tr/satislar/fiorentina-bologna-4ab64dab.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "4f6b2f44cae3e6f4",
@@ -263,7 +273,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/fiorentina-napoli-4f6b2f44.html",
     "pt": "https://ticketwhistle.com/pt/vendas/fiorentina-napoli-4f6b2f44.html",
     "tr": "https://ticketwhistle.com/tr/satislar/fiorentina-napoli-4f6b2f44.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "c2e0a7bcd55097d8",
@@ -299,7 +311,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/fiorentina-parma-c2e0a7bc.html",
     "pt": "https://ticketwhistle.com/pt/vendas/fiorentina-parma-c2e0a7bc.html",
     "tr": "https://ticketwhistle.com/tr/satislar/fiorentina-parma-c2e0a7bc.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "ce012cee2f342a2d",
@@ -335,7 +349,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/fiorentina-bologna-ce012cee.html",
     "pt": "https://ticketwhistle.com/pt/vendas/fiorentina-bologna-ce012cee.html",
     "tr": "https://ticketwhistle.com/tr/satislar/fiorentina-bologna-ce012cee.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "3640f822072cbd60",
@@ -371,7 +387,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/fiorentina-aggiornamento-biglietti-cagliari-3640f822.html",
     "pt": "https://ticketwhistle.com/pt/vendas/fiorentina-aggiornamento-biglietti-cagliari-3640f822.html",
     "tr": "https://ticketwhistle.com/tr/satislar/fiorentina-aggiornamento-biglietti-cagliari-3640f822.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "3d7a25f533b6a713",
@@ -407,7 +425,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/fiorentina-cagliari-3d7a25f5.html",
     "pt": "https://ticketwhistle.com/pt/vendas/fiorentina-cagliari-3d7a25f5.html",
     "tr": "https://ticketwhistle.com/tr/satislar/fiorentina-cagliari-3d7a25f5.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "ab6d822df0f801f3",
@@ -443,7 +463,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/fiorentina-udinese-ab6d822d.html",
     "pt": "https://ticketwhistle.com/pt/vendas/fiorentina-udinese-ab6d822d.html",
     "tr": "https://ticketwhistle.com/tr/satislar/fiorentina-udinese-ab6d822d.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "f22567b3bd161a2b",
@@ -479,7 +501,10 @@
     "de": "https://ticketwhistle.com/de/verkauf/fiorentina-cagliari-f22567b3.html",
     "pt": "https://ticketwhistle.com/pt/vendas/fiorentina-cagliari-f22567b3.html",
     "tr": "https://ticketwhistle.com/tr/satislar/fiorentina-cagliari-f22567b3.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   }
- ]
+ ],
+ "away_sales": []
 }

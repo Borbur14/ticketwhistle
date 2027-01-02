@@ -2,9 +2,9 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2027-01-02T06:59:29.076042+00:00",
- "last_scan": "2027-01-02T06:41:04.957213+00:00",
- "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "generated_at": "2027-01-02T07:28:48.681253+00:00",
+ "last_scan": "2027-01-02T07:10:43.462944+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. 'away_club_id' names the visiting club whose fans can buy in this home-club sale ('away_fans': 'visitors' = a sale for visiting fans, 'general' = a general sale open to everyone), else null. Always confirm on the official page before buying.",
  "club": {
   "id": "inter",
   "name": "Inter",
@@ -73,7 +73,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2027-01-01T14:43:25.004121+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/inter.html",
    "official_tickets": "https://www.inter.it/it/biglietti",
    "slug": "inter-sassuolo-ultimi-biglietti-e-tutte-le-info-47dd8bd9",
@@ -86,7 +86,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/inter-sassuolo-ultimi-biglietti-e-tutte-le-info-47dd8bd9.html",
     "pt": "https://ticketwhistle.com/pt/vendas/inter-sassuolo-ultimi-biglietti-e-tutte-le-info-47dd8bd9.html",
     "tr": "https://ticketwhistle.com/tr/satislar/inter-sassuolo-ultimi-biglietti-e-tutte-le-info-47dd8bd9.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "ad0b0aedfc32b38a",
@@ -109,7 +111,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-24T07:08:20.144054+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/inter.html",
    "official_tickets": "https://www.inter.it/it/biglietti",
    "slug": "inter-juventus-ad0b0aed",
@@ -122,7 +124,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/inter-juventus-ad0b0aed.html",
     "pt": "https://ticketwhistle.com/pt/vendas/inter-juventus-ad0b0aed.html",
     "tr": "https://ticketwhistle.com/tr/satislar/inter-juventus-ad0b0aed.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "9baa97a97d5b835b",
@@ -145,7 +149,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-21T03:01:22.576332+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/inter.html",
    "official_tickets": "https://www.inter.it/it/biglietti",
    "slug": "inter-biglietti-supercoppa-interlazio-in-vendita-9baa97a9",
@@ -158,7 +162,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/inter-biglietti-supercoppa-interlazio-in-vendita-9baa97a9.html",
     "pt": "https://ticketwhistle.com/pt/vendas/inter-biglietti-supercoppa-interlazio-in-vendita-9baa97a9.html",
     "tr": "https://ticketwhistle.com/tr/satislar/inter-biglietti-supercoppa-interlazio-in-vendita-9baa97a9.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "7681fe45278562e8",
@@ -194,7 +200,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/inter-juventus-via-vendita-libera-7681fe45.html",
     "pt": "https://ticketwhistle.com/pt/vendas/inter-juventus-via-vendita-libera-7681fe45.html",
     "tr": "https://ticketwhistle.com/tr/satislar/inter-juventus-via-vendita-libera-7681fe45.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "c25603383d154cfe",
@@ -230,7 +238,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/inter-juventus-via-vendita-libera-c2560338.html",
     "pt": "https://ticketwhistle.com/pt/vendas/inter-juventus-via-vendita-libera-c2560338.html",
     "tr": "https://ticketwhistle.com/tr/satislar/inter-juventus-via-vendita-libera-c2560338.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "400df0d5141a7705",
@@ -266,7 +276,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/inter-biglietti-supercoppa-interlazio-vendita-libera-400df0d5.html",
     "pt": "https://ticketwhistle.com/pt/vendas/inter-biglietti-supercoppa-interlazio-vendita-libera-400df0d5.html",
     "tr": "https://ticketwhistle.com/tr/satislar/inter-biglietti-supercoppa-interlazio-vendita-libera-400df0d5.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "f2a8dc24443bd360",
@@ -302,7 +314,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/inter-juventus-via-vendita-libera-f2a8dc24.html",
     "pt": "https://ticketwhistle.com/pt/vendas/inter-juventus-via-vendita-libera-f2a8dc24.html",
     "tr": "https://ticketwhistle.com/tr/satislar/inter-juventus-via-vendita-libera-f2a8dc24.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "4ec5def9711c650e",
@@ -338,7 +352,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/inter-juventus-via-vendita-libera-4ec5def9.html",
     "pt": "https://ticketwhistle.com/pt/vendas/inter-juventus-via-vendita-libera-4ec5def9.html",
     "tr": "https://ticketwhistle.com/tr/satislar/inter-juventus-via-vendita-libera-4ec5def9.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "c0125f5504ca1a4d",
@@ -374,7 +390,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/inter-biglietti-supercoppa-interlazio-vendita-libera-c0125f55.html",
     "pt": "https://ticketwhistle.com/pt/vendas/inter-biglietti-supercoppa-interlazio-vendita-libera-c0125f55.html",
     "tr": "https://ticketwhistle.com/tr/satislar/inter-biglietti-supercoppa-interlazio-vendita-libera-c0125f55.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "97014c67db7d48d0",
@@ -410,7 +428,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/inter-juventus-date-e-fasi-di-vendita-97014c67.html",
     "pt": "https://ticketwhistle.com/pt/vendas/inter-juventus-date-e-fasi-di-vendita-97014c67.html",
     "tr": "https://ticketwhistle.com/tr/satislar/inter-juventus-date-e-fasi-di-vendita-97014c67.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "8b459b82baadb6cc",
@@ -446,7 +466,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/inter-juventus-date-e-fasi-di-vendita-8b459b82.html",
     "pt": "https://ticketwhistle.com/pt/vendas/inter-juventus-date-e-fasi-di-vendita-8b459b82.html",
     "tr": "https://ticketwhistle.com/tr/satislar/inter-juventus-date-e-fasi-di-vendita-8b459b82.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "6e6848842d240c73",
@@ -482,7 +504,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/inter-biglietti-supercoppa-interlazio-vendita-libera-6e684884.html",
     "pt": "https://ticketwhistle.com/pt/vendas/inter-biglietti-supercoppa-interlazio-vendita-libera-6e684884.html",
     "tr": "https://ticketwhistle.com/tr/satislar/inter-biglietti-supercoppa-interlazio-vendita-libera-6e684884.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "f3c627cc8ac385df",
@@ -518,7 +542,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/inter-juventus-date-e-fasi-di-vendita-f3c627cc.html",
     "pt": "https://ticketwhistle.com/pt/vendas/inter-juventus-date-e-fasi-di-vendita-f3c627cc.html",
     "tr": "https://ticketwhistle.com/tr/satislar/inter-juventus-date-e-fasi-di-vendita-f3c627cc.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "4dcf795035a602c0",
@@ -541,7 +567,7 @@
    "match_at": "2026-12-09T21:00:00+01:00",
    "match_verified": false,
    "first_seen": "2026-11-27T09:38:58.890979+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/inter.html",
    "official_tickets": "https://www.inter.it/it/biglietti",
    "slug": "inter-borussia-dortmund-biglietti-settore-ospiti-le-fasi-4dcf7950",
@@ -554,7 +580,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/inter-borussia-dortmund-biglietti-settore-ospiti-le-fasi-4dcf7950.html",
     "pt": "https://ticketwhistle.com/pt/vendas/inter-borussia-dortmund-biglietti-settore-ospiti-le-fasi-4dcf7950.html",
     "tr": "https://ticketwhistle.com/tr/satislar/inter-borussia-dortmund-biglietti-settore-ospiti-le-fasi-4dcf7950.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "b132526efd525919",
@@ -577,7 +605,7 @@
    "match_at": "2026-12-09T21:00:00+01:00",
    "match_verified": false,
    "first_seen": "2026-12-04T15:07:22.925757+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/inter.html",
    "official_tickets": "https://www.inter.it/it/biglietti",
    "slug": "inter-borussia-dortmund-biglietti-settore-ospiti-le-fasi-b132526e",
@@ -590,7 +618,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/inter-borussia-dortmund-biglietti-settore-ospiti-le-fasi-b132526e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/inter-borussia-dortmund-biglietti-settore-ospiti-le-fasi-b132526e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/inter-borussia-dortmund-biglietti-settore-ospiti-le-fasi-b132526e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "674fab5a2f917b3d",
@@ -613,7 +643,7 @@
    "match_at": "2026-12-09T21:00:00+01:00",
    "match_verified": false,
    "first_seen": "2026-11-27T09:38:58.890979+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/inter.html",
    "official_tickets": "https://www.inter.it/it/biglietti",
    "slug": "inter-borussia-dortmund-biglietti-settore-ospiti-le-fasi-674fab5a",
@@ -626,7 +656,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/inter-borussia-dortmund-biglietti-settore-ospiti-le-fasi-674fab5a.html",
     "pt": "https://ticketwhistle.com/pt/vendas/inter-borussia-dortmund-biglietti-settore-ospiti-le-fasi-674fab5a.html",
     "tr": "https://ticketwhistle.com/tr/satislar/inter-borussia-dortmund-biglietti-settore-ospiti-le-fasi-674fab5a.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "fe91e32561e9058c",
@@ -662,7 +694,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/inter-genoa-biglietti-partire-da-1-e-tutte-fe91e325.html",
     "pt": "https://ticketwhistle.com/pt/vendas/inter-genoa-biglietti-partire-da-1-e-tutte-fe91e325.html",
     "tr": "https://ticketwhistle.com/tr/satislar/inter-genoa-biglietti-partire-da-1-e-tutte-fe91e325.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "54ecbb1df87145c0",
@@ -698,7 +732,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/inter-juventus-date-e-fasi-di-vendita-54ecbb1d.html",
     "pt": "https://ticketwhistle.com/pt/vendas/inter-juventus-date-e-fasi-di-vendita-54ecbb1d.html",
     "tr": "https://ticketwhistle.com/tr/satislar/inter-juventus-date-e-fasi-di-vendita-54ecbb1d.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "25b64fa34f746381",
@@ -734,7 +770,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/inter-biglietti-supercoppa-interlazio-date-e-fasi-di-25b64fa3.html",
     "pt": "https://ticketwhistle.com/pt/vendas/inter-biglietti-supercoppa-interlazio-date-e-fasi-di-25b64fa3.html",
     "tr": "https://ticketwhistle.com/tr/satislar/inter-biglietti-supercoppa-interlazio-date-e-fasi-di-25b64fa3.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "39bbc5fe14bb4032",
@@ -757,7 +795,7 @@
    "match_at": "2027-01-19T21:00:00+01:00",
    "match_verified": false,
    "first_seen": "2026-11-27T09:38:58.890979+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/inter.html",
    "official_tickets": "https://www.inter.it/it/biglietti",
    "slug": "inter-liverpool-aperta-vendita-libera-39bbc5fe",
@@ -770,7 +808,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/inter-liverpool-aperta-vendita-libera-39bbc5fe.html",
     "pt": "https://ticketwhistle.com/pt/vendas/inter-liverpool-aperta-vendita-libera-39bbc5fe.html",
     "tr": "https://ticketwhistle.com/tr/satislar/inter-liverpool-aperta-vendita-libera-39bbc5fe.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "684c68b0ecf37020",
@@ -793,7 +833,7 @@
    "match_at": "2027-01-19T21:00:00+01:00",
    "match_verified": false,
    "first_seen": "2026-11-27T09:38:58.890979+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/inter.html",
    "official_tickets": "https://www.inter.it/it/biglietti",
    "slug": "inter-liverpool-aperta-vendita-libera-684c68b0",
@@ -806,7 +846,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/inter-liverpool-aperta-vendita-libera-684c68b0.html",
     "pt": "https://ticketwhistle.com/pt/vendas/inter-liverpool-aperta-vendita-libera-684c68b0.html",
     "tr": "https://ticketwhistle.com/tr/satislar/inter-liverpool-aperta-vendita-libera-684c68b0.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "0d81162400d40b96",
@@ -842,7 +884,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/inter-stoccarda-ultimi-biglietti-e-le-info-per-0d811624.html",
     "pt": "https://ticketwhistle.com/pt/vendas/inter-stoccarda-ultimi-biglietti-e-le-info-per-0d811624.html",
     "tr": "https://ticketwhistle.com/tr/satislar/inter-stoccarda-ultimi-biglietti-e-le-info-per-0d811624.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "c4383ce263bd7644",
@@ -878,7 +922,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/inter-biglietti-supercoppa-interlazio-date-e-fasi-di-c4383ce2.html",
     "pt": "https://ticketwhistle.com/pt/vendas/inter-biglietti-supercoppa-interlazio-date-e-fasi-di-c4383ce2.html",
     "tr": "https://ticketwhistle.com/tr/satislar/inter-biglietti-supercoppa-interlazio-date-e-fasi-di-c4383ce2.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "2b9365786ed3df13",
@@ -901,7 +947,7 @@
    "match_at": "2027-01-19T21:00:00+01:00",
    "match_verified": false,
    "first_seen": "2026-11-27T09:38:58.890979+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/inter.html",
    "official_tickets": "https://www.inter.it/it/biglietti",
    "slug": "inter-liverpool-aperta-vendita-libera-2b936578",
@@ -914,7 +960,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/inter-liverpool-aperta-vendita-libera-2b936578.html",
     "pt": "https://ticketwhistle.com/pt/vendas/inter-liverpool-aperta-vendita-libera-2b936578.html",
     "tr": "https://ticketwhistle.com/tr/satislar/inter-liverpool-aperta-vendita-libera-2b936578.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "fafe491ad07c7faf",
@@ -950,7 +998,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/inter-borussia-dortmund-biglietti-settore-ospiti-le-fasi-fafe491a.html",
     "pt": "https://ticketwhistle.com/pt/vendas/inter-borussia-dortmund-biglietti-settore-ospiti-le-fasi-fafe491a.html",
     "tr": "https://ticketwhistle.com/tr/satislar/inter-borussia-dortmund-biglietti-settore-ospiti-le-fasi-fafe491a.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "a46330d35df11792",
@@ -973,7 +1023,7 @@
    "match_at": "2027-01-19T21:00:00+01:00",
    "match_verified": false,
    "first_seen": "2026-11-27T09:38:58.890979+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/inter.html",
    "official_tickets": "https://www.inter.it/it/biglietti",
    "slug": "inter-liverpool-aperta-vendita-libera-a46330d3",
@@ -986,7 +1036,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/inter-liverpool-aperta-vendita-libera-a46330d3.html",
     "pt": "https://ticketwhistle.com/pt/vendas/inter-liverpool-aperta-vendita-libera-a46330d3.html",
     "tr": "https://ticketwhistle.com/tr/satislar/inter-liverpool-aperta-vendita-libera-a46330d3.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "2e5514e7023d9bcf",
@@ -1022,7 +1074,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/inter-biglietti-supercoppa-interlazio-date-e-fasi-di-2e5514e7.html",
     "pt": "https://ticketwhistle.com/pt/vendas/inter-biglietti-supercoppa-interlazio-date-e-fasi-di-2e5514e7.html",
     "tr": "https://ticketwhistle.com/tr/satislar/inter-biglietti-supercoppa-interlazio-date-e-fasi-di-2e5514e7.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "56442d84f92686ee",
@@ -1045,7 +1099,7 @@
    "match_at": "2027-01-19T21:00:00+01:00",
    "match_verified": false,
    "first_seen": "2026-11-27T09:38:58.890979+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/inter.html",
    "official_tickets": "https://www.inter.it/it/biglietti",
    "slug": "inter-liverpool-aperta-vendita-libera-56442d84",
@@ -1058,7 +1112,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/inter-liverpool-aperta-vendita-libera-56442d84.html",
     "pt": "https://ticketwhistle.com/pt/vendas/inter-liverpool-aperta-vendita-libera-56442d84.html",
     "tr": "https://ticketwhistle.com/tr/satislar/inter-liverpool-aperta-vendita-libera-56442d84.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "d9024e425c366f58",
@@ -1081,7 +1137,7 @@
    "match_at": "2027-01-19T21:00:00+01:00",
    "match_verified": false,
    "first_seen": "2026-11-27T09:38:58.890979+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/inter.html",
    "official_tickets": "https://www.inter.it/it/biglietti",
    "slug": "inter-liverpool-aperta-vendita-libera-d9024e42",
@@ -1094,7 +1150,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/inter-liverpool-aperta-vendita-libera-d9024e42.html",
     "pt": "https://ticketwhistle.com/pt/vendas/inter-liverpool-aperta-vendita-libera-d9024e42.html",
     "tr": "https://ticketwhistle.com/tr/satislar/inter-liverpool-aperta-vendita-libera-d9024e42.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "87b3a14ae56fbf3b",
@@ -1130,7 +1188,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/inter-uwcl-in-vendita-i-biglietti-per-sfida-87b3a14a.html",
     "pt": "https://ticketwhistle.com/pt/vendas/inter-uwcl-in-vendita-i-biglietti-per-sfida-87b3a14a.html",
     "tr": "https://ticketwhistle.com/tr/satislar/inter-uwcl-in-vendita-i-biglietti-per-sfida-87b3a14a.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "c7053988305558f1",
@@ -1166,7 +1226,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/inter-milan-biglietti-settore-ospiti-tutte-le-info-c7053988.html",
     "pt": "https://ticketwhistle.com/pt/vendas/inter-milan-biglietti-settore-ospiti-tutte-le-info-c7053988.html",
     "tr": "https://ticketwhistle.com/tr/satislar/inter-milan-biglietti-settore-ospiti-tutte-le-info-c7053988.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "57a11eb7b092cce7",
@@ -1202,7 +1264,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/inter-milan-biglietti-settore-ospiti-tutte-le-info-57a11eb7.html",
     "pt": "https://ticketwhistle.com/pt/vendas/inter-milan-biglietti-settore-ospiti-tutte-le-info-57a11eb7.html",
     "tr": "https://ticketwhistle.com/tr/satislar/inter-milan-biglietti-settore-ospiti-tutte-le-info-57a11eb7.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "5148bb4adfbdab98",
@@ -1238,7 +1302,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/inter-feyenoord-biglietti-settore-ospiti-ultimo-giorno-5148bb4a.html",
     "pt": "https://ticketwhistle.com/pt/vendas/inter-feyenoord-biglietti-settore-ospiti-ultimo-giorno-5148bb4a.html",
     "tr": "https://ticketwhistle.com/tr/satislar/inter-feyenoord-biglietti-settore-ospiti-ultimo-giorno-5148bb4a.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "1af59845d5695bf9",
@@ -1274,7 +1340,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/inter-milan-biglietti-settore-ospiti-tutte-le-info-1af59845.html",
     "pt": "https://ticketwhistle.com/pt/vendas/inter-milan-biglietti-settore-ospiti-tutte-le-info-1af59845.html",
     "tr": "https://ticketwhistle.com/tr/satislar/inter-milan-biglietti-settore-ospiti-tutte-le-info-1af59845.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "d77dc434b98c6165",
@@ -1310,7 +1378,10 @@
     "de": "https://ticketwhistle.com/de/verkauf/inter-feyenoord-biglietti-settore-ospiti-ultimo-giorno-d77dc434.html",
     "pt": "https://ticketwhistle.com/pt/vendas/inter-feyenoord-biglietti-settore-ospiti-ultimo-giorno-d77dc434.html",
     "tr": "https://ticketwhistle.com/tr/satislar/inter-feyenoord-biglietti-settore-ospiti-ultimo-giorno-d77dc434.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   }
- ]
+ ],
+ "away_sales": []
 }

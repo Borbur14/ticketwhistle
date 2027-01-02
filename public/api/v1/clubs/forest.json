@@ -2,9 +2,9 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2027-01-02T06:59:29.076042+00:00",
- "last_scan": "2027-01-02T06:41:04.957213+00:00",
- "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "generated_at": "2027-01-02T07:28:48.681253+00:00",
+ "last_scan": "2027-01-02T07:10:43.462944+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. 'away_club_id' names the visiting club whose fans can buy in this home-club sale ('away_fans': 'visitors' = a sale for visiting fans, 'general' = a general sale open to everyone), else null. Always confirm on the official page before buying.",
  "club": {
   "id": "forest",
   "name": "Nottingham Forest",
@@ -84,7 +84,7 @@
    "match_at": "2027-01-16T15:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-22T04:38:26.129281+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/forest.html",
    "official_tickets": "https://www.eticketing.co.uk/nottinghamforest/",
    "slug": "forest-ticket-details-manchester-city-b2ecaf66",
@@ -97,7 +97,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/forest-ticket-details-manchester-city-b2ecaf66.html",
     "pt": "https://ticketwhistle.com/pt/vendas/forest-ticket-details-manchester-city-b2ecaf66.html",
     "tr": "https://ticketwhistle.com/tr/satislar/forest-ticket-details-manchester-city-b2ecaf66.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "2d43b4cbcc7762a4",
@@ -120,7 +122,7 @@
    "match_at": "2027-01-16T15:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-22T04:38:26.129281+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/forest.html",
    "official_tickets": "https://www.eticketing.co.uk/nottinghamforest/",
    "slug": "forest-ticket-details-manchester-city-2d43b4cb",
@@ -133,7 +135,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/forest-ticket-details-manchester-city-2d43b4cb.html",
     "pt": "https://ticketwhistle.com/pt/vendas/forest-ticket-details-manchester-city-2d43b4cb.html",
     "tr": "https://ticketwhistle.com/tr/satislar/forest-ticket-details-manchester-city-2d43b4cb.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "d512a46c5a142f14",
@@ -156,7 +160,7 @@
    "match_at": "2027-01-16T15:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-22T04:38:26.129281+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/forest.html",
    "official_tickets": "https://www.eticketing.co.uk/nottinghamforest/",
    "slug": "forest-ticket-details-manchester-city-d512a46c",
@@ -169,7 +173,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/forest-ticket-details-manchester-city-d512a46c.html",
     "pt": "https://ticketwhistle.com/pt/vendas/forest-ticket-details-manchester-city-d512a46c.html",
     "tr": "https://ticketwhistle.com/tr/satislar/forest-ticket-details-manchester-city-d512a46c.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "a6dedfe8d75840db",
@@ -192,7 +198,7 @@
    "match_at": "2027-01-16T15:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-22T04:38:26.129281+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/forest.html",
    "official_tickets": "https://www.eticketing.co.uk/nottinghamforest/",
    "slug": "forest-ticket-details-manchester-city-a6dedfe8",
@@ -205,7 +211,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/forest-ticket-details-manchester-city-a6dedfe8.html",
     "pt": "https://ticketwhistle.com/pt/vendas/forest-ticket-details-manchester-city-a6dedfe8.html",
     "tr": "https://ticketwhistle.com/tr/satislar/forest-ticket-details-manchester-city-a6dedfe8.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "0a8a50547afc88bc",
@@ -228,7 +236,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-23T12:18:28.240313+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/forest.html",
    "official_tickets": "https://www.eticketing.co.uk/nottinghamforest/",
    "slug": "forest-ticket-details-crystal-palace-h-0a8a5054",
@@ -241,7 +249,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/forest-ticket-details-crystal-palace-h-0a8a5054.html",
     "pt": "https://ticketwhistle.com/pt/vendas/forest-ticket-details-crystal-palace-h-0a8a5054.html",
     "tr": "https://ticketwhistle.com/tr/satislar/forest-ticket-details-crystal-palace-h-0a8a5054.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "1b899a39b80d2503",
@@ -277,7 +287,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/forest-ticket-details-afc-bournemouth-h-1b899a39.html",
     "pt": "https://ticketwhistle.com/pt/vendas/forest-ticket-details-afc-bournemouth-h-1b899a39.html",
     "tr": "https://ticketwhistle.com/tr/satislar/forest-ticket-details-afc-bournemouth-h-1b899a39.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "8bcb23d1eaaff449",
@@ -313,7 +325,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/forest-ticket-details-afc-bournemouth-h-8bcb23d1.html",
     "pt": "https://ticketwhistle.com/pt/vendas/forest-ticket-details-afc-bournemouth-h-8bcb23d1.html",
     "tr": "https://ticketwhistle.com/tr/satislar/forest-ticket-details-afc-bournemouth-h-8bcb23d1.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "081f54f618530a15",
@@ -336,7 +350,7 @@
    "match_at": "2027-01-16T15:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-19T13:52:46.191640+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/forest.html",
    "official_tickets": "https://www.eticketing.co.uk/nottinghamforest/",
    "slug": "forest-ticket-details-manchester-city-081f54f6",
@@ -349,7 +363,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/forest-ticket-details-manchester-city-081f54f6.html",
     "pt": "https://ticketwhistle.com/pt/vendas/forest-ticket-details-manchester-city-081f54f6.html",
     "tr": "https://ticketwhistle.com/tr/satislar/forest-ticket-details-manchester-city-081f54f6.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "65ec28a594911363",
@@ -372,7 +388,7 @@
    "match_at": "2027-01-16T15:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-19T13:52:46.191640+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/forest.html",
    "official_tickets": "https://www.eticketing.co.uk/nottinghamforest/",
    "slug": "forest-ticket-details-manchester-city-65ec28a5",
@@ -385,7 +401,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/forest-ticket-details-manchester-city-65ec28a5.html",
     "pt": "https://ticketwhistle.com/pt/vendas/forest-ticket-details-manchester-city-65ec28a5.html",
     "tr": "https://ticketwhistle.com/tr/satislar/forest-ticket-details-manchester-city-65ec28a5.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "4f1af92f6a5137f4",
@@ -421,7 +439,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/forest-ticket-details-liverpool-fa-cup-4f1af92f.html",
     "pt": "https://ticketwhistle.com/pt/vendas/forest-ticket-details-liverpool-fa-cup-4f1af92f.html",
     "tr": "https://ticketwhistle.com/tr/satislar/forest-ticket-details-liverpool-fa-cup-4f1af92f.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "91968caeea53ecc1",
@@ -457,7 +477,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/forest-ticket-details-liverpool-fa-cup-91968cae.html",
     "pt": "https://ticketwhistle.com/pt/vendas/forest-ticket-details-liverpool-fa-cup-91968cae.html",
     "tr": "https://ticketwhistle.com/tr/satislar/forest-ticket-details-liverpool-fa-cup-91968cae.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "9c6d27ab64e6b628",
@@ -493,7 +515,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/forest-ticket-details-sheffield-united-h-9c6d27ab.html",
     "pt": "https://ticketwhistle.com/pt/vendas/forest-ticket-details-sheffield-united-h-9c6d27ab.html",
     "tr": "https://ticketwhistle.com/tr/satislar/forest-ticket-details-sheffield-united-h-9c6d27ab.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "53c5f4143f2f6972",
@@ -529,7 +553,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/forest-ticket-details-hull-city-h-53c5f414.html",
     "pt": "https://ticketwhistle.com/pt/vendas/forest-ticket-details-hull-city-h-53c5f414.html",
     "tr": "https://ticketwhistle.com/tr/satislar/forest-ticket-details-hull-city-h-53c5f414.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "64bb8ff6c74bd4b9",
@@ -565,7 +591,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/forest-ticket-details-hull-city-h-64bb8ff6.html",
     "pt": "https://ticketwhistle.com/pt/vendas/forest-ticket-details-hull-city-h-64bb8ff6.html",
     "tr": "https://ticketwhistle.com/tr/satislar/forest-ticket-details-hull-city-h-64bb8ff6.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "a57080c0102827a3",
@@ -601,7 +629,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/forest-ticket-details-hull-city-h-a57080c0.html",
     "pt": "https://ticketwhistle.com/pt/vendas/forest-ticket-details-hull-city-h-a57080c0.html",
     "tr": "https://ticketwhistle.com/tr/satislar/forest-ticket-details-hull-city-h-a57080c0.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "c4b9ba4ab7b103db",
@@ -637,7 +667,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/forest-ticket-details-newcastle-united-c4b9ba4a.html",
     "pt": "https://ticketwhistle.com/pt/vendas/forest-ticket-details-newcastle-united-c4b9ba4a.html",
     "tr": "https://ticketwhistle.com/tr/satislar/forest-ticket-details-newcastle-united-c4b9ba4a.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "3f49513c7c55f5b5",
@@ -673,7 +705,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/forest-ticket-details-hull-city-h-3f49513c.html",
     "pt": "https://ticketwhistle.com/pt/vendas/forest-ticket-details-hull-city-h-3f49513c.html",
     "tr": "https://ticketwhistle.com/tr/satislar/forest-ticket-details-hull-city-h-3f49513c.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "2386dc907f729258",
@@ -709,7 +743,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/forest-ticket-details-newcastle-united-2386dc90.html",
     "pt": "https://ticketwhistle.com/pt/vendas/forest-ticket-details-newcastle-united-2386dc90.html",
     "tr": "https://ticketwhistle.com/tr/satislar/forest-ticket-details-newcastle-united-2386dc90.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "72ab5e5ee68461bf",
@@ -745,7 +781,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/forest-ticket-details-newcastle-united-72ab5e5e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/forest-ticket-details-newcastle-united-72ab5e5e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/forest-ticket-details-newcastle-united-72ab5e5e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "a994d00e3a312009",
@@ -781,7 +819,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/forest-ticket-details-hull-city-h-a994d00e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/forest-ticket-details-hull-city-h-a994d00e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/forest-ticket-details-hull-city-h-a994d00e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "76ffc08711bbbd12",
@@ -817,7 +857,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/forest-ticket-details-newcastle-united-76ffc087.html",
     "pt": "https://ticketwhistle.com/pt/vendas/forest-ticket-details-newcastle-united-76ffc087.html",
     "tr": "https://ticketwhistle.com/tr/satislar/forest-ticket-details-newcastle-united-76ffc087.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "2ebc69d3d351bb13",
@@ -853,7 +895,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/forest-ticket-details-hull-city-h-2ebc69d3.html",
     "pt": "https://ticketwhistle.com/pt/vendas/forest-ticket-details-hull-city-h-2ebc69d3.html",
     "tr": "https://ticketwhistle.com/tr/satislar/forest-ticket-details-hull-city-h-2ebc69d3.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "f26c6cf251fdb9e4",
@@ -889,7 +933,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/forest-ticket-details-newcastle-united-f26c6cf2.html",
     "pt": "https://ticketwhistle.com/pt/vendas/forest-ticket-details-newcastle-united-f26c6cf2.html",
     "tr": "https://ticketwhistle.com/tr/satislar/forest-ticket-details-newcastle-united-f26c6cf2.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "ab835c76ac999089",
@@ -925,7 +971,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/forest-ticket-details-newcastle-united-ab835c76.html",
     "pt": "https://ticketwhistle.com/pt/vendas/forest-ticket-details-newcastle-united-ab835c76.html",
     "tr": "https://ticketwhistle.com/tr/satislar/forest-ticket-details-newcastle-united-ab835c76.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "d5f74998fe8ca1e0",
@@ -961,7 +1009,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/forest-ticket-details-newcastle-united-d5f74998.html",
     "pt": "https://ticketwhistle.com/pt/vendas/forest-ticket-details-newcastle-united-d5f74998.html",
     "tr": "https://ticketwhistle.com/tr/satislar/forest-ticket-details-newcastle-united-d5f74998.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "8762bd0be9a3c8ce",
@@ -997,7 +1047,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/forest-ticket-details-fulham-h-8762bd0b.html",
     "pt": "https://ticketwhistle.com/pt/vendas/forest-ticket-details-fulham-h-8762bd0b.html",
     "tr": "https://ticketwhistle.com/tr/satislar/forest-ticket-details-fulham-h-8762bd0b.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "71579a75f72e93bf",
@@ -1033,7 +1085,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/forest-ticket-details-fulham-h-71579a75.html",
     "pt": "https://ticketwhistle.com/pt/vendas/forest-ticket-details-fulham-h-71579a75.html",
     "tr": "https://ticketwhistle.com/tr/satislar/forest-ticket-details-fulham-h-71579a75.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "934ee9c24c38c08c",
@@ -1069,7 +1123,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/forest-ticket-details-fulham-h-934ee9c2.html",
     "pt": "https://ticketwhistle.com/pt/vendas/forest-ticket-details-fulham-h-934ee9c2.html",
     "tr": "https://ticketwhistle.com/tr/satislar/forest-ticket-details-fulham-h-934ee9c2.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "f892f65e87eff842",
@@ -1105,7 +1161,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/forest-sunderland-fa-cup-tickets-on-sale-complimentary-f892f65e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/forest-sunderland-fa-cup-tickets-on-sale-complimentary-f892f65e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/forest-sunderland-fa-cup-tickets-on-sale-complimentary-f892f65e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "7775d507e25f21ab",
@@ -1141,7 +1199,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/forest-ticket-details-manchester-united-7775d507.html",
     "pt": "https://ticketwhistle.com/pt/vendas/forest-ticket-details-manchester-united-7775d507.html",
     "tr": "https://ticketwhistle.com/tr/satislar/forest-ticket-details-manchester-united-7775d507.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "f625ac17ce346192",
@@ -1177,7 +1237,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/forest-ticket-details-fulham-h-f625ac17.html",
     "pt": "https://ticketwhistle.com/pt/vendas/forest-ticket-details-fulham-h-f625ac17.html",
     "tr": "https://ticketwhistle.com/tr/satislar/forest-ticket-details-fulham-h-f625ac17.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "5238e359d772c6de",
@@ -1213,7 +1275,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/forest-ticket-details-manchester-united-5238e359.html",
     "pt": "https://ticketwhistle.com/pt/vendas/forest-ticket-details-manchester-united-5238e359.html",
     "tr": "https://ticketwhistle.com/tr/satislar/forest-ticket-details-manchester-united-5238e359.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "66a1a4c04b146ad8",
@@ -1249,7 +1313,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/forest-ticket-details-manchester-united-66a1a4c0.html",
     "pt": "https://ticketwhistle.com/pt/vendas/forest-ticket-details-manchester-united-66a1a4c0.html",
     "tr": "https://ticketwhistle.com/tr/satislar/forest-ticket-details-manchester-united-66a1a4c0.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "234496a028c875c7",
@@ -1285,7 +1351,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/forest-ticket-details-fulham-h-234496a0.html",
     "pt": "https://ticketwhistle.com/pt/vendas/forest-ticket-details-fulham-h-234496a0.html",
     "tr": "https://ticketwhistle.com/tr/satislar/forest-ticket-details-fulham-h-234496a0.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "399d2ec18e15b073",
@@ -1321,7 +1389,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/forest-ticket-details-manchester-united-399d2ec1.html",
     "pt": "https://ticketwhistle.com/pt/vendas/forest-ticket-details-manchester-united-399d2ec1.html",
     "tr": "https://ticketwhistle.com/tr/satislar/forest-ticket-details-manchester-united-399d2ec1.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "cdb1cd593d421903",
@@ -1357,7 +1427,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/forest-ticket-details-fulham-h-cdb1cd59.html",
     "pt": "https://ticketwhistle.com/pt/vendas/forest-ticket-details-fulham-h-cdb1cd59.html",
     "tr": "https://ticketwhistle.com/tr/satislar/forest-ticket-details-fulham-h-cdb1cd59.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "25b8b73deb0332c8",
@@ -1393,7 +1465,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/forest-ticket-details-fulham-h-25b8b73d.html",
     "pt": "https://ticketwhistle.com/pt/vendas/forest-ticket-details-fulham-h-25b8b73d.html",
     "tr": "https://ticketwhistle.com/tr/satislar/forest-ticket-details-fulham-h-25b8b73d.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "5f8b18aea2f7160a",
@@ -1429,7 +1503,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/forest-ticket-details-manchester-united-5f8b18ae.html",
     "pt": "https://ticketwhistle.com/pt/vendas/forest-ticket-details-manchester-united-5f8b18ae.html",
     "tr": "https://ticketwhistle.com/tr/satislar/forest-ticket-details-manchester-united-5f8b18ae.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "5e75160ce793c399",
@@ -1465,7 +1541,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/forest-ticket-details-manchester-united-5e75160c.html",
     "pt": "https://ticketwhistle.com/pt/vendas/forest-ticket-details-manchester-united-5e75160c.html",
     "tr": "https://ticketwhistle.com/tr/satislar/forest-ticket-details-manchester-united-5e75160c.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "68b3e83ea152c4b9",
@@ -1501,7 +1579,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/forest-ticket-details-newcastle-united-68b3e83e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/forest-ticket-details-newcastle-united-68b3e83e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/forest-ticket-details-newcastle-united-68b3e83e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "a14104dd7aae0c05",
@@ -1537,7 +1617,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/forest-ticket-update-everton-h-a14104dd.html",
     "pt": "https://ticketwhistle.com/pt/vendas/forest-ticket-update-everton-h-a14104dd.html",
     "tr": "https://ticketwhistle.com/tr/satislar/forest-ticket-update-everton-h-a14104dd.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "6477751cfdc89f4c",
@@ -1573,7 +1655,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/forest-ticket-details-sunderland-6477751c.html",
     "pt": "https://ticketwhistle.com/pt/vendas/forest-ticket-details-sunderland-6477751c.html",
     "tr": "https://ticketwhistle.com/tr/satislar/forest-ticket-details-sunderland-6477751c.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "2a3e565d637ea1e2",
@@ -1609,7 +1693,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/forest-ticket-update-everton-h-2a3e565d.html",
     "pt": "https://ticketwhistle.com/pt/vendas/forest-ticket-update-everton-h-2a3e565d.html",
     "tr": "https://ticketwhistle.com/tr/satislar/forest-ticket-update-everton-h-2a3e565d.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "fe587cf832c927ea",
@@ -1645,7 +1731,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/forest-ticket-update-everton-h-fe587cf8.html",
     "pt": "https://ticketwhistle.com/pt/vendas/forest-ticket-update-everton-h-fe587cf8.html",
     "tr": "https://ticketwhistle.com/tr/satislar/forest-ticket-update-everton-h-fe587cf8.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "1ebc454dd43191dd",
@@ -1681,7 +1769,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/forest-ticket-update-everton-h-1ebc454d.html",
     "pt": "https://ticketwhistle.com/pt/vendas/forest-ticket-update-everton-h-1ebc454d.html",
     "tr": "https://ticketwhistle.com/tr/satislar/forest-ticket-update-everton-h-1ebc454d.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "dd4678ca2a803fd5",
@@ -1717,7 +1807,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/forest-ticket-update-everton-h-dd4678ca.html",
     "pt": "https://ticketwhistle.com/pt/vendas/forest-ticket-update-everton-h-dd4678ca.html",
     "tr": "https://ticketwhistle.com/tr/satislar/forest-ticket-update-everton-h-dd4678ca.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "609bfcbcdfd4f149",
@@ -1753,7 +1845,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/forest-ticket-details-sunderland-609bfcbc.html",
     "pt": "https://ticketwhistle.com/pt/vendas/forest-ticket-details-sunderland-609bfcbc.html",
     "tr": "https://ticketwhistle.com/tr/satislar/forest-ticket-details-sunderland-609bfcbc.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "4b2c1432040304ec",
@@ -1789,7 +1883,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/forest-ticket-details-sunderland-4b2c1432.html",
     "pt": "https://ticketwhistle.com/pt/vendas/forest-ticket-details-sunderland-4b2c1432.html",
     "tr": "https://ticketwhistle.com/tr/satislar/forest-ticket-details-sunderland-4b2c1432.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "e96df3d68c1f5f4e",
@@ -1825,7 +1921,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/forest-ticket-details-sunderland-e96df3d6.html",
     "pt": "https://ticketwhistle.com/pt/vendas/forest-ticket-details-sunderland-e96df3d6.html",
     "tr": "https://ticketwhistle.com/tr/satislar/forest-ticket-details-sunderland-e96df3d6.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "64b5494865df2767",
@@ -1861,7 +1959,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/forest-ticket-details-sunderland-64b54948.html",
     "pt": "https://ticketwhistle.com/pt/vendas/forest-ticket-details-sunderland-64b54948.html",
     "tr": "https://ticketwhistle.com/tr/satislar/forest-ticket-details-sunderland-64b54948.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "fd5a9c6ecb0406c3",
@@ -1897,7 +1997,10 @@
     "de": "https://ticketwhistle.com/de/verkauf/forest-ticket-details-sunderland-fd5a9c6e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/forest-ticket-details-sunderland-fd5a9c6e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/forest-ticket-details-sunderland-fd5a9c6e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   }
- ]
+ ],
+ "away_sales": []
 }

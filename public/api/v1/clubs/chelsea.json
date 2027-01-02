@@ -2,9 +2,9 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2027-01-02T06:59:29.076042+00:00",
- "last_scan": "2027-01-02T06:41:04.957213+00:00",
- "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "generated_at": "2027-01-02T07:28:48.681253+00:00",
+ "last_scan": "2027-01-02T07:10:43.462944+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. 'away_club_id' names the visiting club whose fans can buy in this home-club sale ('away_fans': 'visitors' = a sale for visiting fans, 'general' = a general sale open to everyone), else null. Always confirm on the official page before buying.",
  "club": {
   "id": "chelsea",
   "name": "Chelsea",
@@ -82,7 +82,7 @@
    "match_at": "2027-01-30T17:30:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-24T11:57:50.476915+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/chelsea.html",
    "official_tickets": "https://www.chelseafc.com/en/tickets/mens-tickets",
    "slug": "chelsea-premier-league-ticket-news-nottingham-forest-at-d632b4e4",
@@ -95,7 +95,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/chelsea-premier-league-ticket-news-nottingham-forest-at-d632b4e4.html",
     "pt": "https://ticketwhistle.com/pt/vendas/chelsea-premier-league-ticket-news-nottingham-forest-at-d632b4e4.html",
     "tr": "https://ticketwhistle.com/tr/satislar/chelsea-premier-league-ticket-news-nottingham-forest-at-d632b4e4.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "2dff0e88fc9ee87d",
@@ -118,7 +120,7 @@
    "match_at": "2027-01-30T17:30:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-25T08:44:05.779595+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/chelsea.html",
    "official_tickets": "https://www.chelseafc.com/en/tickets/mens-tickets",
    "slug": "chelsea-premier-league-ticket-news-nottingham-forest-at-2dff0e88",
@@ -131,7 +133,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/chelsea-premier-league-ticket-news-nottingham-forest-at-2dff0e88.html",
     "pt": "https://ticketwhistle.com/pt/vendas/chelsea-premier-league-ticket-news-nottingham-forest-at-2dff0e88.html",
     "tr": "https://ticketwhistle.com/tr/satislar/chelsea-premier-league-ticket-news-nottingham-forest-at-2dff0e88.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "a1be357244391980",
@@ -154,7 +158,7 @@
    "match_at": "2026-12-23T17:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-16T15:18:12.804680+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/chelsea.html",
    "official_tickets": "https://www.chelseafc.com/en/tickets/mens-tickets",
    "slug": "chelsea-fa-cup-ticket-news-manchester-united-at-a1be3572",
@@ -167,7 +171,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/chelsea-fa-cup-ticket-news-manchester-united-at-a1be3572.html",
     "pt": "https://ticketwhistle.com/pt/vendas/chelsea-fa-cup-ticket-news-manchester-united-at-a1be3572.html",
     "tr": "https://ticketwhistle.com/tr/satislar/chelsea-fa-cup-ticket-news-manchester-united-at-a1be3572.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "187136c1325a270d",
@@ -190,7 +196,7 @@
    "match_at": "2026-12-23T17:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-16T15:18:12.804680+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/chelsea.html",
    "official_tickets": "https://www.chelseafc.com/en/tickets/mens-tickets",
    "slug": "chelsea-fa-cup-ticket-news-manchester-united-at-187136c1",
@@ -203,7 +209,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/chelsea-fa-cup-ticket-news-manchester-united-at-187136c1.html",
     "pt": "https://ticketwhistle.com/pt/vendas/chelsea-fa-cup-ticket-news-manchester-united-at-187136c1.html",
     "tr": "https://ticketwhistle.com/tr/satislar/chelsea-fa-cup-ticket-news-manchester-united-at-187136c1.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "5d61d22ec69f427e",
@@ -226,7 +234,7 @@
    "match_at": "2026-12-23T17:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-16T15:18:12.804680+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/chelsea.html",
    "official_tickets": "https://www.chelseafc.com/en/tickets/mens-tickets",
    "slug": "chelsea-fa-cup-ticket-news-manchester-united-at-5d61d22e",
@@ -239,7 +247,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/chelsea-fa-cup-ticket-news-manchester-united-at-5d61d22e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/chelsea-fa-cup-ticket-news-manchester-united-at-5d61d22e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/chelsea-fa-cup-ticket-news-manchester-united-at-5d61d22e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "84bf4a9b6eba55a9",
@@ -262,7 +272,7 @@
    "match_at": "2026-12-23T17:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-16T15:18:12.804680+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/chelsea.html",
    "official_tickets": "https://www.chelseafc.com/en/tickets/mens-tickets",
    "slug": "chelsea-fa-cup-ticket-news-manchester-united-at-84bf4a9b",
@@ -275,7 +285,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/chelsea-fa-cup-ticket-news-manchester-united-at-84bf4a9b.html",
     "pt": "https://ticketwhistle.com/pt/vendas/chelsea-fa-cup-ticket-news-manchester-united-at-84bf4a9b.html",
     "tr": "https://ticketwhistle.com/tr/satislar/chelsea-fa-cup-ticket-news-manchester-united-at-84bf4a9b.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "e2116cd1e6e15a08",
@@ -298,7 +310,7 @@
    "match_at": "2027-01-16T15:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-11T15:32:18.311337+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/chelsea.html",
    "official_tickets": "https://www.chelseafc.com/en/tickets/mens-tickets",
    "slug": "chelsea-premier-league-ticket-news-sunderland-at-home-e2116cd1",
@@ -311,7 +323,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/chelsea-premier-league-ticket-news-sunderland-at-home-e2116cd1.html",
     "pt": "https://ticketwhistle.com/pt/vendas/chelsea-premier-league-ticket-news-sunderland-at-home-e2116cd1.html",
     "tr": "https://ticketwhistle.com/tr/satislar/chelsea-premier-league-ticket-news-sunderland-at-home-e2116cd1.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "be3c2643d4792ea7",
@@ -334,7 +348,7 @@
    "match_at": "2027-01-16T15:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-25T08:44:05.779595+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/chelsea.html",
    "official_tickets": "https://www.chelseafc.com/en/tickets/mens-tickets",
    "slug": "chelsea-premier-league-ticket-news-sunderland-at-home-be3c2643",
@@ -347,7 +361,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/chelsea-premier-league-ticket-news-sunderland-at-home-be3c2643.html",
     "pt": "https://ticketwhistle.com/pt/vendas/chelsea-premier-league-ticket-news-sunderland-at-home-be3c2643.html",
     "tr": "https://ticketwhistle.com/tr/satislar/chelsea-premier-league-ticket-news-sunderland-at-home-be3c2643.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "c9c338d29603b4b9",
@@ -370,7 +386,7 @@
    "match_at": "2027-01-06T00:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-04T15:37:23.512298+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/chelsea.html",
    "official_tickets": "https://www.chelseafc.com/en/tickets/mens-tickets",
    "slug": "chelsea-premier-league-ticket-news-ipswich-town-and-c9c338d2",
@@ -383,7 +399,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/chelsea-premier-league-ticket-news-ipswich-town-and-c9c338d2.html",
     "pt": "https://ticketwhistle.com/pt/vendas/chelsea-premier-league-ticket-news-ipswich-town-and-c9c338d2.html",
     "tr": "https://ticketwhistle.com/tr/satislar/chelsea-premier-league-ticket-news-ipswich-town-and-c9c338d2.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "a022a22ec3fb7e7f",
@@ -406,7 +424,7 @@
    "match_at": "2027-01-06T00:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-10T09:42:05.510761+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/chelsea.html",
    "official_tickets": "https://www.chelseafc.com/en/tickets/mens-tickets",
    "slug": "chelsea-premier-league-ticket-news-crystal-palace-away-a022a22e",
@@ -419,7 +437,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/chelsea-premier-league-ticket-news-crystal-palace-away-a022a22e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/chelsea-premier-league-ticket-news-crystal-palace-away-a022a22e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/chelsea-premier-league-ticket-news-crystal-palace-away-a022a22e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "6238708aff975554",
@@ -442,7 +462,7 @@
    "match_at": "2027-01-06T00:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-04T15:37:23.512298+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/chelsea.html",
    "official_tickets": "https://www.chelseafc.com/en/tickets/mens-tickets",
    "slug": "chelsea-premier-league-ticket-news-ipswich-town-and-6238708a",
@@ -455,7 +475,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/chelsea-premier-league-ticket-news-ipswich-town-and-6238708a.html",
     "pt": "https://ticketwhistle.com/pt/vendas/chelsea-premier-league-ticket-news-ipswich-town-and-6238708a.html",
     "tr": "https://ticketwhistle.com/tr/satislar/chelsea-premier-league-ticket-news-ipswich-town-and-6238708a.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "25587113365ae7f3",
@@ -478,7 +500,7 @@
    "match_at": "2027-01-06T00:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-10T09:42:05.510761+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/chelsea.html",
    "official_tickets": "https://www.chelseafc.com/en/tickets/mens-tickets",
    "slug": "chelsea-premier-league-ticket-news-crystal-palace-away-25587113",
@@ -491,7 +513,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/chelsea-premier-league-ticket-news-crystal-palace-away-25587113.html",
     "pt": "https://ticketwhistle.com/pt/vendas/chelsea-premier-league-ticket-news-crystal-palace-away-25587113.html",
     "tr": "https://ticketwhistle.com/tr/satislar/chelsea-premier-league-ticket-news-crystal-palace-away-25587113.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "b1cc09bd19492dc0",
@@ -514,7 +538,7 @@
    "match_at": "2027-01-06T00:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-04T15:37:23.512298+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/chelsea.html",
    "official_tickets": "https://www.chelseafc.com/en/tickets/mens-tickets",
    "slug": "chelsea-premier-league-ticket-news-ipswich-town-and-b1cc09bd",
@@ -527,7 +551,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/chelsea-premier-league-ticket-news-ipswich-town-and-b1cc09bd.html",
     "pt": "https://ticketwhistle.com/pt/vendas/chelsea-premier-league-ticket-news-ipswich-town-and-b1cc09bd.html",
     "tr": "https://ticketwhistle.com/tr/satislar/chelsea-premier-league-ticket-news-ipswich-town-and-b1cc09bd.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "46a2440c6f0fd69f",
@@ -550,7 +576,7 @@
    "match_at": "2027-01-06T00:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-10T09:42:05.510761+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/chelsea.html",
    "official_tickets": "https://www.chelseafc.com/en/tickets/mens-tickets",
    "slug": "chelsea-premier-league-ticket-news-crystal-palace-away-46a2440c",
@@ -563,7 +589,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/chelsea-premier-league-ticket-news-crystal-palace-away-46a2440c.html",
     "pt": "https://ticketwhistle.com/pt/vendas/chelsea-premier-league-ticket-news-crystal-palace-away-46a2440c.html",
     "tr": "https://ticketwhistle.com/tr/satislar/chelsea-premier-league-ticket-news-crystal-palace-away-46a2440c.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "24e78fe560c15c85",
@@ -586,7 +614,7 @@
    "match_at": "2027-01-06T00:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-04T15:37:23.512298+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/chelsea.html",
    "official_tickets": "https://www.chelseafc.com/en/tickets/mens-tickets",
    "slug": "chelsea-premier-league-ticket-news-ipswich-town-and-24e78fe5",
@@ -599,7 +627,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/chelsea-premier-league-ticket-news-ipswich-town-and-24e78fe5.html",
     "pt": "https://ticketwhistle.com/pt/vendas/chelsea-premier-league-ticket-news-ipswich-town-and-24e78fe5.html",
     "tr": "https://ticketwhistle.com/tr/satislar/chelsea-premier-league-ticket-news-ipswich-town-and-24e78fe5.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "9f17c28363b4f800",
@@ -622,7 +652,7 @@
    "match_at": "2027-01-06T00:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-10T09:42:05.510761+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/chelsea.html",
    "official_tickets": "https://www.chelseafc.com/en/tickets/mens-tickets",
    "slug": "chelsea-premier-league-ticket-news-crystal-palace-away-9f17c283",
@@ -635,7 +665,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/chelsea-premier-league-ticket-news-crystal-palace-away-9f17c283.html",
     "pt": "https://ticketwhistle.com/pt/vendas/chelsea-premier-league-ticket-news-crystal-palace-away-9f17c283.html",
     "tr": "https://ticketwhistle.com/tr/satislar/chelsea-premier-league-ticket-news-crystal-palace-away-9f17c283.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "78ed17333e548c60",
@@ -658,7 +690,7 @@
    "match_at": "2027-01-06T00:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-04T15:37:23.512298+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/chelsea.html",
    "official_tickets": "https://www.chelseafc.com/en/tickets/mens-tickets",
    "slug": "chelsea-premier-league-ticket-news-ipswich-town-and-78ed1733",
@@ -671,7 +703,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/chelsea-premier-league-ticket-news-ipswich-town-and-78ed1733.html",
     "pt": "https://ticketwhistle.com/pt/vendas/chelsea-premier-league-ticket-news-ipswich-town-and-78ed1733.html",
     "tr": "https://ticketwhistle.com/tr/satislar/chelsea-premier-league-ticket-news-ipswich-town-and-78ed1733.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "e28b4a5dd504d7ed",
@@ -707,7 +741,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/chelsea-premier-league-ticket-news-crystal-palace-away-e28b4a5d.html",
     "pt": "https://ticketwhistle.com/pt/vendas/chelsea-premier-league-ticket-news-crystal-palace-away-e28b4a5d.html",
     "tr": "https://ticketwhistle.com/tr/satislar/chelsea-premier-league-ticket-news-crystal-palace-away-e28b4a5d.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "5c056457aedec9e1",
@@ -730,7 +766,7 @@
    "match_at": "2027-01-06T00:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-04T15:37:23.512298+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/chelsea.html",
    "official_tickets": "https://www.chelseafc.com/en/tickets/mens-tickets",
    "slug": "chelsea-premier-league-ticket-news-ipswich-town-and-5c056457",
@@ -743,7 +779,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/chelsea-premier-league-ticket-news-ipswich-town-and-5c056457.html",
     "pt": "https://ticketwhistle.com/pt/vendas/chelsea-premier-league-ticket-news-ipswich-town-and-5c056457.html",
     "tr": "https://ticketwhistle.com/tr/satislar/chelsea-premier-league-ticket-news-ipswich-town-and-5c056457.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "7fd4088122906fe8",
@@ -779,7 +817,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/chelsea-premier-league-ticket-news-crystal-palace-away-7fd40881.html",
     "pt": "https://ticketwhistle.com/pt/vendas/chelsea-premier-league-ticket-news-crystal-palace-away-7fd40881.html",
     "tr": "https://ticketwhistle.com/tr/satislar/chelsea-premier-league-ticket-news-crystal-palace-away-7fd40881.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "52784dd72a7fd81f",
@@ -802,7 +842,7 @@
    "match_at": "2027-01-06T00:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-04T15:37:23.512298+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/chelsea.html",
    "official_tickets": "https://www.chelseafc.com/en/tickets/mens-tickets",
    "slug": "chelsea-premier-league-ticket-news-ipswich-town-and-52784dd7",
@@ -815,7 +855,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/chelsea-premier-league-ticket-news-ipswich-town-and-52784dd7.html",
     "pt": "https://ticketwhistle.com/pt/vendas/chelsea-premier-league-ticket-news-ipswich-town-and-52784dd7.html",
     "tr": "https://ticketwhistle.com/tr/satislar/chelsea-premier-league-ticket-news-ipswich-town-and-52784dd7.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "e95c6e7eb46c0599",
@@ -851,7 +893,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/chelsea-premier-league-ticket-news-crystal-palace-away-e95c6e7e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/chelsea-premier-league-ticket-news-crystal-palace-away-e95c6e7e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/chelsea-premier-league-ticket-news-crystal-palace-away-e95c6e7e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "667ba2ad3b0b8f57",
@@ -874,7 +918,7 @@
    "match_at": "2027-01-06T00:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-04T15:37:23.512298+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/chelsea.html",
    "official_tickets": "https://www.chelseafc.com/en/tickets/mens-tickets",
    "slug": "chelsea-premier-league-ticket-news-ipswich-town-and-667ba2ad",
@@ -887,7 +931,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/chelsea-premier-league-ticket-news-ipswich-town-and-667ba2ad.html",
     "pt": "https://ticketwhistle.com/pt/vendas/chelsea-premier-league-ticket-news-ipswich-town-and-667ba2ad.html",
     "tr": "https://ticketwhistle.com/tr/satislar/chelsea-premier-league-ticket-news-ipswich-town-and-667ba2ad.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "fab2641dc126552c",
@@ -923,7 +969,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/chelsea-premier-league-ticket-news-crystal-palace-away-fab2641d.html",
     "pt": "https://ticketwhistle.com/pt/vendas/chelsea-premier-league-ticket-news-crystal-palace-away-fab2641d.html",
     "tr": "https://ticketwhistle.com/tr/satislar/chelsea-premier-league-ticket-news-crystal-palace-away-fab2641d.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "afc7444b2129e79a",
@@ -946,7 +994,7 @@
    "match_at": "2027-01-06T00:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-04T15:37:23.512298+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/chelsea.html",
    "official_tickets": "https://www.chelseafc.com/en/tickets/mens-tickets",
    "slug": "chelsea-premier-league-ticket-news-ipswich-town-and-afc7444b",
@@ -959,7 +1007,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/chelsea-premier-league-ticket-news-ipswich-town-and-afc7444b.html",
     "pt": "https://ticketwhistle.com/pt/vendas/chelsea-premier-league-ticket-news-ipswich-town-and-afc7444b.html",
     "tr": "https://ticketwhistle.com/tr/satislar/chelsea-premier-league-ticket-news-ipswich-town-and-afc7444b.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "52497b5f6ae791bc",
@@ -982,7 +1032,7 @@
    "match_at": "2027-01-06T00:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-04T15:37:23.512298+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/chelsea.html",
    "official_tickets": "https://www.chelseafc.com/en/tickets/mens-tickets",
    "slug": "chelsea-premier-league-ticket-news-ipswich-town-and-52497b5f",
@@ -995,7 +1045,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/chelsea-premier-league-ticket-news-ipswich-town-and-52497b5f.html",
     "pt": "https://ticketwhistle.com/pt/vendas/chelsea-premier-league-ticket-news-ipswich-town-and-52497b5f.html",
     "tr": "https://ticketwhistle.com/tr/satislar/chelsea-premier-league-ticket-news-ipswich-town-and-52497b5f.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "6fd723cf0e42e8ec",
@@ -1018,7 +1070,7 @@
    "match_at": "2027-01-03T14:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-11-27T06:43:28.919662+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/chelsea.html",
    "official_tickets": "https://www.chelseafc.com/en/tickets/mens-tickets",
    "slug": "chelsea-premier-league-ticket-news-coventry-city-away-6fd723cf",
@@ -1031,7 +1083,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/chelsea-premier-league-ticket-news-coventry-city-away-6fd723cf.html",
     "pt": "https://ticketwhistle.com/pt/vendas/chelsea-premier-league-ticket-news-coventry-city-away-6fd723cf.html",
     "tr": "https://ticketwhistle.com/tr/satislar/chelsea-premier-league-ticket-news-coventry-city-away-6fd723cf.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "67eecf2aa8363424",
@@ -1054,7 +1108,7 @@
    "match_at": "2027-01-03T14:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-11-27T06:43:28.919662+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/chelsea.html",
    "official_tickets": "https://www.chelseafc.com/en/tickets/mens-tickets",
    "slug": "chelsea-premier-league-ticket-news-coventry-city-away-67eecf2a",
@@ -1067,7 +1121,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/chelsea-premier-league-ticket-news-coventry-city-away-67eecf2a.html",
     "pt": "https://ticketwhistle.com/pt/vendas/chelsea-premier-league-ticket-news-coventry-city-away-67eecf2a.html",
     "tr": "https://ticketwhistle.com/tr/satislar/chelsea-premier-league-ticket-news-coventry-city-away-67eecf2a.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "244ded1824d378f2",
@@ -1090,7 +1146,7 @@
    "match_at": "2027-01-03T14:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-11-27T06:43:28.919662+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/chelsea.html",
    "official_tickets": "https://www.chelseafc.com/en/tickets/mens-tickets",
    "slug": "chelsea-premier-league-ticket-news-coventry-city-away-244ded18",
@@ -1103,7 +1159,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/chelsea-premier-league-ticket-news-coventry-city-away-244ded18.html",
     "pt": "https://ticketwhistle.com/pt/vendas/chelsea-premier-league-ticket-news-coventry-city-away-244ded18.html",
     "tr": "https://ticketwhistle.com/tr/satislar/chelsea-premier-league-ticket-news-coventry-city-away-244ded18.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "eb287e84b5fa5cd6",
@@ -1126,7 +1184,7 @@
    "match_at": "2027-01-03T14:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-25T08:44:05.779595+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/chelsea.html",
    "official_tickets": "https://www.chelseafc.com/en/tickets/mens-tickets",
    "slug": "chelsea-premier-league-ticket-news-coventry-city-away-eb287e84",
@@ -1139,7 +1197,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/chelsea-premier-league-ticket-news-coventry-city-away-eb287e84.html",
     "pt": "https://ticketwhistle.com/pt/vendas/chelsea-premier-league-ticket-news-coventry-city-away-eb287e84.html",
     "tr": "https://ticketwhistle.com/tr/satislar/chelsea-premier-league-ticket-news-coventry-city-away-eb287e84.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "dcdff09ff645b884",
@@ -1162,7 +1222,7 @@
    "match_at": "2026-12-12T17:30:00+00:00",
    "match_verified": false,
    "first_seen": "2026-11-27T06:43:28.919662+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/chelsea.html",
    "official_tickets": "https://www.chelseafc.com/en/tickets/mens-tickets",
    "slug": "chelsea-premier-league-ticket-news-loyalty-point-update-dcdff09f",
@@ -1175,7 +1235,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/chelsea-premier-league-ticket-news-loyalty-point-update-dcdff09f.html",
     "pt": "https://ticketwhistle.com/pt/vendas/chelsea-premier-league-ticket-news-loyalty-point-update-dcdff09f.html",
     "tr": "https://ticketwhistle.com/tr/satislar/chelsea-premier-league-ticket-news-loyalty-point-update-dcdff09f.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "1f86086b07cbdfb7",
@@ -1198,7 +1260,7 @@
    "match_at": "2026-12-12T17:30:00+00:00",
    "match_verified": false,
    "first_seen": "2026-11-27T06:43:28.919662+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/chelsea.html",
    "official_tickets": "https://www.chelseafc.com/en/tickets/mens-tickets",
    "slug": "chelsea-premier-league-ticket-news-loyalty-point-update-1f86086b",
@@ -1211,7 +1273,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/chelsea-premier-league-ticket-news-loyalty-point-update-1f86086b.html",
     "pt": "https://ticketwhistle.com/pt/vendas/chelsea-premier-league-ticket-news-loyalty-point-update-1f86086b.html",
     "tr": "https://ticketwhistle.com/tr/satislar/chelsea-premier-league-ticket-news-loyalty-point-update-1f86086b.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "cbf5def1b24982fd",
@@ -1234,7 +1298,7 @@
    "match_at": "2026-12-12T17:30:00+00:00",
    "match_verified": false,
    "first_seen": "2026-11-27T06:43:28.919662+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/chelsea.html",
    "official_tickets": "https://www.chelseafc.com/en/tickets/mens-tickets",
    "slug": "chelsea-premier-league-ticket-news-loyalty-point-update-cbf5def1",
@@ -1247,7 +1311,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/chelsea-premier-league-ticket-news-loyalty-point-update-cbf5def1.html",
     "pt": "https://ticketwhistle.com/pt/vendas/chelsea-premier-league-ticket-news-loyalty-point-update-cbf5def1.html",
     "tr": "https://ticketwhistle.com/tr/satislar/chelsea-premier-league-ticket-news-loyalty-point-update-cbf5def1.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "03eb1e444003ec04",
@@ -1270,7 +1336,7 @@
    "match_at": "2026-12-12T17:30:00+00:00",
    "match_verified": false,
    "first_seen": "2026-11-27T06:43:28.919662+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/chelsea.html",
    "official_tickets": "https://www.chelseafc.com/en/tickets/mens-tickets",
    "slug": "chelsea-premier-league-ticket-news-loyalty-point-update-03eb1e44",
@@ -1283,7 +1349,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/chelsea-premier-league-ticket-news-loyalty-point-update-03eb1e44.html",
     "pt": "https://ticketwhistle.com/pt/vendas/chelsea-premier-league-ticket-news-loyalty-point-update-03eb1e44.html",
     "tr": "https://ticketwhistle.com/tr/satislar/chelsea-premier-league-ticket-news-loyalty-point-update-03eb1e44.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "7efa36a766f08424",
@@ -1306,7 +1374,7 @@
    "match_at": "2026-12-21T20:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-11-27T06:43:28.919662+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/chelsea.html",
    "official_tickets": "https://www.chelseafc.com/en/tickets/mens-tickets",
    "slug": "chelsea-premier-league-ticket-sales-aston-villa-at-7efa36a7",
@@ -1319,7 +1387,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/chelsea-premier-league-ticket-sales-aston-villa-at-7efa36a7.html",
     "pt": "https://ticketwhistle.com/pt/vendas/chelsea-premier-league-ticket-sales-aston-villa-at-7efa36a7.html",
     "tr": "https://ticketwhistle.com/tr/satislar/chelsea-premier-league-ticket-sales-aston-villa-at-7efa36a7.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "38153e57b8501543",
@@ -1342,7 +1412,7 @@
    "match_at": "2026-12-21T20:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-25T08:44:05.779595+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/chelsea.html",
    "official_tickets": "https://www.chelseafc.com/en/tickets/mens-tickets",
    "slug": "chelsea-premier-league-ticket-sales-aston-villa-at-38153e57",
@@ -1355,7 +1425,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/chelsea-premier-league-ticket-sales-aston-villa-at-38153e57.html",
     "pt": "https://ticketwhistle.com/pt/vendas/chelsea-premier-league-ticket-sales-aston-villa-at-38153e57.html",
     "tr": "https://ticketwhistle.com/tr/satislar/chelsea-premier-league-ticket-sales-aston-villa-at-38153e57.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "f1de36406dcb9de2",
@@ -1378,7 +1450,7 @@
    "match_at": "2026-11-27T20:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-11-27T06:43:28.919662+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/chelsea.html",
    "official_tickets": "https://www.chelseafc.com/en/tickets/mens-tickets",
    "slug": "chelsea-premier-league-ticket-news-nottingham-forest-away-f1de3640",
@@ -1391,7 +1463,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/chelsea-premier-league-ticket-news-nottingham-forest-away-f1de3640.html",
     "pt": "https://ticketwhistle.com/pt/vendas/chelsea-premier-league-ticket-news-nottingham-forest-away-f1de3640.html",
     "tr": "https://ticketwhistle.com/tr/satislar/chelsea-premier-league-ticket-news-nottingham-forest-away-f1de3640.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "9ccccd17b5197c7a",
@@ -1414,7 +1488,7 @@
    "match_at": "2026-11-27T20:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-11-27T06:43:28.919662+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/chelsea.html",
    "official_tickets": "https://www.chelseafc.com/en/tickets/mens-tickets",
    "slug": "chelsea-premier-league-ticket-news-nottingham-forest-away-9ccccd17",
@@ -1427,7 +1501,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/chelsea-premier-league-ticket-news-nottingham-forest-away-9ccccd17.html",
     "pt": "https://ticketwhistle.com/pt/vendas/chelsea-premier-league-ticket-news-nottingham-forest-away-9ccccd17.html",
     "tr": "https://ticketwhistle.com/tr/satislar/chelsea-premier-league-ticket-news-nottingham-forest-away-9ccccd17.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "aae4802e115719e4",
@@ -1463,7 +1539,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/chelsea-premier-league-ticket-news-liverpool-at-home-aae4802e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/chelsea-premier-league-ticket-news-liverpool-at-home-aae4802e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/chelsea-premier-league-ticket-news-liverpool-at-home-aae4802e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "d61134680ac453f8",
@@ -1499,7 +1577,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/chelsea-premier-league-ticket-news-crystal-palace-at-d6113468.html",
     "pt": "https://ticketwhistle.com/pt/vendas/chelsea-premier-league-ticket-news-crystal-palace-at-d6113468.html",
     "tr": "https://ticketwhistle.com/tr/satislar/chelsea-premier-league-ticket-news-crystal-palace-at-d6113468.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "3148cd8a4cb9f204",
@@ -1535,7 +1615,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/chelsea-premier-league-ticket-news-crystal-palace-at-3148cd8a.html",
     "pt": "https://ticketwhistle.com/pt/vendas/chelsea-premier-league-ticket-news-crystal-palace-at-3148cd8a.html",
     "tr": "https://ticketwhistle.com/tr/satislar/chelsea-premier-league-ticket-news-crystal-palace-at-3148cd8a.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "03e8ae9cb10e52d7",
@@ -1571,7 +1653,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/chelsea-premier-league-ticket-news-crystal-palace-at-03e8ae9c.html",
     "pt": "https://ticketwhistle.com/pt/vendas/chelsea-premier-league-ticket-news-crystal-palace-at-03e8ae9c.html",
     "tr": "https://ticketwhistle.com/tr/satislar/chelsea-premier-league-ticket-news-crystal-palace-at-03e8ae9c.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "323ae9b3dec613b9",
@@ -1607,7 +1691,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/chelsea-premier-league-ticket-news-leeds-at-home-323ae9b3.html",
     "pt": "https://ticketwhistle.com/pt/vendas/chelsea-premier-league-ticket-news-leeds-at-home-323ae9b3.html",
     "tr": "https://ticketwhistle.com/tr/satislar/chelsea-premier-league-ticket-news-leeds-at-home-323ae9b3.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "51cbfdead172200b",
@@ -1643,7 +1729,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/chelsea-carabao-cup-ticket-news-liverpool-away-loyalty-51cbfdea.html",
     "pt": "https://ticketwhistle.com/pt/vendas/chelsea-carabao-cup-ticket-news-liverpool-away-loyalty-51cbfdea.html",
     "tr": "https://ticketwhistle.com/tr/satislar/chelsea-carabao-cup-ticket-news-liverpool-away-loyalty-51cbfdea.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "f7e254172e578cbc",
@@ -1679,7 +1767,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/chelsea-carabao-cup-ticket-news-liverpool-away-loyalty-f7e25417.html",
     "pt": "https://ticketwhistle.com/pt/vendas/chelsea-carabao-cup-ticket-news-liverpool-away-loyalty-f7e25417.html",
     "tr": "https://ticketwhistle.com/tr/satislar/chelsea-carabao-cup-ticket-news-liverpool-away-loyalty-f7e25417.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "c606fcbe228ac1ef",
@@ -1715,7 +1805,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/chelsea-carabao-cup-ticket-news-liverpool-away-loyalty-c606fcbe.html",
     "pt": "https://ticketwhistle.com/pt/vendas/chelsea-carabao-cup-ticket-news-liverpool-away-loyalty-c606fcbe.html",
     "tr": "https://ticketwhistle.com/tr/satislar/chelsea-carabao-cup-ticket-news-liverpool-away-loyalty-c606fcbe.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "dabc71bd438709f4",
@@ -1751,7 +1843,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/chelsea-carabao-cup-ticket-news-liverpool-away-loyalty-dabc71bd.html",
     "pt": "https://ticketwhistle.com/pt/vendas/chelsea-carabao-cup-ticket-news-liverpool-away-loyalty-dabc71bd.html",
     "tr": "https://ticketwhistle.com/tr/satislar/chelsea-carabao-cup-ticket-news-liverpool-away-loyalty-dabc71bd.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "00bb5d00be0c4e86",
@@ -1787,7 +1881,10 @@
     "de": "https://ticketwhistle.com/de/verkauf/chelsea-premier-league-ticket-news-manchester-united-at-00bb5d00.html",
     "pt": "https://ticketwhistle.com/pt/vendas/chelsea-premier-league-ticket-news-manchester-united-at-00bb5d00.html",
     "tr": "https://ticketwhistle.com/tr/satislar/chelsea-premier-league-ticket-news-manchester-united-at-00bb5d00.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   }
- ]
+ ],
+ "away_sales": []
 }

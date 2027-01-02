@@ -2,9 +2,9 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2027-01-02T06:59:29.076042+00:00",
- "last_scan": "2027-01-02T06:41:04.957213+00:00",
- "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "generated_at": "2027-01-02T07:28:48.681253+00:00",
+ "last_scan": "2027-01-02T07:10:43.462944+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. 'away_club_id' names the visiting club whose fans can buy in this home-club sale ('away_fans': 'visitors' = a sale for visiting fans, 'general' = a general sale open to everyone), else null. Always confirm on the official page before buying.",
  "club": {
   "id": "racing",
   "name": "Real Racing Club",
@@ -67,7 +67,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2027-01-02T06:22:29.588697+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/racing.html",
    "official_tickets": "https://taquilla.realracingclub.es/",
    "slug": "racing-atletico-madrid-envia-600-entradas-metropolitano-aficion-da1c9c6c",
@@ -80,7 +80,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/racing-atletico-madrid-envia-600-entradas-metropolitano-aficion-da1c9c6c.html",
     "pt": "https://ticketwhistle.com/pt/vendas/racing-atletico-madrid-envia-600-entradas-metropolitano-aficion-da1c9c6c.html",
     "tr": "https://ticketwhistle.com/tr/satislar/racing-atletico-madrid-envia-600-entradas-metropolitano-aficion-da1c9c6c.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "83ed8290396f9ace",
@@ -103,7 +105,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-14T17:14:30.663939+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/racing.html",
    "official_tickets": "https://taquilla.realracingclub.es/",
    "slug": "racing-arranca-venta-anticipada-entradas-visita-athletic-campos-83ed8290",
@@ -116,7 +118,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/racing-arranca-venta-anticipada-entradas-visita-athletic-campos-83ed8290.html",
     "pt": "https://ticketwhistle.com/pt/vendas/racing-arranca-venta-anticipada-entradas-visita-athletic-campos-83ed8290.html",
     "tr": "https://ticketwhistle.com/tr/satislar/racing-arranca-venta-anticipada-entradas-visita-athletic-campos-83ed8290.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "a4ba834c7665c150",
@@ -152,7 +156,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/racing-ofrece-pack-navideno-entradas-tres-primeros-partidos-a4ba834c.html",
     "pt": "https://ticketwhistle.com/pt/vendas/racing-ofrece-pack-navideno-entradas-tres-primeros-partidos-a4ba834c.html",
     "tr": "https://ticketwhistle.com/tr/satislar/racing-ofrece-pack-navideno-entradas-tres-primeros-partidos-a4ba834c.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "2426c89ec9732afc",
@@ -188,7 +194,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/racing-sevilla-envia-602-entradas-sanchez-pizjuan-aficion-2426c89e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/racing-sevilla-envia-602-entradas-sanchez-pizjuan-aficion-2426c89e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/racing-sevilla-envia-602-entradas-sanchez-pizjuan-aficion-2426c89e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "f77f1ab01e41a732",
@@ -224,7 +232,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/racing-betis-envia-420-entradas-cartuja-aficion-racinguista-f77f1ab0.html",
     "pt": "https://ticketwhistle.com/pt/vendas/racing-betis-envia-420-entradas-cartuja-aficion-racinguista-f77f1ab0.html",
     "tr": "https://ticketwhistle.com/tr/satislar/racing-betis-envia-420-entradas-cartuja-aficion-racinguista-f77f1ab0.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "e8735de4aa551557",
@@ -260,7 +270,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/racing-venta-anticipada-entradas-visita-rc-deportivo-campos-e8735de4.html",
     "pt": "https://ticketwhistle.com/pt/vendas/racing-venta-anticipada-entradas-visita-rc-deportivo-campos-e8735de4.html",
     "tr": "https://ticketwhistle.com/tr/satislar/racing-venta-anticipada-entradas-visita-rc-deportivo-campos-e8735de4.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "5061d19c6e220e16",
@@ -296,7 +308,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/racing-levante-envia-405-entradas-ciutat-valencia-aficion-5061d19c.html",
     "pt": "https://ticketwhistle.com/pt/vendas/racing-levante-envia-405-entradas-ciutat-valencia-aficion-5061d19c.html",
     "tr": "https://ticketwhistle.com/tr/satislar/racing-levante-envia-405-entradas-ciutat-valencia-aficion-5061d19c.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "f79d9eaad70987af",
@@ -332,7 +346,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/racing-entradas-real-sociedad-disponibles-online-taquillas-f79d9eaa.html",
     "pt": "https://ticketwhistle.com/pt/vendas/racing-entradas-real-sociedad-disponibles-online-taquillas-f79d9eaa.html",
     "tr": "https://ticketwhistle.com/tr/satislar/racing-entradas-real-sociedad-disponibles-online-taquillas-f79d9eaa.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "1c1379335e28a866",
@@ -368,7 +384,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/racing-venta-anticipada-entradas-visita-real-sociedad-campos-1c137933.html",
     "pt": "https://ticketwhistle.com/pt/vendas/racing-venta-anticipada-entradas-visita-real-sociedad-campos-1c137933.html",
     "tr": "https://ticketwhistle.com/tr/satislar/racing-venta-anticipada-entradas-visita-real-sociedad-campos-1c137933.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "e4ace55d1852a925",
@@ -404,7 +422,10 @@
     "de": "https://ticketwhistle.com/de/verkauf/racing-proceso-venta-entradas-partidos-e4ace55d.html",
     "pt": "https://ticketwhistle.com/pt/vendas/racing-proceso-venta-entradas-partidos-e4ace55d.html",
     "tr": "https://ticketwhistle.com/tr/satislar/racing-proceso-venta-entradas-partidos-e4ace55d.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   }
- ]
+ ],
+ "away_sales": []
 }

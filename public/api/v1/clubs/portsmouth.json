@@ -2,9 +2,9 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2027-01-02T06:59:29.076042+00:00",
- "last_scan": "2027-01-02T06:41:04.957213+00:00",
- "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "generated_at": "2027-01-02T07:28:48.681253+00:00",
+ "last_scan": "2027-01-02T07:10:43.462944+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. 'away_club_id' names the visiting club whose fans can buy in this home-club sale ('away_fans': 'visitors' = a sale for visiting fans, 'general' = a general sale open to everyone), else null. Always confirm on the official page before buying.",
  "club": {
   "id": "portsmouth",
   "name": "Portsmouth",
@@ -86,7 +86,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/portsmouth-ticket-update-middlesbrough-90812adb.html",
     "pt": "https://ticketwhistle.com/pt/vendas/portsmouth-ticket-update-middlesbrough-90812adb.html",
     "tr": "https://ticketwhistle.com/tr/satislar/portsmouth-ticket-update-middlesbrough-90812adb.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "b0fb1f8e68449110",
@@ -122,7 +124,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/portsmouth-ticket-news-luton-b0fb1f8e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/portsmouth-ticket-news-luton-b0fb1f8e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/portsmouth-ticket-news-luton-b0fb1f8e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "db2cffd93764890a",
@@ -158,7 +162,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/portsmouth-ticket-news-luton-db2cffd9.html",
     "pt": "https://ticketwhistle.com/pt/vendas/portsmouth-ticket-news-luton-db2cffd9.html",
     "tr": "https://ticketwhistle.com/tr/satislar/portsmouth-ticket-news-luton-db2cffd9.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "099af98786f38d86",
@@ -194,7 +200,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/portsmouth-luton-tickets-sold-out-099af987.html",
     "pt": "https://ticketwhistle.com/pt/vendas/portsmouth-luton-tickets-sold-out-099af987.html",
     "tr": "https://ticketwhistle.com/tr/satislar/portsmouth-luton-tickets-sold-out-099af987.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "9c2d6b9ed2455c6b",
@@ -230,7 +238,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/portsmouth-ticket-news-luton-9c2d6b9e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/portsmouth-ticket-news-luton-9c2d6b9e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/portsmouth-ticket-news-luton-9c2d6b9e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "3d0061586703e419",
@@ -266,7 +276,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/portsmouth-ticket-news-luton-3d006158.html",
     "pt": "https://ticketwhistle.com/pt/vendas/portsmouth-ticket-news-luton-3d006158.html",
     "tr": "https://ticketwhistle.com/tr/satislar/portsmouth-ticket-news-luton-3d006158.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "029420bb54496769",
@@ -302,7 +314,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/portsmouth-ticket-news-luton-029420bb.html",
     "pt": "https://ticketwhistle.com/pt/vendas/portsmouth-ticket-news-luton-029420bb.html",
     "tr": "https://ticketwhistle.com/tr/satislar/portsmouth-ticket-news-luton-029420bb.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "fda0c78c01c41ad8",
@@ -338,7 +352,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/portsmouth-ticket-news-luton-fda0c78c.html",
     "pt": "https://ticketwhistle.com/pt/vendas/portsmouth-ticket-news-luton-fda0c78c.html",
     "tr": "https://ticketwhistle.com/tr/satislar/portsmouth-ticket-news-luton-fda0c78c.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "2f1bec95984a64c5",
@@ -374,7 +390,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/portsmouth-ticket-news-luton-2f1bec95.html",
     "pt": "https://ticketwhistle.com/pt/vendas/portsmouth-ticket-news-luton-2f1bec95.html",
     "tr": "https://ticketwhistle.com/tr/satislar/portsmouth-ticket-news-luton-2f1bec95.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "62646725c36760d0",
@@ -410,7 +428,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/portsmouth-more-milton-end-tickets-available-boxing-day-62646725.html",
     "pt": "https://ticketwhistle.com/pt/vendas/portsmouth-more-milton-end-tickets-available-boxing-day-62646725.html",
     "tr": "https://ticketwhistle.com/tr/satislar/portsmouth-more-milton-end-tickets-available-boxing-day-62646725.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "613f7bcfe243daa4",
@@ -446,7 +466,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/portsmouth-ticket-information-next-batch-home-games-613f7bcf.html",
     "pt": "https://ticketwhistle.com/pt/vendas/portsmouth-ticket-information-next-batch-home-games-613f7bcf.html",
     "tr": "https://ticketwhistle.com/tr/satislar/portsmouth-ticket-information-next-batch-home-games-613f7bcf.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "00326d12a9956fc6",
@@ -482,7 +504,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/portsmouth-ticket-information-next-batch-home-games-00326d12.html",
     "pt": "https://ticketwhistle.com/pt/vendas/portsmouth-ticket-information-next-batch-home-games-00326d12.html",
     "tr": "https://ticketwhistle.com/tr/satislar/portsmouth-ticket-information-next-batch-home-games-00326d12.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "63ab0dd1bb65fae7",
@@ -518,7 +542,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/portsmouth-birmingham-tickets-sold-out-63ab0dd1.html",
     "pt": "https://ticketwhistle.com/pt/vendas/portsmouth-birmingham-tickets-sold-out-63ab0dd1.html",
     "tr": "https://ticketwhistle.com/tr/satislar/portsmouth-birmingham-tickets-sold-out-63ab0dd1.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "caafd2e8f7266a5e",
@@ -554,7 +580,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/portsmouth-ticket-update-preston-caafd2e8.html",
     "pt": "https://ticketwhistle.com/pt/vendas/portsmouth-ticket-update-preston-caafd2e8.html",
     "tr": "https://ticketwhistle.com/tr/satislar/portsmouth-ticket-update-preston-caafd2e8.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "36ea09914d4eb91d",
@@ -590,7 +618,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/portsmouth-ticket-news-birmingham-36ea0991.html",
     "pt": "https://ticketwhistle.com/pt/vendas/portsmouth-ticket-news-birmingham-36ea0991.html",
     "tr": "https://ticketwhistle.com/tr/satislar/portsmouth-ticket-news-birmingham-36ea0991.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "e9f9ee6d7b3c8196",
@@ -626,7 +656,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/portsmouth-ticket-news-birmingham-e9f9ee6d.html",
     "pt": "https://ticketwhistle.com/pt/vendas/portsmouth-ticket-news-birmingham-e9f9ee6d.html",
     "tr": "https://ticketwhistle.com/tr/satislar/portsmouth-ticket-news-birmingham-e9f9ee6d.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "59f6944d2ca003d2",
@@ -662,7 +694,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/portsmouth-ticket-news-birmingham-59f6944d.html",
     "pt": "https://ticketwhistle.com/pt/vendas/portsmouth-ticket-news-birmingham-59f6944d.html",
     "tr": "https://ticketwhistle.com/tr/satislar/portsmouth-ticket-news-birmingham-59f6944d.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "3ff5c10725c0aa00",
@@ -698,7 +732,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/portsmouth-ticket-news-birmingham-3ff5c107.html",
     "pt": "https://ticketwhistle.com/pt/vendas/portsmouth-ticket-news-birmingham-3ff5c107.html",
     "tr": "https://ticketwhistle.com/tr/satislar/portsmouth-ticket-news-birmingham-3ff5c107.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "903381b0a29bae35",
@@ -734,7 +770,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/portsmouth-ticket-news-birmingham-903381b0.html",
     "pt": "https://ticketwhistle.com/pt/vendas/portsmouth-ticket-news-birmingham-903381b0.html",
     "tr": "https://ticketwhistle.com/tr/satislar/portsmouth-ticket-news-birmingham-903381b0.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "86419a35df7b1622",
@@ -770,7 +808,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/portsmouth-ticket-news-birmingham-86419a35.html",
     "pt": "https://ticketwhistle.com/pt/vendas/portsmouth-ticket-news-birmingham-86419a35.html",
     "tr": "https://ticketwhistle.com/tr/satislar/portsmouth-ticket-news-birmingham-86419a35.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "cfa45cec4c8d90aa",
@@ -806,7 +846,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/portsmouth-ticket-news-birmingham-cfa45cec.html",
     "pt": "https://ticketwhistle.com/pt/vendas/portsmouth-ticket-news-birmingham-cfa45cec.html",
     "tr": "https://ticketwhistle.com/tr/satislar/portsmouth-ticket-news-birmingham-cfa45cec.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "4e0341a6fadcdb19",
@@ -842,7 +884,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/portsmouth-ticket-news-millwall-4e0341a6.html",
     "pt": "https://ticketwhistle.com/pt/vendas/portsmouth-ticket-news-millwall-4e0341a6.html",
     "tr": "https://ticketwhistle.com/tr/satislar/portsmouth-ticket-news-millwall-4e0341a6.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "350416922462e0fc",
@@ -878,7 +922,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/portsmouth-ticket-news-millwall-35041692.html",
     "pt": "https://ticketwhistle.com/pt/vendas/portsmouth-ticket-news-millwall-35041692.html",
     "tr": "https://ticketwhistle.com/tr/satislar/portsmouth-ticket-news-millwall-35041692.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "a1b2e41d9d7fb0f9",
@@ -914,7 +960,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/portsmouth-ticket-news-millwall-a1b2e41d.html",
     "pt": "https://ticketwhistle.com/pt/vendas/portsmouth-ticket-news-millwall-a1b2e41d.html",
     "tr": "https://ticketwhistle.com/tr/satislar/portsmouth-ticket-news-millwall-a1b2e41d.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "b91d8b256c627a5f",
@@ -950,7 +998,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/portsmouth-ticket-news-millwall-b91d8b25.html",
     "pt": "https://ticketwhistle.com/pt/vendas/portsmouth-ticket-news-millwall-b91d8b25.html",
     "tr": "https://ticketwhistle.com/tr/satislar/portsmouth-ticket-news-millwall-b91d8b25.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "18735bbbdb5471c0",
@@ -986,7 +1036,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/portsmouth-ticket-news-millwall-18735bbb.html",
     "pt": "https://ticketwhistle.com/pt/vendas/portsmouth-ticket-news-millwall-18735bbb.html",
     "tr": "https://ticketwhistle.com/tr/satislar/portsmouth-ticket-news-millwall-18735bbb.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "8ba9836c225feaf0",
@@ -1022,7 +1074,10 @@
     "de": "https://ticketwhistle.com/de/verkauf/portsmouth-ticket-news-millwall-8ba9836c.html",
     "pt": "https://ticketwhistle.com/pt/vendas/portsmouth-ticket-news-millwall-8ba9836c.html",
     "tr": "https://ticketwhistle.com/tr/satislar/portsmouth-ticket-news-millwall-8ba9836c.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   }
- ]
+ ],
+ "away_sales": []
 }

@@ -2,9 +2,9 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2027-01-02T06:59:29.076042+00:00",
- "last_scan": "2027-01-02T06:41:04.957213+00:00",
- "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "generated_at": "2027-01-02T07:28:48.681253+00:00",
+ "last_scan": "2027-01-02T07:10:43.462944+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. 'away_club_id' names the visiting club whose fans can buy in this home-club sale ('away_fans': 'visitors' = a sale for visiting fans, 'general' = a general sale open to everyone), else null. Always confirm on the official page before buying.",
  "club": {
   "id": "athletic",
   "name": "Athletic Club",
@@ -81,7 +81,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/athletic-venta-entradas-levante-laliga-j21-a916d34d.html",
     "pt": "https://ticketwhistle.com/pt/vendas/athletic-venta-entradas-levante-laliga-j21-a916d34d.html",
     "tr": "https://ticketwhistle.com/tr/satislar/athletic-venta-entradas-levante-laliga-j21-a916d34d.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "43c91312a6c6e6cc",
@@ -104,7 +106,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-31T11:47:12.886436+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/athletic.html",
    "official_tickets": "https://www.athletic-club.eus/es/entradas/",
    "slug": "athletic-entradas-vip-partidos-segunda-vuelta-laliga-san-43c91312",
@@ -117,7 +119,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/athletic-entradas-vip-partidos-segunda-vuelta-laliga-san-43c91312.html",
     "pt": "https://ticketwhistle.com/pt/vendas/athletic-entradas-vip-partidos-segunda-vuelta-laliga-san-43c91312.html",
     "tr": "https://ticketwhistle.com/tr/satislar/athletic-entradas-vip-partidos-segunda-vuelta-laliga-san-43c91312.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "fc1f56260ae9cf95",
@@ -140,7 +144,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2027-01-02T04:52:30.057461+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/athletic.html",
    "official_tickets": "https://www.athletic-club.eus/es/entradas/",
    "slug": "athletic-venta-entradas-levante-laliga-j21-fc1f5626",
@@ -153,7 +157,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/athletic-venta-entradas-levante-laliga-j21-fc1f5626.html",
     "pt": "https://ticketwhistle.com/pt/vendas/athletic-venta-entradas-levante-laliga-j21-fc1f5626.html",
     "tr": "https://ticketwhistle.com/tr/satislar/athletic-venta-entradas-levante-laliga-j21-fc1f5626.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "2f576c94dc82f90e",
@@ -189,7 +195,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/athletic-entradas-vip-partidos-segunda-vuelta-laliga-san-2f576c94.html",
     "pt": "https://ticketwhistle.com/pt/vendas/athletic-entradas-vip-partidos-segunda-vuelta-laliga-san-2f576c94.html",
     "tr": "https://ticketwhistle.com/tr/satislar/athletic-entradas-vip-partidos-segunda-vuelta-laliga-san-2f576c94.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "823c44c9f4ad348b",
@@ -225,7 +233,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/athletic-entradas-levante-j21-laliga-823c44c9.html",
     "pt": "https://ticketwhistle.com/pt/vendas/athletic-entradas-levante-j21-laliga-823c44c9.html",
     "tr": "https://ticketwhistle.com/tr/satislar/athletic-entradas-levante-j21-laliga-823c44c9.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "abf993e280722081",
@@ -248,7 +258,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-23T11:18:28.598026+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/athletic.html",
    "official_tickets": "https://www.athletic-club.eus/es/entradas/",
    "slug": "athletic-venta-entradas-rc-deportivo-octavos-copa-abf993e2",
@@ -261,7 +271,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/athletic-venta-entradas-rc-deportivo-octavos-copa-abf993e2.html",
     "pt": "https://ticketwhistle.com/pt/vendas/athletic-venta-entradas-rc-deportivo-octavos-copa-abf993e2.html",
     "tr": "https://ticketwhistle.com/tr/satislar/athletic-venta-entradas-rc-deportivo-octavos-copa-abf993e2.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "d206d7a861f8eafd",
@@ -297,7 +309,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/athletic-entradas-rc-deportivo-1-8-final-copa-d206d7a8.html",
     "pt": "https://ticketwhistle.com/pt/vendas/athletic-entradas-rc-deportivo-1-8-final-copa-d206d7a8.html",
     "tr": "https://ticketwhistle.com/tr/satislar/athletic-entradas-rc-deportivo-1-8-final-copa-d206d7a8.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "a9a9f6f9ea011372",
@@ -320,7 +334,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-29T00:12:47.686610+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/athletic.html",
    "official_tickets": "https://www.athletic-club.eus/es/entradas/",
    "slug": "athletic-entradas-rc-deportivo-1-8-final-copa-a9a9f6f9",
@@ -333,7 +347,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/athletic-entradas-rc-deportivo-1-8-final-copa-a9a9f6f9.html",
     "pt": "https://ticketwhistle.com/pt/vendas/athletic-entradas-rc-deportivo-1-8-final-copa-a9a9f6f9.html",
     "tr": "https://ticketwhistle.com/tr/satislar/athletic-entradas-rc-deportivo-1-8-final-copa-a9a9f6f9.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "3fe6c3d3e1582cd2",
@@ -369,7 +385,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/athletic-inscripcion-entradas-nino-partido-villarreal-3fe6c3d3.html",
     "pt": "https://ticketwhistle.com/pt/vendas/athletic-inscripcion-entradas-nino-partido-villarreal-3fe6c3d3.html",
     "tr": "https://ticketwhistle.com/tr/satislar/athletic-inscripcion-entradas-nino-partido-villarreal-3fe6c3d3.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "7635cdd9da49532f",
@@ -392,7 +410,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2027-01-01T21:02:48.086544+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/athletic.html",
    "official_tickets": "https://www.athletic-club.eus/es/entradas/",
    "slug": "athletic-inscripcion-entradas-nino-partido-villarreal-7635cdd9",
@@ -405,7 +423,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/athletic-inscripcion-entradas-nino-partido-villarreal-7635cdd9.html",
     "pt": "https://ticketwhistle.com/pt/vendas/athletic-inscripcion-entradas-nino-partido-villarreal-7635cdd9.html",
     "tr": "https://ticketwhistle.com/tr/satislar/athletic-inscripcion-entradas-nino-partido-villarreal-7635cdd9.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "835cc5c222903c77",
@@ -441,7 +461,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/athletic-venta-entradas-villarreal-10-enero-laliga-j19-835cc5c2.html",
     "pt": "https://ticketwhistle.com/pt/vendas/athletic-venta-entradas-villarreal-10-enero-laliga-j19-835cc5c2.html",
     "tr": "https://ticketwhistle.com/tr/satislar/athletic-venta-entradas-villarreal-10-enero-laliga-j19-835cc5c2.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "1ccade4a64e503ee",
@@ -477,7 +499,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/athletic-venta-entradas-villarreal-10-enero-1ccade4a.html",
     "pt": "https://ticketwhistle.com/pt/vendas/athletic-venta-entradas-villarreal-10-enero-1ccade4a.html",
     "tr": "https://ticketwhistle.com/tr/satislar/athletic-venta-entradas-villarreal-10-enero-1ccade4a.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "3e3cf7fd46f3ec63",
@@ -513,7 +537,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/athletic-premium-entradas-rc-deportivo-3e3cf7fd.html",
     "pt": "https://ticketwhistle.com/pt/vendas/athletic-premium-entradas-rc-deportivo-3e3cf7fd.html",
     "tr": "https://ticketwhistle.com/tr/satislar/athletic-premium-entradas-rc-deportivo-3e3cf7fd.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "0f64b1925fc9981d",
@@ -549,7 +575,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/athletic-premium-entradas-rc-deportivo-0f64b192.html",
     "pt": "https://ticketwhistle.com/pt/vendas/athletic-premium-entradas-rc-deportivo-0f64b192.html",
     "tr": "https://ticketwhistle.com/tr/satislar/athletic-premium-entradas-rc-deportivo-0f64b192.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "75f379588ba0fa31",
@@ -585,7 +613,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/athletic-entradas-real-racing-santander-75f37958.html",
     "pt": "https://ticketwhistle.com/pt/vendas/athletic-entradas-real-racing-santander-75f37958.html",
     "tr": "https://ticketwhistle.com/tr/satislar/athletic-entradas-real-racing-santander-75f37958.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "f7b7a81947cf7a56",
@@ -608,7 +638,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2027-01-01T20:32:48.306875+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/athletic.html",
    "official_tickets": "https://www.athletic-club.eus/es/entradas/",
    "slug": "athletic-entradas-real-racing-santander-f7b7a819",
@@ -621,7 +651,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/athletic-entradas-real-racing-santander-f7b7a819.html",
     "pt": "https://ticketwhistle.com/pt/vendas/athletic-entradas-real-racing-santander-f7b7a819.html",
     "tr": "https://ticketwhistle.com/tr/satislar/athletic-entradas-real-racing-santander-f7b7a819.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "594b9420130cc3ef",
@@ -657,7 +689,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/athletic-entradas-real-racing-santander-594b9420.html",
     "pt": "https://ticketwhistle.com/pt/vendas/athletic-entradas-real-racing-santander-594b9420.html",
     "tr": "https://ticketwhistle.com/tr/satislar/athletic-entradas-real-racing-santander-594b9420.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "6e38f5abfa598555",
@@ -693,7 +727,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/athletic-entradas-villarreal-j19-laliga-6e38f5ab.html",
     "pt": "https://ticketwhistle.com/pt/vendas/athletic-entradas-villarreal-j19-laliga-6e38f5ab.html",
     "tr": "https://ticketwhistle.com/tr/satislar/athletic-entradas-villarreal-j19-laliga-6e38f5ab.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "7788c71b6e256e28",
@@ -729,7 +765,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/athletic-entradas-villarreal-j19-laliga-7788c71b.html",
     "pt": "https://ticketwhistle.com/pt/vendas/athletic-entradas-villarreal-j19-laliga-7788c71b.html",
     "tr": "https://ticketwhistle.com/tr/satislar/athletic-entradas-villarreal-j19-laliga-7788c71b.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "c8217fff7181ef14",
@@ -765,7 +803,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/athletic-entradas-granada-c8217fff.html",
     "pt": "https://ticketwhistle.com/pt/vendas/athletic-entradas-granada-c8217fff.html",
     "tr": "https://ticketwhistle.com/tr/satislar/athletic-entradas-granada-c8217fff.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "b46584c321afbdcf",
@@ -801,7 +841,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/athletic-entradas-granada-b46584c3.html",
     "pt": "https://ticketwhistle.com/pt/vendas/athletic-entradas-granada-b46584c3.html",
     "tr": "https://ticketwhistle.com/tr/satislar/athletic-entradas-granada-b46584c3.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "7e45cfee14ea092a",
@@ -837,7 +879,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/athletic-entradas-granada-7e45cfee.html",
     "pt": "https://ticketwhistle.com/pt/vendas/athletic-entradas-granada-7e45cfee.html",
     "tr": "https://ticketwhistle.com/tr/satislar/athletic-entradas-granada-7e45cfee.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "8a0511c030b9c3d2",
@@ -873,7 +917,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/athletic-sin-sorteo-entradas-nino-partido-real-betis-8a0511c0.html",
     "pt": "https://ticketwhistle.com/pt/vendas/athletic-sin-sorteo-entradas-nino-partido-real-betis-8a0511c0.html",
     "tr": "https://ticketwhistle.com/tr/satislar/athletic-sin-sorteo-entradas-nino-partido-real-betis-8a0511c0.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "b060d88efd360ad4",
@@ -909,7 +955,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/athletic-sin-sorteo-entradas-nino-partido-real-betis-b060d88e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/athletic-sin-sorteo-entradas-nino-partido-real-betis-b060d88e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/athletic-sin-sorteo-entradas-nino-partido-real-betis-b060d88e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "d93d50e7bfb17e32",
@@ -945,7 +993,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/athletic-inscripcion-entradas-nino-partido-real-betis-d93d50e7.html",
     "pt": "https://ticketwhistle.com/pt/vendas/athletic-inscripcion-entradas-nino-partido-real-betis-d93d50e7.html",
     "tr": "https://ticketwhistle.com/tr/satislar/athletic-inscripcion-entradas-nino-partido-real-betis-d93d50e7.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "8bd0ebb24fe7b784",
@@ -981,7 +1031,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/athletic-entradas-rc-deportivo-8bd0ebb2.html",
     "pt": "https://ticketwhistle.com/pt/vendas/athletic-entradas-rc-deportivo-8bd0ebb2.html",
     "tr": "https://ticketwhistle.com/tr/satislar/athletic-entradas-rc-deportivo-8bd0ebb2.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "9c954cc6383e8c13",
@@ -1017,7 +1069,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/athletic-entradas-rc-deportivo-9c954cc6.html",
     "pt": "https://ticketwhistle.com/pt/vendas/athletic-entradas-rc-deportivo-9c954cc6.html",
     "tr": "https://ticketwhistle.com/tr/satislar/athletic-entradas-rc-deportivo-9c954cc6.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "4d4bbe178b7f31b3",
@@ -1053,7 +1107,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/athletic-entradas-rc-deportivo-4d4bbe17.html",
     "pt": "https://ticketwhistle.com/pt/vendas/athletic-entradas-rc-deportivo-4d4bbe17.html",
     "tr": "https://ticketwhistle.com/tr/satislar/athletic-entradas-rc-deportivo-4d4bbe17.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "ea03a16f8b9259fe",
@@ -1089,7 +1145,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/athletic-venta-entradas-betis-proximo-lunes-ea03a16f.html",
     "pt": "https://ticketwhistle.com/pt/vendas/athletic-venta-entradas-betis-proximo-lunes-ea03a16f.html",
     "tr": "https://ticketwhistle.com/tr/satislar/athletic-venta-entradas-betis-proximo-lunes-ea03a16f.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "12e79bbf9dddda5f",
@@ -1125,7 +1183,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/athletic-venta-entradas-real-betis-j17-laliga-12e79bbf.html",
     "pt": "https://ticketwhistle.com/pt/vendas/athletic-venta-entradas-real-betis-j17-laliga-12e79bbf.html",
     "tr": "https://ticketwhistle.com/tr/satislar/athletic-venta-entradas-real-betis-j17-laliga-12e79bbf.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "621fed2d616279fb",
@@ -1161,7 +1221,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/athletic-entradas-real-betis-j17-laliga-621fed2d.html",
     "pt": "https://ticketwhistle.com/pt/vendas/athletic-entradas-real-betis-j17-laliga-621fed2d.html",
     "tr": "https://ticketwhistle.com/tr/satislar/athletic-entradas-real-betis-j17-laliga-621fed2d.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "ac2d6e4af82f4092",
@@ -1197,7 +1259,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/athletic-entradas-real-betis-j17-laliga-ac2d6e4a.html",
     "pt": "https://ticketwhistle.com/pt/vendas/athletic-entradas-real-betis-j17-laliga-ac2d6e4a.html",
     "tr": "https://ticketwhistle.com/tr/satislar/athletic-entradas-real-betis-j17-laliga-ac2d6e4a.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "8d1cdeab6ce205ee",
@@ -1233,7 +1297,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/athletic-entradas-cd-numancia-8d1cdeab.html",
     "pt": "https://ticketwhistle.com/pt/vendas/athletic-entradas-cd-numancia-8d1cdeab.html",
     "tr": "https://ticketwhistle.com/tr/satislar/athletic-entradas-cd-numancia-8d1cdeab.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "37a995d199dc2a2e",
@@ -1269,7 +1335,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/athletic-entradas-cd-numancia-37a995d1.html",
     "pt": "https://ticketwhistle.com/pt/vendas/athletic-entradas-cd-numancia-37a995d1.html",
     "tr": "https://ticketwhistle.com/tr/satislar/athletic-entradas-cd-numancia-37a995d1.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "e915bb38054a034d",
@@ -1305,7 +1373,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/athletic-entradas-cd-numancia-e915bb38.html",
     "pt": "https://ticketwhistle.com/pt/vendas/athletic-entradas-cd-numancia-e915bb38.html",
     "tr": "https://ticketwhistle.com/tr/satislar/athletic-entradas-cd-numancia-e915bb38.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "e10291c116fd264e",
@@ -1341,7 +1411,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/athletic-inscripcion-entradas-nino-partido-real-madrid-e10291c1.html",
     "pt": "https://ticketwhistle.com/pt/vendas/athletic-inscripcion-entradas-nino-partido-real-madrid-e10291c1.html",
     "tr": "https://ticketwhistle.com/tr/satislar/athletic-inscripcion-entradas-nino-partido-real-madrid-e10291c1.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "80ce05261e181e2d",
@@ -1377,7 +1449,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/athletic-entradas-malaga-80ce0526.html",
     "pt": "https://ticketwhistle.com/pt/vendas/athletic-entradas-malaga-80ce0526.html",
     "tr": "https://ticketwhistle.com/tr/satislar/athletic-entradas-malaga-80ce0526.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "c436e5cb27a0af38",
@@ -1413,7 +1487,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/athletic-entradas-malaga-c436e5cb.html",
     "pt": "https://ticketwhistle.com/pt/vendas/athletic-entradas-malaga-c436e5cb.html",
     "tr": "https://ticketwhistle.com/tr/satislar/athletic-entradas-malaga-c436e5cb.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "19c32f205cfbad5f",
@@ -1449,7 +1525,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/athletic-venta-entradas-real-madrid-j15-laliga-19c32f20.html",
     "pt": "https://ticketwhistle.com/pt/vendas/athletic-venta-entradas-real-madrid-j15-laliga-19c32f20.html",
     "tr": "https://ticketwhistle.com/tr/satislar/athletic-venta-entradas-real-madrid-j15-laliga-19c32f20.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "88c7dee4e13922a6",
@@ -1485,7 +1563,49 @@
     "de": "https://ticketwhistle.com/de/verkauf/athletic-habilita-compra-online-entradas-pmr-88c7dee4.html",
     "pt": "https://ticketwhistle.com/pt/vendas/athletic-habilita-compra-online-entradas-pmr-88c7dee4.html",
     "tr": "https://ticketwhistle.com/tr/satislar/athletic-habilita-compra-online-entradas-pmr-88c7dee4.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
+  }
+ ],
+ "away_sales": [
+  {
+   "id": "3c8a7905fcba5cc5",
+   "club_id": "osasuna",
+   "club": "CA Osasuna",
+   "title": "A la venta las entradas del encuentro ante el Athletic Club",
+   "match_name": null,
+   "phase": "general_sale",
+   "phase_label_en": "General sale",
+   "opens_at": "2026-10-24T09:30:00+02:00",
+   "announced_at": null,
+   "has_time": true,
+   "timezone": "Europe/Madrid",
+   "league": "LaLiga",
+   "competition": null,
+   "status": "past",
+   "source_url": "https://www.osasuna.es/este-jueves-se-ponen-a-la-venta-las-entradas-del-encuentro-ante-el-athletic-club",
+   "source_kind": "article",
+   "two_sources": false,
+   "match_at": null,
+   "match_verified": false,
+   "first_seen": "2026-11-29T17:55:40.870207+00:00",
+   "last_checked": "2026-12-05T15:22:07.595572+00:00",
+   "club_page": "https://ticketwhistle.com/en/tickets/osasuna.html",
+   "official_tickets": "https://entradas.osasuna.es/",
+   "slug": "osasuna-venta-entradas-encuentro-athletic-3c8a7905",
+   "pages": {
+    "es": "https://ticketwhistle.com/es/ventas/osasuna-venta-entradas-encuentro-athletic-3c8a7905.html",
+    "en": "https://ticketwhistle.com/en/sales/osasuna-venta-entradas-encuentro-athletic-3c8a7905.html",
+    "ar": "https://ticketwhistle.com/ar/sales/osasuna-venta-entradas-encuentro-athletic-3c8a7905.html",
+    "it": "https://ticketwhistle.com/it/vendite/osasuna-venta-entradas-encuentro-athletic-3c8a7905.html",
+    "fr": "https://ticketwhistle.com/fr/ventes/osasuna-venta-entradas-encuentro-athletic-3c8a7905.html",
+    "de": "https://ticketwhistle.com/de/verkauf/osasuna-venta-entradas-encuentro-athletic-3c8a7905.html",
+    "pt": "https://ticketwhistle.com/pt/vendas/osasuna-venta-entradas-encuentro-athletic-3c8a7905.html",
+    "tr": "https://ticketwhistle.com/tr/satislar/osasuna-venta-entradas-encuentro-athletic-3c8a7905.html"
+   },
+   "away_club_id": "athletic",
+   "away_fans": "general"
   }
  ]
 }

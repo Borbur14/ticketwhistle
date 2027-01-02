@@ -2,9 +2,9 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2027-01-02T06:59:29.076042+00:00",
- "last_scan": "2027-01-02T06:41:04.957213+00:00",
- "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "generated_at": "2027-01-02T07:28:48.681253+00:00",
+ "last_scan": "2027-01-02T07:10:43.462944+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. 'away_club_id' names the visiting club whose fans can buy in this home-club sale ('away_fans': 'visitors' = a sale for visiting fans, 'general' = a general sale open to everyone), else null. Always confirm on the official page before buying.",
  "club": {
   "id": "coventry",
   "name": "Coventry City",
@@ -74,7 +74,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-22T11:57:41.541886+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/coventry.html",
    "official_tickets": "https://www.eticketing.co.uk/ccfc",
    "slug": "coventry-everton-leeds-h-fixtures-ticket-details-revealed-d5208410",
@@ -87,7 +87,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/coventry-everton-leeds-h-fixtures-ticket-details-revealed-d5208410.html",
     "pt": "https://ticketwhistle.com/pt/vendas/coventry-everton-leeds-h-fixtures-ticket-details-revealed-d5208410.html",
     "tr": "https://ticketwhistle.com/tr/satislar/coventry-everton-leeds-h-fixtures-ticket-details-revealed-d5208410.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "6d38e1818ad2df13",
@@ -123,7 +125,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/coventry-ticket-news-ipswich-town-6d38e181.html",
     "pt": "https://ticketwhistle.com/pt/vendas/coventry-ticket-news-ipswich-town-6d38e181.html",
     "tr": "https://ticketwhistle.com/tr/satislar/coventry-ticket-news-ipswich-town-6d38e181.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "b02db0bf2de5a783",
@@ -146,7 +150,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-29T00:12:47.686610+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/coventry.html",
    "official_tickets": "https://www.eticketing.co.uk/ccfc",
    "slug": "coventry-ipswich-ticket-allocation-sold-out-b02db0bf",
@@ -159,7 +163,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/coventry-ipswich-ticket-allocation-sold-out-b02db0bf.html",
     "pt": "https://ticketwhistle.com/pt/vendas/coventry-ipswich-ticket-allocation-sold-out-b02db0bf.html",
     "tr": "https://ticketwhistle.com/tr/satislar/coventry-ipswich-ticket-allocation-sold-out-b02db0bf.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "5bf3eab15d158008",
@@ -195,7 +201,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/coventry-ticket-news-ipswich-town-5bf3eab1.html",
     "pt": "https://ticketwhistle.com/pt/vendas/coventry-ticket-news-ipswich-town-5bf3eab1.html",
     "tr": "https://ticketwhistle.com/tr/satislar/coventry-ticket-news-ipswich-town-5bf3eab1.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "89e06b53c72f61a4",
@@ -218,7 +226,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-22T11:57:41.541886+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/coventry.html",
    "official_tickets": "https://www.eticketing.co.uk/ccfc",
    "slug": "coventry-everton-leeds-h-fixtures-ticket-details-revealed-89e06b53",
@@ -231,7 +239,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/coventry-everton-leeds-h-fixtures-ticket-details-revealed-89e06b53.html",
     "pt": "https://ticketwhistle.com/pt/vendas/coventry-everton-leeds-h-fixtures-ticket-details-revealed-89e06b53.html",
     "tr": "https://ticketwhistle.com/tr/satislar/coventry-everton-leeds-h-fixtures-ticket-details-revealed-89e06b53.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "2adce8cdd126d2b1",
@@ -267,7 +277,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/coventry-ticket-news-ipswich-town-2adce8cd.html",
     "pt": "https://ticketwhistle.com/pt/vendas/coventry-ticket-news-ipswich-town-2adce8cd.html",
     "tr": "https://ticketwhistle.com/tr/satislar/coventry-ticket-news-ipswich-town-2adce8cd.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "a52aaf9f93260786",
@@ -303,7 +315,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/coventry-ticket-news-ipswich-town-a52aaf9f.html",
     "pt": "https://ticketwhistle.com/pt/vendas/coventry-ticket-news-ipswich-town-a52aaf9f.html",
     "tr": "https://ticketwhistle.com/tr/satislar/coventry-ticket-news-ipswich-town-a52aaf9f.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "0e65e41501fd93cb",
@@ -339,7 +353,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/coventry-ticket-news-ipswich-town-0e65e415.html",
     "pt": "https://ticketwhistle.com/pt/vendas/coventry-ticket-news-ipswich-town-0e65e415.html",
     "tr": "https://ticketwhistle.com/tr/satislar/coventry-ticket-news-ipswich-town-0e65e415.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "71232942542d552d",
@@ -375,7 +391,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/coventry-ticket-news-ipswich-town-71232942.html",
     "pt": "https://ticketwhistle.com/pt/vendas/coventry-ticket-news-ipswich-town-71232942.html",
     "tr": "https://ticketwhistle.com/tr/satislar/coventry-ticket-news-ipswich-town-71232942.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "a35de12192d1a322",
@@ -398,7 +416,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-22T11:57:41.541886+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/coventry.html",
    "official_tickets": "https://www.eticketing.co.uk/ccfc",
    "slug": "coventry-everton-leeds-h-fixtures-ticket-details-revealed-a35de121",
@@ -411,7 +429,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/coventry-everton-leeds-h-fixtures-ticket-details-revealed-a35de121.html",
     "pt": "https://ticketwhistle.com/pt/vendas/coventry-everton-leeds-h-fixtures-ticket-details-revealed-a35de121.html",
     "tr": "https://ticketwhistle.com/tr/satislar/coventry-everton-leeds-h-fixtures-ticket-details-revealed-a35de121.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "3df7ea4f84c7c4e4",
@@ -447,7 +467,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/coventry-ticket-news-ipswich-town-3df7ea4f.html",
     "pt": "https://ticketwhistle.com/pt/vendas/coventry-ticket-news-ipswich-town-3df7ea4f.html",
     "tr": "https://ticketwhistle.com/tr/satislar/coventry-ticket-news-ipswich-town-3df7ea4f.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "45b67987be255995",
@@ -483,7 +505,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/coventry-ticket-news-ipswich-town-45b67987.html",
     "pt": "https://ticketwhistle.com/pt/vendas/coventry-ticket-news-ipswich-town-45b67987.html",
     "tr": "https://ticketwhistle.com/tr/satislar/coventry-ticket-news-ipswich-town-45b67987.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "ddcf89e7ad79a7e6",
@@ -519,7 +543,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/coventry-ticket-news-ipswich-town-ddcf89e7.html",
     "pt": "https://ticketwhistle.com/pt/vendas/coventry-ticket-news-ipswich-town-ddcf89e7.html",
     "tr": "https://ticketwhistle.com/tr/satislar/coventry-ticket-news-ipswich-town-ddcf89e7.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "4ec8263748350058",
@@ -555,7 +581,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/coventry-ticket-news-ipswich-town-4ec82637.html",
     "pt": "https://ticketwhistle.com/pt/vendas/coventry-ticket-news-ipswich-town-4ec82637.html",
     "tr": "https://ticketwhistle.com/tr/satislar/coventry-ticket-news-ipswich-town-4ec82637.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "baa4493ae2b5349f",
@@ -591,7 +619,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/coventry-ticket-news-ipswich-town-baa4493a.html",
     "pt": "https://ticketwhistle.com/pt/vendas/coventry-ticket-news-ipswich-town-baa4493a.html",
     "tr": "https://ticketwhistle.com/tr/satislar/coventry-ticket-news-ipswich-town-baa4493a.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "399eec0bde9854c2",
@@ -627,7 +657,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/coventry-ticket-news-liverpool-399eec0b.html",
     "pt": "https://ticketwhistle.com/pt/vendas/coventry-ticket-news-liverpool-399eec0b.html",
     "tr": "https://ticketwhistle.com/tr/satislar/coventry-ticket-news-liverpool-399eec0b.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "87c587f57b110f08",
@@ -663,7 +695,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/coventry-ticket-news-liverpool-87c587f5.html",
     "pt": "https://ticketwhistle.com/pt/vendas/coventry-ticket-news-liverpool-87c587f5.html",
     "tr": "https://ticketwhistle.com/tr/satislar/coventry-ticket-news-liverpool-87c587f5.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "250e1554ee25a2ce",
@@ -699,7 +733,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/coventry-ticket-news-liverpool-250e1554.html",
     "pt": "https://ticketwhistle.com/pt/vendas/coventry-ticket-news-liverpool-250e1554.html",
     "tr": "https://ticketwhistle.com/tr/satislar/coventry-ticket-news-liverpool-250e1554.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "59cd2c78e6e0c10c",
@@ -735,7 +771,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/coventry-liverpool-ticket-allocation-now-sold-out-59cd2c78.html",
     "pt": "https://ticketwhistle.com/pt/vendas/coventry-liverpool-ticket-allocation-now-sold-out-59cd2c78.html",
     "tr": "https://ticketwhistle.com/tr/satislar/coventry-liverpool-ticket-allocation-now-sold-out-59cd2c78.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "923992f2b975f902",
@@ -771,7 +809,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/coventry-ticket-news-liverpool-923992f2.html",
     "pt": "https://ticketwhistle.com/pt/vendas/coventry-ticket-news-liverpool-923992f2.html",
     "tr": "https://ticketwhistle.com/tr/satislar/coventry-ticket-news-liverpool-923992f2.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "aacd461215443e90",
@@ -807,7 +847,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/coventry-bournemouth-ticket-allocation-sold-out-aacd4612.html",
     "pt": "https://ticketwhistle.com/pt/vendas/coventry-bournemouth-ticket-allocation-sold-out-aacd4612.html",
     "tr": "https://ticketwhistle.com/tr/satislar/coventry-bournemouth-ticket-allocation-sold-out-aacd4612.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "6faa29c76ca2d237",
@@ -843,7 +885,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/coventry-ticket-news-afc-bournemouth-6faa29c7.html",
     "pt": "https://ticketwhistle.com/pt/vendas/coventry-ticket-news-afc-bournemouth-6faa29c7.html",
     "tr": "https://ticketwhistle.com/tr/satislar/coventry-ticket-news-afc-bournemouth-6faa29c7.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "39d9904b0ee271d1",
@@ -879,7 +923,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/coventry-aston-villa-chelsea-brentford-h-fixtures-ticket-39d9904b.html",
     "pt": "https://ticketwhistle.com/pt/vendas/coventry-aston-villa-chelsea-brentford-h-fixtures-ticket-39d9904b.html",
     "tr": "https://ticketwhistle.com/tr/satislar/coventry-aston-villa-chelsea-brentford-h-fixtures-ticket-39d9904b.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "323d70cae924e875",
@@ -915,7 +961,10 @@
     "de": "https://ticketwhistle.com/de/verkauf/coventry-aston-villa-chelsea-brentford-h-fixtures-ticket-323d70ca.html",
     "pt": "https://ticketwhistle.com/pt/vendas/coventry-aston-villa-chelsea-brentford-h-fixtures-ticket-323d70ca.html",
     "tr": "https://ticketwhistle.com/tr/satislar/coventry-aston-villa-chelsea-brentford-h-fixtures-ticket-323d70ca.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   }
- ]
+ ],
+ "away_sales": []
 }

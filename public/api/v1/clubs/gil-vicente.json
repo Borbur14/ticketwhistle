@@ -2,9 +2,9 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2027-01-02T06:59:29.076042+00:00",
- "last_scan": "2027-01-02T06:41:04.957213+00:00",
- "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "generated_at": "2027-01-02T07:28:48.681253+00:00",
+ "last_scan": "2027-01-02T07:10:43.462944+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. 'away_club_id' names the visiting club whose fans can buy in this home-club sale ('away_fans': 'visitors' = a sale for visiting fans, 'general' = a general sale open to everyone), else null. Always confirm on the official page before buying.",
  "club": {
   "id": "gil-vicente",
   "name": "Gil Vicente",
@@ -63,7 +63,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-29T15:10:39.344213+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/gil-vicente.html",
    "official_tickets": "https://gilvicentefc.pt",
    "slug": "gil-vicente-bilhetes-venda-rececao-ao-sc-braga-09ad211d",
@@ -76,7 +76,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/gil-vicente-bilhetes-venda-rececao-ao-sc-braga-09ad211d.html",
     "pt": "https://ticketwhistle.com/pt/vendas/gil-vicente-bilhetes-venda-rececao-ao-sc-braga-09ad211d.html",
     "tr": "https://ticketwhistle.com/tr/satislar/gil-vicente-bilhetes-venda-rececao-ao-sc-braga-09ad211d.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "dbcea58e176cb0cc",
@@ -99,7 +101,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-24T19:17:27.315679+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/gil-vicente.html",
    "official_tickets": "https://gilvicentefc.pt",
    "slug": "gil-vicente-bilhetes-venda-rececao-ao-arouca-dbcea58e",
@@ -112,7 +114,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/gil-vicente-bilhetes-venda-rececao-ao-arouca-dbcea58e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/gil-vicente-bilhetes-venda-rececao-ao-arouca-dbcea58e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/gil-vicente-bilhetes-venda-rececao-ao-arouca-dbcea58e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "ed0002aec544c386",
@@ -135,7 +139,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-22T13:27:41.604453+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/gil-vicente.html",
    "official_tickets": "https://gilvicentefc.pt",
    "slug": "gil-vicente-bilhetes-venda-deslocacao-ao-alverca-ed0002ae",
@@ -148,7 +152,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/gil-vicente-bilhetes-venda-deslocacao-ao-alverca-ed0002ae.html",
     "pt": "https://ticketwhistle.com/pt/vendas/gil-vicente-bilhetes-venda-deslocacao-ao-alverca-ed0002ae.html",
     "tr": "https://ticketwhistle.com/tr/satislar/gil-vicente-bilhetes-venda-deslocacao-ao-alverca-ed0002ae.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "7b20a05361696ad3",
@@ -184,7 +190,10 @@
     "de": "https://ticketwhistle.com/de/verkauf/gil-vicente-bilhetes-venda-deslocacao-ao-estrela-da-amadora-7b20a053.html",
     "pt": "https://ticketwhistle.com/pt/vendas/gil-vicente-bilhetes-venda-deslocacao-ao-estrela-da-amadora-7b20a053.html",
     "tr": "https://ticketwhistle.com/tr/satislar/gil-vicente-bilhetes-venda-deslocacao-ao-estrela-da-amadora-7b20a053.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   }
- ]
+ ],
+ "away_sales": []
 }

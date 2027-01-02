@@ -2,9 +2,9 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2027-01-02T06:59:29.076042+00:00",
- "last_scan": "2027-01-02T06:41:04.957213+00:00",
- "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "generated_at": "2027-01-02T07:28:48.681253+00:00",
+ "last_scan": "2027-01-02T07:10:43.462944+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. 'away_club_id' names the visiting club whose fans can buy in this home-club sale ('away_fans': 'visitors' = a sale for visiting fans, 'general' = a general sale open to everyone), else null. Always confirm on the official page before buying.",
  "club": {
   "id": "celtic",
   "name": "Celtic",
@@ -83,7 +83,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/celtic-motherwell-tickets-sold-out-97df5ad1.html",
     "pt": "https://ticketwhistle.com/pt/vendas/celtic-motherwell-tickets-sold-out-97df5ad1.html",
     "tr": "https://ticketwhistle.com/tr/satislar/celtic-motherwell-tickets-sold-out-97df5ad1.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "07ad0ec6b753c7ac",
@@ -106,7 +108,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2027-01-01T15:12:57.562660+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/celtic.html",
    "official_tickets": "https://www.celticfc.com/tickets",
    "slug": "celtic-union-saint-gilloise-match-ticket-application-07ad0ec6",
@@ -119,7 +121,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/celtic-union-saint-gilloise-match-ticket-application-07ad0ec6.html",
     "pt": "https://ticketwhistle.com/pt/vendas/celtic-union-saint-gilloise-match-ticket-application-07ad0ec6.html",
     "tr": "https://ticketwhistle.com/tr/satislar/celtic-union-saint-gilloise-match-ticket-application-07ad0ec6.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "2adc63ecd002207d",
@@ -155,7 +159,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/celtic-b-clyde-secure-your-glasgow-cup-final-2adc63ec.html",
     "pt": "https://ticketwhistle.com/pt/vendas/celtic-b-clyde-secure-your-glasgow-cup-final-2adc63ec.html",
     "tr": "https://ticketwhistle.com/tr/satislar/celtic-b-clyde-secure-your-glasgow-cup-final-2adc63ec.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "9640a1fe16d8725d",
@@ -178,7 +184,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-08T12:36:30.791345+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/celtic.html",
    "official_tickets": "https://www.celticfc.com/tickets",
    "slug": "celtic-get-your-tickets-upcoming-fixtures-at-paradise-9640a1fe",
@@ -191,7 +197,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/celtic-get-your-tickets-upcoming-fixtures-at-paradise-9640a1fe.html",
     "pt": "https://ticketwhistle.com/pt/vendas/celtic-get-your-tickets-upcoming-fixtures-at-paradise-9640a1fe.html",
     "tr": "https://ticketwhistle.com/tr/satislar/celtic-get-your-tickets-upcoming-fixtures-at-paradise-9640a1fe.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "7534175a60aabbfd",
@@ -227,7 +235,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/celtic-tickets-motherwell-on-general-sale-now-7534175a.html",
     "pt": "https://ticketwhistle.com/pt/vendas/celtic-tickets-motherwell-on-general-sale-now-7534175a.html",
     "tr": "https://ticketwhistle.com/tr/satislar/celtic-tickets-motherwell-on-general-sale-now-7534175a.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "a530b2502bd2bb99",
@@ -263,7 +273,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/celtic-ticket-allocation-hearts-a530b250.html",
     "pt": "https://ticketwhistle.com/pt/vendas/celtic-ticket-allocation-hearts-a530b250.html",
     "tr": "https://ticketwhistle.com/tr/satislar/celtic-ticket-allocation-hearts-a530b250.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "3276ffd9d8abd8d9",
@@ -299,7 +311,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/celtic-ticket-allocation-tynecastle-game-3276ffd9.html",
     "pt": "https://ticketwhistle.com/pt/vendas/celtic-ticket-allocation-tynecastle-game-3276ffd9.html",
     "tr": "https://ticketwhistle.com/tr/satislar/celtic-ticket-allocation-tynecastle-game-3276ffd9.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "c3fb06c2482427f1",
@@ -322,7 +336,7 @@
    "match_at": "2026-11-21T15:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-11-27T13:38:57.826179+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/celtic.html",
    "official_tickets": "https://www.celticfc.com/tickets",
    "slug": "celtic-tickets-st-mirren-on-general-sale-now-c3fb06c2",
@@ -335,7 +349,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/celtic-tickets-st-mirren-on-general-sale-now-c3fb06c2.html",
     "pt": "https://ticketwhistle.com/pt/vendas/celtic-tickets-st-mirren-on-general-sale-now-c3fb06c2.html",
     "tr": "https://ticketwhistle.com/tr/satislar/celtic-tickets-st-mirren-on-general-sale-now-c3fb06c2.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "5d699bc484cde652",
@@ -371,7 +387,10 @@
     "de": "https://ticketwhistle.com/de/verkauf/celtic-general-sale-tickets-besiktas-and-marseille-on-5d699bc4.html",
     "pt": "https://ticketwhistle.com/pt/vendas/celtic-general-sale-tickets-besiktas-and-marseille-on-5d699bc4.html",
     "tr": "https://ticketwhistle.com/tr/satislar/celtic-general-sale-tickets-besiktas-and-marseille-on-5d699bc4.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   }
- ]
+ ],
+ "away_sales": []
 }

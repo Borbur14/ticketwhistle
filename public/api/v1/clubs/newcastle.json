@@ -2,9 +2,9 @@
  "publisher": "TicketWhistle",
  "site": "https://ticketwhistle.com",
  "license": "CC BY 4.0 — credit TicketWhistle and link the official source",
- "generated_at": "2027-01-02T06:59:29.076042+00:00",
- "last_scan": "2027-01-02T06:41:04.957213+00:00",
- "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. Always confirm on the official page before buying.",
+ "generated_at": "2027-01-02T07:28:48.681253+00:00",
+ "last_scan": "2027-01-02T07:10:43.462944+00:00",
+ "note": "Read from official club websites. Not affiliated with any league, UEFA or any club. Times: opens_at is ISO 8601 with offset; 'timezone' is the club's local zone. 'competition' is UCL / UEL / UECL for a European tie, else null. 'away_club_id' names the visiting club whose fans can buy in this home-club sale ('away_fans': 'visitors' = a sale for visiting fans, 'general' = a general sale open to everyone), else null. Always confirm on the official page before buying.",
  "club": {
   "id": "newcastle",
   "name": "Newcastle United",
@@ -78,7 +78,7 @@
    "match_at": "2027-01-11T19:30:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-15T14:30:01.952112+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/newcastle.html",
    "official_tickets": "https://www.newcastleunited.com/en/tickets",
    "slug": "newcastle-ticket-application-window-closed-blackburn-fa-cup-63c7db0f",
@@ -91,7 +91,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/newcastle-ticket-application-window-closed-blackburn-fa-cup-63c7db0f.html",
     "pt": "https://ticketwhistle.com/pt/vendas/newcastle-ticket-application-window-closed-blackburn-fa-cup-63c7db0f.html",
     "tr": "https://ticketwhistle.com/tr/satislar/newcastle-ticket-application-window-closed-blackburn-fa-cup-63c7db0f.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "4749ddc02085b797",
@@ -114,7 +116,7 @@
    "match_at": "2027-01-23T17:30:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-14T14:52:18.772274+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/newcastle.html",
    "official_tickets": "https://www.newcastleunited.com/en/tickets",
    "slug": "newcastle-ticket-application-window-closed-arsenal-clash-4749ddc0",
@@ -127,7 +129,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/newcastle-ticket-application-window-closed-arsenal-clash-4749ddc0.html",
     "pt": "https://ticketwhistle.com/pt/vendas/newcastle-ticket-application-window-closed-arsenal-clash-4749ddc0.html",
     "tr": "https://ticketwhistle.com/tr/satislar/newcastle-ticket-application-window-closed-arsenal-clash-4749ddc0.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "691814ba2ae4a79a",
@@ -150,7 +154,7 @@
    "match_at": "2027-01-11T19:30:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-15T14:30:01.952112+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/newcastle.html",
    "official_tickets": "https://www.newcastleunited.com/en/tickets",
    "slug": "newcastle-ticket-application-window-closed-blackburn-fa-cup-691814ba",
@@ -163,7 +167,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/newcastle-ticket-application-window-closed-blackburn-fa-cup-691814ba.html",
     "pt": "https://ticketwhistle.com/pt/vendas/newcastle-ticket-application-window-closed-blackburn-fa-cup-691814ba.html",
     "tr": "https://ticketwhistle.com/tr/satislar/newcastle-ticket-application-window-closed-blackburn-fa-cup-691814ba.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "d729c2fc2dd106ab",
@@ -186,7 +192,7 @@
    "match_at": "2027-01-23T17:30:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-14T14:52:18.772274+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/newcastle.html",
    "official_tickets": "https://www.newcastleunited.com/en/tickets",
    "slug": "newcastle-ticket-application-window-closed-arsenal-clash-d729c2fc",
@@ -199,7 +205,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/newcastle-ticket-application-window-closed-arsenal-clash-d729c2fc.html",
     "pt": "https://ticketwhistle.com/pt/vendas/newcastle-ticket-application-window-closed-arsenal-clash-d729c2fc.html",
     "tr": "https://ticketwhistle.com/tr/satislar/newcastle-ticket-application-window-closed-arsenal-clash-d729c2fc.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "9fedaa7206fcd638",
@@ -222,7 +230,7 @@
    "match_at": "2027-01-11T19:30:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-15T14:30:01.952112+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/newcastle.html",
    "official_tickets": "https://www.newcastleunited.com/en/tickets",
    "slug": "newcastle-ticket-application-window-closed-blackburn-fa-cup-9fedaa72",
@@ -235,7 +243,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/newcastle-ticket-application-window-closed-blackburn-fa-cup-9fedaa72.html",
     "pt": "https://ticketwhistle.com/pt/vendas/newcastle-ticket-application-window-closed-blackburn-fa-cup-9fedaa72.html",
     "tr": "https://ticketwhistle.com/tr/satislar/newcastle-ticket-application-window-closed-blackburn-fa-cup-9fedaa72.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "aade9aa9a51fe0e2",
@@ -258,7 +268,7 @@
    "match_at": "2027-01-23T17:30:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-14T14:52:18.772274+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/newcastle.html",
    "official_tickets": "https://www.newcastleunited.com/en/tickets",
    "slug": "newcastle-ticket-application-window-closed-arsenal-clash-aade9aa9",
@@ -271,7 +281,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/newcastle-ticket-application-window-closed-arsenal-clash-aade9aa9.html",
     "pt": "https://ticketwhistle.com/pt/vendas/newcastle-ticket-application-window-closed-arsenal-clash-aade9aa9.html",
     "tr": "https://ticketwhistle.com/tr/satislar/newcastle-ticket-application-window-closed-arsenal-clash-aade9aa9.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "b4872bb332e1dd39",
@@ -294,7 +306,7 @@
    "match_at": "2027-01-07T20:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-07T15:46:21.300906+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/newcastle.html",
    "official_tickets": "https://www.newcastleunited.com/en/tickets",
    "slug": "newcastle-ticket-application-window-closed-man-united-trip-b4872bb3",
@@ -307,7 +319,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/newcastle-ticket-application-window-closed-man-united-trip-b4872bb3.html",
     "pt": "https://ticketwhistle.com/pt/vendas/newcastle-ticket-application-window-closed-man-united-trip-b4872bb3.html",
     "tr": "https://ticketwhistle.com/tr/satislar/newcastle-ticket-application-window-closed-man-united-trip-b4872bb3.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "3ca5a4f3fda31a57",
@@ -330,7 +344,7 @@
    "match_at": "2027-01-07T20:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-07T15:46:21.300906+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/newcastle.html",
    "official_tickets": "https://www.newcastleunited.com/en/tickets",
    "slug": "newcastle-ticket-application-window-closed-man-united-trip-3ca5a4f3",
@@ -343,7 +357,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/newcastle-ticket-application-window-closed-man-united-trip-3ca5a4f3.html",
     "pt": "https://ticketwhistle.com/pt/vendas/newcastle-ticket-application-window-closed-man-united-trip-3ca5a4f3.html",
     "tr": "https://ticketwhistle.com/tr/satislar/newcastle-ticket-application-window-closed-man-united-trip-3ca5a4f3.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "2713be5cf03f609c",
@@ -366,7 +382,7 @@
    "match_at": "2027-01-07T20:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-07T14:16:21.191818+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/newcastle.html",
    "official_tickets": "https://www.newcastleunited.com/en/tickets",
    "slug": "newcastle-ticket-application-window-closed-man-united-trip-2713be5c",
@@ -379,7 +395,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/newcastle-ticket-application-window-closed-man-united-trip-2713be5c.html",
     "pt": "https://ticketwhistle.com/pt/vendas/newcastle-ticket-application-window-closed-man-united-trip-2713be5c.html",
     "tr": "https://ticketwhistle.com/tr/satislar/newcastle-ticket-application-window-closed-man-united-trip-2713be5c.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "1c7f12062ec1a64d",
@@ -402,7 +420,7 @@
    "match_at": "2027-01-03T14:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-29T09:21:07.912302+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/newcastle.html",
    "official_tickets": "https://www.newcastleunited.com/en/tickets",
    "slug": "newcastle-ticket-application-window-closed-chelsea-clash-1c7f1206",
@@ -415,7 +433,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/newcastle-ticket-application-window-closed-chelsea-clash-1c7f1206.html",
     "pt": "https://ticketwhistle.com/pt/vendas/newcastle-ticket-application-window-closed-chelsea-clash-1c7f1206.html",
     "tr": "https://ticketwhistle.com/tr/satislar/newcastle-ticket-application-window-closed-chelsea-clash-1c7f1206.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "a831ccdc582dd297",
@@ -438,7 +458,7 @@
    "match_at": "2027-01-03T14:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-29T09:21:07.912302+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/newcastle.html",
    "official_tickets": "https://www.newcastleunited.com/en/tickets",
    "slug": "newcastle-ticket-application-window-closed-chelsea-clash-a831ccdc",
@@ -451,7 +471,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/newcastle-ticket-application-window-closed-chelsea-clash-a831ccdc.html",
     "pt": "https://ticketwhistle.com/pt/vendas/newcastle-ticket-application-window-closed-chelsea-clash-a831ccdc.html",
     "tr": "https://ticketwhistle.com/tr/satislar/newcastle-ticket-application-window-closed-chelsea-clash-a831ccdc.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "43ed0c77f316b6d8",
@@ -474,7 +496,7 @@
    "match_at": "2027-01-03T14:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-29T09:21:07.912302+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/newcastle.html",
    "official_tickets": "https://www.newcastleunited.com/en/tickets",
    "slug": "newcastle-ticket-application-window-closed-chelsea-clash-43ed0c77",
@@ -487,7 +509,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/newcastle-ticket-application-window-closed-chelsea-clash-43ed0c77.html",
     "pt": "https://ticketwhistle.com/pt/vendas/newcastle-ticket-application-window-closed-chelsea-clash-43ed0c77.html",
     "tr": "https://ticketwhistle.com/tr/satislar/newcastle-ticket-application-window-closed-chelsea-clash-43ed0c77.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "b7eb263e9066035e",
@@ -523,7 +547,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/newcastle-additional-mags-member-ballot-brighton-and-hove-b7eb263e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/newcastle-additional-mags-member-ballot-brighton-and-hove-b7eb263e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/newcastle-additional-mags-member-ballot-brighton-and-hove-b7eb263e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "ebfdb4c79f6b27ba",
@@ -546,7 +572,7 @@
    "match_at": "2026-11-29T14:05:00+00:00",
    "match_verified": false,
    "first_seen": "2026-11-27T06:43:28.919662+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/newcastle.html",
    "official_tickets": "https://www.newcastleunited.com/en/tickets",
    "slug": "newcastle-additional-mags-member-ballot-brighton-and-hove-ebfdb4c7",
@@ -559,7 +585,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/newcastle-additional-mags-member-ballot-brighton-and-hove-ebfdb4c7.html",
     "pt": "https://ticketwhistle.com/pt/vendas/newcastle-additional-mags-member-ballot-brighton-and-hove-ebfdb4c7.html",
     "tr": "https://ticketwhistle.com/tr/satislar/newcastle-additional-mags-member-ballot-brighton-and-hove-ebfdb4c7.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "1fc055010ac7163c",
@@ -582,7 +610,7 @@
    "match_at": "2026-11-29T14:05:00+00:00",
    "match_verified": false,
    "first_seen": "2026-11-27T06:43:28.919662+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/newcastle.html",
    "official_tickets": "https://www.newcastleunited.com/en/tickets",
    "slug": "newcastle-additional-mags-member-ballot-brighton-and-hove-1fc05501",
@@ -595,7 +623,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/newcastle-additional-mags-member-ballot-brighton-and-hove-1fc05501.html",
     "pt": "https://ticketwhistle.com/pt/vendas/newcastle-additional-mags-member-ballot-brighton-and-hove-1fc05501.html",
     "tr": "https://ticketwhistle.com/tr/satislar/newcastle-additional-mags-member-ballot-brighton-and-hove-1fc05501.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "2c93a03b220943f3",
@@ -618,7 +648,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-07T15:46:21.300906+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/newcastle.html",
    "official_tickets": "https://www.newcastleunited.com/en/tickets",
    "slug": "newcastle-ticket-application-window-closed-brentford-battle-2c93a03b",
@@ -631,7 +661,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/newcastle-ticket-application-window-closed-brentford-battle-2c93a03b.html",
     "pt": "https://ticketwhistle.com/pt/vendas/newcastle-ticket-application-window-closed-brentford-battle-2c93a03b.html",
     "tr": "https://ticketwhistle.com/tr/satislar/newcastle-ticket-application-window-closed-brentford-battle-2c93a03b.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "0b0c26bc1354493b",
@@ -654,7 +686,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-07T15:46:21.300906+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/newcastle.html",
    "official_tickets": "https://www.newcastleunited.com/en/tickets",
    "slug": "newcastle-ticket-application-window-closed-brentford-battle-0b0c26bc",
@@ -667,7 +699,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/newcastle-ticket-application-window-closed-brentford-battle-0b0c26bc.html",
     "pt": "https://ticketwhistle.com/pt/vendas/newcastle-ticket-application-window-closed-brentford-battle-0b0c26bc.html",
     "tr": "https://ticketwhistle.com/tr/satislar/newcastle-ticket-application-window-closed-brentford-battle-0b0c26bc.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "e2289b26ab21a253",
@@ -703,7 +737,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/newcastle-ticket-application-window-closed-brentford-battle-e2289b26.html",
     "pt": "https://ticketwhistle.com/pt/vendas/newcastle-ticket-application-window-closed-brentford-battle-e2289b26.html",
     "tr": "https://ticketwhistle.com/tr/satislar/newcastle-ticket-application-window-closed-brentford-battle-e2289b26.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "70fe7241bf345370",
@@ -726,7 +762,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-27T06:43:28.919662+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/newcastle.html",
    "official_tickets": "https://www.newcastleunited.com/en/tickets",
    "slug": "newcastle-ticket-application-window-closed-brentford-battle-70fe7241",
@@ -739,7 +775,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/newcastle-ticket-application-window-closed-brentford-battle-70fe7241.html",
     "pt": "https://ticketwhistle.com/pt/vendas/newcastle-ticket-application-window-closed-brentford-battle-70fe7241.html",
     "tr": "https://ticketwhistle.com/tr/satislar/newcastle-ticket-application-window-closed-brentford-battle-70fe7241.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "8741a7883ef75bb7",
@@ -775,7 +813,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/newcastle-united-end-season-ticketing-review-8741a788.html",
     "pt": "https://ticketwhistle.com/pt/vendas/newcastle-united-end-season-ticketing-review-8741a788.html",
     "tr": "https://ticketwhistle.com/tr/satislar/newcastle-united-end-season-ticketing-review-8741a788.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "fa89981e2a4123b4",
@@ -798,7 +838,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-07T15:46:21.300906+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/newcastle.html",
    "official_tickets": "https://www.newcastleunited.com/en/tickets",
    "slug": "newcastle-ticket-application-window-closed-ipswich-clash-fa89981e",
@@ -811,7 +851,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/newcastle-ticket-application-window-closed-ipswich-clash-fa89981e.html",
     "pt": "https://ticketwhistle.com/pt/vendas/newcastle-ticket-application-window-closed-ipswich-clash-fa89981e.html",
     "tr": "https://ticketwhistle.com/tr/satislar/newcastle-ticket-application-window-closed-ipswich-clash-fa89981e.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "23b157832874bedb",
@@ -834,7 +876,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-12-07T15:46:21.300906+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/newcastle.html",
    "official_tickets": "https://www.newcastleunited.com/en/tickets",
    "slug": "newcastle-ticket-application-window-closed-ipswich-clash-23b15783",
@@ -847,7 +889,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/newcastle-ticket-application-window-closed-ipswich-clash-23b15783.html",
     "pt": "https://ticketwhistle.com/pt/vendas/newcastle-ticket-application-window-closed-ipswich-clash-23b15783.html",
     "tr": "https://ticketwhistle.com/tr/satislar/newcastle-ticket-application-window-closed-ipswich-clash-23b15783.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "e49759845c2f81f6",
@@ -883,7 +927,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/newcastle-ticket-application-window-closed-ipswich-clash-e4975984.html",
     "pt": "https://ticketwhistle.com/pt/vendas/newcastle-ticket-application-window-closed-ipswich-clash-e4975984.html",
     "tr": "https://ticketwhistle.com/tr/satislar/newcastle-ticket-application-window-closed-ipswich-clash-e4975984.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "12384d6892d79a50",
@@ -906,7 +952,7 @@
    "match_at": null,
    "match_verified": false,
    "first_seen": "2026-11-27T06:43:28.919662+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/newcastle.html",
    "official_tickets": "https://www.newcastleunited.com/en/tickets",
    "slug": "newcastle-ticket-application-window-closed-ipswich-clash-12384d68",
@@ -919,7 +965,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/newcastle-ticket-application-window-closed-ipswich-clash-12384d68.html",
     "pt": "https://ticketwhistle.com/pt/vendas/newcastle-ticket-application-window-closed-ipswich-clash-12384d68.html",
     "tr": "https://ticketwhistle.com/tr/satislar/newcastle-ticket-application-window-closed-ipswich-clash-12384d68.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "ab856440959f8802",
@@ -955,7 +1003,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/newcastle-tickets-derby-at-sunderland-on-sale-now-ab856440.html",
     "pt": "https://ticketwhistle.com/pt/vendas/newcastle-tickets-derby-at-sunderland-on-sale-now-ab856440.html",
     "tr": "https://ticketwhistle.com/tr/satislar/newcastle-tickets-derby-at-sunderland-on-sale-now-ab856440.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "b2d27664834e7942",
@@ -978,7 +1028,7 @@
    "match_at": "2026-11-15T14:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-12-15T02:52:06.621065+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/newcastle.html",
    "official_tickets": "https://www.newcastleunited.com/en/tickets",
    "slug": "newcastle-tickets-derby-at-sunderland-on-sale-now-b2d27664",
@@ -991,7 +1041,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/newcastle-tickets-derby-at-sunderland-on-sale-now-b2d27664.html",
     "pt": "https://ticketwhistle.com/pt/vendas/newcastle-tickets-derby-at-sunderland-on-sale-now-b2d27664.html",
     "tr": "https://ticketwhistle.com/tr/satislar/newcastle-tickets-derby-at-sunderland-on-sale-now-b2d27664.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "4298112cee6c8b99",
@@ -1014,7 +1066,7 @@
    "match_at": "2026-11-15T14:00:00+00:00",
    "match_verified": false,
    "first_seen": "2026-11-27T06:43:28.919662+00:00",
-   "last_checked": "2027-01-02T06:41:04.957213+00:00",
+   "last_checked": "2027-01-02T07:10:43.462944+00:00",
    "club_page": "https://ticketwhistle.com/en/tickets/newcastle.html",
    "official_tickets": "https://www.newcastleunited.com/en/tickets",
    "slug": "newcastle-tickets-derby-at-sunderland-on-sale-now-4298112c",
@@ -1027,7 +1079,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/newcastle-tickets-derby-at-sunderland-on-sale-now-4298112c.html",
     "pt": "https://ticketwhistle.com/pt/vendas/newcastle-tickets-derby-at-sunderland-on-sale-now-4298112c.html",
     "tr": "https://ticketwhistle.com/tr/satislar/newcastle-tickets-derby-at-sunderland-on-sale-now-4298112c.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "4b7e8c1992a89c2e",
@@ -1063,7 +1117,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/newcastle-ticket-application-window-closed-fulham-trip-4b7e8c19.html",
     "pt": "https://ticketwhistle.com/pt/vendas/newcastle-ticket-application-window-closed-fulham-trip-4b7e8c19.html",
     "tr": "https://ticketwhistle.com/tr/satislar/newcastle-ticket-application-window-closed-fulham-trip-4b7e8c19.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "0664d09718b5ab30",
@@ -1099,7 +1155,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/newcastle-ticket-application-window-closed-fulham-trip-0664d097.html",
     "pt": "https://ticketwhistle.com/pt/vendas/newcastle-ticket-application-window-closed-fulham-trip-0664d097.html",
     "tr": "https://ticketwhistle.com/tr/satislar/newcastle-ticket-application-window-closed-fulham-trip-0664d097.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "d2ba88179b130854",
@@ -1135,7 +1193,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/newcastle-tickets-toffees-trip-on-sale-now-d2ba8817.html",
     "pt": "https://ticketwhistle.com/pt/vendas/newcastle-tickets-toffees-trip-on-sale-now-d2ba8817.html",
     "tr": "https://ticketwhistle.com/tr/satislar/newcastle-tickets-toffees-trip-on-sale-now-d2ba8817.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "2ab7b856d96b21dc",
@@ -1171,7 +1231,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/newcastle-ticket-application-window-closed-fulham-trip-2ab7b856.html",
     "pt": "https://ticketwhistle.com/pt/vendas/newcastle-ticket-application-window-closed-fulham-trip-2ab7b856.html",
     "tr": "https://ticketwhistle.com/tr/satislar/newcastle-ticket-application-window-closed-fulham-trip-2ab7b856.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "2a9d517f2430a1f1",
@@ -1207,7 +1269,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/newcastle-ticket-application-window-closed-fulham-trip-2a9d517f.html",
     "pt": "https://ticketwhistle.com/pt/vendas/newcastle-ticket-application-window-closed-fulham-trip-2a9d517f.html",
     "tr": "https://ticketwhistle.com/tr/satislar/newcastle-ticket-application-window-closed-fulham-trip-2a9d517f.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "0a675cab44abc8e0",
@@ -1243,7 +1307,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/newcastle-tickets-toffees-trip-on-sale-now-0a675cab.html",
     "pt": "https://ticketwhistle.com/pt/vendas/newcastle-tickets-toffees-trip-on-sale-now-0a675cab.html",
     "tr": "https://ticketwhistle.com/tr/satislar/newcastle-tickets-toffees-trip-on-sale-now-0a675cab.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "1749faa445c40313",
@@ -1279,7 +1345,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/newcastle-ticket-application-window-closed-magpies-carabao-c-1749faa4.html",
     "pt": "https://ticketwhistle.com/pt/vendas/newcastle-ticket-application-window-closed-magpies-carabao-c-1749faa4.html",
     "tr": "https://ticketwhistle.com/tr/satislar/newcastle-ticket-application-window-closed-magpies-carabao-c-1749faa4.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "730f1d4f791c2511",
@@ -1315,7 +1383,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/newcastle-ticket-application-window-closed-magpies-carabao-c-730f1d4f.html",
     "pt": "https://ticketwhistle.com/pt/vendas/newcastle-ticket-application-window-closed-magpies-carabao-c-730f1d4f.html",
     "tr": "https://ticketwhistle.com/tr/satislar/newcastle-ticket-application-window-closed-magpies-carabao-c-730f1d4f.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "af511e9b8895bf51",
@@ -1351,7 +1421,9 @@
     "de": "https://ticketwhistle.com/de/verkauf/newcastle-ticket-application-window-closed-magpies-carabao-c-af511e9b.html",
     "pt": "https://ticketwhistle.com/pt/vendas/newcastle-ticket-application-window-closed-magpies-carabao-c-af511e9b.html",
     "tr": "https://ticketwhistle.com/tr/satislar/newcastle-ticket-application-window-closed-magpies-carabao-c-af511e9b.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   },
   {
    "id": "213f34a08d2b5656",
@@ -1387,7 +1459,10 @@
     "de": "https://ticketwhistle.com/de/verkauf/newcastle-ticket-application-window-closed-magpies-carabao-c-213f34a0.html",
     "pt": "https://ticketwhistle.com/pt/vendas/newcastle-ticket-application-window-closed-magpies-carabao-c-213f34a0.html",
     "tr": "https://ticketwhistle.com/tr/satislar/newcastle-ticket-application-window-closed-magpies-carabao-c-213f34a0.html"
-   }
+   },
+   "away_club_id": null,
+   "away_fans": null
   }
- ]
+ ],
+ "away_sales": []
 }
